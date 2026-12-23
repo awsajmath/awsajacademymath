@@ -361,5 +361,155 @@
   ],
   "answer": "There are 10 ones in 1 ten.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the 4 corners: 4 dots.",
+   "Look at the middle: 1 dot.",
+   "So 4 + 1 = 5. Write 5."
+  ],
+  "why": "This is the dice pattern for 5: 4 corners and 1 middle.",
+  "say": [
+   "4 in the corners.",
+   "1 in the middle.",
+   "I see 5."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i9snfi",
+   "see": [
+    ["Look at the dots. Do not count one by one.", {"k": "own", "crop": [-4, -4, 230, 136]}],
+    ["Look at the corners. How many dots?", {"k": "own", "crop": [-4, -4, 230, 136], "marks": [["path", "M8,8 h32 v32 h-32 Z", "b"], ["path", "M88,8 h32 v32 h-32 Z", "b"], ["path", "M8,88 h32 v32 h-32 Z", "b"], ["path", "M88,88 h32 v32 h-32 Z", "b"], ["t", 175, 40, "?", "b", 34]]}],
+    ["4 dots in the corners. How many in the middle?", {"k": "own", "crop": [-4, -4, 230, 136], "marks": [["path", "M8,8 h32 v32 h-32 Z", "b"], ["path", "M88,8 h32 v32 h-32 Z", "b"], ["path", "M8,88 h32 v32 h-32 Z", "b"], ["path", "M88,88 h32 v32 h-32 Z", "b"], ["t", 175, 40, "4", "b", 34], ["path", "M48,48 h32 v32 h-32 Z", "g"], ["t", 175, 92, "?", "g", 34]]}],
+    ["1 dot in the middle.", {"k": "own", "crop": [-4, -4, 230, 136], "marks": [["path", "M8,8 h32 v32 h-32 Z", "b"], ["path", "M88,8 h32 v32 h-32 Z", "b"], ["path", "M8,88 h32 v32 h-32 Z", "b"], ["path", "M88,88 h32 v32 h-32 Z", "b"], ["t", 175, 40, "4", "b", 34], ["path", "M48,48 h32 v32 h-32 Z", "g"], ["t", 175, 92, "1", "g", 34]]}],
+    ["So see 4 and 1 together. Write how many dots.", {"k": "own", "crop": [-4, -4, 230, 136], "marks": [["t", 170, 64, "4 and 1", "b", 24]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is a full ten frame 10 tens?",
+  "steps": [
+   "Each counter is 1 one.",
+   "A full frame is 1 ten.",
+   "10 tens is much more than 1 ten.",
+   "So circle False. There are 10 ones in 1 ten."
+  ],
+  "why": "10 ones make 1 ten. The counters are ones, not tens.",
+  "say": [
+   "Each counter is 1 one.",
+   "10 ones make 1 ten.",
+   "It is not 10 tens."
+  ],
+  "answer": "False. There are 10 ones in 1 ten.",
+  "pic": {
+   "fp": "itgvgw",
+   "make": [
+    ["Fill a ten frame with counters. Each one is 1 one.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Now snap the same number of cubes in a rod. How many tens?", {"k": "gk", "p": [["tf", 10, 0], ["b10", 0, 1, 0]]}],
+    ["It is 1 ten.", {"k": "gk", "p": [["tf", 10, 0], ["b10", 0, 1, 0, {"lab": "1 ten"}]]}]
+   ],
+   "see": [
+    ["Look at the full ten frame.", {"k": "own"}],
+    ["Each counter is 1 one. Count: 1, 2, 3 ...", {"k": "own", "marks": [["t", 32, 32, "1", "w", 28], ["t", 88, 32, "2", "w", 28], ["t", 144, 32, "3", "w", 28]]}],
+    ["Snap the ones in a rod. How many tens in the frame?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 1, 0]]}]],
+    ["It is 1 ten.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 ten"}]]}]],
+    ["Now look at 10 tens. Is it the same as the frame?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens"}]]}]],
+    ["So circle True or False. Write how many ones.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] ones in 1 ten", 34]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the ten frame that shows 10.",
+  "steps": [
+   "A ten frame has 10 boxes. 10 fills every box.",
+   "B has empty boxes. It does not show 10.",
+   "Look at A. No box is empty.",
+   "So circle A."
+  ],
+  "why": "When a ten frame is full, it shows 10.",
+  "say": [
+   "Look for empty boxes.",
+   "A is full.",
+   "A shows 10."
+  ],
+  "answer": "A shows 10.",
+  "pic": {
+   "fp": "pizxq9",
+   "make": [
+    ["Take a ten frame. It has 10 boxes.", {"k": "gk", "p": [["tf", 0, 0]]}],
+    ["Fill every box. Now it shows 10.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Take another frame. Put in 7 counters. Is it full?", {"k": "gk", "p": [["tf", 7, 0]]}]
+   ],
+   "see": [
+    ["Look at A and B. Each frame has 10 boxes.", {"k": "own", "crop": [-6, -6, 486, 144]}],
+    ["Look at A. Is a box empty?", {"k": "own", "crop": [-6, -6, 486, 144], "marks": [["path", "M4,0 h208 v88 h-208 Z", "b"]]}],
+    ["Look at B. Is a box empty?", {"k": "own", "crop": [-6, -6, 486, 144], "marks": [["path", "M262,0 h208 v88 h-208 Z", "b"]]}],
+    ["So circle the frame with no empty box.", {"k": "own", "crop": [-6, -6, 486, 144]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: all the sets that show 10.",
+  "steps": [
+   "A: every box is full. It shows 10. Yes.",
+   "B: count the loose counters. There are 10. Yes.",
+   "C: 1 box is empty. It shows 9. No.",
+   "So circle A and B."
+  ],
+  "why": "A set shows 10 in a frame or loose. We check by counting.",
+  "say": [
+   "A is a full frame.",
+   "B has 10 too.",
+   "C has only 9."
+  ],
+  "answer": "A and B show 10.",
+  "pic": {
+   "fp": "1nrtpgi",
+   "make": [
+    ["Fill a frame like A. Is a box empty?", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Take counters like B. Put them in a frame, one by one.", {"k": "gk", "p": [["tf", 0, 3], ["cu", [[7, "b"]], {"per": 11}]]}],
+    ["Make C. Is the frame full?", {"k": "gk", "p": [["tf", 9, 0]]}]
+   ],
+   "see": [
+    ["Look at sets A, B and C.", {"k": "own", "crop": [-6, -6, 620, 176]}],
+    ["Look at A. Is a box empty?", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M2,38 h192 v84 h-192 Z", "b"]]}],
+    ["Look at B. Touch and count: 1, 2, 3 ...", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M206,0 h200 v122 h-200 Z", "b"], ["t", 231.1, 56.9, "1", "w", 22], ["t", 258.8, 27.7, "2", "w", 22], ["t", 265.8, 78.5, "3", "w", 22]]}],
+    ["Look at C. Is a box empty?", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M414,38 h192 v84 h-192 Z", "b"]]}],
+    ["So circle all the sets that show 10.", {"k": "own", "crop": [-6, -6, 620, 176]}]
+   ]
+  }
+ },
+ "youdo-9": {
+  "goal": "We decide: do the 3 dice make 10?",
+  "steps": [
+   "The dice show 5, 3 and 2.",
+   "5 + 3 = 8.",
+   "Count on 2 more from 8.",
+   "So 8 + 2 = 10. Circle True. The total is 10."
+  ],
+  "why": "We put 2 numbers together, then add the last one.",
+  "say": [
+   "5 and 3 make 8.",
+   "8 and 2 make 10.",
+   "Tariq is right."
+  ],
+  "answer": "True. 5, 3 and 2 make 10.",
+  "pic": {
+   "fp": "yn06bc",
+   "make": [
+    ["Take 5 counters for the first dice. Put them in a frame.", {"k": "gk", "p": [["tf", 5, 0]]}],
+    ["Put in 3 more for the next dice. How many now?", {"k": "gk", "p": [["tf", 5, 3], ["eq", "5 + 3 = [?]", 40]]}],
+    ["5 + 3 = 8.", {"k": "gk", "p": [["tf", 5, 3], ["eq", "5 + 3 = 8", 40]]}],
+    ["The last dice has 2. Put them in. Is it full?", {"k": "gk", "p": [["tf", 5, 3], ["cu", [[2, "g"]], {"per": 11}], ["eq", "8 + 2 = [?]", 40]]}]
+   ],
+   "see": [
+    ["Look at the 3 dice. How many dots on each?", {"k": "own", "crop": [-4, -4, 390, 200], "marks": [["t", 55, 130, "?", "b", 30], ["t", 191, 130, "?", "b", 30], ["t", 327, 130, "?", "b", 30]]}],
+    ["5 dots, 3 dots and 2 dots.", {"k": "own", "crop": [-4, -4, 390, 200], "marks": [["t", 55, 130, "5", "b", 30], ["t", 191, 130, "3", "b", 30], ["t", 327, 130, "2", "b", 30]]}],
+    ["Put 5 and 3 together. 5 + 3 = ?", {"k": "own", "crop": [-4, -4, 390, 200], "marks": [["t", 55, 130, "5", "b", 30], ["t", 191, 130, "3", "b", 30], ["t", 327, 130, "2", "b", 30], ["path", "M55,146 v8 H191 v-8", "g"], ["t", 123, 174, "?", "g", 26]]}],
+    ["5 + 3 = 8.", {"k": "own", "crop": [-4, -4, 390, 200], "marks": [["t", 55, 130, "5", "b", 30], ["t", 191, 130, "3", "b", 30], ["t", 327, 130, "2", "b", 30], ["path", "M55,146 v8 H191 v-8", "g"], ["t", 123, 174, "8", "g", 26]]}],
+    ["So count on 2 more. Is it 10? Circle True or False.", [{"k": "own", "crop": [-4, -4, 390, 200], "h": 170, "marks": [["t", 55, 130, "5", "b", 30], ["t", 191, 130, "3", "b", 30], ["t", 327, 130, "2", "b", 30], ["path", "M55,146 v8 H191 v-8", "g"], ["t", 123, 174, "8", "g", 26]]}, {"k": "gk", "p": [["eq", "8 + 2 = [?]", 40], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

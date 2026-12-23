@@ -110,7 +110,24 @@
    "Count up to QR 5.00.",
    "QR 2.64 is left."
   ],
-  "answer": "QR 2.64"
+  "answer": "QR 2.64",
+  "pic": {
+   "fp": "1h68ixn",
+   "make": [
+    ["Put down a QR 5 note. Mona pays QR 2.36 for the pen.", {"k": "money", "items": ["QR 5"]}],
+    ["Use counters: 5 ones are 5 riyals. We need to take 6 hundredths. What can you exchange?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5}], "hl": ["h"]}],
+    ["Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 10}], "add": {"t": 10}}],
+    ["Exchange 1 tenth for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 9, "h": 10}], "add": {"h": 10}}],
+    ["Take away 6 hundredths. Then you take 3 tenths and 2 ones. Count the money that is left.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 9, "h": 10}], "gone": {"h": 6}}]
+   ],
+   "see": [
+    ["Read the story two times. Point to Mona's money, 5.00. Point to the pen, 2.36.", {"k": "own", "marks": []}],
+    ["Mona has QR 5.00. The pen takes one part. The other part is left.", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "own", "marks": [], "h": 170}]],
+    ["Count up from 2.36 to 5.00. How many dirhams is it from 2.36 to 3?", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "?"]]}]],
+    ["From 2.36 to 3 is 64 dh. Now jump from 3 to 5. How far is it?", [{"k": "bar", "rows": [{"top": "QR 5.00", "parts": [[2.36, "pen QR 2.36", "g"], [2.64, "left ?", "o"]]}]}, {"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "?"]]}]],
+    ["So add the 2 jumps. Write how much money is left.", [{"k": "line", "lo": 2, "hi": 5, "step": 1, "lab": [2, 3, 4, 5], "pts": [[2.36, "2.36", "r"]], "jumps": [[2.36, 3, "64 dh"], [3, 5, "?"]]}, {"k": "own", "marks": [], "h": 170}]]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 425 − 168 = .",
@@ -334,144 +351,16 @@
   "pic": {
    "fp": "bl27rh",
    "make": [
-    [
-     "Make 6.4 with counters: 6 ones and 4 tenths.",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 6,
-        "t": 4
-       }
-      ],
-      "rows": [
-       "6.4"
-      ]
-     }
-    ],
-    [
-     "Exchange 1 one for 10 tenths. It is still 6.4. There are 14 tenths.",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 5,
-        "t": 14
-       }
-      ],
-      "add": {
-       "t": 10
-      }
-     }
-    ],
-    [
-     "Take away 2.7: 7 tenths and 2 ones. Count what is left. Is it 4.3?",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 5,
-        "t": 14
-       }
-      ],
-      "gone": {
-       "O": 2,
-       "t": 7
-      }
-     }
-    ]
+    ["Make 6.4 with counters: 6 ones and 4 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 6, "t": 4}], "rows": ["6.4"]}],
+    ["Exchange 1 one for 10 tenths. It is still 6.4. There are 14 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 5, "t": 14}], "add": {"t": 10}}],
+    ["Take away 2.7: 7 tenths and 2 ones. Count what is left. Is it 4.3?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 5, "t": 14}], "gone": {"O": 2, "t": 7}}]
    ],
    "see": [
-    [
-     "Look at what Jaber did. The tenths say 3. Jaber did 7 − 4, not 4 − 7.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "6.4",
-       "2.7"
-      ],
-      "ans": "4.3",
-      "hi": [
-       -1
-      ],
-      "heads": true
-     }
-    ],
-    [
-     "Look at 6.4. We have 4 tenths. Can we take 7 tenths away?",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 6,
-        "t": 4
-       }
-      ],
-      "hl": [
-       "t"
-      ],
-      "rows": [
-       "6.4"
-      ]
-     }
-    ],
-    [
-     "4 is not enough. Exchange 1 one for 10 tenths. Now there are 14 tenths.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "6.4",
-       "2.7"
-      ],
-      "ans": "?",
-      "ex": {
-       "0": "5",
-       "-1": "14"
-      },
-      "hi": [
-       -1
-      ],
-      "heads": true
-     }
-    ],
-    [
-     "Tenths: 14 − 7 = 7. The answer must end in 7 tenths, not 3.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "6.4",
-       "2.7"
-      ],
-      "ans": "_.7",
-      "ex": {
-       "0": "5",
-       "-1": "14"
-      },
-      "hi": [
-       -1
-      ],
-      "heads": true
-     }
-    ],
-    [
-     "So finish the subtraction. Is it the same as Jaber's answer? Circle Yes or No.",
-     {
-      "k": "eq",
-      "rows": [
-       "6.4 − 2.7 = ?",
-       [
-        "Jaber: 4.3"
-       ]
-      ]
-     }
-    ]
+    ["Look at what Jaber did. The tenths say 3. Jaber did 7 − 4, not 4 − 7.", {"k": "col", "op": "−", "rows": ["6.4", "2.7"], "ans": "4.3", "hi": [-1], "heads": true}],
+    ["Look at 6.4. We have 4 tenths. Can we take 7 tenths away?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 6, "t": 4}], "hl": ["t"], "rows": ["6.4"]}],
+    ["4 is not enough. Exchange 1 one for 10 tenths. Now there are 14 tenths.", {"k": "col", "op": "−", "rows": ["6.4", "2.7"], "ans": "?", "ex": {"0": "5", "-1": "14"}, "hi": [-1], "heads": true}],
+    ["Tenths: 14 − 7 = 7. The answer must end in 7 tenths, not 3.", {"k": "col", "op": "−", "rows": ["6.4", "2.7"], "ans": "_.7", "ex": {"0": "5", "-1": "14"}, "hi": [-1], "heads": true}],
+    ["So finish the subtraction. Is it the same as Jaber's answer? Circle Yes or No.", {"k": "eq", "rows": ["6.4 − 2.7 = ?", ["Jaber: 4.3"]]}]
    ]
   }
  },
@@ -492,145 +381,15 @@
   "pic": {
    "fp": "1ovi3ec",
    "make": [
-    [
-     "Take 1 tenth. Exchange it for hundredths. How many hundredths do you get?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "t": 1
-       },
-       {
-        "h": 10
-       }
-      ]
-     }
-    ],
-    [
-     "Make 4.6. Exchange 1 one for 10 tenths. Take away 1.9. Is 3.3 left?",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 3,
-        "t": 16
-       }
-      ],
-      "gone": {
-       "O": 1,
-       "t": 9
-      }
-     }
-    ],
-    [
-     "Make 5.0. Exchange 1 one for 10 tenths. Take away 2.4. Is 2.6 left?",
-     {
-      "k": "pv",
-      "cols": "O . t",
-      "cnt": [
-       {
-        "O": 4,
-        "t": 10
-       }
-      ],
-      "gone": {
-       "O": 2,
-       "t": 4
-      }
-     }
-    ]
+    ["Take 1 tenth. Exchange it for hundredths. How many hundredths do you get?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}],
+    ["Make 4.6. Exchange 1 one for 10 tenths. Take away 1.9. Is 3.3 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 16}], "gone": {"O": 1, "t": 9}}],
+    ["Make 5.0. Exchange 1 one for 10 tenths. Take away 2.4. Is 2.6 left?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 10}], "gone": {"O": 2, "t": 4}}]
    ],
    "see": [
-    [
-     "Look at sentence 1. Shade 1 tenth, 1 column. Then shade 10 hundredths, 10 squares.",
-     {
-      "k": "sq100",
-      "n": [
-       10,
-       10
-      ],
-      "names": [
-       "1 tenth",
-       "10 hundredths"
-      ]
-     }
-    ],
-    [
-     "Look at 4.6 − 1.9. Start at 4.6. Jump back 1, then back 0.9. Is it 3.3?",
-     {
-      "k": "line",
-      "lo": 2,
-      "hi": 5,
-      "step": 0.1,
-      "lab": 1,
-      "pts": [
-       [
-        4.6,
-        "4.6"
-       ]
-      ],
-      "ring": [
-       3.3
-      ],
-      "jumps": [
-       [
-        4.6,
-        3.6,
-        "− 1"
-       ],
-       [
-        3.6,
-        2.7,
-        "− 0.9"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 5.0 − 2.4. Start at 5. Jump back 2, then back 0.4. Is it 2.6?",
-     {
-      "k": "line",
-      "lo": 2,
-      "hi": 5,
-      "step": 0.1,
-      "lab": 1,
-      "pts": [
-       [
-        5,
-        "5.0"
-       ]
-      ],
-      "ring": [
-       2.6
-      ],
-      "jumps": [
-       [
-        5,
-        3,
-        "− 2"
-       ],
-       [
-        3,
-        2.6,
-        "− 0.4"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each one.",
-     {
-      "k": "eq",
-      "rows": [
-       "1 tenth = 10 hundredths",
-       "4.6 − 1.9 = 3.3",
-       "5.0 − 2.4 = 2.6"
-      ],
-      "size": 32
-     }
-    ]
+    ["Look at sentence 1. Shade 1 tenth, 1 column. Then shade 10 hundredths, 10 squares.", {"k": "sq100", "n": [10, 10], "names": ["1 tenth", "10 hundredths"]}],
+    ["Look at 4.6 − 1.9. Start at 4.6. Jump back 1, then back 0.9. Is it 3.3?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[4.6, "4.6"]], "ring": [3.3], "jumps": [[4.6, 3.6, "− 1"], [3.6, 2.7, "− 0.9"]]}],
+    ["Look at 5.0 − 2.4. Start at 5. Jump back 2, then back 0.4. Is it 2.6?", {"k": "line", "lo": 2, "hi": 5, "step": 0.1, "lab": 1, "pts": [[5, "5.0"]], "ring": [2.6], "jumps": [[5, 3, "− 2"], [3, 2.6, "− 0.4"]]}],
+    ["So circle True or False for each one.", {"k": "eq", "rows": ["1 tenth = 10 hundredths", "4.6 − 1.9 = 3.3", "5.0 − 2.4 = 2.6"], "size": 32}]
    ]
   }
  },
@@ -651,223 +410,49 @@
   "pic": {
    "fp": "swavmh",
    "make": [
-    [
-     "Cut a paper strip for each walk. Line them up at the left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Dana",
-        "parts": [
-         [
-          5.62,
-          "5.62 km",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Rashid",
-        "parts": [
-         [
-          3.25,
-          "3.25 km",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at the extra part of Dana's strip. That is how much further Dana walks.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Dana",
-        "parts": [
-         [
-          5.62,
-          "5.62 km",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Rashid",
-        "parts": [
-         [
-          3.25,
-          "3.25 km",
-          "g"
-         ],
-         [
-          2.37,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 2 strips end to end. That is how far they walk in total.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          5.62,
-          "5.62 km",
-          "o"
-         ],
-         [
-          3.25,
-          "3.25 km",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "Dana"
-         ],
-         [
-          1,
-          1,
-          "Rashid"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for each walk. Line them up at the left.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"]]}]}],
+    ["Look at the extra part of Dana's strip. That is how much further Dana walks.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"], [2.37, "?", "w", "d"]]}]}],
+    ["Put the 2 strips end to end. That is how far they walk in total.", {"k": "bar", "rows": [{"top": "?", "parts": [[5.62, "5.62 km", "o"], [3.25, "3.25 km", "g"]], "under": [[0, 0, "Dana"], [1, 1, "Rashid"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 5.62 km and 3.25 km.",
-     {
-      "k": "story",
-      "nums": [
-       "Dana 5.62 km",
-       "Rashid 3.25 km"
-      ],
-      "q": "How much further does Dana walk? How far do they walk in total?"
-     }
-    ],
-    [
-     "Question 1. Draw 2 bars. The gap is how much further.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Dana",
-        "parts": [
-         [
-          5.62,
-          "5.62 km",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Rashid",
-        "parts": [
-         [
-          3.25,
-          "3.25 km",
-          "g"
-         ],
-         [
-          2.37,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Find the gap: subtract. 2 hundredths is not enough to take 5 away. Exchange 1 tenth for 10 hundredths.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "5.62",
-       "3.25"
-      ],
-      "ans": "?",
-      "ex": {
-       "-1": "5",
-       "-2": "12"
-      },
-      "heads": true
-     }
-    ],
-    [
-     "Question 2. Draw the bars end to end. Find the whole: add.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "?",
-         "parts": [
-          [
-           5.62,
-           "5.62 km",
-           "o"
-          ],
-          [
-           3.25,
-           "3.25 km",
-           "g"
-          ]
-         ],
-         "under": [
-          [
-           0,
-           0,
-           "Dana"
-          ],
-          [
-           1,
-           1,
-           "Rashid"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "col",
-       "op": "+",
-       "rows": [
-        "5.62",
-        "3.25"
-       ],
-       "ans": "?"
-      }
-     ]
-    ],
-    [
-     "So work out both. Write the 2 answers in km.",
-     {
-      "k": "eq",
-      "rows": [
-       "5.62 − 3.25 = ? km",
-       "5.62 + 3.25 = ? km"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 5.62 km and 3.25 km.", {"k": "story", "nums": ["Dana 5.62 km", "Rashid 3.25 km"], "q": "How much further does Dana walk? How far do they walk in total?"}],
+    ["Question 1. Draw 2 bars. The gap is how much further.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"], [2.37, "?", "w", "d"]]}]}],
+    ["Find the gap: subtract. 2 hundredths is not enough to take 5 away. Exchange 1 tenth for 10 hundredths.", {"k": "col", "op": "−", "rows": ["5.62", "3.25"], "ans": "?", "ex": {"-1": "5", "-2": "12"}, "heads": true}],
+    ["Question 2. Draw the bars end to end. Find the whole: add.", [{"k": "bar", "rows": [{"top": "?", "parts": [[5.62, "5.62 km", "o"], [3.25, "3.25 km", "g"]], "under": [[0, 0, "Dana"], [1, 1, "Rashid"]]}]}, {"k": "col", "op": "+", "rows": ["5.62", "3.25"], "ans": "?"}]],
+    ["So work out both. Write the 2 answers in km.", {"k": "eq", "rows": ["5.62 − 3.25 = ? km", "5.62 + 3.25 = ? km"]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Dalal right?",
+  "steps": [
+   "15.76 and 6.49 both have 2 digits after the decimal point.",
+   "Dalal lines up the last digits. The decimal points are in one line too.",
+   "Ones are under ones. Tenths are under tenths.",
+   "Check: 9.27 + 6.49 = 15.76.",
+   "So circle Yes. Dalal is right: 15.76 − 6.49 = 9.27."
+  ],
+  "why": "Both numbers have 2 decimal places. When the last digits line up, the decimal points line up too.",
+  "say": [
+   "Look at the decimal points.",
+   "They are in one line.",
+   "Dalal is right."
+  ],
+  "answer": "Yes. The decimal points are lined up: 15.76 − 6.49 = 9.27.",
+  "pic": {
+   "fp": "yn7e3x",
+   "make": [
+    ["Build 15.76 with counters: 1 ten, 5 ones, 7 tenths, 6 hundredths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 5, "t": 7, "h": 6}]}],
+    ["Put 6.49 in the next row: 6 ones, 4 tenths, 9 hundredths. Are ones under ones?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 5, "t": 7, "h": 6}, {"O": 6, "t": 4, "h": 9}]}],
+    ["Now write the digits on the mat. Look at the last digits, 6 and 9. Are the decimal points in one line?", {"k": "pv", "cols": "T O . t h", "rows": ["15.76", "6.49"], "hl": ["h"]}]
+   ],
+   "see": [
+    ["Look at Dalal's work. Dalal lines up the last digits, 6 and 9.", {"k": "own", "marks": [["path", "M408,86 H504 V222 H408 Z", "r"]]}],
+    ["Look after the decimal points. How many digits does each number have there?", {"k": "own", "marks": [["path", "M304,86 H504 V146 H304 Z", "r"], ["path", "M304,164 H504 V224 H304 Z", "g"]]}],
+    ["Each number has 2 digits after the point. Draw a line through the points. Are they in one line?", {"k": "own", "marks": [["line", 288, 70, 288, 315, "r"]]}],
+    ["Now check the answer. Add: 9.27 + 6.49 = ?", [{"k": "own", "marks": [["line", 288, 70, 288, 315, "r"]], "h": 180}, {"k": "col", "op": "+", "rows": ["9.27", "6.49"], "ans": "?"}]],
+    ["9.27 + 6.49 = 15.76. Look at the first number in Dalal's work. Is it the same?", [{"k": "own", "marks": [["path", "M72,86 H504 V146 H72 Z", "r"]], "h": 180}, {"k": "col", "op": "+", "rows": ["9.27", "6.49"], "ans": "15.76"}]],
+    ["So circle Yes or No. Use the decimal points to explain why.", [{"k": "own", "marks": [["line", 288, 70, 288, 315, "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
  }

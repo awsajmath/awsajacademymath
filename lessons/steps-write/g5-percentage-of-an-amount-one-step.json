@@ -48,17 +48,34 @@
  "wedo-0": {
   "goal": "We find: 10% of QR 380.",
   "steps": [
-   "Draw a bar for 380 in 10 equal parts. Each part is 10%.",
-   "Find 10%: 380 ÷ 10 = 38.",
-   "So 10% of QR 380 = QR 38."
+   "The whole cost is QR 380. That is 100%.",
+   "10% is 1 of 10 equal parts.",
+   "Divide the whole by 10.",
+   "So 380 ÷ 10 = 38. 10% of QR 380 is QR 38."
   ],
-  "why": "10 equal parts of 38 make 380.",
+  "why": "10 equal parts make the whole, and each part is 10%.",
   "say": [
-   "10% is 1 part.",
-   "380 ÷ 10 = 38.",
-   "10% of 380 is 38."
+   "100% is QR 380.",
+   "10% is 1 of 10 parts.",
+   "Divide by 10."
   ],
-  "answer": "10% of QR 380 = QR 38."
+  "answer": "10% of QR 380 = QR 38.",
+  "pic": {
+   "fp": "f8b0l3",
+   "make": [
+    ["Put out QR 380 in notes. This is the whole cost: 100%.", {"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 50", "QR 10", "QR 10", "QR 10"]}],
+    ["Take 10 envelopes. Each envelope is 10%. Share QR 300 first. 300 ÷ 10 = ?", [{"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 50", "QR 10", "QR 10", "QR 10"]}, {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "?", "names": "10%"}]],
+    ["300 ÷ 10 = 30. Put QR 30 in each envelope. How much money is left?", [{"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "QR 30", "names": "10%"}, {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10"]}]],
+    ["QR 80 is left. Exchange the QR 50 note for QR 10 notes, and share. How much more goes in each envelope?", [{"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "30 + ?", "names": "10%"}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at the bar. The whole bar is QR 380.", {"k": "own", "marks": []}],
+    ["How many equal parts are there? What percent is 1 part?", {"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]]}],
+    ["There are 10 parts. 1 part is 380 ÷ 10. Each digit moves 1 place right. What do 3 hundreds become?", [{"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["380", " ? "]}]],
+    ["3 hundreds become 3 tens. The 8 tens move too. What do 8 tens become?", [{"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["380", "3?"], "move": [0, 1]}]],
+    ["So write both digits in their new places. That is 10% of QR 380.", [{"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["380", "3?"], "move": [0, 1]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 1% of 4,000.",
@@ -77,99 +94,15 @@
   "pic": {
    "fp": "1ymol4h",
    "make": [
-    [
-     "Make 4,000 with 4 thousands counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange them for hundreds. Share them into 10 equal groups. 1 group is 10%: 4 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange the 4 hundreds for tens. Share them into 10 equal groups. 1 group is 1%. How much is in it?",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "?",
-      "as": "txt",
-      "names": "1%"
-     }
-    ]
+    ["Make 4,000 with 4 thousands counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4}]}],
+    ["Exchange them for hundreds. Share them into 10 equal groups. 1 group is 10%: 4 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4}]}],
+    ["Exchange the 4 hundreds for tens. Share them into 10 equal groups. 1 group is 1%. How much is in it?", {"k": "grp", "n": 10, "each": 1, "t": "?", "as": "txt", "names": "1%"}]
    ],
    "see": [
-    [
-     "The hundred square is 4,000. That is 100%.",
-     {
-      "k": "sq100",
-      "n": 0,
-      "names": [
-       "100% = 4,000"
-      ]
-     }
-    ],
-    [
-     "Color 1 square. It is 1 of 100 equal parts: 1%. We need 4,000 ÷ 100.",
-     {
-      "k": "sq100",
-      "n": 1,
-      "names": [
-       "1%"
-      ]
-     }
-    ],
-    [
-     "Do ÷ 100 in 2 steps. First ÷ 10: each digit moves 1 place right. That is 10%.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "4,000",
-       "400"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "So do ÷ 10 one more time. Write 1% of 4,000.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       [
-        "100%",
-        "4,000"
-       ],
-       [
-        "10%",
-        "400"
-       ],
-       [
-        "1%",
-        "??"
-       ]
-      ]
-     }
-    ]
+    ["The hundred square is 4,000. That is 100%.", {"k": "sq100", "n": 0, "names": ["100% = 4,000"]}],
+    ["Color 1 square. It is 1 of 100 equal parts: 1%. We need 4,000 ÷ 100.", {"k": "sq100", "n": 1, "names": ["1%"]}],
+    ["Do ÷ 100 in 2 steps. First ÷ 10: each digit moves 1 place right. That is 10%.", {"k": "pv", "cols": "Th H T O", "rows": ["4,000", "400"], "move": [0, 1]}],
+    ["So do ÷ 10 one more time. Write 1% of 4,000.", {"k": "pv", "cols": "Th H T O", "rows": [["100%", "4,000"], ["10%", "400"], ["1%", "??"]]}]
    ]
   }
  },
@@ -191,103 +124,15 @@
   "pic": {
    "fp": "wn3eyq",
    "make": [
-    [
-     "Take a hundred square. It is 100%.",
-     {
-      "k": "sq100",
-      "n": 0,
-      "names": [
-       "100%"
-      ]
-     }
-    ],
-    [
-     "Cut it into pieces of 50 squares. Each piece is 50%. How many pieces do you have?",
-     {
-      "k": "sq100",
-      "n": 50,
-      "names": [
-       "50% and 50%"
-      ],
-      "n2": 50
-     }
-    ],
-    [
-     "Now share the 100 squares into 50 equal groups. Each group has only 2 squares: 2%.",
-     {
-      "k": "sq100",
-      "n": 2,
-      "names": [
-       "1 of 50 groups"
-      ]
-     }
-    ]
+    ["Take a hundred square. It is 100%.", {"k": "sq100", "n": 0, "names": ["100%"]}],
+    ["Cut it into pieces of 50 squares. Each piece is 50%. How many pieces do you have?", {"k": "sq100", "n": 50, "names": ["50% and 50%"], "n2": 50}],
+    ["Now share the 100 squares into 50 equal groups. Each group has only 2 squares: 2%.", {"k": "sq100", "n": 2, "names": ["1 of 50 groups"]}]
    ],
    "see": [
-    [
-     "This bar is the whole: 100%.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        1,
-        "100%"
-       ]
-      ]
-     }
-    ],
-    [
-     "Color 50% of it.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        1,
-        "100%"
-       ],
-       [
-        1,
-        2,
-        "50%"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now do what Saad says. Divide by 50. Color 1 of the 50 parts. It is very small.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        1,
-        "100%"
-       ],
-       [
-        1,
-        2,
-        "50%"
-       ],
-       [
-        1,
-        50,
-        "÷ 50",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So decide: does ÷ 50 make 50%? Then count the parts in the 50% bar. Write what to divide by.",
-     {
-      "+": 1,
-      "ring": [
-       1
-      ]
-     }
-    ]
+    ["This bar is the whole: 100%.", {"k": "frac", "items": [[0, 1, "100%"]]}],
+    ["Color 50% of it.", {"k": "frac", "items": [[0, 1, "100%"], [1, 2, "50%"]]}],
+    ["Now do what Saad says. Divide by 50. Color 1 of the 50 parts. It is very small.", {"k": "frac", "items": [[0, 1, "100%"], [1, 2, "50%"], [1, 50, "÷ 50", "g"]]}],
+    ["So decide: does ÷ 50 make 50%? Then count the parts in the 50% bar. Write what to divide by.", {"+": 1, "ring": [1]}]
    ]
   }
  },
@@ -309,216 +154,17 @@
   "pic": {
    "fp": "6xtl4n",
    "make": [
-    [
-     "Take a paper strip. Write 640 on it. It is 100%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          640,
-          "640",
-          "w"
-         ]
-        ],
-        "top": "100%"
-       }
-      ]
-     }
-    ],
-    [
-     "Fold it in half. Each part is 50%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         2,
-         320,
-         "50%",
-         "w"
-        ],
-        "top": "640",
-        "shade": ""
-       }
-      ]
-     }
-    ],
-    [
-     "Fold it in half again. Each part is 25%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         160,
-         "25%",
-         "w"
-        ],
-        "top": "640",
-        "shade": ""
-       }
-      ]
-     }
-    ],
-    [
-     "Open the strip. Count the equal parts. What do you divide 640 by to find 1 part?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          160,
-          "25%",
-          "o"
-         ],
-         [
-          160,
-          "25%",
-          "w"
-         ],
-         [
-          160,
-          "25%",
-          "w"
-         ],
-         [
-          160,
-          "25%",
-          "w"
-         ]
-        ],
-        "top": "640 ÷ ?"
-       }
-      ]
-     }
-    ]
+    ["Take a paper strip. Write 640 on it. It is 100%.", {"k": "bar", "rows": [{"parts": [[640, "640", "w"]], "top": "100%"}]}],
+    ["Fold it in half. Each part is 50%.", {"k": "bar", "rows": [{"n": [2, 320, "50%", "w"], "top": "640", "shade": ""}]}],
+    ["Fold it in half again. Each part is 25%.", {"k": "bar", "rows": [{"n": [4, 160, "25%", "w"], "top": "640", "shade": ""}]}],
+    ["Open the strip. Count the equal parts. What do you divide 640 by to find 1 part?", {"k": "bar", "rows": [{"parts": [[160, "25%", "o"], [160, "25%", "w"], [160, "25%", "w"], [160, "25%", "w"]], "top": "640 ÷ ?"}]}]
    ],
    "see": [
-    [
-     "Draw a bar for 640. Cut it into parts of 25%. Color 1 part.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "25%"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 640 ÷ 25. It makes 25 parts. 1 part is too small.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "25%"
-       ],
-       [
-        1,
-        25,
-        "÷ 25",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 640 ÷ 2. It makes 2 parts. 1 part is too big.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "25%"
-       ],
-       [
-        1,
-        25,
-        "÷ 25",
-        "g"
-       ],
-       [
-        1,
-        2,
-        "÷ 2",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 640 × 25. It is much more than 640. 25% must be less than 640.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          640,
-          "640",
-          "w"
-         ]
-        ],
-        "top": "100%"
-       },
-       {
-        "parts": [
-         [
-          160,
-          "",
-          "o"
-         ],
-         [
-          480,
-          "",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "25%"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the calculation that makes parts of 25%. Count the parts.",
-     [
-      {
-       "k": "frac",
-       "items": [
-        [
-         1,
-         4,
-         "25%"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 640 ÷ 25",
-        "b) 640 ÷ 4",
-        "c) 640 ÷ 2",
-        "d) 640 × 25"
-       ],
-       "w": 2
-      }
-     ]
-    ]
+    ["Draw a bar for 640. Cut it into parts of 25%. Color 1 part.", {"k": "frac", "items": [[1, 4, "25%"]]}],
+    ["Look at 640 ÷ 25. It makes 25 parts. 1 part is too small.", {"k": "frac", "items": [[1, 4, "25%"], [1, 25, "÷ 25", "g"]]}],
+    ["Look at 640 ÷ 2. It makes 2 parts. 1 part is too big.", {"k": "frac", "items": [[1, 4, "25%"], [1, 25, "÷ 25", "g"], [1, 2, "÷ 2", "p"]]}],
+    ["Look at 640 × 25. It is much more than 640. 25% must be less than 640.", {"k": "bar", "rows": [{"parts": [[640, "640", "w"]], "top": "100%"}, {"parts": [[160, "", "o"], [480, "", "w"]], "under": [[0, 0, "25%"]]}]}],
+    ["So circle the calculation that makes parts of 25%. Count the parts.", [{"k": "frac", "items": [[1, 4, "25%"]]}, {"k": "cards", "items": ["a) 640 ÷ 25", "b) 640 ÷ 4", "c) 640 ÷ 2", "d) 640 × 25"], "w": 2}]]
    ]
   }
  },
@@ -584,207 +230,16 @@
   "pic": {
    "fp": "1pc4ebi",
    "make": [
-    [
-     "Make 3,000. Exchange 1 thousand for 10 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 10
-       }
-      ]
-     }
-    ],
-    [
-     "Share the counters into 2 equal groups. Each group is 50%. How much is it?",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 5
-       },
-       {
-        "Th": 1,
-        "H": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Make 1,500 with 14 hundreds and 10 tens. Share them into 2 equal groups. How much is 1 group?",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 14,
-        "T": 10
-       }
-      ]
-     }
-    ],
-    [
-     "Make 500 with 4 hundreds and 10 tens. Share them into 2 equal groups. How much is 1 group?",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 4,
-        "T": 10
-       }
-      ]
-     }
-    ]
+    ["Make 3,000. Exchange 1 thousand for 10 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 10}]}],
+    ["Share the counters into 2 equal groups. Each group is 50%. How much is it?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 5}, {"Th": 1, "H": 5}]}],
+    ["Make 1,500 with 14 hundreds and 10 tens. Share them into 2 equal groups. How much is 1 group?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 14, "T": 10}]}],
+    ["Make 500 with 4 hundreds and 10 tens. Share them into 2 equal groups. How much is 1 group?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 10}]}]
    ],
    "see": [
-    [
-     "50% is half. Draw a bar for 3,000. Cut it into 2 equal parts. Color 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         2,
-         1500,
-         "",
-         "o"
-        ],
-        "lab": "3,000",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 1,500. It is as long as half of 3,000. Color half of it.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         2,
-         1500,
-         "",
-         "o"
-        ],
-        "lab": "3,000",
-        "shade": 1
-       },
-       {
-        "n": [
-         2,
-         750,
-         "",
-         "o"
-        ],
-        "lab": "1,500",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 500. Color half of it.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         2,
-         1500,
-         "",
-         "o"
-        ],
-        "lab": "3,000",
-        "shade": 1
-       },
-       {
-        "n": [
-         2,
-         750,
-         "",
-         "o"
-        ],
-        "lab": "1,500",
-        "shade": 1
-       },
-       {
-        "n": [
-         2,
-         250,
-         "",
-         "o"
-        ],
-        "lab": "500",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much each colored half is.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         2,
-         1500,
-         "",
-         "o"
-        ],
-        "lab": "3,000",
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       },
-       {
-        "n": [
-         2,
-         750,
-         "",
-         "o"
-        ],
-        "lab": "1,500",
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       },
-       {
-        "n": [
-         2,
-         250,
-         "",
-         "o"
-        ],
-        "lab": "500",
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["50% is half. Draw a bar for 3,000. Cut it into 2 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1}]}],
+    ["Draw a bar for 1,500. It is as long as half of 3,000. Color half of it.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1}, {"n": [2, 750, "", "o"], "lab": "1,500", "shade": 1}]}],
+    ["Draw a bar for 500. Color half of it.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1}, {"n": [2, 750, "", "o"], "lab": "1,500", "shade": 1}, {"n": [2, 250, "", "o"], "lab": "500", "shade": 1}]}],
+    ["So write how much each colored half is.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1, "under": [[0, 0, "?"]]}, {"n": [2, 750, "", "o"], "lab": "1,500", "shade": 1, "under": [[0, 0, "?"]]}, {"n": [2, 250, "", "o"], "lab": "500", "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
   }
  },
@@ -807,369 +262,17 @@
   "pic": {
    "fp": "9tl5n0",
    "make": [
-    [
-     "Put 2,560 books in 10 equal boxes. Each box is 10%: 256 books.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "256",
-      "as": "txt",
-      "names": "10%"
-     }
-    ],
-    [
-     "Sunday: label 50%. Move 5 boxes away.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "256",
-      "as": "txt",
-      "names": [
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "10%",
-       "10%",
-       "10%",
-       "10%",
-       "10%"
-      ]
-     }
-    ],
-    [
-     "Monday: label 10%. Move 1 more box away.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "256",
-      "as": "txt",
-      "names": [
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Monday",
-       "10%",
-       "10%",
-       "10%",
-       "10%"
-      ]
-     }
-    ],
-    [
-     "Count the books in the boxes that are left.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": [
-       "done",
-       "done",
-       "done",
-       "done",
-       "done",
-       "done",
-       "256",
-       "256",
-       "256",
-       "256"
-      ],
-      "ring": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "as": "txt",
-      "names": [
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Sunday",
-       "Monday",
-       "left",
-       "left",
-       "left",
-       "left"
-      ]
-     }
-    ]
+    ["Put 2,560 books in 10 equal boxes. Each box is 10%: 256 books.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": "10%"}],
+    ["Sunday: label 50%. Move 5 boxes away.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "10%", "10%", "10%", "10%", "10%"]}],
+    ["Monday: label 10%. Move 1 more box away.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "Monday", "10%", "10%", "10%", "10%"]}],
+    ["Count the books in the boxes that are left.", {"k": "grp", "n": 10, "each": 1, "t": ["done", "done", "done", "done", "done", "done", "256", "256", "256", "256"], "ring": [6, 7, 8, 9], "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "Monday", "left", "left", "left", "left"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2,560, 50% and 10%.",
-     {
-      "k": "story",
-      "nums": [
-       "2,560 books",
-       "50%",
-       "10%"
-      ],
-      "q": "How many books are left?"
-     }
-    ],
-    [
-     "Draw a bar for 2,560 in 10 equal parts. 10% is 2,560 ÷ 10 = 256.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         256,
-         "256",
-         "o"
-        ],
-        "top": "2,560 books",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Sunday: 50% is 5 parts. Cross them out. 2,560 ÷ 2 = 1,280.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ]
-        ],
-        "top": "2,560 books",
-        "under": [
-         [
-          0,
-          4,
-          "50% = 1,280"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Monday: 10% is 1 more part. Cross it out.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ],
-         [
-          256,
-          "256",
-          "w"
-         ]
-        ],
-        "top": "2,560 books",
-        "under": [
-         [
-          0,
-          4,
-          "50% = 1,280"
-         ],
-         [
-          5,
-          5,
-          "10%"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write how many books are in the parts that are left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "256",
-          "o",
-          "x"
-         ],
-         [
-          256,
-          "",
-          "w"
-         ],
-         [
-          256,
-          "",
-          "w"
-         ],
-         [
-          256,
-          "",
-          "w"
-         ],
-         [
-          256,
-          "",
-          "w"
-         ]
-        ],
-        "top": "2,560 books",
-        "under": [
-         [
-          0,
-          5,
-          "labeled"
-         ],
-         [
-          6,
-          9,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 2,560, 50% and 10%.", {"k": "story", "nums": ["2,560 books", "50%", "10%"], "q": "How many books are left?"}],
+    ["Draw a bar for 2,560 in 10 equal parts. 10% is 2,560 ÷ 10 = 256.", {"k": "bar", "rows": [{"n": [10, 256, "256", "o"], "top": "2,560 books", "shade": 0}]}],
+    ["Sunday: 50% is 5 parts. Cross them out. 2,560 ÷ 2 = 1,280.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"]], "top": "2,560 books", "under": [[0, 4, "50% = 1,280"]]}]}],
+    ["Monday: 10% is 1 more part. Cross it out.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"]], "top": "2,560 books", "under": [[0, 4, "50% = 1,280"], [5, 5, "10%"]]}]}],
+    ["So write how many books are in the parts that are left.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "", "w"], [256, "", "w"], [256, "", "w"], [256, "", "w"]], "top": "2,560 books", "under": [[0, 5, "labeled"], [6, 9, "?"]]}]}]
    ]
   }
  },
@@ -1225,163 +328,16 @@
   "pic": {
    "fp": "18vyh4n",
    "make": [
-    [
-     "Make 250: 2 hundreds and 5 tens.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 2,
-        "T": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange it for 20 tens and 50 ones. Share them into 10 equal groups. Each group is 10%.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "20 + 5",
-      "as": "txt",
-      "names": "10%"
-     }
-    ],
-    [
-     "Take 1 group. Read each card. Does the card make the same amount as the group?",
-     [
-      {
-       "k": "grp",
-       "n": 1,
-       "each": 1,
-       "t": "20 + 5",
-       "as": "txt",
-       "names": "10%"
-      },
-      {
-       "k": "cards",
-       "items": [
-        "250 ÷ 10",
-        "250 ÷ 100",
-        "25",
-        "half of 50"
-       ]
-      }
-     ]
-    ]
+    ["Make 250: 2 hundreds and 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5}]}],
+    ["Exchange it for 20 tens and 50 ones. Share them into 10 equal groups. Each group is 10%.", {"k": "grp", "n": 10, "each": 1, "t": "20 + 5", "as": "txt", "names": "10%"}],
+    ["Take 1 group. Read each card. Does the card make the same amount as the group?", [{"k": "grp", "n": 1, "each": 1, "t": "20 + 5", "as": "txt", "names": "10%"}, {"k": "cards", "items": ["250 ÷ 10", "250 ÷ 100", "25", "half of 50"]}]]
    ],
    "see": [
-    [
-     "Draw a bar for 250. Cut it into 10 equal parts. Color 1 part: 10%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         25,
-         "",
-         "o"
-        ],
-        "top": "250",
-        "under": [
-         [
-          0,
-          0,
-          "10%"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Look at the 2 divisions. Which one makes 10 parts? Which one makes 100 parts?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        10,
-        "÷ 10"
-       ],
-       [
-        1,
-        100,
-        "÷ 100",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 25. Put 25 in each part. Do 10 parts make 250?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         25,
-         "25",
-         "o"
-        ],
-        "top": "250",
-        "under": [
-         [
-          0,
-          0,
-          "10%"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Look at half of 50. Cut 50 into 2 equal parts: 50 ÷ 2 = 25.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         25,
-         "25",
-         "o"
-        ],
-        "lab": "250",
-        "shade": 1
-       },
-       {
-        "n": [
-         2,
-         25,
-         "25",
-         "g"
-        ],
-        "lab": "50",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every card that is equal to 10% of 250.",
-     {
-      "k": "cards",
-      "items": [
-       "250 ÷ 10",
-       "250 ÷ 100",
-       "25",
-       "half of 50"
-      ]
-     }
-    ]
+    ["Draw a bar for 250. Cut it into 10 equal parts. Color 1 part: 10%.", {"k": "bar", "rows": [{"n": [10, 25, "", "o"], "top": "250", "under": [[0, 0, "10%"]], "shade": 1}]}],
+    ["Look at the 2 divisions. Which one makes 10 parts? Which one makes 100 parts?", {"k": "frac", "items": [[1, 10, "÷ 10"], [1, 100, "÷ 100", "g"]]}],
+    ["Look at 25. Put 25 in each part. Do 10 parts make 250?", {"k": "bar", "rows": [{"n": [10, 25, "25", "o"], "top": "250", "under": [[0, 0, "10%"]], "shade": 1}]}],
+    ["Look at half of 50. Cut 50 into 2 equal parts: 50 ÷ 2 = 25.", {"k": "bar", "rows": [{"n": [10, 25, "25", "o"], "lab": "250", "shade": 1}, {"n": [2, 25, "25", "g"], "lab": "50", "shade": 1}]}],
+    ["So circle every card that is equal to 10% of 250.", {"k": "cards", "items": ["250 ÷ 10", "250 ÷ 100", "25", "half of 50"]}]
    ]
   }
  },
@@ -1403,151 +359,16 @@
   "pic": {
    "fp": "qxjhgn",
    "make": [
-    [
-     "Take a hundred square for 600. How many counters go on each square? That is 1%.",
-     {
-      "k": "sq100",
-      "n": 1,
-      "names": [
-       "600 ÷ 100"
-      ]
-     }
-    ],
-    [
-     "Share 80 cubes into 4 equal groups. Each group is 25%. Count 1 group.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 20,
-      "as": "cube",
-      "c": "b",
-      "names": "25%",
-      "ring": [
-       0
-      ]
-     }
-    ],
-    [
-     "Share 90 cubes into 10 equal groups. Take 2 groups: 20%. Count them.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 9,
-      "as": "cube",
-      "c": "g",
-      "names": "10%",
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Compare your numbers with the cards.",
-     {
-      "k": "cards",
-      "items": [
-       "1% of 600 = 6",
-       "25% of 80 = 4",
-       "20% of 90 = 18"
-      ],
-      "w": 1
-     }
-    ]
+    ["Take a hundred square for 600. How many counters go on each square? That is 1%.", {"k": "sq100", "n": 1, "names": ["600 ÷ 100"]}],
+    ["Share 80 cubes into 4 equal groups. Each group is 25%. Count 1 group.", {"k": "grp", "n": 4, "each": 20, "as": "cube", "c": "b", "names": "25%", "ring": [0]}],
+    ["Share 90 cubes into 10 equal groups. Take 2 groups: 20%. Count them.", {"k": "grp", "n": 10, "each": 9, "as": "cube", "c": "g", "names": "10%", "ring": [0, 1]}],
+    ["Compare your numbers with the cards.", {"k": "cards", "items": ["1% of 600 = 6", "25% of 80 = 4", "20% of 90 = 18"], "w": 1}]
    ],
    "see": [
-    [
-     "1% of 600: share 600 into 100 squares. 1 square is 600 ÷ 100 = 6. The card says 6.",
-     {
-      "k": "sq100",
-      "n": 1,
-      "names": [
-       "1 square = 6"
-      ]
-     }
-    ],
-    [
-     "25% of 80: 4 equal parts. 1 part is 80 ÷ 4 = 20. The card says 4.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         20,
-         "20",
-         "o"
-        ],
-        "lab": "80",
-        "under": [
-         [
-          0,
-          0,
-          "25%"
-         ]
-        ],
-        "shade": 1
-       },
-       {
-        "parts": [
-         [
-          4,
-          "4",
-          "g"
-         ]
-        ],
-        "lab": "card"
-       }
-      ]
-     }
-    ],
-    [
-     "20% of 90: 10 equal parts. 10% is 90 ÷ 10 = 9. 20% is 9 + 9 = 18. The card says 18.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         9,
-         "9",
-         "o"
-        ],
-        "lab": "90",
-        "under": [
-         [
-          0,
-          1,
-          "20%"
-         ]
-        ],
-        "shade": 2
-       },
-       {
-        "parts": [
-         [
-          18,
-          "18",
-          "g"
-         ]
-        ],
-        "lab": "card"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each card.",
-     {
-      "k": "cards",
-      "items": [
-       "1% of 600 = 6",
-       "25% of 80 = 4",
-       "20% of 90 = 18"
-      ],
-      "w": 1
-     }
-    ]
+    ["1% of 600: share 600 into 100 squares. 1 square is 600 ÷ 100 = 6. The card says 6.", {"k": "sq100", "n": 1, "names": ["1 square = 6"]}],
+    ["25% of 80: 4 equal parts. 1 part is 80 ÷ 4 = 20. The card says 4.", {"k": "bar", "rows": [{"n": [4, 20, "20", "o"], "lab": "80", "under": [[0, 0, "25%"]], "shade": 1}, {"parts": [[4, "4", "g"]], "lab": "card"}]}],
+    ["20% of 90: 10 equal parts. 10% is 90 ÷ 10 = 9. 20% is 9 + 9 = 18. The card says 18.", {"k": "bar", "rows": [{"n": [10, 9, "9", "o"], "lab": "90", "under": [[0, 1, "20%"]], "shade": 2}, {"parts": [[18, "18", "g"]], "lab": "card"}]}],
+    ["So circle True or False for each card.", {"k": "cards", "items": ["1% of 600 = 6", "25% of 80 = 4", "20% of 90 = 18"], "w": 1}]
    ]
   }
  },
@@ -1569,211 +390,16 @@
   "pic": {
    "fp": "1omolfi",
    "make": [
-    [
-     "Make 150 in 10 equal groups. Each group is 10%: 1 ten and 5 ones.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 1,
-      "t": "10 + 5",
-      "as": "txt",
-      "names": "10%"
-     }
-    ],
-    [
-     "Take 2 groups. That is 20%. Count how much you have.",
-     {
-      "+": 1,
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Now make 20 equal groups for 150 ÷ 20. Take 1 group. Is it as much as before?",
-     {
-      "k": "grp",
-      "n": 20,
-      "each": 1,
-      "t": "7.5",
-      "ring": [
-       0
-      ],
-      "as": "txt"
-     }
-    ]
+    ["Make 150 in 10 equal groups. Each group is 10%: 1 ten and 5 ones.", {"k": "grp", "n": 10, "each": 1, "t": "10 + 5", "as": "txt", "names": "10%"}],
+    ["Take 2 groups. That is 20%. Count how much you have.", {"+": 1, "ring": [0, 1]}],
+    ["Now make 20 equal groups for 150 ÷ 20. Take 1 group. Is it as much as before?", {"k": "grp", "n": 20, "each": 1, "t": "7.5", "ring": [0], "as": "txt"}]
    ],
    "see": [
-    [
-     "Draw a bar for 150. Cut it into 10 equal parts. 10% is 150 ÷ 10 = 15.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         15,
-         "15",
-         "o"
-        ],
-        "lab": "150",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "20% is 2 parts of 10%. Color 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         15,
-         "15",
-         "o"
-        ],
-        "lab": "150",
-        "under": [
-         [
-          0,
-          1,
-          "20%"
-         ]
-        ],
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "Now do 150 ÷ 20. It makes 20 small parts. 1 part is 7.5.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         15,
-         "15",
-         "o"
-        ],
-        "lab": "150",
-        "under": [
-         [
-          0,
-          1,
-          "20%"
-         ]
-        ],
-        "shade": 2
-       },
-       {
-        "n": [
-         20,
-         7.5,
-         "",
-         "g"
-        ],
-        "lab": "÷ 20",
-        "under": [
-         [
-          0,
-          0,
-          "7.5"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "7.5 is half of a 10% part. It is only 5%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         15,
-         "15",
-         "o"
-        ],
-        "lab": "150",
-        "under": [
-         [
-          0,
-          1,
-          "20%"
-         ]
-        ],
-        "shade": 2
-       },
-       {
-        "n": [
-         20,
-         7.5,
-         "",
-         "g"
-        ],
-        "lab": "÷ 20",
-        "under": [
-         [
-          0,
-          0,
-          "5%"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much 2 parts of 15 are. Then write why it is not 150 ÷ 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         15,
-         "15",
-         "o"
-        ],
-        "lab": "150",
-        "under": [
-         [
-          0,
-          1,
-          "20% = ?"
-         ]
-        ],
-        "shade": 2
-       },
-       {
-        "n": [
-         20,
-         7.5,
-         "",
-         "g"
-        ],
-        "lab": "÷ 20",
-        "under": [
-         [
-          0,
-          0,
-          "5%"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 150. Cut it into 10 equal parts. 10% is 150 ÷ 10 = 15.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "shade": 0}]}],
+    ["20% is 2 parts of 10%. Color 2 parts.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20%"]], "shade": 2}]}],
+    ["Now do 150 ÷ 20. It makes 20 small parts. 1 part is 7.5.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20%"]], "shade": 2}, {"n": [20, 7.5, "", "g"], "lab": "÷ 20", "under": [[0, 0, "7.5"]], "shade": 1}]}],
+    ["7.5 is half of a 10% part. It is only 5%.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20%"]], "shade": 2}, {"n": [20, 7.5, "", "g"], "lab": "÷ 20", "under": [[0, 0, "5%"]], "shade": 1}]}],
+    ["So write how much 2 parts of 15 are. Then write why it is not 150 ÷ 20.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20% = ?"]], "shade": 2}, {"n": [20, 7.5, "", "g"], "lab": "÷ 20", "under": [[0, 0, "5%"]], "shade": 1}]}]
    ]
   }
  },
@@ -1867,89 +493,9 @@
   "pic": {
    "fp": "114eypq",
    "see": [
-    [
-     "Draw a bar for 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          20,
-          "",
-          "w"
-         ]
-        ],
-        "top": "20"
-       }
-      ]
-     }
-    ],
-    [
-     "1 fourth is 1 of 4 equal parts. Cut the bar into 4 equal parts. Color 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "under": [
-         [
-          0,
-          0,
-          "1/4"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So share 20 into 4 equal parts. Write how much is in 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "?",
-          "o"
-         ],
-         [
-          5,
-          "",
-          "w"
-         ],
-         [
-          5,
-          "",
-          "w"
-         ],
-         [
-          5,
-          "",
-          "w"
-         ]
-        ],
-        "top": "20",
-        "under": [
-         [
-          0,
-          0,
-          "1/4"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 20.", {"k": "bar", "rows": [{"parts": [[20, "", "w"]], "top": "20"}]}],
+    ["1 fourth is 1 of 4 equal parts. Cut the bar into 4 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 5, "", "o"], "top": "20", "under": [[0, 0, "1/4"]], "shade": 1}]}],
+    ["So share 20 into 4 equal parts. Write how much is in 1 part.", {"k": "bar", "rows": [{"parts": [[5, "?", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "top": "20", "under": [[0, 0, "1/4"]]}]}]
    ]
   }
  },
@@ -1969,41 +515,9 @@
   "pic": {
    "fp": "zwkm38",
    "see": [
-    [
-     "The hundred square is 100%. It has 10 columns.",
-     {
-      "k": "sq100",
-      "n": 0,
-      "names": [
-       "100%"
-      ]
-     }
-    ],
-    [
-     "10% is 10 of the 100 squares. Color 10 squares. They fill a column.",
-     {
-      "k": "sq100",
-      "n": 10,
-      "names": [
-       "10% = 10/100"
-      ]
-     }
-    ],
-    [
-     "So write the fraction. Put the colored columns on top. Put all the columns below.",
-     [
-      {
-       "k": "sq100",
-       "n": 10
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10% = ?/?"
-       ]
-      }
-     ]
-    ]
+    ["The hundred square is 100%. It has 10 columns.", {"k": "sq100", "n": 0, "names": ["100%"]}],
+    ["10% is 10 of the 100 squares. Color 10 squares. They fill a column.", {"k": "sq100", "n": 10, "names": ["10% = 10/100"]}],
+    ["So write the fraction. Put the colored columns on top. Put all the columns below.", [{"k": "sq100", "n": 10}, {"k": "eq", "rows": ["10% = ?/?"]}]]
    ]
   }
  }

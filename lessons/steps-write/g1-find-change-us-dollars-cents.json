@@ -329,5 +329,60 @@
    "The change is 64 dh."
   ],
   "answer": "False. The change is 64 dh, because 36 + 64 = 100."
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers after 30, 40, 50.",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 50. Add 10. Then add 10 again.",
+   "So 50 + 10 = 60 and 60 + 10 = 70."
+  ],
+  "why": "Counting in 10s adds 1 ten each time.",
+  "say": [
+   "I count in 10s.",
+   "30, 40, 50, 60, 70."
+  ],
+  "answer": "The next numbers are 60 and 70.",
+  "pic": {
+   "fp": "1vdo46g",
+   "see": [
+    ["Read the numbers: 30, 40, 50.", {"k": "own"}],
+    ["Look at the jumps. Each number is 10 more.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22]], "crop": [0, -44, 328, 114]}],
+    ["So jump 10 more, 2 times. Write the 2 numbers.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+10", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+10", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the change 75 dh?",
+  "steps": [
+   "QR 1 = 100 dh.",
+   "Start at 35. Jump 5 to 40.",
+   "Jump 60 from 40 to 100.",
+   "Add the jumps to find the change.",
+   "So 5 + 60 = 65. The change is 65 dh, not 75 dh. Circle False."
+  ],
+  "why": "The price and the change make 100 dh. 35 + 75 is more than 100.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "35 + 65 = 100.",
+   "The change is 65 dh."
+  ],
+  "answer": "False. The change is 65 dh, because 35 + 65 = 100.",
+  "pic": {
+   "fp": "vpthlw",
+   "make": [
+    ["Take 10 coins of 10 dh. Together they are QR 1.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"]]]}],
+    ["Exchange 1 coin of 10 dh for 2 coins of 5 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"]]]}],
+    ["Pay 35 dh. First give 3 tens.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"], {"x": [0, 1, 2]}]]}],
+    ["Find the coin for 5 more. Give it too. Is 75 dh left?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"], {"x": [0, 1, 2]}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the book's price.", {"k": "own", "marks": [["ring", 4, 92, 94, 42]], "h": 300}],
+    ["Mona pays QR 1. That is 100 dh.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["eq", "= 100 dh", 40], {"gap": 20}]]}]],
+    ["Start at the price, 35 dh. Jump 5 to 40 dh.", [{"k": "own", "h": 140}, {"k": "line", "lo": 30, "hi": 100, "step": 10, "lab": 10, "pts": [[35, "35", "r"]], "jumps": [[35, 40, "+5"]]}]],
+    ["Now jump from 40 dh to 100 dh. How big is this jump?", [{"k": "own", "h": 140}, {"k": "line", "lo": 30, "hi": 100, "step": 10, "lab": 10, "pts": [[35, "35", "r"]], "jumps": [[35, 40, "+5"], [40, 100, "?"]]}]],
+    ["So add the 2 jumps. Is it 75 dh? Circle. Write the change.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["nl", 35, 100, 5, {"j": [[35, 40, "+5"], [40, 100, "?"]], "l": [35, 40, 50, 60, 70, 80, 90, 100]}], ["opt", ["True", "False"], {}]]}]]
+   ]
+  }
  }
 }

@@ -379,5 +379,84 @@
    "Circle the ones that are."
   ],
   "answer": "5,400 − 3,400 and 8,275 − 6,275 are equal to 2,000."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Khadija correct?",
+  "steps": [
+   "514 is 5 hundreds, 1 ten and 4 ones. The 4 goes under the 5 ones.",
+   "Ones: 5 − 4 = 1.",
+   "Tens: 1 − 1 = 0.",
+   "Hundreds: 8 − 5 = 3.",
+   "514 has no thousands. The 2 thousands stay.",
+   "So Khadija is not correct. Circle No. 2,815 − 514 = 2,301."
+  ],
+  "why": "Each digit goes in its own column: ones under ones, tens under tens.",
+  "say": [
+   "514 has no thousands.",
+   "The 4 goes under the ones.",
+   "Line up the ones first."
+  ],
+  "answer": "No, Khadija is not correct. The 4 goes under the ones. 2,815 − 514 = 2,301.",
+  "pic": {
+   "fp": "rii8av",
+   "make": [
+    ["Make 2,815 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}]}],
+    ["514 is 5 hundreds, 1 ten and 4 ones. Make it under 2,815.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}, {"H": 5, "T": 1, "O": 4}]}],
+    ["Look at the 4 that Khadija wrote. Is it in the same column as your 4 ones?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44]], "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}, {"H": 5, "T": 1, "O": 4}]}]]
+   ],
+   "see": [
+    ["Read Khadija's work. The top number is 2,815. The number to take away is 514.", {"k": "own"}],
+    ["Look at the 4 in 514. Which column did Khadija write it in?", {"k": "own", "marks": [["ring", 134, 84, 44, 44]]}],
+    ["Khadija wrote the 4 in the tens column.", {"k": "own", "marks": [["ring", 134, 84, 44, 44], ["ring", 134, 3, 44, 26]]}],
+    ["Now write 514 again. Where do the 5, the 1 and the 4 go?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", ""]}]],
+    ["5 hundreds, 1 ten, 4 ones. Each digit goes in its own column.", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514"]}]],
+    ["So compare the 2 charts. Circle Yes or No. Then subtract, ones first.", [{"k": "own", "marks": [["t", 283, 45, "Yes", "k", 30], ["t", 283, 95, "No", "k", 30]], "h": 170, "crop": [0, 0, 330, 134]}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514", "????"]}]]
+   ],
+   "w": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Aisha's answer right?",
+  "steps": [
+   "316 is 3 hundreds, 1 ten and 6 ones. The 6 goes under the 5 ones.",
+   "5 ones is not enough. Exchange 1 ten for 10 ones: 15 − 6 = 9.",
+   "Tens: 7 − 1 = 6.",
+   "Hundreds: 5 − 3 = 2.",
+   "316 has no thousands. The 7 thousands stay.",
+   "So I do not agree. Aisha did not line up the digits. 7,585 − 316 = 7,269."
+  ],
+  "why": "Each digit goes in its own column: ones under ones, tens under tens.",
+  "say": [
+   "316 has no thousands.",
+   "The 6 goes under the ones.",
+   "Aisha did not line up the digits."
+  ],
+  "answer": "No, I do not agree. Aisha did not line up the digits. 7,585 − 316 = 7,269.",
+  "pic": {
+   "fp": "kc7l3e",
+   "make": [
+    ["Make 7,585 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}]}],
+    ["316 is 3 hundreds, 1 ten and 6 ones. Make it under 7,585.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}],
+    ["Look at the 6 that Aisha wrote. Is it in the same column as your 6 ones?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44]], "h": 170}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}]],
+    ["Now the ones. We take 6 ones from 5 ones. Are there enough ones?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}],
+    ["There are not enough. Exchange 1 ten for 10 ones. Now there are 15 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 7, "O": 15}, {"H": 3, "T": 1, "O": 6}], "add": {"O": 10}}]
+   ],
+   "see": [
+    ["Read Aisha's work. The number to take away is 316. Aisha's answer is 4,425.", {"k": "own"}],
+    ["Look at the 6 in 316. Which column did Aisha write it in?", {"k": "own", "marks": [["ring", 134, 84, 44, 44]]}],
+    ["Aisha wrote it in the tens column. Write 316 again. Where does each digit go?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44], ["ring", 134, 3, 44, 26]], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", ""]}]],
+    ["3 hundreds, 1 ten, 6 ones. Each digit goes in its own column.", [{"k": "own", "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", "316"]}]],
+    ["Check with an easy number. 316 is about 300. 7,585 − 300 = ?", [{"k": "own", "marks": [["ring", 34, 134, 194, 44]], "h": 170}, {"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[7585, "7,585", "b"]]}]],
+    ["7,585 − 300 = 7,285. Look where Aisha's 4,425 is on the line.", [{"k": "own", "marks": [["ring", 34, 134, 194, 44]], "h": 170}, {"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[7285, "7,285", "g"], [4425, "4,425", "r"]]}]],
+    ["So write if you agree. Say why. Then subtract each column, ones first.", [{"k": "own", "marks": [["t", 345, 60, "I agree", "k", 24], ["t", 345, 120, "I do not agree", "k", 24]], "crop": [0, 0, 460, 181], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", "316", "????"]}]]
+   ]
+  }
  }
 }

@@ -378,5 +378,27 @@
    "11 is not 13."
   ],
   "answer": "False. 12 − 7 = 5 L and 5 + 6 = 11 L."
+ },
+ "warm-3": {
+  "goal": "We find: the next number after 5, 10, 15.",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 15. Count on 5.",
+   "So 15 + 5 = 20. The next number is 20."
+  ],
+  "why": "Counting in 5s adds 5 each time.",
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20.",
+  "pic": {
+   "fp": "1ks3teo",
+   "see": [
+    ["Read the numbers: 5, 10, 15.", {"k": "own"}],
+    ["Look at the jumps. Each number is 5 more.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22]], "crop": [0, -44, 264, 114]}],
+    ["So jump 5 more from 15. Write the number.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+5", "r", 22], ["t", 228, 34, "?", "b", 30]], "crop": [0, -44, 264, 114]}]
+   ]
+  }
  }
 }

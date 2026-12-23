@@ -227,103 +227,35 @@
  "wedo-1": {
   "goal": "We find: how many hundredths go with 7 tenths to make 0.83.",
   "steps": [
-   "0.83 is 8 tenths and 3 hundredths.",
-   "We want 7 tenths. Exchange 1 tenth for 10 hundredths.",
-   "Put the 10 hundredths with the 3 hundredths.",
-   "So 10 + 3 = 13. 0.83 = 7 tenths and 13 hundredths."
+   "0.83 is 8 full columns and 3 more squares: 8 tenths and 3 hundredths.",
+   "Keep 7 columns orange. That is 7 tenths, or 70 hundredths.",
+   "The green part is 1 full column and 3 more squares: 10 + 3 hundredths.",
+   "So 10 + 3 = 13. 83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths."
   ],
   "why": "1 tenth is the same as 10 hundredths. The total does not change.",
   "say": [
-   "Exchange 1 tenth.",
-   "It makes 10 hundredths.",
-   "Now there are 13 hundredths."
+   "Keep 7 tenths orange.",
+   "1 green column is 10 hundredths.",
+   "10 and 3 make 13 hundredths."
   ],
   "answer": "83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths.",
   "pic": {
    "fp": "8qsz7o",
    "make": [
-    [
-     "Build 0.83: 8 tenths and 3 hundredths.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "t": 8,
-        "h": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Take 1 tenth away. Now there are 7 tenths.",
-     {
-      "+": 1,
-      "gone": {
-       "t": 1
-      }
-     }
-    ],
-    [
-     "Exchange it for 10 hundredths. Put them in the last column. Count all the hundredths.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "t": 7,
-        "h": 13
-       }
-      ],
-      "add": {
-       "h": 10
-      }
-     }
-    ]
+    ["Build 0.83: 8 tenths and 3 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 8, "h": 3}]}],
+    ["Take 1 tenth away. Now there are 7 tenths.", {"+": 1, "gone": {"t": 1}}],
+    ["Exchange it for 10 hundredths. Put them in the last column. Count all the hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 7, "h": 13}], "add": {"h": 10}}]
    ],
    "see": [
-    [
-     "Shade 0.83. It is 83 squares: 8 full columns and 3 more.",
-     {
-      "k": "sq100",
-      "n": 83,
-      "names": [
-       "0.83"
-      ]
-     }
-    ],
-    [
-     "Keep 7 columns orange. That is 7 tenths, or 70 hundredths. Color the rest green.",
-     {
-      "k": "sq100",
-      "n": 70,
-      "n2": 13,
-      "names": [
-       "0.83"
-      ]
-     }
-    ],
-    [
-     "So count the green squares. Write that number in both boxes.",
-     [
-      {
-       "k": "sq100",
-       "n": 70,
-       "n2": 13,
-       "names": [
-        "0.83"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "83 hundredths = 70 hundredths + ? hundredths",
-        "0.83 = 7 tenths and ? hundredths"
-       ],
-       "size": 22
-      }
-     ]
-    ]
+    ["Shade 0.83. It is 83 squares: 8 full columns and 3 more.", {"k": "sq100", "n": 83, "names": ["0.83"]}],
+    ["Keep 7 columns orange. That is 7 tenths, or 70 hundredths. Color the rest green.", {"k": "sq100", "n": 70, "n2": 13, "names": ["0.83"]}],
+    ["So count the green squares. Write that number in both boxes.", [{"k": "sq100", "n": 70, "n2": 13, "names": ["0.83"]}, {"k": "eq", "rows": ["83 hundredths = 70 hundredths + ? hundredths", "0.83 = 7 tenths and ? hundredths"], "size": 22}]]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  },
@@ -345,116 +277,15 @@
   "pic": {
    "fp": "znbcii",
    "make": [
-    [
-     "Shade 0.5: 5 columns. Shade 0.50: 50 squares. Compare them.",
-     {
-      "k": "sq100",
-      "n": [
-       50,
-       50
-      ],
-      "names": [
-       "0.5",
-       "0.50"
-      ]
-     }
-    ],
-    [
-     "Shade 3 tenths: 3 columns. Shade 0.03: 3 small squares. Compare them.",
-     {
-      "k": "sq100",
-      "n": [
-       30,
-       3
-      ],
-      "names": [
-       "3 tenths",
-       "0.03"
-      ]
-     }
-    ],
-    [
-     "Shade 1 full square. Then shade 7 small squares: 7 hundredths. Is it 1.07?",
-     {
-      "k": "sq100",
-      "n": [
-       100,
-       7
-      ],
-      "names": [
-       "1",
-       "7 hundredths"
-      ]
-     }
-    ]
+    ["Shade 0.5: 5 columns. Shade 0.50: 50 squares. Compare them.", {"k": "sq100", "n": [50, 50], "names": ["0.5", "0.50"]}],
+    ["Shade 3 tenths: 3 columns. Shade 0.03: 3 small squares. Compare them.", {"k": "sq100", "n": [30, 3], "names": ["3 tenths", "0.03"]}],
+    ["Shade 1 full square. Then shade 7 small squares: 7 hundredths. Is it 1.07?", {"k": "sq100", "n": [100, 7], "names": ["1", "7 hundredths"]}]
    ],
    "see": [
-    [
-     "Write 0.5 and 0.50 in the chart. Does the 0 at the end add anything?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.5",
-       "0.50"
-      ],
-      "hl": [
-       "h"
-      ]
-     }
-    ],
-    [
-     "Put 3 tenths in the chart. Put 0.03 under it. Is the 3 in the same place?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       [
-        "3 tenths",
-        "0.3"
-       ],
-       [
-        "0.03",
-        "0.03"
-       ]
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "Write 1.07 in the chart. Look at the place of the 1 and the place of the 7.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "1.07"
-      ],
-      "ring": [
-       [
-        0,
-        "O"
-       ],
-       [
-        0,
-        "h"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each one.",
-     {
-      "k": "cards",
-      "items": [
-       "0.5 = 0.50",
-       "3 tenths = 0.03",
-       "1.07 = 1 one and 7 hundredths"
-      ],
-      "w": 1
-     }
-    ]
+    ["Write 0.5 and 0.50 in the chart. Does the 0 at the end add anything?", {"k": "pv", "cols": "O . t h", "rows": ["0.5", "0.50"], "hl": ["h"]}],
+    ["Put 3 tenths in the chart. Put 0.03 under it. Is the 3 in the same place?", {"k": "pv", "cols": "O . t h", "rows": [["3 tenths", "0.3"], ["0.03", "0.03"]], "hl": ["t"]}],
+    ["Write 1.07 in the chart. Look at the place of the 1 and the place of the 7.", {"k": "pv", "cols": "O . t h", "rows": ["1.07"], "ring": [[0, "O"], [0, "h"]]}],
+    ["So circle True or False for each one.", {"k": "cards", "items": ["0.5 = 0.50", "3 tenths = 0.03", "1.07 = 1 one and 7 hundredths"], "w": 1}]
    ]
   }
  },
@@ -476,126 +307,223 @@
   "pic": {
    "fp": "ddxbws",
    "make": [
-    [
-     "Build 5.08. First put 5 ones.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Put 8 hundredths. Look at the tenths column. How many counters are there?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "O": 5,
-        "h": 8
-       }
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "Under it build Hamad's idea: 5 ones and 8 tenths. Do the 2 rows match?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "cnt": [
-       {
-        "O": 5,
-        "h": 8
-       },
-       {
-        "O": 5,
-        "t": 8
-       }
-      ]
-     }
-    ]
+    ["Build 5.08. First put 5 ones.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5}]}],
+    ["Put 8 hundredths. Look at the tenths column. How many counters are there?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5, "h": 8}], "hl": ["t"]}],
+    ["Under it build Hamad's idea: 5 ones and 8 tenths. Do the 2 rows match?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5, "h": 8}, {"O": 5, "t": 8}]}]
    ],
    "see": [
-    [
-     "Write 5.08 in the chart. One digit goes in each column.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "5.08"
-      ]
-     }
-    ],
-    [
-     "Find the 8. Read the name of its column.",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "h"
-       ]
-      ],
-      "hl": [
-       "h"
-      ]
-     }
-    ],
-    [
-     "Look at the tenths column. Which digit is there?",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "t"
-       ]
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "5 ones and 8 tenths is 5.8. Compare it with 5.08.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "5.08",
-       "5.8"
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "So circle Yes or No. Say which column the 8 is in.",
-     [
-      {
-       "k": "pv",
-       "cols": "O . t h",
-       "rows": [
-        "5.08"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "Yes",
-        "No"
-       ]
-      }
-     ]
-    ]
+    ["Write 5.08 in the chart. One digit goes in each column.", {"k": "pv", "cols": "O . t h", "rows": ["5.08"]}],
+    ["Find the 8. Read the name of its column.", {"+": 1, "ring": [[0, "h"]], "hl": ["h"]}],
+    ["Look at the tenths column. Which digit is there?", {"+": 1, "ring": [[0, "t"]], "hl": ["t"]}],
+    ["5 ones and 8 tenths is 5.8. Compare it with 5.08.", {"k": "pv", "cols": "O . t h", "rows": ["5.08", "5.8"], "hl": ["t"]}],
+    ["So circle Yes or No. Say which column the 8 is in.", [{"k": "pv", "cols": "O . t h", "rows": ["5.08"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the fraction of the bar that is shaded.",
+  "steps": [
+   "The bar has 10 equal parts. Each part is 1 tenth.",
+   "Count the shaded parts: 1, 2, 3.",
+   "So 3 of the 10 parts are shaded. The fraction is 3/10."
+  ],
+  "why": "The bottom number says how many equal parts. The top number says how many are shaded.",
+  "say": [
+   "10 equal parts.",
+   "3 parts are shaded.",
+   "3 tenths."
+  ],
+  "answer": "3/10 of the bar is shaded.",
+  "pic": {
+   "fp": "1y2kvlf",
+   "see": [
+    ["Look at the bar. Count all the equal parts.", {"k": "own", "marks": [["t", 18.6, 62, "1", "n", 15], ["t", 47.8, 62, "2", "n", 15], ["t", 77.0, 62, "3", "n", 15], ["t", 106.19999999999999, 62, "4", "n", 15], ["t", 135.4, 62, "5", "n", 15], ["t", 164.6, 62, "6", "n", 15], ["t", 193.79999999999998, 62, "7", "n", 15], ["t", 223.0, 62, "8", "n", 15], ["t", 252.2, 62, "9", "n", 15], ["t", 281.40000000000003, 62, "10", "n", 15]], "crop": [-4, -4, 308, 78]}],
+    ["Each part is 1 tenth of the bar. Look at the shaded parts.", {"k": "own", "marks": [["t", 18.6, 26, "1/10", "n", 28], ["t", 47.8, 26, "1/10", "n", 28], ["t", 77.0, 26, "1/10", "n", 28], ["path", "M4,4 L91.6,4 L91.6,48 L4,48 Z", "y"]], "crop": [-4, -4, 308, 60]}],
+    ["So write the shaded parts on top. Write all the parts under the line.", [{"k": "own", "marks": [["path", "M4,4 L91.6,4 L91.6,48 L4,48 Z", "y"]], "crop": [-4, -4, 308, 60]}, {"k": "eq", "rows": [["?/?", "shaded parts over all the parts"]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how much of the square is shaded, as a decimal.",
+  "steps": [
+   "1 full column is 1 tenth. 1 small square is 1 hundredth.",
+   "There are 3 full columns: 3 tenths.",
+   "The next column has 5 shaded squares: 5 hundredths.",
+   "So 3 tenths and 5 hundredths are shaded. The decimal is 0.35."
+  ],
+  "why": "The first place after the decimal point is tenths. The next place is hundredths.",
+  "say": [
+   "3 full columns: 3 tenths.",
+   "5 more squares: 5 hundredths.",
+   "Zero point three five."
+  ],
+  "answer": "3 tenths and 5 hundredths are shaded. The decimal is 0.35.",
+  "pic": {
+   "fp": "uo1ovm",
+   "make": [
+    ["Take a hundred square. Put 1 strip of 10 on it. The strip covers 1 tenth.", {"k": "sq100", "n": 10, "names": ["1 strip = 1 tenth"]}],
+    ["Cover all the full columns on the card with strips of 10.", {"k": "sq100", "n": 30, "names": ["? tenths"]}],
+    ["Put single squares on the rest of the shaded part. Each one is 1 hundredth.", {"k": "sq100", "n": 30, "n2": 5, "names": ["? tenths and ? hundredths"]}]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. It has 100 small squares.", {"k": "own", "marks": []}],
+    ["Look at 1 full column. It has 10 small squares. It is 1 tenth.", {"k": "own", "marks": [["path", "M4,4 L26,4 L26,224 L4,224 Z", "y"], ["t", -75, 114, "1 tenth", "n", 26], ["arrow", -24, 114, 2, 114, "n"]], "crop": [-150, -8, 390, 244]}],
+    ["Count the full columns. Each full column is 1 tenth.", {"k": "own", "marks": [["path", "M4,4 L70,4 L70,224 L4,224 Z", "y"], ["t", -75, 114, "? tenths", "n", 26], ["arrow", -20, 114, 2, 114, "n"]], "crop": [-150, -8, 390, 244]}],
+    ["Look at the next column. It is not full. Count its shaded squares. Each one is 1 hundredth.", {"k": "own", "marks": [["path", "M70,4 L92,4 L92,114 L70,114 Z", "y"], ["t", 316, 59, "? hundredths", "n", 22], ["arrow", 244, 59, 96, 59, "n"]], "crop": [-6, -8, 400, 244]}],
+    ["So write the tenths, then the hundredths, after the decimal point.", [{"k": "own", "marks": [["path", "M4,4 L70,4 L70,224 L4,224 Z", "y"], ["path", "M70,4 L92,4 L92,114 L70,114 Z", "y"]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the tenths and hundredths in 0.83.",
+  "steps": [
+   "Count the 0.1 counters. There are 8 tenths.",
+   "1 tenth is 10 hundredths. 8 tenths = 80 hundredths.",
+   "Count the 0.01 counters. They are the other hundredths.",
+   "So 83 hundredths = 80 hundredths + 3 hundredths. 0.83 = 8 tenths and 3 hundredths."
+  ],
+  "why": "We can break 0.83 into tenths and hundredths. The total stays the same.",
+  "say": [
+   "8 tenths are 80 hundredths.",
+   "Add 3 hundredths.",
+   "That makes 83 hundredths."
+  ],
+  "answer": "83 hundredths = 80 hundredths + 3 hundredths. 0.83 = 8 tenths and 3 hundredths.",
+  "pic": {
+   "fp": "1y2oh6m",
+   "make": [
+    ["Take a place value chart. Put the 0.1 counters in the tenths column, like the card.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 8}]}],
+    ["Put the 0.01 counters in the hundredths column. Now the chart shows 0.83.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 8, "h": 3}]}],
+    ["Put 10 hundredths strips under 1 tenth strip. They are the same length.", {"k": "bar", "rows": [{"lab": "1 tenth", "parts": [[10, "0.1", "p"]]}, {"lab": "10 hundredths", "parts": [[1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"], [1, "0.01", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the chart. A pink counter is 1 tenth. A purple counter is 1 hundredth.", {"k": "own", "marks": []}],
+    ["1 tenth is 10 hundredths. Count the pink counters in tens: 10, 20, 30, and so on.", {"k": "own", "marks": [["path", "M125.5,43 L240.5,43 L240.5,167 L125.5,167 Z", "y"], ["t", 183, 186, "80 hundredths", "n", 21]], "crop": [0, 0, 366, 200]}],
+    ["Count the purple counters. These hundredths go with the 80 hundredths.", {"k": "own", "marks": [["path", "M245.5,43 L360.5,43 L360.5,167 L245.5,167 Z", "y"], ["t", 183, 186, "80 hundredths", "n", 21], ["t", 303, 186, "? hundredths", "n", 21]], "crop": [0, 0, 366, 200]}],
+    ["So write the hundredths. Then write how many tenths and hundredths make 0.83.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["83 hundredths = 80 hundredths + ? hundredths", "0.83 = ? tenths and ? hundredths"], "size": 24}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Asma right that 7 ones and 2 hundredths is 7.2?",
+  "steps": [
+   "Write 7 in the ones place.",
+   "There are no tenths. The tenths digit is 0.",
+   "Write 2 in the hundredths place.",
+   "In 7.2 the 2 is in the tenths place. That is 2 tenths, not 2 hundredths.",
+   "So the answer is No. The number is 7.02."
+  ],
+  "why": "A 0 holds the empty tenths place, and the 2 stays in the hundredths.",
+  "say": [
+   "7 ones, 0 tenths, 2 hundredths.",
+   "The 0 holds the place."
+  ],
+  "answer": "No. 7 ones and 2 hundredths is 7.02. 7.2 is 7 ones and 2 tenths.",
+  "pic": {
+   "fp": "1c84h0q",
+   "make": [
+    ["Put 7 ones counters on the chart. Put 2 hundredths counters on the chart.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "h": 2}]}],
+    ["Look at the tenths column. How many counters are there?", {"+": 1, "hl": ["t"]}],
+    ["Now build Asma's number, 7.2, on a chart under it. Compare the tenths columns.", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "h": 2}], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 2}], "hl": ["t"]}]]
+   ],
+   "see": [
+    ["Read what Asma says. Look at the places: ones and hundredths.", {"k": "own", "marks": []}],
+    ["Put 7 in the ones. Put 2 in the hundredths. Which digit goes in the tenths?", [{"k": "own", "marks": [], "h": 110}, {"k": "pv", "cols": "O . t h", "rows": ["7.?2"], "hl": ["t"]}]],
+    ["Write Asma's number, 7.2, under it. Look at the place of the 2.", [{"k": "own", "marks": [], "h": 110}, {"k": "pv", "cols": "O . t h", "rows": [["Chart", "7.?2"], ["Asma", "7.2"]], "ring": [[0, "h"], [1, "t"]]}]],
+    ["So is the 2 in the same place? Circle Yes or No. Then write the number.", [{"k": "pv", "cols": "O . t h", "rows": [["Chart", "7.?2"], ["Asma", "7.2"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the place of A, B, C and D on the number line.",
+  "steps": [
+   "Each mark is 1 tenth. A is 4 tenths.",
+   "B is 5 tenths and 3 hundredths. It is after 0.5.",
+   "C is 0 tenths and 2 hundredths. It is close to 0.",
+   "D is 8 tenths and 6 hundredths. It is after 0.8.",
+   "So put A on the 0.4 mark, B just after 0.5, C just after 0 and D between 0.8 and 0.9, closer to 0.9."
+  ],
+  "why": "The tenths tell us which mark to start from. The hundredths are small steps after it.",
+  "say": [
+   "Find the tenths first.",
+   "Then go on a little.",
+   "0.05 is halfway to the next mark."
+  ],
+  "answer": "A is on the 0.4 mark. B is just after 0.5. C is just after 0. D is between 0.8 and 0.9, closer to 0.9.",
+  "pic": {
+   "fp": "4fdkw1",
+   "make": [
+    ["Put a number line 0 to 1 on the floor. Each step is 1 tenth. For A, stand on 0. Take 4 steps.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "jumps": [[0, 0.1, "0.1"], [0.1, 0.2, "0.1"]]}],
+    ["For B, put a paper strip from 0.5 to 0.6. Mark 10 small parts. Each one is 1 hundredth.", {"k": "line", "lo": 0.5, "hi": 0.6, "step": 0.01, "lab": "ends", "half": 0.55, "jumps": [], "fmt": "d1"}],
+    ["B is 0.53. Stand on 0.5. Take 3 small steps. Put card B there.", {"k": "line", "lo": 0.5, "hi": 0.6, "step": 0.01, "lab": "ends", "half": 0.55, "jumps": [[0.5, 0.51, "1"], [0.51, 0.52, "2"]], "fmt": "d1"}]
+   ],
+   "see": [
+    ["Look at the line. Each jump is 1 tenth. A is 0.4. Count 4 tenths from 0.", {"k": "own", "marks": [["path", "M34,100 Q64.6,54 95.2,100", "b"], ["path", "M95.2,100 Q125.80000000000001,54 156.4,100", "b"], ["t", 64.6, 62, "0.1", "b", 22], ["t", 125.8, 62, "0.1", "b", 22]], "crop": [0, 40, 680, 140]}],
+    ["B is 0.53. It is between 0.5 and 0.6. Zoom in. Count 3 small marks after 0.5.", [{"k": "own", "marks": [["fill", 340.0, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0.5, "hi": 0.6, "step": 0.01, "lab": "ends", "half": 0.55, "jumps": [], "fmt": "d1"}]],
+    ["C is 0.02. It has 0 tenths. Zoom in on 0 to 0.1. Count 2 small marks.", [{"k": "own", "marks": [["fill", 34, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0, "hi": 0.1, "step": 0.01, "lab": "ends", "half": 0.05, "jumps": [], "fmt": "d1"}]],
+    ["D is 0.86. Zoom in on 0.8 to 0.9. Is 0.86 before or after the halfway line?", [{"k": "own", "marks": [["fill", 523.6, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0.8, "hi": 0.9, "step": 0.01, "lab": "ends", "half": 0.85, "jumps": [], "fmt": "d1"}]],
+    ["So put a dot for each number on the line. Write its letter over the dot.", [{"k": "own", "marks": [], "crop": [0, 50, 680, 130]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.53"], ["C", "0.02"], ["D", "0.86"]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the greatest and the smallest number with 0, 2 and 5.",
+  "steps": [
+   "Greatest: put the biggest digit, 5, in the ones.",
+   "Then put 2 in the tenths and 0 in the hundredths.",
+   "Smallest: put the smallest digit, 0, in the ones.",
+   "Then put 2 in the tenths and 5 in the hundredths.",
+   "So the greatest number is 5.20. The smallest number is 0.25."
+  ],
+  "why": "The ones place is worth the most, then tenths, then hundredths.",
+  "say": [
+   "Greatest: biggest digit first.",
+   "Smallest: smallest digit first."
+  ],
+  "answer": "The greatest number is 5.20. The smallest number is 0.25.",
+  "pic": {
+   "fp": "1zfe4d",
+   "make": [
+    ["Put cards 0, 2 and 5 on the table. Draw a chart: 1 place before the point, 2 places after it.", [{"k": "cards", "items": ["0", "2", "5"]}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}]],
+    ["Try each card in the ones place. Which one makes the biggest number? Which one makes the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.??", "2.??", "5.??"], "hl": ["O"]}],
+    ["Try the other 2 cards both ways. Here is 2 in the ones. Which number is more?", {"k": "pv", "cols": "O . t h", "rows": ["2.05", "2.50"], "hl": ["t"]}]
+   ],
+   "see": [
+    ["Look at the 3 cards. Use each card one time in each number.", {"k": "own", "marks": []}],
+    ["The ones place is worth the most. For the greatest number, find the biggest digit for the ones.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["O"]}]],
+    ["Next is the tenths place. Put the bigger digit that is left there.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["t"]}]],
+    ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]],
+    ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the shaded part as a decimal.",
+  "steps": [
+   "There is no full column. That is 0 tenths.",
+   "Count the shaded squares: 8 squares.",
+   "Each square is 1 hundredth.",
+   "So 8 hundredths are shaded. The decimal is 0.08."
+  ],
+  "why": "The hundredths digit is the second digit after the decimal point. 0 holds the tenths place.",
+  "say": [
+   "No full column: 0 tenths.",
+   "8 squares: 8 hundredths.",
+   "Zero point zero eight."
+  ],
+  "answer": "8 hundredths are shaded. The decimal is 0.08.",
+  "pic": {
+   "fp": "q8ltt6",
+   "make": [
+    ["Take a hundred square. Put 1 small square on it. It covers 1 hundredth.", {"k": "sq100", "n": 1, "names": ["1 hundredth"]}],
+    ["Put more small squares in the first column, the same as on the card.", {"k": "sq100", "n": 8, "names": ["? hundredths"]}],
+    ["Put a strip of 10 on another hundred square. Is your column a full tenth?", {"k": "sq100", "n": [8, 10], "names": ["Your squares", "1 tenth"]}]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. Each small square is 1 hundredth.", {"k": "own", "marks": [["path", "M4,4 L26,4 L26,26 L4,26 Z", "y"], ["t", -78, 15, "1 hundredth", "n", 22], ["arrow", -14, 15, 2, 15, "n"]], "crop": [-150, -8, 390, 244]}],
+    ["Look at the first column. A full column is 1 tenth. Is this column full?", {"k": "own", "marks": [["path", "M4,4 L26,4 L26,224 L4,224 Z", "y"], ["t", -75, 114, "full column?", "n", 22], ["arrow", -8, 114, 2, 114, "n"]], "crop": [-150, -8, 390, 244]}],
+    ["Count the shaded squares. Each one is 1 hundredth.", {"k": "own", "marks": [["path", "M4,4 L26,4 L26,180 L4,180 Z", "y"], ["t", -78, 92, "? hundredths", "n", 22], ["arrow", -10, 92, 2, 92, "n"]], "crop": [-150, -8, 390, 244]}],
+    ["So write the tenths digit, then the hundredths digit, in the chart.", [{"k": "own", "marks": [["path", "M4,4 L26,4 L26,180 L4,180 Z", "y"]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]]
    ]
   }
  }

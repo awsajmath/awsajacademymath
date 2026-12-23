@@ -208,18 +208,33 @@
  "wedo-4": {
   "goal": "We decide: is 1 ten and 3 ones 103?",
   "steps": [
-   "Say 1 ten and 3 ones.",
+   "Look: 1 ten and 3 ones.",
+   "103 is 1 hundred and 3 ones. It is too big.",
    "Write 1 for the ten.",
-   "Write 3 for the ones, right after it.",
-   "So circle False. It is 13."
+   "So write 3 next to the 1. It is 13. Circle False."
   ],
-  "why": "1 ten is written as the digit 1 in the tens place, not as 10.",
+  "why": "1 ten is written as 1 in the tens place, not as 10.",
   "say": [
    "1 ten and 3 ones.",
    "Write 1, then 3.",
    "It is 13."
   ],
-  "answer": "False. It is 13."
+  "answer": "False. It is 13.",
+  "pic": {
+   "fp": "19w9z2g",
+   "make": [
+    ["Fill 1 ten frame. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Put 3 counters in the next frame. These are 3 ones.", {"k": "gk", "p": [["tf", 10, 3]]}],
+    ["The full frame is 10. Count on: 11, 12 ...", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "?"], {"j": "+1"}]]}]
+   ],
+   "see": [
+    ["Point to 1 ten. Point to 3 ones.", {"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h156 v52 h-156 Z", "g"]]}],
+    ["Look at 103 below. Is it the same as the top?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 3, {"lab": "103"}]]}]],
+    ["Now count the top. Start at 10. Count on: 11 ...", {"k": "own", "crop": [-4, -4, 558, 160], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 130, "10", "b", 36], ["t", 321, 29, "11", "k", 22], ["t", 371, 29, "?", "k", 22], ["t", 421, 29, "?", "k", 22]]}],
+    ["Write 1 for the ten. What goes next to it?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is [?].", 36]]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how many beads? 1 ten and ? ones.",
@@ -336,7 +351,30 @@
    "Circle A and B."
   ],
   "answer": "A and B show 13 (C shows 12).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "dg3cp9",
+   "make": [
+    ["Build 13. Fill a frame. Put 3 more.", {"k": "gk", "p": [["tf", 10, 3]]}],
+    ["Build 13 with cubes: 1 ten rod and 3 ones.", {"k": "gk", "p": [["b10", 0, 1, 3]]}],
+    ["Now build 10 and 2. Is it the same as 13?", {"k": "gk", "p": [["tf", 10, 2]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. We want 1 ten and 3 ones.", {"k": "own", "crop": [-6, -6, 580, 282]}],
+    ["Look at A. How many tens? How many ones?", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M2,24 h184 v170 h-184 Z", "b"], ["t", 93, 254, "? ten ? ones", "g", 22]]}],
+    ["A shows 1 ten and 3 ones.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M2,24 h184 v170 h-184 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22]]}],
+    ["Look at B. How many tens? How many ones?", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M222,8 h92 v186 h-92 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "? ten ? ones", "g", 22]]}],
+    ["B shows 1 ten and 3 ones.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M222,8 h92 v186 h-92 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22]]}],
+    ["Look at C. Read the parts: 10 and 2.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M355,0 h208 v192 h-208 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22], ["t", 459, 254, "10 and 2", "g", 22]]}],
+    ["So circle all the pictures that show 13.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22], ["t", 459, 254, "10 and 2", "g", 22]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    6
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the whole is 7, one part is 5. What is the other part?",
@@ -369,5 +407,79 @@
    "The difference is 2."
   ],
   "answer": "The difference is 2."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 17.",
+  "steps": [
+   "Say 15, 16, 17.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 17.",
+   "So write 18."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "15, 16, 17 ...",
+   "1 more than 17.",
+   "The next number is 18."
+  ],
+  "answer": "The next number is 18.",
+  "pic": {
+   "fp": "ypo0nz",
+   "see": [
+    ["Point to 15, 16, 17. Say them.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M4,4 h192 v60 h-192 Z", "b"]]}],
+    ["Each number is 1 more. What comes after 17?", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M39,2 Q68.0,-38 97,2 M97,2 l-11,-4 M97,2 l0,-12", "g"], ["t", 68.0, -32, "1 more", "g", 16], ["path", "M103,2 Q132.0,-38 161,2 M161,2 l-11,-4 M161,2 l0,-12", "g"], ["t", 132.0, -32, "1 more", "g", 16], ["path", "M167,2 Q196.0,-38 225,2 M225,2 l-11,-4 M225,2 l0,-12", "g"], ["t", 196.0, -32, "1 more", "g", 16], ["t", 228, 34, "?", "b", 30]]}],
+    ["So write the number after 17.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M196,4 h64 v60 h-64 Z", "b"]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Start at the bottom cube.",
+   "Touch each cube one time.",
+   "Say 1, 2, 3, 4, 5, 6, 7, 8 ...",
+   "So the last number is 9. Write 9."
+  ],
+  "why": "The last number we say is how many there are.",
+  "say": [
+   "Touch each cube one time.",
+   "The last number is 9.",
+   "There are 9 cubes."
+  ],
+  "answer": "There are 9 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "see": [
+    ["Look at the tower. Start at the bottom cube.", {"k": "own", "crop": [-80, -4, 200, 236], "marks": [["arrow", -40, 210, 2, 210, "b"]]}],
+    ["Touch each cube one time. Say 1, 2, 3 ...", {"k": "own", "crop": [-80, -4, 200, 236], "marks": [["t", 20, 210, "1", "w", 18], ["t", 20, 186, "2", "w", 18], ["t", 20, 162, "3", "w", 18], ["arrow", -40, 162, 2, 162, "b"]]}],
+    ["Keep going up: 4, 5 ...", {"k": "own", "crop": [-80, -4, 200, 236], "marks": [["t", 20, 210, "1", "w", 18], ["t", 20, 186, "2", "w", 18], ["t", 20, 162, "3", "w", 18], ["t", 20, 138, "4", "w", 18], ["t", 20, 114, "5", "w", 18], ["arrow", -40, 114, 2, 114, "b"]]}],
+    ["So count to the top. Write the last number you say.", {"k": "own", "crop": [-80, -4, 200, 236], "marks": [["t", 20, 210, "1", "w", 18], ["t", 20, 186, "2", "w", 18], ["t", 20, 162, "3", "w", 18], ["t", 20, 138, "4", "w", 18], ["t", 20, 114, "5", "w", 18], ["t", 20, 18, "?", "w", 18], ["arrow", -40, 18, 2, 18, "b"]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how to write the number ten.",
+  "steps": [
+   "Say the word: ten.",
+   "Ten is 1 full ten. Write 1.",
+   "There are no more ones.",
+   "So write 0 next to the 1. Ten is 10."
+  ],
+  "why": "The 1 means 1 ten. The 0 means no more ones.",
+  "say": [
+   "Ten is 1 ten.",
+   "There are 0 more ones.",
+   "Write 1, then 0."
+  ],
+  "answer": "Ten is written 10.",
+  "pic": {
+   "fp": "1wj762x",
+   "see": [
+    ["Look at the word. Say it: ten.", {"k": "own"}],
+    ["Ten fills this frame. How many tens?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["tf", 10, 0], ["pv", ["Tens", "Ones"], [["?", "?"]]]]}]],
+    ["There is 1 ten. How many more ones?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["tf", 10, 0], ["pv", ["Tens", "Ones"], [["1", "?"]]]]}]],
+    ["So write ten with 2 digits.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}]]
+   ]
+  }
  }
 }

@@ -378,99 +378,41 @@
   "pic": {
    "fp": "375yse",
    "see": [
-    [
-     "Draw a number line to 15. Jump 3 from 0.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 15,
-      "step": 3,
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Keep making jumps of 3. Stop at 15.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ],
-       [
-        3,
-        6,
-        "3"
-       ],
-       [
-        6,
-        9,
-        "3"
-       ],
-       [
-        9,
-        12,
-        "3"
-       ],
-       [
-        12,
-        15,
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "So count the jumps. Write that number in the box.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 15,
-       "step": 3,
-       "jumps": [
-        [
-         0,
-         3,
-         "3"
-        ],
-        [
-         3,
-         6,
-         "3"
-        ],
-        [
-         6,
-         9,
-         "3"
-        ],
-        [
-         9,
-         12,
-         "3"
-        ],
-        [
-         12,
-         15,
-         "3"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3 × ? = 15"
-       ]
-      }
-     ]
-    ]
+    ["Draw a number line to 15. Jump 3 from 0.", {"k": "line", "lo": 0, "hi": 15, "step": 3, "jumps": [[0, 3, "3"]]}],
+    ["Keep making jumps of 3. Stop at 15.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"]]}],
+    ["So count the jumps. Write that number in the box.", [{"k": "line", "lo": 0, "hi": 15, "step": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"]]}, {"k": "eq", "rows": ["3 × ? = 15"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 2 to 3 the same as 4 to 5?",
+  "steps": [
+   "Red goes from 2 to 4: 2 × 2 = 4.",
+   "Blue must also be multiplied by 2.",
+   "Laith added 2. Adding does not keep the ratio.",
+   "So 3 × 2 = 6. 2 to 3 is the same as 4 to 6, not 4 to 5. Circle False."
+  ],
+  "why": "4 red cubes are 2 groups. 2 groups have 2 times as many blue cubes too.",
+  "say": [
+   "2 groups of red.",
+   "2 groups of blue.",
+   "Multiply both by 2."
+  ],
+  "answer": "False. 2 to 3 is the same as 4 to 6. Laith added 2, but we multiply both numbers by 2.",
+  "pic": {
+   "fp": "1byf7b3",
+   "make": [
+    ["Make 1 group: 2 red cubes and 3 blue cubes.", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"]], "crop": [1994, 0, 480, 118]}],
+    ["Laith adds 2 red cubes and 2 blue cubes. What is in the new group?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["fill", 2200, 60, 46, 46, "w"], ["fill", 2200, 60, 46, 46, "b"], ["fill", 2200, 60, 46, 46, "b"], ["path", "M2200,60 H2246 V106 H2200 Z", "n"], ["fill", 2254, 60, 46, 46, "w"], ["fill", 2254, 60, 46, 46, "b"], ["fill", 2254, 60, 46, 46, "b"], ["path", "M2254,60 H2300 V106 H2254 Z", "n"], ["t", 2174, 58, "+", "n", 36]], "crop": [1994, 0, 480, 118]}],
+    ["The new group has 2 red and 2 blue. Is it the same as the first group: 2 red and 3 blue?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["fill", 2200, 60, 46, 46, "w"], ["fill", 2200, 60, 46, 46, "b"], ["fill", 2200, 60, 46, 46, "b"], ["path", "M2200,60 H2246 V106 H2200 Z", "n"], ["fill", 2254, 60, 46, 46, "w"], ["fill", 2254, 60, 46, 46, "b"], ["fill", 2254, 60, 46, 46, "b"], ["path", "M2254,60 H2300 V106 H2254 Z", "n"], ["path", "M1996,1 H2162 V116 H1996 Z", "g"], ["path", "M2196,1 H2308 V116 H2196 Z", "g"]], "crop": [1994, 0, 480, 118]}],
+    ["It is not the same. Make a second group that is the same. Which cubes do you put in the space?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["path", "M2196,1 H2362 V116 H2196 Z", "g"], ["t", 2279, 86, "?", "r", 30]], "crop": [1994, 0, 480, 118]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. For 2 red cubes there are 3 blue cubes.", {"k": "own", "marks": []}],
+    ["Look at the red row. 2 becomes 4. 2 × ? = 4", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× ?", "r", 24], ["path", "M468,18 H704 V97 H468 Z", "g"]], "crop": [220, -32, 492, 262]}],
+    ["2 × 2 = 4. Red is multiplied by 2. What must we do to the blue row?", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× ?", "r", 24]], "crop": [220, -32, 492, 262]}],
+    ["Blue is also multiplied by 2: 3 × 2 = ? Laith did 3 + 2 = 5.", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262]}],
+    ["So circle True or False. Then write the missing number.", [{"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
  }

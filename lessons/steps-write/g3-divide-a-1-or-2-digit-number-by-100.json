@@ -68,21 +68,35 @@
   "answer": "32 ÷ 100 = 0.32."
  },
  "wedo-0": {
-  "goal": "We find: 48 ÷ 100.",
+  "goal": "We decide: is 48 ÷ 100 = 40.08?",
   "steps": [
-   "Write 48 in a place value chart: 4 tens and 8 ones.",
+   "Ahmed moved only the 8. The 4 is still in the tens.",
    "÷ 100: every digit moves 2 places to the right.",
-   "4 tens become 4 tenths. 8 ones become 8 hundredths.",
-   "Write 0 in the ones.",
-   "So 48 ÷ 100 = 0.48."
+   "4 tens become 4 tenths. 8 ones become 8 hundredths. Write 0 in the ones.",
+   "So 48 ÷ 100 = 0.48. No, Ahmed is not correct."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.48 × 100 = 48.",
+  "why": "Every digit moves 2 places right, not only the 8. Check: 0.48 × 100 = 48.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
+   "Every digit moves.",
    "48 ÷ 100 = 0.48."
   ],
-  "answer": "48 ÷ 100 = 0.48."
+  "answer": "No. Ahmed moved only the 8. 48 ÷ 100 = 0.48.",
+  "pic": {
+   "fp": "133iope",
+   "make": [
+    ["Build 48 with counters: 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}]}],
+    ["Divide by 100. Move the 4 tens 2 places right. They are 4 tenths now.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}]}],
+    ["Now look at the 8 ones. Move them 2 places right too. Which column do they go in?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Read what Ahmed says. We check it: 48 ÷ 100.", {"k": "own", "marks": [["ring", 10, 46, 240, 42]]}],
+    ["Write 48 in the chart. It is 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "rows": ["48"]}],
+    ["Ahmed writes 40.08. Look at each digit. Did the 8 move? Did the 4 move?", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["Ahmed", "40.08"]], "hl": ["T"]}],
+    ["÷ 100: every digit moves 2 places right. The 4 moves from the tens to the tenths.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", ".4"]], "hl": ["t"], "move": [0, 1]}],
+    ["So move the 8 in the same way. Write 0 in the ones. Write 48 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", "0.4?"]], "hl": ["h"]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 90 ÷ 100.",

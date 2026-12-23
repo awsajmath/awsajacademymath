@@ -44,7 +44,21 @@
    "It is 1.4."
   ],
   "answer": "1 4/10 = 1.4.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "gqi58t",
+   "make": [
+    ["Fold 2 strips into 10 equal parts. Each strip is 1 whole.", {"k": "frac", "items": [[0, 10], [0, 10]]}],
+    ["Color all of the first strip. 10 tenths are 1 whole.", {"k": "frac", "items": [[10, 10], [0, 10]]}],
+    ["Color 4 parts of the second strip. How many wholes? How many tenths more?", {"k": "frac", "items": [[10, 10], [4, 10]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar is 1 whole in 10 equal parts.", {"k": "own", "marks": []}],
+    ["The first bar is full. It is 1 whole.", [{"k": "own", "marks": [["path", "M4,4 H556 V60 H4 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "jumps": [[0, 1, "1 whole"]]}]],
+    ["In the second bar, 4 parts are shaded. Jump 4 tenths past 1.", [{"k": "own", "marks": [["path", "M4,78 H224.8 V134 H4 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "jumps": [[0, 1, "1 whole"], [1.0, 1.1, ""], [1.1, 1.2000000000000002, ""], [1.2, 1.3, ""], [1.3, 1.4000000000000001, ""]], "ask": [1.4]}]],
+    ["So write the wholes and the tenths. Write the mixed number and the decimal.", [{"k": "own", "marks": [["path", "M4,4 H556 V60 H4 Z", "y"], ["path", "M4,78 H224.8 V134 H4 Z", "y"]]}, {"k": "eq", "rows": ["? ?/10 = ?"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the fraction and the decimal.",
@@ -107,7 +121,23 @@
    "Count on from 2."
   ],
   "answer": "A = 2.3 = 2 3/10 and B = 2.8 = 2 8/10.",
-  "note": "The number line is only in the picture; the arrows are taken from the guide and key."
+  "note": "The number line is only in the picture; the arrows are taken from the guide and key.",
+  "pic": {
+   "fp": "e6vlsl",
+   "make": [
+    ["Lay 2 whole strips. Fold a third strip into 10 equal parts.", {"k": "bar", "rows": [{"parts": [[10, "1", "y"], [10, "1", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["For A, color 3 tenths of the third strip. Read the wholes and the tenths.", {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "1", "y"], [10, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["For B, color 8 tenths of the third strip. Read the wholes and the tenths.", {"k": "bar", "rows": [{"lab": "B", "parts": [[10, "1", "y"], [10, "1", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the line from 2 to 3. Find arrow A and arrow B.", {"k": "own", "marks": []}],
+    ["Count the jumps from 2 to 3.", {"k": "own", "marks": [["path", "M34.0,84 Q64.6,66 95.2,84", "p"], ["path", "M95.2,84 Q125.80000000000001,66 156.4,84", "p"], ["path", "M156.4,84 Q187.0,66 217.60000000000002,84", "p"], ["path", "M217.60000000000002,84 Q248.20000000000002,66 278.8,84", "p"], ["path", "M278.8,84 Q309.4,66 340.0,84", "p"], ["path", "M340.0,84 Q370.6,66 401.20000000000005,84", "p"], ["path", "M401.20000000000005,84 Q431.80000000000007,66 462.40000000000003,84", "p"], ["path", "M462.40000000000003,84 Q493.0,66 523.6,84", "p"], ["path", "M523.6,84 Q554.2,66 584.8000000000001,84", "p"], ["path", "M584.8000000000001,84 Q615.4000000000001,66 646.0,84", "p"], ["t", 340, 126, "? jumps", "p", 20]]}],
+    ["There are 10 jumps. Each jump is 0.1, or 1 tenth.", {"k": "own", "marks": [["path", "M34.0,84 Q64.6,66 95.2,84", "p"], ["path", "M95.2,84 Q125.80000000000001,66 156.4,84", "p"], ["path", "M156.4,84 Q187.0,66 217.60000000000002,84", "p"], ["path", "M217.60000000000002,84 Q248.20000000000002,66 278.8,84", "p"], ["path", "M278.8,84 Q309.4,66 340.0,84", "p"], ["path", "M340.0,84 Q370.6,66 401.20000000000005,84", "p"], ["path", "M401.20000000000005,84 Q431.80000000000007,66 462.40000000000003,84", "p"], ["path", "M462.40000000000003,84 Q493.0,66 523.6,84", "p"], ["path", "M523.6,84 Q554.2,66 584.8000000000001,84", "p"], ["path", "M584.8000000000001,84 Q615.4000000000001,66 646.0,84", "p"], ["t", 340, 126, "10 jumps", "p", 20]]}],
+    ["Start at 2. Count the jumps to A.", {"k": "own", "marks": [["path", "M34.0,84 Q64.6,66 95.2,84", "r"], ["path", "M95.2,84 Q125.80000000000001,66 156.4,84", "r"], ["path", "M156.4,84 Q187.0,66 217.60000000000002,84", "r"]]}],
+    ["Start at 2 again. Count the jumps to B.", {"k": "own", "marks": [["path", "M34.0,84 Q64.6,66 95.2,84", "g"], ["path", "M95.2,84 Q125.80000000000001,66 156.4,84", "g"], ["path", "M156.4,84 Q187.0,66 217.60000000000002,84", "g"], ["path", "M217.60000000000002,84 Q248.20000000000002,66 278.8,84", "g"], ["path", "M278.8,84 Q309.4,66 340.0,84", "g"], ["path", "M340.0,84 Q370.6,66 401.20000000000005,84", "g"], ["path", "M401.20000000000005,84 Q431.80000000000007,66 462.40000000000003,84", "g"], ["path", "M462.40000000000003,84 Q493.0,66 523.6,84", "g"]]}],
+    ["So write 2 wholes and the tenths for A and for B.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["A = 2.? = 2 ?/10", "B = 2.? = 2 ?/10"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how much ribbon is left, as a fraction and a decimal.",
@@ -127,186 +157,17 @@
   "pic": {
    "fp": "soxig2",
    "make": [
-    [
-     "Take a paper ribbon. It is 1 meter: 1 whole.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1 m"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fold it into 10 equal pieces. Cut on the folds.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        10,
-        10,
-        "1 m"
-       ]
-      ]
-     }
-    ],
-    [
-     "Sara uses 3 pieces. Take 3 pieces away.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        10,
-        10,
-        "1 m"
-       ]
-      ],
-      "x": [
-       0,
-       3
-      ]
-     }
-    ],
-    [
-     "Count the pieces that are left. Say them in tenths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        7,
-        10,
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Take a paper ribbon. It is 1 meter: 1 whole.", {"k": "frac", "items": [[1, 1, "1 m"]]}],
+    ["Fold it into 10 equal pieces. Cut on the folds.", {"k": "frac", "items": [[10, 10, "1 m"]]}],
+    ["Sara uses 3 pieces. Take 3 pieces away.", {"k": "frac", "items": [[10, 10, "1 m"]], "x": [0, 3]}],
+    ["Count the pieces that are left. Say them in tenths.", {"k": "frac", "items": [[7, 10, "?"]]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 1 meter, 10 pieces and 3 pieces.",
-     {
-      "k": "story",
-      "nums": [
-       "1 meter",
-       "10 equal pieces",
-       "3 pieces"
-      ],
-      "q": "How much ribbon is left?"
-     }
-    ],
-    [
-     "Draw a bar for 1 meter. Cut it into 10 equal parts. Each part is 1/10 of a meter.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m",
-        "n": [
-         10,
-         1,
-         "1/10",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Sara uses 3 pieces. Cross out 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m",
-        "n": [
-         10,
-         1,
-         "1/10",
-         "o"
-        ],
-        "gone": 3,
-        "under": [
-         [
-          7,
-          9,
-          "used"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Each part is also 0.1 of a meter. Count the parts that are left in tenths.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m",
-        "n": [
-         10,
-         1,
-         "0.1",
-         "o"
-        ],
-        "gone": 3,
-        "under": [
-         [
-          7,
-          9,
-          "used"
-         ],
-         [
-          0,
-          6,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write how many tenths of a meter are left, as a fraction and as a decimal.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "1 m",
-         "n": [
-          10,
-          1,
-          "0.1",
-          "o"
-         ],
-         "gone": 3,
-         "under": [
-          [
-           7,
-           9,
-           "used"
-          ],
-          [
-           0,
-           6,
-           "?"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "?/10 m = 0. ? m"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 1 meter, 10 pieces and 3 pieces.", {"k": "story", "nums": ["1 meter", "10 equal pieces", "3 pieces"], "q": "How much ribbon is left?"}],
+    ["Draw a bar for 1 meter. Cut it into 10 equal parts. Each part is 1/10 of a meter.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"]}]}],
+    ["Sara uses 3 pieces. Cross out 3 parts.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"], "gone": 3, "under": [[7, 9, "used"]]}]}],
+    ["Each part is also 0.1 of a meter. Count the parts that are left in tenths.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}],
+    ["So write how many tenths of a meter are left, as a fraction and as a decimal.", [{"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}, {"k": "eq", "rows": ["?/10 m = 0. ? m"]}]]
    ]
   }
  },
@@ -376,126 +237,15 @@
   "pic": {
    "fp": "1alptsa",
    "make": [
-    [
-     "Take a strip with 10 equal parts. Color 7 parts. That is 0.7.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        7,
-        10,
-        "0.7"
-       ]
-      ]
-     }
-    ],
-    [
-     "Take a hundred square. Color 7 columns. 1 column is 1 tenth. It is 0.7 too.",
-     {
-      "k": "sq100",
-      "n": 70,
-      "names": [
-       "0.7"
-      ]
-     }
-    ],
-    [
-     "Take a new hundred square. Color only 7 small squares. Does it cover the same amount?",
-     {
-      "k": "sq100",
-      "n": [
-       70,
-       7
-      ],
-      "names": [
-       "0.7",
-       "?"
-      ]
-     }
-    ]
+    ["Take a strip with 10 equal parts. Color 7 parts. That is 0.7.", {"k": "frac", "items": [[7, 10, "0.7"]]}],
+    ["Take a hundred square. Color 7 columns. 1 column is 1 tenth. It is 0.7 too.", {"k": "sq100", "n": 70, "names": ["0.7"]}],
+    ["Take a new hundred square. Color only 7 small squares. Does it cover the same amount?", {"k": "sq100", "n": [70, 7], "names": ["0.7", "?"]}]
    ],
    "see": [
-    [
-     "0.7 is 7 out of 10 equal parts. Shade 7 columns of a hundred square.",
-     {
-      "k": "sq100",
-      "n": 70,
-      "names": [
-       "0.7"
-      ]
-     }
-    ],
-    [
-     "Look at 7/10 and 7 tenths. Cut a bar into 10 equal parts. Shade 7 parts.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "7/10",
-        "7 tenths",
-        "0.07",
-        "7/100"
-       ],
-       "w": 2,
-       "now": [
-        0,
-        1
-       ]
-      },
-      {
-       "k": "frac",
-       "items": [
-        [
-         7,
-         10
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "Look at 0.07 and 7/100. Shade 7 small squares out of 100. Is it as much as 0.7?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "7/10",
-        "7 tenths",
-        "0.07",
-        "7/100"
-       ],
-       "w": 2,
-       "now": [
-        2,
-        3
-       ]
-      },
-      {
-       "k": "sq100",
-       "n": [
-        70,
-        7
-       ],
-       "names": [
-        "0.7",
-        "7/100"
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle every card that is equal to 0.7.",
-     {
-      "k": "cards",
-      "items": [
-       "7/10",
-       "7 tenths",
-       "0.07",
-       "7/100"
-      ],
-      "w": 2
-     }
-    ]
+    ["0.7 is 7 out of 10 equal parts. Shade 7 columns of a hundred square.", {"k": "sq100", "n": 70, "names": ["0.7"]}],
+    ["Look at 7/10 and 7 tenths. Cut a bar into 10 equal parts. Shade 7 parts.", [{"k": "cards", "items": ["7/10", "7 tenths", "0.07", "7/100"], "w": 2, "now": [0, 1]}, {"k": "frac", "items": [[7, 10]]}]],
+    ["Look at 0.07 and 7/100. Shade 7 small squares out of 100. Is it as much as 0.7?", [{"k": "cards", "items": ["7/10", "7 tenths", "0.07", "7/100"], "w": 2, "now": [2, 3]}, {"k": "sq100", "n": [70, 7], "names": ["0.7", "7/100"]}]],
+    ["So circle every card that is equal to 0.7.", {"k": "cards", "items": ["7/10", "7 tenths", "0.07", "7/100"], "w": 2}]
    ]
   }
  },
@@ -516,155 +266,16 @@
   "pic": {
    "fp": "ht19vl",
    "make": [
-    [
-     "Fold a strip into 10 equal parts. Color 1 part: 1/10. Is it 1 tenth?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        10,
-        "1/10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Take 1 whole strip and 2 tenths. How many wholes? How many tenths?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        12,
-        10,
-        "1 2/10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Color 5 tenths on a hundred square: 5 columns. Color 0.05 on a new one: 5 small squares. Are they the same?",
-     {
-      "k": "sq100",
-      "n": [
-       50,
-       5
-      ],
-      "names": [
-       "5/10",
-       "0.05"
-      ]
-     }
-    ]
+    ["Fold a strip into 10 equal parts. Color 1 part: 1/10. Is it 1 tenth?", {"k": "frac", "items": [[1, 10, "1/10"]]}],
+    ["Take 1 whole strip and 2 tenths. How many wholes? How many tenths?", {"k": "frac", "items": [[12, 10, "1 2/10"]]}],
+    ["Color 5 tenths on a hundred square: 5 columns. Color 0.05 on a new one: 5 small squares. Are they the same?", {"k": "sq100", "n": [50, 5], "names": ["5/10", "0.05"]}]
    ],
    "see": [
-    [
-     "1/10: cut 0 to 1 into 10 equal parts. Jump 1 part. Where do you land?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1,
-      "step": 0.1,
-      "lab": 0.1,
-      "jumps": [
-       [
-        0,
-        0.1,
-        "1/10"
-       ]
-      ],
-      "ring": [
-       0.1
-      ]
-     }
-    ],
-    [
-     "1 2/10: jump 1 whole, then 2 tenths. Where do you land?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.1,
-      "lab": [
-       0,
-       0.5,
-       1,
-       1.2,
-       1.5,
-       2
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "1"
-       ],
-       [
-        1,
-        1.2,
-        "2/10"
-       ]
-      ],
-      "ring": [
-       1.2
-      ]
-     }
-    ],
-    [
-     "5/10: jump 5 tenths. Where do you land?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1,
-      "step": 0.1,
-      "lab": 0.1,
-      "jumps": [
-       [
-        0,
-        0.5,
-        "5/10"
-       ]
-      ],
-      "ring": [
-       0.5
-      ]
-     }
-    ],
-    [
-     "Put 0.05 on the same line. It is before 1 tenth. Is it at the same place as 5/10?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1,
-      "step": 0.1,
-      "lab": 0.1,
-      "jumps": [
-       [
-        0,
-        0.5,
-        "5/10"
-       ]
-      ],
-      "pts": [
-       [
-        0.05,
-        "0.05",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each one.",
-     {
-      "k": "cards",
-      "items": [
-       "1/10 = 0.1",
-       "1 2/10 = 1.2",
-       "5/10 = 0.05"
-      ]
-     }
-    ]
+    ["1/10: cut 0 to 1 into 10 equal parts. Jump 1 part. Where do you land?", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": 0.1, "jumps": [[0, 0.1, "1/10"]], "ring": [0.1]}],
+    ["1 2/10: jump 1 whole, then 2 tenths. Where do you land?", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 0.5, 1, 1.2, 1.5, 2], "jumps": [[0, 1, "1"], [1, 1.2, "2/10"]], "ring": [1.2]}],
+    ["5/10: jump 5 tenths. Where do you land?", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": 0.1, "jumps": [[0, 0.5, "5/10"]], "ring": [0.5]}],
+    ["Put 0.05 on the same line. It is before 1 tenth. Is it at the same place as 5/10?", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": 0.1, "jumps": [[0, 0.5, "5/10"]], "pts": [[0.05, "0.05", "p"]]}],
+    ["So circle True or False for each one.", {"k": "cards", "items": ["1/10 = 0.1", "1 2/10 = 1.2", "5/10 = 0.05"]}]
    ]
   }
  },
@@ -681,7 +292,21 @@
    "10 tenths is 1 whole.",
    "After 0.9 comes 1."
   ],
-  "answer": "No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth."
+  "answer": "No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth.",
+  "pic": {
+   "fp": "rfelvc",
+   "make": [
+    ["Lay 8 tenth strips in 1 whole. This is 0.8.", {"k": "frac", "items": [[8, 10]]}],
+    ["Put 1 more tenth. This is 0.9.", {"k": "frac", "items": [[9, 10]]}],
+    ["Put 1 more tenth. Is there still an empty part? What number is this?", {"k": "frac", "items": [[10, 10]]}]
+   ],
+   "see": [
+    ["Read how Laith counts. Look at the last number.", {"k": "own", "marks": []}],
+    ["Count in tenths on the line. Start at 0.8, then 0.9. Look at the next mark.", [{"k": "own", "marks": [], "h": 90}, {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], "ask": [1], "jumps": [[0.8, 0.9, ""], [0.9, 1, ""]]}]],
+    ["Now color 0.10 of a hundred square. It is 10 squares: 1 column, or 1 tenth.", [{"k": "own", "marks": [], "h": 90}, {"k": "sq100", "n": 10, "names": ["0.10"]}]],
+    ["So is 0.10 the number after 0.9? Circle Yes or No. Write why.", [{"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], "ask": [1], "jumps": [[0.8, 0.9, ""], [0.9, 1, ""]], "pts": [[0.1, "0.10", "p"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: how many wholes 10 tenths make.",

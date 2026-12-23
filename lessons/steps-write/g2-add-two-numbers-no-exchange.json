@@ -252,5 +252,216 @@
    "The total is the same."
   ],
   "answer": "Both are 647. Yes, the totals are the same."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Amal correct?",
+  "steps": [
+   "32 is 3 tens and 2 ones. It has no hundreds.",
+   "Amal put the 3 in the hundreds. This is the mistake.",
+   "Ones: 5 + 2 = 7. Tens: 2 + 3 = 5. Hundreds: 4.",
+   "So circle No. 425 + 32 = 457, not 745."
+  ],
+  "why": "Each digit must sit in its place: tens under tens, ones under ones.",
+  "say": [
+   "32 is 3 tens and 2 ones.",
+   "Ones under ones.",
+   "The total is 457."
+  ],
+  "answer": "No. Amal put the digits of 32 in the wrong places. 425 + 32 = 457.",
+  "pic": {
+   "fp": "a1nz5z",
+   "make": [
+    ["Build 425 with counters: 4 hundreds, 2 tens, 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 2, "O": 5}]}],
+    ["Build 32 under it: 3 tens and 2 ones. The hundreds are empty.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 2, "O": 5}, {"T": 3, "O": 2}]}],
+    ["Put tens with tens and ones with ones. Count each column. Is it 745?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 2, "O": 5}, {"T": 3, "O": 2}], "hl": ["T", "O"]}]
+   ],
+   "see": [
+    ["Look at 32 in Amal's work. The 3 is under the hundreds. The 2 is under the tens.", {"k": "own", "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}],
+    ["32 is 3 tens and 2 ones. Draw it.", [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}]]]}]],
+    ["Write 32 again. The 3 goes under the tens. The 2 goes under the ones.", [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "pv", "cols": "H T O", "rows": ["425", "32"], "hl": ["T", "O"]}]],
+    ["So add each column. Compare with Amal's 745. Circle Yes or No.", [{"k": "own", "h": 170, "marks": [["path", "M40,141 H202 V195 H40 Z", "y"], ["path", "M230,50 H300 V92 H230 Z", "n"], ["t", 265.0, 71.0, "Yes", "n", 24], ["path", "M230,108 H300 V150 H230 Z", "n"], ["t", 265.0, 129.0, "No", "n", 24]], "crop": [0, 0, 310, 199]}, {"k": "pv", "cols": "H T O", "rows": ["425", "32"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the 3 missing bricks.",
+  "steps": [
+   "Left brick: 314 + 121 = 435.",
+   "Right brick: 121 + 420 = 541.",
+   "The top brick is the total of these 2 bricks.",
+   "So 435 + 541 = 976. The top brick is 976."
+  ],
+  "why": "Each brick is the total of the 2 bricks under it.",
+  "say": [
+   "Add 2 bricks.",
+   "Write the total above.",
+   "The top brick is 976."
+  ],
+  "answer": "The missing bricks are 435, 541 and 976.",
+  "pic": {
+   "fp": "pg84wu",
+   "make": [
+    ["Build 314 with counters. Build 121 under it. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 4}, {"H": 1, "T": 2, "O": 1}]}],
+    ["Now build 121 and 420. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 2, "O": 1}, {"H": 4, "T": 2}]}],
+    ["Write your 2 totals in the middle bricks. Add them for the top brick.", [{"k": "own", "marks": [["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}, {"k": "eq", "rows": ["? + ? = ?"]}]]
+   ],
+   "see": [
+    ["Look at 314 and 121. The brick above them is their total.", {"k": "own", "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}],
+    ["Add 314 + 121 in columns: ones, tens, hundreds.", [{"k": "own", "h": 160, "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}, {"k": "col", "op": "+", "rows": ["314", "121"], "ans": "?", "heads": true}]],
+    ["Look at 121 and 420. Add them for the next brick.", [{"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32]], "h": 160}, {"k": "col", "op": "+", "rows": ["121", "420"], "ans": "?", "heads": true}]],
+    ["So add the 2 middle bricks. Write their total in the top brick.", {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 3 missing bricks.",
+  "steps": [
+   "Left brick: 121 + 203 = 324.",
+   "Right brick: 203 + 42 = 245.",
+   "The top brick is the total of these 2 bricks.",
+   "So 324 + 245 = 569. The top brick is 569."
+  ],
+  "why": "Each brick is the total of the 2 bricks under it.",
+  "say": [
+   "Add 2 bricks.",
+   "Write the total above.",
+   "The top brick is 569."
+  ],
+  "answer": "The missing bricks are 324, 245 and 569.",
+  "pic": {
+   "fp": "iwb9ja",
+   "make": [
+    ["Build 121 with counters. Build 203 under it. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 2, "O": 1}, {"H": 2, "O": 3}]}],
+    ["Now build 203 and 42. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "O": 3}, {"T": 4, "O": 2}]}],
+    ["Write your 2 totals in the middle bricks. Add them for the top brick.", [{"k": "own", "marks": [["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}, {"k": "eq", "rows": ["? + ? = ?"]}]]
+   ],
+   "see": [
+    ["Look at 121 and 203. The brick above them is their total.", {"k": "own", "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}],
+    ["Add 121 + 203 in columns: ones, tens, hundreds.", [{"k": "own", "h": 160, "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}, {"k": "col", "op": "+", "rows": ["121", "203"], "ans": "?", "heads": true}]],
+    ["Look at 203 and 42. Add them for the next brick.", [{"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32]], "h": 160}, {"k": "col", "op": "+", "rows": ["203", "42"], "ans": "?", "heads": true}]],
+    ["So add the 2 middle bricks. Write their total in the top brick.", {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 2 + 3 = 5.",
+   "Tens: 5 + 3 = 8.",
+   "Hundreds: 6 + 3 = 9.",
+   "So the missing digits are 6, 3 and 8. 652 + 333 = 985."
+  ],
+  "why": "Each column is its own small addition.",
+  "say": [
+   "Work on one column at a time.",
+   "2 and 3 make 5.",
+   "652 + 333 = 985."
+  ],
+  "answer": "The missing digits are 6, 3 and 8. 652 + 333 = 985.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Ones: take 2 cubes. Add cubes until you have 5. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 2], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 5]]]}],
+    ["Tens: take 5 rods and 3 rods. Push them together. Count them.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0], ["t", "+", "n", 30], ["b10", 0, 3, 0], ["t", "=  ?", "n", 30]]]}],
+    ["Hundreds: take 3 flats. Add flats until you have 9. Count what you add.", {"k": "gk", "p": [["b10", 3, 0, 0], ["t", "+  ?  =", "n", 38], ["b10", 9, 0, 0]]}]
+   ],
+   "see": [
+    ["Look at the ones: 2 + ? = 5.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "5", "parts": [[2, "2", "o"], [3, "?", "w"]]}]}]],
+    ["Look at the tens: 5 + 3 = ?. Add 2 parts.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "?", "parts": [[5, "5", "o"], [3, "3", "g"]]}]}]],
+    ["Look at the hundreds: ? + 3 = 9.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "9", "parts": [[3, "3", "o"], [6, "?", "w"]]}]}]],
+    ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 5 + 4 = 9.",
+   "Tens: 1 + 0 = 1. This is right.",
+   "Hundreds: 6 + 2 = 8.",
+   "So the missing digits are 6 and 4. 615 + 204 = 819."
+  ],
+  "why": "Each column is its own small addition.",
+  "say": [
+   "5 and 4 make 9.",
+   "6 and 2 make 8.",
+   "615 + 204 = 819."
+  ],
+  "answer": "The missing digits are 6 and 4. 615 + 204 = 819.",
+  "pic": {
+   "fp": "3sgpy8",
+   "make": [
+    ["Ones: take 5 cubes. Add cubes until you have 9. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 5], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 9]]]}],
+    ["Hundreds: take 2 flats. Add flats until you have 8. Count what you add.", {"k": "gk", "p": [["b10", 2, 0, 0], ["t", "+  ?  =", "n", 38], ["b10", 8, 0, 0]]}]
+   ],
+   "see": [
+    ["Look at the ones: 5 + ? = 9.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "9", "parts": [[5, "5", "o"], [4, "?", "w"]]}]}]],
+    ["Look at the tens: 1 + 0 = 1. Nothing is missing here.", {"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "g"], ["t", 175, 114, "?", "r", 28]]}],
+    ["Look at the hundreds: ? + 2 = 8.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "8", "parts": [[2, "2", "o"], [6, "?", "w"]]}]}]],
+    ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "eq", "rows": ["? + ? = 819"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 362 + 205.",
+  "steps": [
+   "Ones: 2 + 5 = 7.",
+   "Tens: 6 + 0 = 6.",
+   "Hundreds: 3 + 2 = 5.",
+   "So 362 + 205 = 567."
+  ],
+  "why": "Ones go with ones, tens with tens, hundreds with hundreds.",
+  "say": [
+   "Add the ones.",
+   "Add the tens.",
+   "The total is 567."
+  ],
+  "answer": "362 + 205 = 567.",
+  "pic": {
+   "fp": "i7oir5",
+   "make": [
+    ["Build 362 with counters. Build 205 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 2}, {"H": 2, "O": 5}]}],
+    ["Push the ones together. Count them.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 7}, {"H": 2}], "hl": ["O"]}],
+    ["Now count the tens. Then count the hundreds. Is there an exchange?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 7}, {"H": 2}], "hl": ["H", "T"]}]
+   ],
+   "see": [
+    ["Start with the ones: 2 + 5 = ?", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "?", "b", 32]]}],
+    ["2 + 5 = 7. Write 7.", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "7", "b", 32]]}],
+    ["Next, the tens: 6 + 0 = ?", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "?", "b", 32], ["t", 175, 168, "7", "b", 32]]}],
+    ["6 + 0 = 6. Write 6.", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "6", "b", 32], ["t", 175, 168, "7", "b", 32]]}],
+    ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "6", "b", 32], ["t", 175, 168, "7", "b", 32]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 480 + 309.",
+  "steps": [
+   "Ones: 0 + 9 = 9.",
+   "Tens: 8 + 0 = 8.",
+   "Hundreds: 4 + 3 = 7.",
+   "So 480 + 309 = 789."
+  ],
+  "why": "The 0 keeps the place, and each digit stays in its column.",
+  "say": [
+   "Add the ones.",
+   "Add the tens.",
+   "The total is 789."
+  ],
+  "answer": "480 + 309 = 789.",
+  "pic": {
+   "fp": "i7oir5",
+   "make": [
+    ["Build 480 with counters. Build 309 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}, {"H": 3, "O": 9}]}],
+    ["Push the ones together. Count them.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8, "O": 9}, {"H": 3}], "hl": ["O"]}],
+    ["Now count the tens. Then count the hundreds. Is there an exchange?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8, "O": 9}, {"H": 3}], "hl": ["H", "T"]}]
+   ],
+   "see": [
+    ["Start with the ones: 0 + 9 = ?", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "?", "b", 32]]}],
+    ["0 + 9 = 9. Write 9.", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "9", "b", 32]]}],
+    ["Next, the tens: 8 + 0 = ?", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "?", "b", 32], ["t", 175, 168, "9", "b", 32]]}],
+    ["8 + 0 = 8. Write 8.", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "8", "b", 32], ["t", 175, 168, "9", "b", 32]]}],
+    ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "8", "b", 32], ["t", 175, 168, "9", "b", 32]]}]
+   ]
+  }
  }
 }

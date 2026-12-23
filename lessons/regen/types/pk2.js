@@ -291,7 +291,7 @@
       }
       W = 10 * s + 18; H = rows * (s + 14) + 8;
     } else {   // packs
-      var s2 = g > 6 ? 18 : 22, pw = 5 * s2 + 12, ph = 2 * s2 + 12, per = g > 4 ? Math.ceil(g / 2) : Math.max(g, 1);
+      var s2 = g > 6 ? 18 : 22, pw = 5 * s2 + 12, ph = 2 * s2 + 12, per = Math.min(v.cap || 9, g > 4 ? Math.ceil(g / 2) : Math.max(g, 1));
       for (i = 0; i < g; i++) body += '<g data-group="10">' + pack(kind, (i % per) * (pw + 12), Math.floor(i / per) * (ph + 12), s2) + '</g>';
       var gx = g ? per * (pw + 12) + 8 : 0, lo2 = '';
       var thin = kind === 'pencil' || kind === 'crayon';
@@ -306,6 +306,7 @@
   function bagPic(g, z, word) {
     var bw = 92, bh = 96, per = g > 10 ? Math.ceil(g / 2) : Math.min(g, 5), body = '';
     if (g > 5 && g <= 10) per = Math.ceil(g / 2);
+    if (g > 12) per = g > 18 ? 7 : 6;   // more than 6 or 7 in a row printed small
     for (var i = 0; i < g; i++) {
       var x = (i % per) * (bw + 12), y = Math.floor(i / per) * (bh + 12);
       body += '<g data-bag="1"><path d="M' + r1(x + 14) + ' ' + r1(y + 22) + ' L' + r1(x + bw - 14) + ' ' + r1(y + 22) + ' L' + r1(x + bw) + ' ' + r1(y + bh) + ' L' + r1(x) + ' ' + r1(y + bh) + ' Z" fill="#f3e2c0" stroke="#8a6a2a" stroke-width="3"/>' +
@@ -330,6 +331,19 @@
   // who has more: two named sets (K: rods and cubes; G1: packs of 10 and loose)
   function whoPic(v, P) {
     var body = '', x = 0, H = 0;
+    var parts = v.names.map(function (nm, k) {
+      var n = v.nums[k], inner = grPic({ look: v.look, g: Math.floor(n / 10), o: n % 10, kind: v.kind, cap: 4 }, P, false);
+      return { nm: nm, w: +/width="([\d.]+)"/.exec(inner)[1], h: +/height="([\d.]+)"/.exec(inner)[1], svg: inner.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '') };
+    });
+    // 2 wide sets side by side printed at about half size: they go one under the other, tens under tens
+    if (parts.reduce(function (a, p) { return a + Math.max(p.w, 130); }, 40 * (parts.length - 1)) > 720) {
+      var y = 0, wide = Math.max.apply(null, parts.map(function (p) { return p.w; }));
+      parts.forEach(function (p, k) {
+        body += '<text x="96" y="' + r1(y + p.h / 2 + 9) + '" text-anchor="end" font-size="26" font-weight="700" font-family="Andika, sans-serif" fill="' + NAVY + '">' + p.nm + '</text><g data-set="' + k + '" transform="translate(110,' + r1(y) + ')">' + p.svg + '</g>';
+        y += p.h + 26;
+      });
+      return svgWrap(r1(wide + 114), r1(y - 22), body, 'who has more');
+    }
     v.names.forEach(function (nm, k) {
       var n = v.nums[k], g = Math.floor(n / 10), o = n % 10, sub = { look: v.look, g: g, o: o, kind: v.kind };
       var inner = grPic(sub, P, false), w = +/width="([\d.]+)"/.exec(inner)[1], h = +/height="([\d.]+)"/.exec(inner)[1];

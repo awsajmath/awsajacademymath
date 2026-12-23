@@ -313,5 +313,101 @@
    "Clip: g. Rice: kg."
   ],
   "answer": "The paper clip is g. The bag of rice is kg."
+ },
+ "youdo-2": {
+  "goal": "We decide: how much water is in a big bottle?",
+  "steps": [
+   "1 mL is a few drops: too small.",
+   "10 mL is about 2 small spoons: too small.",
+   "100 L is about a full bath: too big.",
+   "So the best estimate is 1 L. Circle 1 L."
+  ],
+  "why": "Compare each amount with something you know.",
+  "say": [
+   "1 mL is a few drops.",
+   "100 L is a full bath.",
+   "A big bottle is about 1 L."
+  ],
+  "answer": "The best estimate is 1 L.",
+  "pic": {
+   "fp": "6mpo4",
+   "make": [
+    ["Hold a big bottle of water. Feel how much is in it.", {"k": "own", "h": 260}],
+    ["Drip a few drops of water. This is about 1 mL.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 1, "unit": "mL", "t": "a few drops", "lab": 5}]}],
+    ["Pour 10 mL, about 2 small spoons. Does it fill the big bottle?", [{"k": "own", "h": 170}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 10, "unit": "mL", "t": "2 small spoons", "lab": 5}]}]]
+   ],
+   "see": [
+    ["Look at the big bottle of water. Read the 4 choices.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["1 mL", "10 mL", "1 L", "100 L"]}]],
+    ["1 mL is a few drops. Is a big bottle only a few drops?", [{"k": "own", "h": 200}, {"k": "cards", "items": [["1 mL", "a few drops"], "10 mL", "1 L", "100 L"], "now": [0], "w": 4}]],
+    ["10 mL is about 2 small spoons. Is that enough for a big bottle?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["1 mL", ["10 mL", "2 small spoons"], "1 L", "100 L"], "now": [1], "dim": [0], "w": 4}]],
+    ["100 L is about a full bath. Can a bottle hold a full bath?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["1 mL", "10 mL", "1 L", ["100 L", "a full bath"]], "now": [3], "dim": [0, 1], "w": 4}]],
+    ["So circle the choice that fits a big bottle.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["1 mL", "10 mL", "1 L", "100 L"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is a school bag about 3 g?",
+  "steps": [
+   "1 paper clip is about 1 g.",
+   "3 g is only 3 paper clips. That is very light.",
+   "A school bag is heavy. We measure it in kg.",
+   "So circle False. A school bag is about 3 kg."
+  ],
+  "why": "g is for light things and kg is for heavy things.",
+  "say": [
+   "3 paper clips are about 3 g.",
+   "A school bag is heavy.",
+   "Use kg for heavy things."
+  ],
+  "answer": "False, because 3 g is very light. A school bag is about 3 kg.",
+  "pic": {
+   "fp": "1ih2ux5",
+   "make": [
+    ["Hold 1 paper clip. It is about 1 g.", {"k": "own", "marks": [["fill", 0, 0, 90, 90, "w"], ["path", "M42 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 45, 76, "1 g", "b", 17]], "h": 230}],
+    ["Hold 3 paper clips. This is about 3 g. Is it light or heavy?", {"k": "own", "marks": [["fill", 0, 0, 90, 90, "w"], ["path", "M14 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 17, 76, "1 g", "b", 17], ["path", "M40 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 43, 76, "1 g", "b", 17], ["path", "M66 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 69, 76, "1 g", "b", 17]], "h": 230}],
+    ["Now lift a school bag. Is it light or heavy?", {"k": "own", "h": 260}],
+    ["Hold the clips in one hand and the bag in the other. Which one pulls down more?", {"k": "own", "marks": [["path", "M124 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["path", "M150 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["path", "M176 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"]], "crop": [0, 0, 230, 90], "h": 250}]
+   ],
+   "see": [
+    ["Look at the school bag. The card says about 3 g.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["about 3 g?"]}]],
+    ["1 paper clip is about 1 g. What is the mass of 3 paper clips?", {"k": "own", "marks": [["path", "M110 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 113, 76, "1 g", "b", 17], ["path", "M136 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 139, 76, "1 g", "b", 17], ["path", "M162 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 165, 76, "1 g", "b", 17], ["t", 204, 40, "? g", "n", 26]], "crop": [0, 0, 230, 90], "h": 250}],
+    ["3 paper clips are about 3 g. That is very light.", {"k": "own", "marks": [["path", "M110 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 113, 76, "1 g", "b", 17], ["path", "M136 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 139, 76, "1 g", "b", 17], ["path", "M162 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 165, 76, "1 g", "b", 17], ["t", 204, 40, "3 g", "b", 26]], "crop": [0, 0, 230, 90], "h": 250}],
+    ["Put the clips and the bag on a balance. Look at the heavy side.", [{"k": "own", "marks": [["path", "M110 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 113, 76, "1 g", "b", 17], ["path", "M136 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 139, 76, "1 g", "b", 17], ["path", "M162 32 v20 a4 4 0 0 0 8 0 v-24 a6 6 0 0 0 -12 0 v26 a8 8 0 0 0 16 0 v-22", "n"], ["t", 165, 76, "1 g", "b", 17], ["t", 204, 40, "3 g", "b", 26]], "crop": [0, 0, 230, 90], "h": 150}, {"k": "gk", "p": [["bal", "bag", "3 clips", -1]]}]],
+    ["We use g for light things and kg for heavy things. Which one fits a school bag?", [{"k": "own", "h": 170}, {"k": "cards", "items": [["g", "paper clip"], ["kg", "1 L of water is 1 kg"]]}]],
+    ["So circle True or False. Then write why.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how much water is in each bucket.",
+  "steps": [
+   "20 L is shared equally into 4 buckets.",
+   "Equal sharing is division: 20 ÷ 4.",
+   "Think: 4 × ? = 20.",
+   "So 20 ÷ 4 = 5. There are 5 L in each bucket."
+  ],
+  "why": "Sharing equally makes equal parts.",
+  "say": [
+   "Share 20 into 4 equal parts.",
+   "20 divided by 4 is 5."
+  ],
+  "answer": "20 ÷ 4 = 5. There are 5 L of water in each bucket.",
+  "pic": {
+   "fp": "1ssgqnt",
+   "make": [
+    ["Take 20 counters. Each counter is 1 L of water. Take 4 cups for the buckets.", [{"k": "grp", "n": 4, "each": 0, "as": "dot", "names": ["bucket", "bucket", "bucket", "bucket"]}, {"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}]],
+    ["Put 1 counter in each cup. How many counters are left?", [{"k": "grp", "n": 4, "each": 1, "as": "dot"}, {"k": "gk", "p": [["cu", [[16, "r"]], {"per": 10}]]}]],
+    ["16 are left. Put 1 more in each cup. Keep sharing until none are left.", [{"k": "grp", "n": 4, "each": 2, "as": "dot"}, {"k": "gk", "p": [["cu", [[12, "r"]], {"per": 10}]]}]],
+    ["Count the counters in 1 cup.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "?"}]
+   ],
+   "see": [
+    ["Look at the 4 buckets. They share 20 L equally.", {"k": "own"}],
+    ["Draw 1 bar for 20 L. Cut it into 4 equal parts, 1 for each bucket.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "n": [4, 5, "?"], "top": "20 L"}]}]],
+    ["Put 1 L in each bucket. How many L is that?", [{"k": "own", "marks": [["t", 32, 76, "1 L", "b", 15], ["t", 108, 76, "1 L", "b", 15], ["t", 184, 76, "1 L", "b", 15], ["t", 260, 76, "1 L", "b", 15]], "crop": [0, 0, 292, 88], "h": 140}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[0, 4, "?"]]}]],
+    ["That is 4 L. Put 1 more L in each bucket. How many L now?", [{"k": "own", "marks": [["t", 32, 76, "2 L", "b", 15], ["t", 108, 76, "2 L", "b", 15], ["t", 184, 76, "2 L", "b", 15], ["t", 260, 76, "2 L", "b", 15]], "crop": [0, 0, 292, 88], "h": 140}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 20], "jumps": [[0, 4, "4 L"], [4, 8, "?"]]}]],
+    ["That is 8 L. Keep jumping in 4s to 20. Count the jumps.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 20], "jumps": [[0, 4, "4 L"], [4, 8, "4 L"]]}]],
+    ["So write the division. Then write the liters in 1 bucket.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "n": [4, 5, "?"], "top": "20 L"}]}]]
+   ]
+  }
  }
 }

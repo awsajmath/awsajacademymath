@@ -92,5 +92,491 @@
    "Jaber’s shape is C."
   ],
   "answer": "Jaber’s shape is C, the pentagon."
+ },
+ "pre-0": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "A triangle has 3 sides.",
+   "A has 4 sides. It is not a triangle.",
+   "C has 0 straight sides. It is not a triangle.",
+   "So circle B. It has 3 sides."
+  ],
+  "why": "Count the sides to name a shape.",
+  "say": [
+   "Count the sides.",
+   "A triangle has 3 sides.",
+   "B is the triangle."
+  ],
+  "answer": "The triangle is B.",
+  "pic": {
+   "fp": "a2te23",
+   "see": [
+    ["Look at the 3 shapes.", {"k": "own", "crop": [-4, 0, 236, 112]}],
+    ["A triangle has 3 sides. Count the sides of A.", {"k": "own", "marks": [["path", "M9.2 37.2L66.8 37.2L66.8 94.8L9.2 94.8Z", "r"]], "crop": [-4, 0, 236, 112]}],
+    ["A has 4 sides. Now count the sides of B.", {"k": "own", "marks": [["t", 38.0, 46.2, "1", "r", 28], ["t", 57.8, 66.0, "2", "r", 28], ["t", 38.0, 85.8, "3", "r", 28], ["t", 18.2, 66.0, "4", "r", 28], ["path", "M114.0 44.9L142.8 94.8L85.2 94.8Z", "r"]], "crop": [-4, 0, 236, 112]}],
+    ["So circle the shape with 3 sides.", {"k": "own", "crop": [-4, 0, 236, 112]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the sphere.",
+  "steps": [
+   "A sphere is round like a ball. It has no flat faces.",
+   "A has flat faces. It is a cube.",
+   "C has a flat circle on top. It is a cylinder.",
+   "So circle B. It is round all over."
+  ],
+  "why": "A sphere is round all over, like a ball.",
+  "say": [
+   "A sphere is like a ball.",
+   "It has no flat faces.",
+   "B is the sphere."
+  ],
+  "answer": "The sphere is B.",
+  "pic": {
+   "fp": "ty5llt",
+   "see": [
+    ["Look at the 3 solid shapes.", {"k": "own"}],
+    ["Look at A. Does it have a flat face?", {"k": "own", "marks": [["path", "M11.2 86.4L44.2 94.1L44.2 58.0L11.2 50.3Z", "r"]]}],
+    ["Yes, A has flat faces. Does C have a flat face?", {"k": "own", "marks": [["path", "M11.2 86.4L44.2 94.1L44.2 58.0L11.2 50.3Z", "r"], ["path", "M170.9 44.2A19.1 6.5 0 0 1 209.1 44.2A19.1 6.5 0 0 1 170.9 44.2", "r"]]}],
+    ["Yes, C has a flat circle on top. Now look at B.", {"k": "own", "marks": [["path", "M11.2 86.4L44.2 94.1L44.2 58.0L11.2 50.3Z", "r"], ["path", "M170.9 44.2A19.1 6.5 0 0 1 209.1 44.2A19.1 6.5 0 0 1 170.9 44.2", "r"], ["ring", 78, 30, 72, 72]]}],
+    ["So circle the sphere. A sphere has no flat faces.", {"k": "own"}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    4
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is it a pentagon or a hexagon?",
+  "steps": [
+   "Count the sides. There are 5 sides.",
+   "A hexagon has 6 sides. It is not a hexagon.",
+   "So circle pentagon. A pentagon has 5 sides."
+  ],
+  "why": "The number of sides tells the name.",
+  "say": [
+   "I count 5 sides.",
+   "A pentagon has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "The shape is a pentagon.",
+  "pic": {
+   "fp": "fygva2",
+   "see": [
+    ["Look at the shape.", {"k": "own", "crop": [-4, -2, 94, 96]}],
+    ["Start at the top. Count the sides.", {"k": "own", "marks": [["path", "M43.0 15.0L76.3 39.2L63.6 78.3L22.4 78.3L9.7 39.2Z", "r"], ["dot", 43, 15, "b"]], "crop": [-4, -2, 94, 96]}],
+    ["There are 5 sides.", {"k": "own", "marks": [["t", 54.4, 34.4, "1", "n", 32], ["t", 61.4, 56.0, "2", "n", 32], ["t", 43.0, 69.3, "3", "n", 32], ["t", 24.6, 56.0, "4", "n", 32], ["t", 31.6, 34.4, "5", "n", 32]], "crop": [-4, -2, 94, 96]}],
+    ["So circle the name for a shape with 5 sides.", [{"k": "own", "marks": [["t", 54.4, 34.4, "1", "n", 24], ["t", 61.4, 56.0, "2", "n", 24], ["t", 43.0, 69.3, "3", "n", 24], ["t", 24.6, 56.0, "4", "n", 24], ["t", 31.6, 34.4, "5", "n", 24]], "crop": [-4, -2, 94, 96], "h": 230}, {"k": "cards", "items": ["pentagon", "hexagon"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: is each shape 2D or 3D?",
+  "steps": [
+   "2D shapes are flat. 3D shapes are solid.",
+   "The square is flat.",
+   "The cube is solid.",
+   "So the square is 2D. The cube is 3D."
+  ],
+  "why": "A cube is not a square. Each face of a cube is a square.",
+  "say": [
+   "Flat is 2D.",
+   "Solid is 3D.",
+   "A square is 2D.",
+   "A cube is 3D."
+  ],
+  "answer": "The square is 2D. The cube is 3D.",
+  "pic": {
+   "fp": "j2ne92",
+   "make": [
+    ["Take a card square and a cube.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "square", "z": 130, "c": "g"}], ["sol", "cube", "cube"], {"gap": 90}]]}],
+    ["Hold the square. Is it flat or solid?", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "?", "z": 130, "c": "g"}], ["sol", "cube", "cube"], {"gap": 90}]]}],
+    ["The square is flat. Now hold the cube.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 130, "c": "g"}], ["sol", "cube", "?"], {"gap": 90}]]}],
+    ["The cube is solid. You can hold it like a box.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 130, "c": "g"}], ["sol", "cube", "solid"], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Look at the square. Then look at the cube.", {"k": "own"}],
+    ["Read the words: 2D is flat. 3D is solid.", [{"k": "own", "h": 250}, {"k": "cards", "items": [["2D", "flat"], ["3D", "solid"]]}]],
+    ["Look at the square. Is it flat or solid?", [{"k": "own", "marks": [["path", "M30 4H150V123H30Z", "y"]], "h": 250}, {"k": "cards", "items": [["2D", "flat"], ["3D", "solid"]]}]],
+    ["The square is flat. Now look at the cube.", [{"k": "own", "marks": [["t", 90, 63, "flat", "n", 28], ["path", "M210 4H330V123H210Z", "y"]], "h": 250}, {"k": "cards", "items": [["2D", "flat"], ["3D", "solid"]]}]],
+    ["The cube is solid.", [{"k": "own", "marks": [["t", 90, 63, "flat", "n", 28], ["t", 262, 66, "solid", "n", 28]], "h": 250}, {"k": "cards", "items": [["2D", "flat"], ["3D", "solid"]]}]],
+    ["So write 2D or 3D in each box.", [{"k": "own", "marks": [["t", 90, 163, "?", "n", 28], ["t", 270, 163, "?", "n", 28]], "h": 250}, {"k": "cards", "items": [["2D", "flat"], ["3D", "solid"]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: all the hexagons.",
+  "steps": [
+   "A hexagon has 6 sides.",
+   "A has 6 sides. B has 6 sides.",
+   "C looks different, but it has 6 sides.",
+   "D has 5 sides. It is a pentagon.",
+   "So circle A, B and C."
+  ],
+  "why": "A hexagon can be turned or look different. It still has 6 sides.",
+  "say": [
+   "Count the sides.",
+   "6 sides is a hexagon.",
+   "A, B and C are hexagons."
+  ],
+  "answer": "A, B and C are hexagons.",
+  "pic": {
+   "fp": "1h0t2od",
+   "make": [
+    ["Cut out shape A. Put a straw on 1 side.", {"k": "shape", "shapes": [{"p": [[2.16, 7.48], [6.48, 7.48], [8.64, 3.74], [6.48, 0.0], [2.16, 0.0], [0.0, 3.74]], "trace": [0], "t": "A"}]}],
+    ["Put a straw on every side. Count the straws.", {"k": "shape", "shapes": [{"p": [[2.16, 7.48], [6.48, 7.48], [8.64, 3.74], [6.48, 0.0], [2.16, 0.0], [0.0, 3.74]], "trace": [0, 1, 2, 3, 4, 5], "t": "A"}]}],
+    ["There are 6 straws. A has 6 sides.", {"k": "shape", "shapes": [{"p": [[2.16, 7.48], [6.48, 7.48], [8.64, 3.74], [6.48, 0.0], [2.16, 0.0], [0.0, 3.74]], "trace": [0, 1, 2, 3, 4, 5], "sides": ["1", "2", "3", "4", "5", "6"], "t": "A"}]}],
+    ["Now put straws on shape D. Count them.", {"k": "shape", "shapes": [{"p": [[4.32, 8.22], [8.64, 5.08], [6.99, 0.0], [1.65, 0.0], [0.0, 5.08]], "trace": [0, 1, 2, 3, 4], "t": "D"}]}]
+   ],
+   "see": [
+    ["Look at shapes A, B, C and D.", {"k": "own"}],
+    ["A hexagon has 6 sides. Count the sides of A.", {"k": "own", "marks": [["path", "M44.4 60.4L87.6 60.4L109.2 97.8L87.6 135.2L44.4 135.2L22.8 97.8Z", "r"]]}],
+    ["A has 6 sides. Now count the sides of B.", {"k": "own", "marks": [["t", 66.0, 72.4, "1", "n", 26], ["t", 88.0, 85.1, "2", "n", 26], ["t", 88.0, 110.5, "3", "n", 26], ["t", 66.0, 123.2, "4", "n", 26], ["t", 44.0, 110.5, "5", "n", 26], ["t", 44.0, 85.1, "6", "n", 26], ["path", "M190.0 48.8L227.4 70.4L227.4 113.6L190.0 135.2L152.6 113.6L152.6 70.4Z", "r"]]}],
+    ["B has 6 sides. Now count the sides of C.", {"k": "own", "marks": [["t", 66.0, 72.4, "1", "n", 26], ["t", 88.0, 85.1, "2", "n", 26], ["t", 88.0, 110.5, "3", "n", 26], ["t", 66.0, 123.2, "4", "n", 26], ["t", 44.0, 110.5, "5", "n", 26], ["t", 44.0, 85.1, "6", "n", 26], ["t", 202.7, 70.0, "1", "n", 26], ["t", 215.4, 92.0, "2", "n", 26], ["t", 202.7, 114.0, "3", "n", 26], ["t", 177.3, 114.0, "4", "n", 26], ["t", 164.6, 92.0, "5", "n", 26], ["t", 177.3, 70.0, "6", "n", 26], ["path", "M285.8 48.8L342.2 48.8L308.4 82.6L308.4 108.9L342.2 135.2L285.8 135.2Z", "r"]]}],
+    ["C has 6 sides. Now count the sides of D.", {"k": "own", "marks": [["t", 66.0, 72.4, "1", "n", 26], ["t", 88.0, 85.1, "2", "n", 26], ["t", 88.0, 110.5, "3", "n", 26], ["t", 66.0, 123.2, "4", "n", 26], ["t", 44.0, 110.5, "5", "n", 26], ["t", 44.0, 85.1, "6", "n", 26], ["t", 202.7, 70.0, "1", "n", 26], ["t", 215.4, 92.0, "2", "n", 26], ["t", 202.7, 114.0, "3", "n", 26], ["t", 177.3, 114.0, "4", "n", 26], ["t", 164.6, 92.0, "5", "n", 26], ["t", 177.3, 70.0, "6", "n", 26], ["t", 314.0, 37.8, "1", "n", 22], ["t", 333.1, 73.5, "2", "n", 22], ["t", 319.4, 95.8, "3", "n", 22], ["t", 332.1, 113.4, "4", "n", 22], ["t", 314.0, 146.2, "5", "n", 22], ["t", 274.8, 92.0, "6", "n", 22], ["path", "M438.0 53.0L481.2 84.4L464.7 135.2L411.3 135.2L394.8 84.4Z", "r"]]}],
+    ["So circle each shape with 6 sides.", {"k": "own", "marks": [["t", 66.0, 72.4, "1", "n", 26], ["t", 88.0, 85.1, "2", "n", 26], ["t", 88.0, 110.5, "3", "n", 26], ["t", 66.0, 123.2, "4", "n", 26], ["t", 44.0, 110.5, "5", "n", 26], ["t", 44.0, 85.1, "6", "n", 26], ["t", 202.7, 70.0, "1", "n", 26], ["t", 215.4, 92.0, "2", "n", 26], ["t", 202.7, 114.0, "3", "n", 26], ["t", 177.3, 114.0, "4", "n", 26], ["t", 164.6, 92.0, "5", "n", 26], ["t", 177.3, 70.0, "6", "n", 26], ["t", 314.0, 37.8, "1", "n", 22], ["t", 333.1, 73.5, "2", "n", 22], ["t", 319.4, 95.8, "3", "n", 22], ["t", 332.1, 113.4, "4", "n", 22], ["t", 314.0, 146.2, "5", "n", 22], ["t", 274.8, 92.0, "6", "n", 22], ["t", 438, 98, "?", "n", 30]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is each shape 2D or 3D?",
+  "steps": [
+   "2D shapes are flat. 3D shapes are solid.",
+   "A, E and F are flat.",
+   "B, C and D are solid.",
+   "So 2D: A, E, F. 3D: B, C, D."
+  ],
+  "why": "We sort by flat or solid, not by color.",
+  "say": [
+   "Flat is 2D.",
+   "Solid is 3D.",
+   "A, E, F are 2D.",
+   "B, C, D are 3D."
+  ],
+  "answer": "2D: A, E, F. 3D: B, C, D.",
+  "pic": {
+   "fp": "17v16hc",
+   "make": [
+    ["Take a card triangle and a pyramid.", {"k": "gk", "p": [["row", ["sh", "triangle", {"z": 130}], ["sol", "pyramid"], {"gap": 90}]]}],
+    ["Hold the triangle. Is it flat or solid?", {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "?", "z": 130}], ["sol", "pyramid"], {"gap": 90}]]}],
+    ["It is flat. Start a 2D pile. Now hold the pyramid.", {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "2D: flat", "z": 130}], ["sol", "pyramid", "?"], {"gap": 90}]]}],
+    ["It is solid. Start a 3D pile.", {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "2D: flat", "z": 130}], ["sol", "pyramid", "3D: solid"], {"gap": 90}]]}],
+    ["Now sort these shapes into the 2 piles.", {"k": "gk", "p": [["row", ["sol", "cylinder"], ["sol", "cube"], ["sh", "circle", {"z": 130}], ["sh", "square", {"z": 130}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 6 shapes. Read the table.", {"k": "own"}],
+    ["Look at A. Is it flat or solid?", {"k": "own", "marks": [["path", "M4 2H90V118H4Z", "y"]]}],
+    ["A is flat. Write A under 2D.", {"k": "own", "marks": [["path", "M4 2H90V118H4Z", "y"], ["t", 60, 215, "A", "b", 40]]}],
+    ["Look at B. Is it flat or solid?", {"k": "own", "marks": [["path", "M98 2H184V118H98Z", "y"], ["t", 60, 215, "A", "b", 40]]}],
+    ["B is solid. Write B under 3D.", {"k": "own", "marks": [["path", "M98 2H184V118H98Z", "y"], ["t", 60, 215, "A", "b", 40], ["t", 310, 215, "B", "b", 40]]}],
+    ["So do the same with C, D, E and F.", {"k": "own", "marks": [["t", 60, 215, "A", "b", 40], ["t", 310, 215, "B", "b", 40], ["path", "M192 2H560V116H192Z", "y"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the letter for each name.",
+  "steps": [
+   "A is round like a ball.",
+   "B has 1 flat circle and a point.",
+   "C has 2 flat circles.",
+   "So cylinder is C, sphere is A and cone is B."
+  ],
+  "why": "The faces of a solid shape help us name it.",
+  "say": [
+   "A is a sphere.",
+   "B is a cone.",
+   "C is a cylinder."
+  ],
+  "answer": "Cylinder C, sphere A, cone B.",
+  "pic": {
+   "fp": "lrvbsp",
+   "make": [
+    ["Put out solid shapes A, B and C.", {"k": "gk", "p": [["row", ["sol", "sphere", "A"], ["sol", "cone", "B"], ["sol", "cylinder", "C"], {"gap": 60}]]}],
+    ["Feel A. Does it have a flat face?", {"k": "gk", "p": [["row", ["sol", "sphere", "?"], ["sol", "cone", "B"], ["sol", "cylinder", "C"], {"gap": 60}]]}],
+    ["A has no flat faces. Now feel B.", {"k": "gk", "p": [["row", ["sol", "sphere", "no flat face"], ["sol", "cone", "?"], ["sol", "cylinder", "C"], {"gap": 60}]]}],
+    ["B has 1 flat face and a point. Now feel C.", {"k": "gk", "p": [["row", ["sol", "sphere", "no flat face"], ["sol", "cone", "1 flat face"], ["sol", "cylinder", "?"], {"gap": 60}]]}],
+    ["C has 2 flat faces.", {"k": "gk", "p": [["row", ["sol", "sphere", "no flat face"], ["sol", "cone", "1 flat face"], ["sol", "cylinder", "2 flat faces"], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. Read the 3 names.", {"k": "own"}],
+    ["A cylinder has 2 flat circles. Which shape is it?", {"k": "own", "marks": [["ring", 337, 3, 226, 64]]}],
+    ["A sphere is round like a ball. Which shape is it?", {"k": "own", "marks": [["ring", 337, 75, 226, 64]]}],
+    ["A cone has 1 flat circle and a point. Which shape is it?", {"k": "own", "marks": [["ring", 337, 147, 226, 64]]}],
+    ["So write the letter next to each name.", {"k": "own", "marks": [["t", 612, 35, "?", "n", 28], ["t", 612, 107, "?", "n", 28], ["t", 612, 179, "?", "n", 28]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A, B and D are solid. They are 3D shapes.",
+   "C is flat. It is a 2D shape.",
+   "So circle C, the triangle."
+  ],
+  "why": "3 shapes are solid. Only 1 shape is flat.",
+  "say": [
+   "A, B and D are solid.",
+   "C is flat.",
+   "C is the odd one out."
+  ],
+  "answer": "C, the triangle. It is the only 2D shape.",
+  "pic": {
+   "fp": "t0j5e",
+   "make": [
+    ["Put out shapes A, B, C and D.", {"k": "gk", "p": [["row", ["sol", "cube", "A"], ["sol", "cuboid", "B"], ["sh", "triangle", {"lab": "C", "z": 130}], ["sol", "pyramid", "D"], {"gap": 30}]]}],
+    ["Hold A. Is it flat or solid?", {"k": "gk", "p": [["row", ["sol", "cube", "?"], ["sol", "cuboid", "B"], ["sh", "triangle", {"lab": "C", "z": 130}], ["sol", "pyramid", "D"], {"gap": 30}]]}],
+    ["A is solid. Now hold B. Is it flat or solid?", {"k": "gk", "p": [["row", ["sol", "cube", "solid"], ["sol", "cuboid", "?"], ["sh", "triangle", {"lab": "C", "z": 130}], ["sol", "pyramid", "D"], {"gap": 30}]]}],
+    ["B is solid too. Now hold C and D.", {"k": "gk", "p": [["row", ["sol", "cube", "solid"], ["sol", "cuboid", "solid"], ["sh", "triangle", {"lab": "?", "z": 130}], ["sol", "pyramid", "?"], {"gap": 30}]]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes.", {"k": "own"}],
+    ["Look at A. Is it flat or solid?", {"k": "own", "marks": [["path", "M7 7H125V155H7Z", "y"]]}],
+    ["A is solid. Now look at B.", {"k": "own", "marks": [["t", 88, 26, "solid", "n", 28], ["path", "M131 7H249V155H131Z", "y"]]}],
+    ["B is solid too. Now look at C and D.", {"k": "own", "marks": [["t", 88, 26, "solid", "n", 28], ["t", 212, 26, "solid", "n", 28], ["path", "M7 161H125V309H7Z", "y"], ["path", "M131 161H249V309H131Z", "y"]]}],
+    ["So circle the shape that is not like the others.", {"k": "own", "marks": [["t", 88, 26, "solid", "n", 28], ["t", 212, 26, "solid", "n", 28], ["t", 88, 180, "?", "n", 28], ["t", 212, 180, "?", "n", 28]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Esraa right that this is a square?",
+  "steps": [
+   "Each face of the shape is a square.",
+   "A square is flat. It is 2D.",
+   "This shape is solid. It is 3D.",
+   "So circle No. It is a cube."
+  ],
+  "why": "A cube has square faces, but it is a solid shape.",
+  "say": [
+   "A square is flat.",
+   "This shape is solid.",
+   "It is a cube."
+  ],
+  "answer": "No. It is a cube, a 3D shape. Its faces are squares.",
+  "pic": {
+   "fp": "1i7ehkj",
+   "make": [
+    ["Hold a cube.", {"k": "gk", "p": [["sol", "cube"]]}],
+    ["Press 1 face on paper. Draw around it.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sh", "square", {"lab": "1 face", "z": 130}], {"gap": 90}]]}],
+    ["What shape did you draw?", {"k": "gk", "p": [["row", ["sol", "cube"], ["sh", "square", {"lab": "?", "z": 130}], {"gap": 90}]]}],
+    ["You drew a square. Is the cube flat, like the drawing?", {"k": "gk", "p": [["row", ["sol", "cube", "?"], ["sh", "square", {"lab": "flat", "z": 130}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Read what Esraa says. Look at the shape.", [{"k": "own", "h": 260}, {"k": "cards", "items": ["“This is a square.”"]}]],
+    ["Look at 1 face. What shape is it?", {"k": "own", "marks": [["path", "M16.5 114.3L83.5 130.0L83.5 56.8L16.5 41.1Z", "r"]]}],
+    ["The face is a square. It has 4 equal sides.", {"k": "own", "marks": [["path", "M16.5 114.3L83.5 130.0L83.5 56.8L16.5 41.1Z", "r"], ["t", 48, 88, "square", "k", 28]]}],
+    ["A square is flat. Is this shape flat or solid?", [{"k": "own", "h": 230}, {"k": "gk", "p": [["t", "flat or solid?", "b", 30]]}]],
+    ["The shape is solid. It has more than 1 face.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["t", "solid", "b", 30]]}]],
+    ["So circle Yes or No. Then write the shape’s name.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "It is a [?]", 32]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the letter for each name.",
+  "steps": [
+   "A is round. It has no straight sides.",
+   "B has 4 sides. C has 5 sides. D has 6 sides.",
+   "A pentagon has 5 sides. A hexagon has 6 sides.",
+   "So hexagon D, circle A, pentagon C, rectangle B."
+  ],
+  "why": "The number of sides tells the name.",
+  "say": [
+   "Count the sides.",
+   "5 sides is a pentagon.",
+   "6 sides is a hexagon."
+  ],
+  "answer": "Hexagon D, circle A, pentagon C, rectangle B.",
+  "pic": {
+   "fp": "lrvbsp",
+   "make": [
+    ["Cut out shapes A, B, C and D.", {"k": "shape", "shapes": [{"p": [[3.6, 7.2], [4.07, 7.17], [4.53, 7.08], [4.98, 6.93], [5.4, 6.72], [5.79, 6.46], [6.15, 6.15], [6.46, 5.79], [6.72, 5.4], [6.93, 4.98], [7.08, 4.53], [7.17, 4.07], [7.2, 3.6], [7.17, 3.13], [7.08, 2.67], [6.93, 2.22], [6.72, 1.8], [6.46, 1.41], [6.15, 1.05], [5.79, 0.74], [5.4, 0.48], [4.98, 0.27], [4.53, 0.12], [4.07, 0.03], [3.6, 0.0], [3.13, 0.03], [2.67, 0.12], [2.22, 0.27], [1.8, 0.48], [1.41, 0.74], [1.05, 1.05], [0.74, 1.41], [0.48, 1.8], [0.27, 2.22], [0.12, 2.67], [0.03, 3.13], [0.0, 3.6], [0.03, 4.07], [0.12, 4.53], [0.27, 4.98], [0.48, 5.4], [0.74, 5.79], [1.05, 6.15], [1.41, 6.46], [1.8, 6.72], [2.22, 6.93], [2.67, 7.08], [3.13, 7.17]], "t": "A", "c": "p"}, {"p": [[0.0, 3.6], [7.2, 3.6], [7.2, 0.0], [0.0, 0.0]], "t": "B"}, {"p": [[3.6, 6.85], [7.2, 4.23], [5.82, 0.0], [1.38, 0.0], [0.0, 4.23]], "t": "C"}, {"p": [[1.8, 6.24], [5.4, 6.24], [7.2, 3.12], [5.4, 0.0], [1.8, 0.0], [0.0, 3.12]], "t": "D"}]}],
+    ["Put a straw on each side of B. Count.", {"k": "shape", "shapes": [{"p": [[0.0, 3.6], [7.2, 3.6], [7.2, 0.0], [0.0, 0.0]], "trace": [0, 1, 2, 3], "t": "B"}]}],
+    ["B has 4 straws. It has 4 sides.", {"k": "shape", "shapes": [{"p": [[0.0, 3.6], [7.2, 3.6], [7.2, 0.0], [0.0, 0.0]], "trace": [0, 1, 2, 3], "sides": ["1", "2", "3", "4"], "t": "B"}]}],
+    ["Put straws on C and D. Count the sides.", {"k": "shape", "shapes": [{"p": [[3.6, 6.85], [7.2, 4.23], [5.82, 0.0], [1.38, 0.0], [0.0, 4.23]], "trace": [0, 1, 2, 3, 4], "t": "C"}, {"p": [[1.8, 6.24], [5.4, 6.24], [7.2, 3.12], [5.4, 0.0], [1.8, 0.0], [0.0, 3.12]], "trace": [0, 1, 2, 3, 4, 5], "t": "D"}]}],
+    ["Feel around A. Does it have straight sides?", {"k": "shape", "shapes": [{"p": [[3.6, 7.2], [4.07, 7.17], [4.53, 7.08], [4.98, 6.93], [5.4, 6.72], [5.79, 6.46], [6.15, 6.15], [6.46, 5.79], [6.72, 5.4], [6.93, 4.98], [7.08, 4.53], [7.17, 4.07], [7.2, 3.6], [7.17, 3.13], [7.08, 2.67], [6.93, 2.22], [6.72, 1.8], [6.46, 1.41], [6.15, 1.05], [5.79, 0.74], [5.4, 0.48], [4.98, 0.27], [4.53, 0.12], [4.07, 0.03], [3.6, 0.0], [3.13, 0.03], [2.67, 0.12], [2.22, 0.27], [1.8, 0.48], [1.41, 0.74], [1.05, 1.05], [0.74, 1.41], [0.48, 1.8], [0.27, 2.22], [0.12, 2.67], [0.03, 3.13], [0.0, 3.6], [0.03, 4.07], [0.12, 4.53], [0.27, 4.98], [0.48, 5.4], [0.74, 5.79], [1.05, 6.15], [1.41, 6.46], [1.8, 6.72], [2.22, 6.93], [2.67, 7.08], [3.13, 7.17]], "t": "A", "c": "p"}]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. Read the 4 names.", {"k": "own"}],
+    ["Look at B. Count the sides.", {"k": "own", "marks": [["path", "M105.0 74.0L177.0 74.0L177.0 110.0L105.0 110.0Z", "r"]]}],
+    ["B has 4 sides. Now count the sides of C.", {"k": "own", "marks": [["t", 141.0, 136, "4", "n", 26], ["path", "M235.0 41.5L271.0 67.7L257.2 110.0L212.8 110.0L199.0 67.7Z", "r"]]}],
+    ["C has 5 sides. Now count the sides of D.", {"k": "own", "marks": [["t", 141.0, 136, "4", "n", 26], ["t", 235.0, 136, "5", "n", 26], ["path", "M311.0 47.6L347.0 47.6L365.0 78.8L347.0 110.0L311.0 110.0L293.0 78.8Z", "r"]]}],
+    ["D has 6 sides. Does A have straight sides?", {"k": "own", "marks": [["t", 141.0, 136, "4", "n", 26], ["t", 235.0, 136, "5", "n", 26], ["t", 329.0, 136, "6", "n", 26], ["ring", 4, 34, 86, 82]]}],
+    ["So write the letter next to each name.", {"k": "own", "marks": [["t", 141.0, 136, "4", "n", 26], ["t", 235.0, 136, "5", "n", 26], ["t", 329.0, 136, "6", "n", 26], ["t", 688, 36, "?", "n", 26], ["t", 688, 108, "?", "n", 26], ["t", 688, 180, "?", "n", 26], ["t", 688, 252, "?", "n", 26]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the 3D shape.",
+  "steps": [
+   "3D shapes are solid.",
+   "A is flat. C is flat.",
+   "So circle B, the cylinder. It is solid."
+  ],
+  "why": "A cylinder is solid, like a can.",
+  "say": [
+   "Flat is 2D.",
+   "Solid is 3D.",
+   "The cylinder is 3D."
+  ],
+  "answer": "B, the cylinder, is the 3D shape.",
+  "pic": {
+   "fp": "1ek5qjj",
+   "make": [
+    ["Take a card circle, a can and a card rectangle.", {"k": "gk", "p": [["row", ["sh", "circle", {"lab": "A", "z": 130}], ["sol", "cylinder", "B"], ["sh", "rectangle", {"lab": "C", "z": 130}], {"gap": 60}]]}],
+    ["Hold A. Is it flat or solid?", {"k": "gk", "p": [["row", ["sh", "circle", {"lab": "?", "z": 130}], ["sol", "cylinder", "B"], ["sh", "rectangle", {"lab": "C", "z": 130}], {"gap": 60}]]}],
+    ["A is flat. Now hold B and C.", {"k": "gk", "p": [["row", ["sh", "circle", {"lab": "flat", "z": 130}], ["sol", "cylinder", "?"], ["sh", "rectangle", {"lab": "?", "z": 130}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the 3 shapes.", {"k": "own", "crop": [-2, -4, 328, 148]}],
+    ["Look at A. Is it flat or solid?", {"k": "own", "marks": [["path", "M5 -1H103V131H5Z", "y"]], "crop": [-2, -4, 328, 148]}],
+    ["A is flat. Now look at B and C.", {"k": "own", "marks": [["t", 54, 82, "flat", "k", 28], ["path", "M114 -1H210V131H114Z", "y"], ["path", "M221 -1H319V131H221Z", "y"]], "crop": [-2, -4, 328, 148]}],
+    ["So circle the shape that is solid. Solid is 3D.", {"k": "own", "marks": [["t", 54, 82, "flat", "k", 28]], "crop": [-2, -4, 328, 148]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the letter for each name.",
+  "steps": [
+   "A has 6 square faces.",
+   "B has a point at the top.",
+   "C has long faces, like a box.",
+   "So cuboid is C, cube is A and pyramid is B."
+  ],
+  "why": "The faces of a solid shape help us name it.",
+  "say": [
+   "A is a cube.",
+   "B is a pyramid.",
+   "C is a cuboid."
+  ],
+  "answer": "Cuboid C, cube A, pyramid B.",
+  "pic": {
+   "fp": "lrvbsp",
+   "make": [
+    ["Put out solid shapes A, B and C.", {"k": "gk", "p": [["row", ["sol", "cube", "A"], ["sol", "pyramid", "B"], ["sol", "cuboid", "C"], {"gap": 60}]]}],
+    ["Look at A. Are all the faces squares?", {"k": "gk", "p": [["row", ["sol", "cube", "?"], ["sol", "pyramid", "B"], ["sol", "cuboid", "C"], {"gap": 60}]]}],
+    ["Yes. Now feel B. Does it have a point?", {"k": "gk", "p": [["row", ["sol", "cube", "all squares"], ["sol", "pyramid", "?"], ["sol", "cuboid", "C"], {"gap": 60}]]}],
+    ["Yes, B has a point. Now look at C.", {"k": "gk", "p": [["row", ["sol", "cube", "all squares"], ["sol", "pyramid", "a point"], ["sol", "cuboid", "?"], {"gap": 60}]]}],
+    ["C has long faces.", {"k": "gk", "p": [["row", ["sol", "cube", "all squares"], ["sol", "pyramid", "a point"], ["sol", "cuboid", "long faces"], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. Read the 3 names.", {"k": "own"}],
+    ["A cuboid is like a long box. Which shape is it?", {"k": "own", "marks": [["ring", 319, 3, 226, 64]]}],
+    ["All the faces of a cube are squares. Which shape is it?", {"k": "own", "marks": [["ring", 319, 75, 226, 64]]}],
+    ["A pyramid has a point at the top. Which shape is it?", {"k": "own", "marks": [["ring", 319, 147, 226, 64]]}],
+    ["So write the letter next to each name.", {"k": "own", "marks": [["t", 594, 35, "?", "n", 28], ["t", 594, 107, "?", "n", 28], ["t", 594, 179, "?", "n", 28]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is each shape 2D or 3D?",
+  "steps": [
+   "2D shapes are flat. 3D shapes are solid.",
+   "B, D and F are flat.",
+   "A, C and E are solid.",
+   "So 2D: B, D, F. 3D: A, C, E."
+  ],
+  "why": "We sort by flat or solid, not by color.",
+  "say": [
+   "Flat is 2D.",
+   "Solid is 3D.",
+   "B, D, F are 2D.",
+   "A, C, E are 3D."
+  ],
+  "answer": "2D: B, D, F. 3D: A, C, E.",
+  "pic": {
+   "fp": "17v16hc",
+   "make": [
+    ["Take a cone and a card rectangle.", {"k": "gk", "p": [["row", ["sol", "cone"], ["sh", "rectangle", {"z": 130}], {"gap": 90}]]}],
+    ["Hold the cone. Is it flat or solid?", {"k": "gk", "p": [["row", ["sol", "cone", "?"], ["sh", "rectangle", {"z": 130}], {"gap": 90}]]}],
+    ["It is solid. Start a 3D pile. Now hold the rectangle.", {"k": "gk", "p": [["row", ["sol", "cone", "3D: solid"], ["sh", "rectangle", {"lab": "?", "z": 130}], {"gap": 90}]]}],
+    ["It is flat. Start a 2D pile.", {"k": "gk", "p": [["row", ["sol", "cone", "3D: solid"], ["sh", "rectangle", {"lab": "2D: flat", "z": 130}], {"gap": 90}]]}],
+    ["Now sort these shapes into the 2 piles.", {"k": "gk", "p": [["row", ["sol", "sphere"], ["sh", "triangle", {"z": 130}], ["sol", "cuboid"], ["sh", "hexagon", {"z": 130}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 6 shapes. Read the table.", {"k": "own"}],
+    ["Look at A. Is it flat or solid?", {"k": "own", "marks": [["path", "M4 2H90V118H4Z", "y"]]}],
+    ["A is solid. Write A under 3D.", {"k": "own", "marks": [["path", "M4 2H90V118H4Z", "y"], ["t", 310, 215, "A", "b", 40]]}],
+    ["Look at B. Is it flat or solid?", {"k": "own", "marks": [["path", "M98 2H184V118H98Z", "y"], ["t", 310, 215, "A", "b", 40]]}],
+    ["B is flat. Write B under 2D.", {"k": "own", "marks": [["path", "M98 2H184V118H98Z", "y"], ["t", 310, 215, "A", "b", 40], ["t", 60, 215, "B", "b", 40]]}],
+    ["So do the same with C, D, E and F.", {"k": "own", "marks": [["t", 310, 215, "A", "b", 40], ["t", 60, 215, "B", "b", 40], ["path", "M192 2H560V116H192Z", "y"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the triangles.",
+  "steps": [
+   "A triangle has 3 sides.",
+   "A has 3 sides. B has 3 sides.",
+   "C has 4 sides. It is not a triangle.",
+   "D has 3 sides.",
+   "So circle A, B and D."
+  ],
+  "why": "A triangle can be turned or long. It still has 3 sides.",
+  "say": [
+   "Count the sides.",
+   "3 sides is a triangle.",
+   "A, B and D are triangles."
+  ],
+  "answer": "A, B and D are triangles.",
+  "pic": {
+   "fp": "15e0r1b",
+   "make": [
+    ["Cut out shape A. Put a straw on 1 side.", {"k": "shape", "shapes": [{"p": [[0.0, 6.55], [7.56, 6.55], [3.78, 0.0]], "trace": [0], "t": "A"}]}],
+    ["Put a straw on every side. Count the straws.", {"k": "shape", "shapes": [{"p": [[0.0, 6.55], [7.56, 6.55], [3.78, 0.0]], "trace": [0, 1, 2], "t": "A"}]}],
+    ["There are 3 straws. A has 3 sides.", {"k": "shape", "shapes": [{"p": [[0.0, 6.55], [7.56, 6.55], [3.78, 0.0]], "trace": [0, 1, 2], "sides": ["1", "2", "3"], "t": "A"}]}],
+    ["Now put straws on shape C. Count them.", {"k": "shape", "shapes": [{"p": [[3.15, 7.56], [6.3, 0.0], [3.15, 2.2], [0.0, 0.0]], "trace": [0, 1, 2, 3], "t": "C"}]}]
+   ],
+   "see": [
+    ["Look at shapes A, B, C and D.", {"k": "own"}],
+    ["A triangle has 3 sides. Count the sides of A.", {"k": "own", "marks": [["path", "M22.2 58.3L97.8 58.3L60.0 123.8Z", "r"]]}],
+    ["A has 3 sides. Now count the sides of B.", {"k": "own", "marks": [["t", 60.0, 49.3, "1", "n", 24], ["t", 94, 96, "2", "n", 24], ["t", 26, 96, "3", "n", 24], ["path", "M177.8 70.0L209.8 86.0L134.2 123.8Z", "r"]]}],
+    ["B has 3 sides. Now count the sides of C.", {"k": "own", "marks": [["t", 60.0, 49.3, "1", "n", 24], ["t", 94, 96, "2", "n", 24], ["t", 26, 96, "3", "n", 24], ["t", 200, 66, "1", "n", 24], ["t", 178, 118, "2", "n", 24], ["t", 147, 87, "3", "n", 24], ["path", "M284.0 48.2L315.5 123.8L284.0 101.8L252.5 123.8Z", "r"]]}],
+    ["C has 4 sides. Now count the sides of D.", {"k": "own", "marks": [["t", 60.0, 49.3, "1", "n", 24], ["t", 94, 96, "2", "n", 24], ["t", 26, 96, "3", "n", 24], ["t", 200, 66, "1", "n", 24], ["t", 178, 118, "2", "n", 24], ["t", 147, 87, "3", "n", 24], ["t", 313, 80, "1", "n", 24], ["t", 293, 130, "2", "n", 24], ["t", 275, 130, "3", "n", 24], ["t", 255, 80, "4", "n", 24], ["path", "M358.2 48.2L433.8 123.8L358.2 123.8Z", "r"]]}],
+    ["So circle each shape with 3 sides.", {"k": "own", "marks": [["t", 60.0, 49.3, "1", "n", 24], ["t", 94, 96, "2", "n", 24], ["t", 26, 96, "3", "n", 24], ["t", 200, 66, "1", "n", 24], ["t", 178, 118, "2", "n", 24], ["t", 147, 87, "3", "n", 24], ["t", 313, 80, "1", "n", 24], ["t", 293, 130, "2", "n", 24], ["t", 275, 130, "3", "n", 24], ["t", 255, 80, "4", "n", 24], ["t", 383, 103, "?", "n", 30]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many of each shape.",
+  "steps": [
+   "Count each kind. Mark a shape when you count it.",
+   "Count the triangles: 1, 2, 3, 4, 5.",
+   "Count the circles: 1, 2, 3, 4.",
+   "Count the squares: 1, 2, 3.",
+   "Count the rectangles: 1, 2.",
+   "So write triangle 5, circle 4, square 3, rectangle 2."
+  ],
+  "why": "Mark each shape so you count it only 1 time.",
+  "say": [
+   "Find 1 kind of shape.",
+   "Mark each one.",
+   "Then count."
+  ],
+  "answer": "Triangle 5, circle 4, square 3, rectangle 2.",
+  "pic": {
+   "fp": "1syqnkc",
+   "make": [
+    ["Make shape cards like the picture.", {"k": "own", "crop": [0, 0, 378, 304]}],
+    ["Put each card in the right pile.", [{"k": "own", "crop": [0, 0, 378, 304], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangles", "z": 130}], ["sh", "circle", {"lab": "circles", "z": 130}], ["sh", "square", {"lab": "squares", "z": 130}], ["sh", "rectangle", {"lab": "rectangles", "z": 130}], {"gap": 30}]]}]],
+    ["Count the cards in each pile.", [{"k": "own", "crop": [0, 0, 378, 304], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "?", "z": 130}], ["sh", "circle", {"lab": "?", "z": 130}], ["sh", "square", {"lab": "?", "z": 130}], ["sh", "rectangle", {"lab": "?", "z": 130}], {"gap": 30}]]}]]
+   ],
+   "see": [
+    ["Look at all the shapes. Read the table.", {"k": "own"}],
+    ["Find the triangles. Write a number on each one.", {"k": "own", "marks": [["t", 188, 130, "1", "k", 26], ["t", 112, 200, "2", "k", 26]]}],
+    ["Now do the same with the circles.", {"k": "own", "marks": [["t", 188, 130, "1", "k", 26], ["t", 112, 200, "2", "k", 26], ["t", 258, 39, "1", "k", 26], ["t", 110, 119, "2", "k", 26]]}],
+    ["Look at a square and a rectangle. How are they different?", {"k": "own", "marks": [["path", "M311.2 91.3L359.8 91.3L359.8 139.9L311.2 139.9Z", "r"], ["path", "M242.7 117.6L281.6 117.6L281.6 137.1L242.7 137.1Z", "r"]]}],
+    ["All 4 sides of a square are the same length.", {"k": "own", "marks": [["path", "M311.2 91.3L359.8 91.3L359.8 139.9L311.2 139.9Z", "r"]], "crop": [230, 80, 142, 70]}],
+    ["So count each kind of shape. Write how many.", {"k": "own", "marks": [["t", 692, 78, "?", "n", 26], ["t", 692, 138, "?", "n", 26], ["t", 692, 198, "?", "n", 26], ["t", 692, 258, "?", "n", 26]]}]
+   ]
+  }
  }
 }

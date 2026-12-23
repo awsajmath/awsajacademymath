@@ -57,7 +57,25 @@
    "3 tens and 2 ones is 32."
   ],
   "answer": "3 tens and 2 ones is 32.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gicn3",
+   "make": [
+    ["Fill 3 ten frames. Each full frame is 10.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}],
+    ["Touch each frame. Count in 10s. How many is 3 tens?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["3 tens = ?"]}]],
+    ["10, 20, 30. 3 tens is 30.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["3 tens = 30"]}]],
+    ["Put 2 counters on the next frame.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0], ["tf", 2, 0]]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0], ["tf", 2, 0]]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the ten frames. Find the full frames.", {"k": "own"}],
+    ["Each full frame is 10. Count the full frames in 10s.", {"k": "own", "marks": [["t", 79.0, -24, "?", "b", 30], ["t", 243.0, -24, "?", "b", 30], ["t", 407.0, -24, "?", "b", 30]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["10, 20, 30. 3 tens is 30.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["Now the ones. How many counters?", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "?", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["There are 2 counters. That is 2 ones.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "2", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "2", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0], "h": 125}, {"k": "eq", "rows": ["30 + 2 = ?"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the number the rods and cubes show.",
@@ -73,7 +91,25 @@
    "4 tens and 7 ones is 47."
   ],
   "answer": "4 tens and 7 ones is 47.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gicn3",
+   "make": [
+    ["Take 4 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
+    ["Count the rods in 10s. How many is 4 tens?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "?"}]]}],
+    ["10, 20, 30, 40. 4 tens is 40.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Take 7 cubes. Put them next to the rods.", {"k": "gk", "p": [["b10", 0, 4, 7, {}]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["b10", 0, 4, 7, {}]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the rods and the cubes.", {"k": "own"}],
+    ["Each rod is 10. Count the rods in 10s.", {"k": "own", "marks": [["t", 46.5, -10, "?", "b", 18]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["10, 20, 30, 40. 4 tens is 40.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["Now the ones. How many cubes?", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["path", "M103.0 79.0H147.0V167.0H103.0Z", "r"], ["t", 125.0, 69.0, "?", "r", 17.5]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["There are 7 cubes. That is 7 ones.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["path", "M103.0 79.0H147.0V167.0H103.0Z", "r"], ["t", 125.0, 69.0, "7", "r", 24]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 12.0, -6, "10", "b", 12], ["t", 35.0, -6, "20", "b", 12], ["t", 58.0, -6, "30", "b", 12], ["t", 81.0, -6, "40", "b", 12], ["t", 125.0, 69.0, "7", "r", 24]], "crop": [-6, -22, 166.0, 196.0], "h": 215}, {"k": "eq", "rows": ["40 + 7 = ?"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the number on the ten frames.",
@@ -90,7 +126,25 @@
    "2 tens and 6 ones is 26."
   ],
   "answer": "2 tens and 6 ones is 26.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "5jsboi",
+   "make": [
+    ["Fill 2 ten frames. Each full frame is 10.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0]]]}],
+    ["Touch each frame. Count in 10s. How many is 2 tens?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["2 tens = ?"]}]],
+    ["10, 20. 2 tens is 20.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["2 tens = 20"]}]],
+    ["Put 6 counters on the next frame.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 6, 0]]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 6, 0]]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the ten frames. Find the 2 full frames.", {"k": "own"}],
+    ["Each full frame is 10. Count the full frames in 10s.", {"k": "own", "marks": [["t", 79.0, -24, "?", "b", 30], ["t", 243.0, -24, "?", "b", 30]], "crop": [-6, -54, 498.0, 128.0]}],
+    ["10, 20. 2 tens is 20.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30]], "crop": [-6, -54, 498.0, 128.0]}],
+    ["Now the ones. How many counters?", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["path", "M329 1H485V67H329Z", "r"], ["t", 407.0, -24, "?", "r", 37.5]], "crop": [-6, -54, 498.0, 128.0]}],
+    ["There are 6 counters. That is 6 ones.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["path", "M329 1H485V67H329Z", "r"], ["t", 407.0, -24, "6", "r", 37.5]], "crop": [-6, -54, 498.0, 128.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["path", "M329 1H485V67H329Z", "r"], ["t", 407.0, -24, "6", "r", 37.5]], "crop": [-6, -54, 498.0, 128.0], "h": 125}, {"k": "eq", "rows": ["20 + 6 = ?"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the number on the ten frames.",
@@ -106,7 +160,25 @@
    "3 tens and 7 ones is 37."
   ],
   "answer": "3 tens and 7 ones is 37.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gicn3",
+   "make": [
+    ["Fill 3 ten frames. Each full frame is 10.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}],
+    ["Touch each frame. Count in 10s. How many is 3 tens?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["3 tens = ?"]}]],
+    ["10, 20, 30. 3 tens is 30.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}, {"k": "eq", "rows": ["3 tens = 30"]}]],
+    ["Put 7 counters on the next frame.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0], ["tf", 7, 0]]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0], ["tf", 7, 0]]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the ten frames. Find the full frames.", {"k": "own"}],
+    ["Each full frame is 10. Count the full frames in 10s.", {"k": "own", "marks": [["t", 79.0, -24, "?", "b", 30], ["t", 243.0, -24, "?", "b", 30], ["t", 407.0, -24, "?", "b", 30]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["10, 20, 30. 3 tens is 30.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["Now the ones. How many counters?", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "?", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["There are 7 counters. That is 7 ones.", {"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "7", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 79.0, -24, "10", "b", 30], ["t", 243.0, -24, "20", "b", 30], ["t", 407.0, -24, "30", "b", 30], ["path", "M493 1H649V67H493Z", "r"], ["t", 571.0, -24, "7", "r", 37.5]], "crop": [-6, -54, 662.0, 128.0], "h": 125}, {"k": "eq", "rows": ["30 + 7 = ?"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the number the rods and cubes show.",
@@ -122,7 +194,25 @@
    "4 tens and 8 ones is 48."
   ],
   "answer": "4 tens and 8 ones is 48.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gicn3",
+   "make": [
+    ["Take 4 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
+    ["Count the rods in 10s. How many is 4 tens?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "?"}]]}],
+    ["10, 20, 30, 40. 4 tens is 40.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Take 8 cubes. Put them next to the rods.", {"k": "gk", "p": [["b10", 0, 4, 8, {}]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["b10", 0, 4, 8, {}]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the rods and the cubes.", {"k": "own"}],
+    ["Each rod is 10. Count the rods in 10s.", {"k": "own", "marks": [["t", 46.5, -10, "?", "b", 18]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["10, 20, 30, 40. 4 tens is 40.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["Now the ones. How many cubes?", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["path", "M103.0 79.0H147.0V167.0H103.0Z", "r"], ["t", 125.0, 69.0, "?", "r", 17.5]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["There are 8 cubes. That is 8 ones.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["path", "M103.0 79.0H147.0V167.0H103.0Z", "r"], ["t", 125.0, 69.0, "8", "r", 24]], "crop": [-6, -22, 166.0, 196.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 12.0, -6, "10", "b", 12], ["t", 35.0, -6, "20", "b", 12], ["t", 58.0, -6, "30", "b", 12], ["t", 81.0, -6, "40", "b", 12], ["t", 125.0, 69.0, "8", "r", 24]], "crop": [-6, -22, 166.0, 196.0], "h": 215}, {"k": "eq", "rows": ["40 + 8 = ?"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: how many straws?",
@@ -139,7 +229,25 @@
    "3 tens and 6 ones is 36."
   ],
   "answer": "There are 36 straws: 3 tens and 6 ones.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "4du9nw",
+   "make": [
+    ["Count out 10 straws. Tie them. This is 1 ten.", {"k": "own", "marks": [["fill", 47.1, -10, 120, 120, "w"]], "crop": [-56.0, -3, 159.1, 91.6], "h": 210}],
+    ["Make 3 bundles. Count in 10s. How many is 3 tens?", [{"k": "own", "crop": [-6, -6, 157.1, 97.6], "h": 230}, {"k": "eq", "rows": ["3 tens = ?"]}]],
+    ["10, 20, 30. 3 tens is 30.", [{"k": "own", "crop": [-6, -6, 157.1, 97.6], "h": 230}, {"k": "eq", "rows": ["3 tens = 30"]}]],
+    ["Put 6 loose straws next to them.", {"k": "own"}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "own", "h": 200}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the straws. Find the bundles.", {"k": "own"}],
+    ["Each bundle is 10. Count the bundles in 10s.", {"k": "own", "marks": [["t", 23.55, -6.0, "?", "b", 18], ["t", 74.55, -6.0, "?", "b", 18], ["t", 125.55, -6.0, "?", "b", 18]], "crop": [-6, -24, 245.3, 119.6]}],
+    ["10, 20, 30. 3 tens is 30.", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["t", 125.55, -6.0, "30", "b", 18]], "crop": [-6, -24, 245.3, 119.6]}],
+    ["Now the ones. How many loose straws?", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["t", 125.55, -6.0, "30", "b", 18], ["path", "M160.0 1.0H225.5V88.6H160.0Z", "r"], ["t", 192.75, -6.0, "?", "r", 22.5]], "crop": [-6, -24, 245.3, 119.6]}],
+    ["There are 6 loose straws. That is 6 ones.", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["t", 125.55, -6.0, "30", "b", 18], ["path", "M160.0 1.0H225.5V88.6H160.0Z", "r"], ["t", 192.75, -6.0, "6", "r", 22.5]], "crop": [-6, -24, 245.3, 119.6]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["t", 125.55, -6.0, "30", "b", 18], ["path", "M160.0 1.0H225.5V88.6H160.0Z", "r"], ["t", 192.75, -6.0, "6", "r", 22.5]], "crop": [-6, -24, 245.3, 119.6], "h": 215}, {"k": "eq", "rows": ["30 + 6 = ?"]}]]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: how many straws?",
@@ -156,7 +264,25 @@
    "5 tens and 2 ones is 52."
   ],
   "answer": "There are 52 straws: 5 tens and 2 ones.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "4du9nw",
+   "make": [
+    ["Count out 10 straws. Tie them. This is 1 ten.", {"k": "own", "marks": [["fill", 44.800000000000004, -10, 120, 120, "w"]], "crop": [-56.0, -3, 156.8, 86.80000000000001], "h": 210}],
+    ["Make 5 bundles. Count in 10s. How many is 5 tens?", [{"k": "own", "crop": [-6, -6, 244.80000000000004, 92.80000000000001], "h": 230}, {"k": "eq", "rows": ["5 tens = ?"]}]],
+    ["10, 20, 30, 40, 50. 5 tens is 50.", [{"k": "own", "crop": [-6, -6, 244.80000000000004, 92.80000000000001], "h": 230}, {"k": "eq", "rows": ["5 tens = 50"]}]],
+    ["Put 2 loose straws next to them.", {"k": "own"}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "own", "h": 200}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the straws. Find the bundles.", {"k": "own"}],
+    ["Each bundle is 10. Count the bundles in 10s.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "?", "b", 18], ["t", 70.4, -6.0, "?", "b", 18], ["t", 118.40000000000002, -6.0, "?", "b", 18], ["t", 166.40000000000003, -6.0, "?", "b", 18], ["t", 214.40000000000003, -6.0, "?", "b", 18]], "crop": [-6, -24, 286.8, 114.80000000000001]}],
+    ["10, 20, 30, 40, 50. 5 tens is 50.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18], ["t", 214.40000000000003, -6.0, "50", "b", 18]], "crop": [-6, -24, 286.8, 114.80000000000001]}],
+    ["Now the ones. How many loose straws?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18], ["t", 214.40000000000003, -6.0, "50", "b", 18], ["path", "M247.00000000000003 1.0H267.40000000000003V83.80000000000001H247.00000000000003Z", "r"], ["t", 257.20000000000005, -6.0, "?", "r", 22.5]], "crop": [-6, -24, 286.8, 114.80000000000001]}],
+    ["There are 2 loose straws. That is 2 ones.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18], ["t", 214.40000000000003, -6.0, "50", "b", 18], ["path", "M247.00000000000003 1.0H267.40000000000003V83.80000000000001H247.00000000000003Z", "r"], ["t", 257.20000000000005, -6.0, "2", "r", 22.5]], "crop": [-6, -24, 286.8, 114.80000000000001]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18], ["t", 214.40000000000003, -6.0, "50", "b", 18], ["path", "M247.00000000000003 1.0H267.40000000000003V83.80000000000001H247.00000000000003Z", "r"], ["t", 257.20000000000005, -6.0, "2", "r", 22.5]], "crop": [-6, -24, 286.8, 114.80000000000001], "h": 215}, {"k": "eq", "rows": ["50 + 2 = ?"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the number the rods and cubes show.",
@@ -237,7 +363,24 @@
    "6 tens is 60."
   ],
   "answer": "There are 60 straws: 6 tens and 0 ones.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "4du9nw",
+   "make": [
+    ["Count out 10 straws. Tie them. This is 1 ten.", {"k": "own", "marks": [["fill", 44.800000000000004, -10, 120, 120, "w"]], "crop": [-56.0, -3, 156.8, 86.80000000000001], "h": 210}],
+    ["Make more bundles, the same as the card.", {"k": "own"}],
+    ["Count the bundles in 10s. What comes after 50?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18], ["t", 214.40000000000003, -6.0, "50", "b", 18], ["t", 262.40000000000003, -6.0, "?", "b", 18]], "crop": [-6, -24, 314.00000000000006, 114.80000000000001]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "own", "h": 190}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the straws. Find the bundles.", {"k": "own"}],
+    ["Each bundle is 1 ten. How many bundles?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "?", "b", 18], ["t", 70.4, -6.0, "?", "b", 18], ["t", 118.40000000000002, -6.0, "?", "b", 18], ["t", 166.40000000000003, -6.0, "?", "b", 18], ["t", 214.40000000000003, -6.0, "?", "b", 18], ["t", 262.40000000000003, -6.0, "?", "b", 18]], "crop": [-6, -24, 314.00000000000006, 114.80000000000001]}],
+    ["There are 6 bundles. That is 6 tens.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "1", "b", 18], ["t", 70.4, -6.0, "2", "b", 18], ["t", 118.40000000000002, -6.0, "3", "b", 18], ["t", 166.40000000000003, -6.0, "4", "b", 18], ["t", 214.40000000000003, -6.0, "5", "b", 18], ["t", 262.40000000000003, -6.0, "6", "b", 18]], "crop": [-6, -24, 314.00000000000006, 114.80000000000001]}],
+    ["Now look for loose straws. How many ones?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "1", "b", 18], ["t", 70.4, -6.0, "2", "b", 18], ["t", 118.40000000000002, -6.0, "3", "b", 18], ["t", 166.40000000000003, -6.0, "4", "b", 18], ["t", 214.40000000000003, -6.0, "5", "b", 18], ["t", 262.40000000000003, -6.0, "6", "b", 18], ["path", "M288 4H318V81H288Z", "r"], ["t", 303, -10, "?", "r", 18]], "crop": [-6, -24, 334, 114.80000000000001]}],
+    ["There are no loose straws. That is 0 ones.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "1", "b", 18], ["t", 70.4, -6.0, "2", "b", 18], ["t", 118.40000000000002, -6.0, "3", "b", 18], ["t", 166.40000000000003, -6.0, "4", "b", 18], ["t", 214.40000000000003, -6.0, "5", "b", 18], ["t", 262.40000000000003, -6.0, "6", "b", 18], ["path", "M288 4H318V81H288Z", "r"], ["t", 303, -10, "0", "r", 18]], "crop": [-6, -24, 334, 114.80000000000001]}],
+    ["So count the bundles in 10s. Write the number.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "1", "b", 18], ["t", 70.4, -6.0, "2", "b", 18], ["t", 118.40000000000002, -6.0, "3", "b", 18], ["t", 166.40000000000003, -6.0, "4", "b", 18], ["t", 214.40000000000003, -6.0, "5", "b", 18], ["t", 262.40000000000003, -6.0, "6", "b", 18], ["path", "M288 4H318V81H288Z", "r"], ["t", 303, -10, "0", "r", 18]], "crop": [-6, -24, 334, 114.80000000000001], "h": 200}, {"k": "eq", "rows": ["6 tens and 0 ones = ?"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the number the rods and cubes show.",
@@ -253,7 +396,25 @@
    "8 tens and 3 ones is 83."
   ],
   "answer": "8 tens and 3 ones is 83.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gicn3",
+   "make": [
+    ["Take 8 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 8, 0, {}]]}],
+    ["Count the rods in 10s. How many is 8 tens?", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "?"}]]}],
+    ["10, 20, 30, 40, 50, 60, 70, 80. 8 tens is 80.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}],
+    ["Take 3 cubes. Put them next to the rods.", {"k": "gk", "p": [["b10", 0, 8, 3, {}]]}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "gk", "p": [["b10", 0, 8, 3, {}]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the rods and the cubes.", {"k": "own"}],
+    ["Each rod is 10. Count the rods in 10s.", {"k": "own", "marks": [["t", 92.5, -10, "?", "b", 18]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["10, 20, 30, 40, 50, 60, 70, 80. 8 tens is 80.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["t", 104.0, -6, "50", "b", 19], ["t", 127.0, -6, "60", "b", 19], ["t", 150.0, -6, "70", "b", 19], ["t", 173.0, -6, "80", "b", 19]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["Now the ones. How many cubes?", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["t", 104.0, -6, "50", "b", 19], ["t", 127.0, -6, "60", "b", 19], ["t", 150.0, -6, "70", "b", 19], ["t", 173.0, -6, "80", "b", 19], ["path", "M195.0 123.0H239.0V167.0H195.0Z", "r"], ["t", 217.0, 113.0, "?", "r", 17.5]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["There are 3 cubes. That is 3 ones.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["t", 104.0, -6, "50", "b", 19], ["t", 127.0, -6, "60", "b", 19], ["t", 150.0, -6, "70", "b", 19], ["t", 173.0, -6, "80", "b", 19], ["path", "M195.0 123.0H239.0V167.0H195.0Z", "r"], ["t", 217.0, 113.0, "3", "r", 24]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 12.0, -6, "10", "b", 12], ["t", 35.0, -6, "20", "b", 12], ["t", 58.0, -6, "30", "b", 12], ["t", 81.0, -6, "40", "b", 12], ["t", 104.0, -6, "50", "b", 12], ["t", 127.0, -6, "60", "b", 12], ["t", 150.0, -6, "70", "b", 12], ["t", 173.0, -6, "80", "b", 12], ["t", 217.0, 113.0, "3", "r", 24]], "crop": [-6, -22, 258.0, 196.0], "h": 215}, {"k": "eq", "rows": ["80 + 3 = ?"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how many straws?",
@@ -270,7 +431,25 @@
    "9 tens and 4 ones is 94."
   ],
   "answer": "There are 94 straws: 9 tens and 4 ones.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "4du9nw",
+   "make": [
+    ["Count out 10 straws. Tie them. This is 1 ten.", {"k": "own", "marks": [["fill", 40.199999999999996, -10, 120, 120, "w"]], "crop": [-56.0, -3, 152.2, 77.19999999999999], "h": 210}],
+    ["Make 9 bundles. Count in 10s. How many is 9 tens?", [{"k": "own", "marks": [["fill", 210.39999999999998, 75, 60, 90, "w"]], "crop": [-6, -6, 216.19999999999996, 160.19999999999996], "h": 230}, {"k": "eq", "rows": ["9 tens = ?"]}]],
+    ["10, 20, 30, 40, 50, 60, 70, 80, 90. 9 tens is 90.", [{"k": "own", "marks": [["fill", 210.39999999999998, 75, 60, 90, "w"]], "crop": [-6, -6, 216.19999999999996, 160.19999999999996], "h": 230}, {"k": "eq", "rows": ["9 tens = 90"]}]],
+    ["Put 4 loose straws next to them.", {"k": "own"}],
+    ["Put the tens under T and the ones under O. What is the number?", [{"k": "own", "h": 200}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the straws. Find the bundles.", {"k": "own"}],
+    ["Each bundle is 10. Count the bundles in 10s.", {"k": "own", "marks": [["t", 20.099999999999998, -6.0, "?", "b", 18], ["t", 62.099999999999994, -6.0, "?", "b", 18], ["t", 104.09999999999998, -6.0, "?", "b", 18], ["t", 146.09999999999997, -6.0, "?", "b", 18], ["t", 188.09999999999997, -6.0, "?", "b", 18], ["t", 20.099999999999998, 158.2, "?", "b", 18], ["t", 62.099999999999994, 158.2, "?", "b", 18], ["t", 104.09999999999998, 158.2, "?", "b", 18], ["t", 146.09999999999997, 158.2, "?", "b", 18]], "crop": [-6, -24, 272.4, 200.19999999999996]}],
+    ["10, 20, 30, 40, 50, 60, 70, 80, 90. 9 tens is 90.", {"k": "own", "marks": [["t", 20.099999999999998, -6.0, "10", "b", 18], ["t", 62.099999999999994, -6.0, "20", "b", 18], ["t", 104.09999999999998, -6.0, "30", "b", 18], ["t", 146.09999999999997, -6.0, "40", "b", 18], ["t", 188.09999999999997, -6.0, "50", "b", 18], ["t", 20.099999999999998, 158.2, "60", "b", 18], ["t", 62.099999999999994, 158.2, "70", "b", 18], ["t", 104.09999999999998, 158.2, "80", "b", 18], ["t", 146.09999999999997, 158.2, "90", "b", 18]], "crop": [-6, -24, 272.4, 200.19999999999996]}],
+    ["Now the ones. How many loose straws?", {"k": "own", "marks": [["t", 20.099999999999998, -6.0, "10", "b", 18], ["t", 62.099999999999994, -6.0, "20", "b", 18], ["t", 104.09999999999998, -6.0, "30", "b", 18], ["t", 146.09999999999997, -6.0, "40", "b", 18], ["t", 188.09999999999997, -6.0, "50", "b", 18], ["t", 20.099999999999998, 158.2, "60", "b", 18], ["t", 62.099999999999994, 158.2, "70", "b", 18], ["t", 104.09999999999998, 158.2, "80", "b", 18], ["t", 146.09999999999997, 158.2, "90", "b", 18], ["path", "M216.99999999999997 77.99999999999999H253.79999999999995V151.2H216.99999999999997Z", "r"], ["t", 235.39999999999998, 70.99999999999999, "?", "r", 22.5]], "crop": [-6, -24, 272.4, 200.19999999999996]}],
+    ["There are 4 loose straws. That is 4 ones.", {"k": "own", "marks": [["t", 20.099999999999998, -6.0, "10", "b", 18], ["t", 62.099999999999994, -6.0, "20", "b", 18], ["t", 104.09999999999998, -6.0, "30", "b", 18], ["t", 146.09999999999997, -6.0, "40", "b", 18], ["t", 188.09999999999997, -6.0, "50", "b", 18], ["t", 20.099999999999998, 158.2, "60", "b", 18], ["t", 62.099999999999994, 158.2, "70", "b", 18], ["t", 104.09999999999998, 158.2, "80", "b", 18], ["t", 146.09999999999997, 158.2, "90", "b", 18], ["path", "M216.99999999999997 77.99999999999999H253.79999999999995V151.2H216.99999999999997Z", "r"], ["t", 235.39999999999998, 70.99999999999999, "4", "r", 22.5]], "crop": [-6, -24, 272.4, 200.19999999999996]}],
+    ["So put the tens and ones together. Write the number.", [{"k": "own", "marks": [["t", 20.099999999999998, -6.0, "10", "b", 18], ["t", 62.099999999999994, -6.0, "20", "b", 18], ["t", 104.09999999999998, -6.0, "30", "b", 18], ["t", 146.09999999999997, -6.0, "40", "b", 18], ["t", 188.09999999999997, -6.0, "50", "b", 18], ["t", 20.099999999999998, 158.2, "60", "b", 18], ["t", 62.099999999999994, 158.2, "70", "b", 18], ["t", 104.09999999999998, 158.2, "80", "b", 18], ["t", 146.09999999999997, 158.2, "90", "b", 18], ["path", "M216.99999999999997 77.99999999999999H253.79999999999995V151.2H216.99999999999997Z", "r"], ["t", 235.39999999999998, 70.99999999999999, "4", "r", 22.5]], "crop": [-6, -24, 272.4, 200.19999999999996], "h": 215}, {"k": "eq", "rows": ["90 + 4 = ?"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: are there 70 straws?",
@@ -286,7 +465,25 @@
    "25, not 70. Circle No."
   ],
   "answer": "No. 2 tens and 5 ones = 25 straws.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "111di7u",
+   "make": [
+    ["Count out 10 straws. Tie them. This is 1 ten.", {"k": "own", "marks": [["fill", 47.1, -10, 120, 120, "w"]], "crop": [-56.0, -3, 159.1, 91.6], "h": 210}],
+    ["Make 2 bundles. Count in 10s. How many is 2 tens?", [{"k": "own", "crop": [-6, -6, 112, 98], "h": 230}, {"k": "eq", "rows": ["2 tens = ?"]}]],
+    ["10, 20. 2 tens is 20.", [{"k": "own", "crop": [-6, -6, 112, 98], "h": 230}, {"k": "eq", "rows": ["2 tens = 20"]}]],
+    ["Put 5 loose straws next to them. Is this 70 straws?", [{"k": "own", "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "see": [
+    ["Joud says 70 straws. Look at the straws.", {"k": "own"}],
+    ["Joud counts 7 things. But is each thing a ten?", {"k": "own", "marks": [["t", 23.55, -9, "1", "r", 15], ["t", 74.55, -9, "2", "r", 15], ["t", 114.125, -9, "3", "r", 15], ["t", 125.175, -9, "4", "r", 15], ["t", 136.225, -9, "5", "r", 15], ["t", 147.275, -9, "6", "r", 15], ["t", 158.325, -9, "7", "r", 15]], "crop": [-6, -24, 183.25, 119.6]}],
+    ["Only a bundle is 10. Count the bundles in 10s.", {"k": "own", "marks": [["t", 23.55, -6.0, "?", "b", 18], ["t", 74.55, -6.0, "?", "b", 18]], "crop": [-6, -24, 183.25, 119.6]}],
+    ["10, 20. 2 tens is 20.", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18]], "crop": [-6, -24, 183.25, 119.6]}],
+    ["Now the ones. How many loose straws?", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["path", "M109.0 1.0H163.45V88.6H109.0Z", "r"], ["t", 136.225, -6.0, "?", "r", 18]], "crop": [-6, -24, 183.25, 119.6]}],
+    ["There are 5 loose straws. That is 5 ones.", {"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["path", "M109.0 1.0H163.45V88.6H109.0Z", "r"], ["t", 136.225, -6.0, "5", "r", 18]], "crop": [-6, -24, 183.25, 119.6]}],
+    ["So find 20 + 5. Is it 70? Circle Yes or No. Write the number.", [{"k": "own", "marks": [["t", 23.55, -6.0, "10", "b", 18], ["t", 74.55, -6.0, "20", "b", 18], ["path", "M109.0 1.0H163.45V88.6H109.0Z", "r"], ["t", 136.225, -6.0, "5", "r", 18]], "crop": [-6, -24, 183.25, 119.6], "h": 210}, {"k": "gk", "p": [["eq", "20 + 5 = [?]", 34], ["opt", ["Yes", "No"], {}]]}]]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how many more candles Yousef needs.",
@@ -303,7 +500,26 @@
    "Yousef has 4 tens.",
    "Yousef needs 28 more."
   ],
-  "answer": "Yousef needs 28 more candles."
+  "answer": "Yousef needs 28 more candles.",
+  "pic": {
+   "fp": "kqakeo",
+   "make": [
+    ["Take 4 rods. These are Yousef's 4 boxes: 40 candles.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Yousef needs 68. How many tens and ones is 68?", [{"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}, {"k": "eq", "rows": ["68 = ? tens and ? ones"]}]],
+    ["68 is 6 tens and 8 ones.", [{"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}, {"k": "eq", "rows": ["68 = 6 tens and 8 ones"]}]],
+    ["Add rods, one at a time. Stop at 6 rods.", [{"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 0]}]]}, {"k": "eq", "rows": ["68 = 6 tens and 8 ones"]}]],
+    ["Then add 8 cubes, one at a time. How much do you add?", [{"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 1]}]]}, {"k": "eq", "rows": ["40 + ? = 68"]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 4 boxes.", {"k": "own"}],
+    ["Each box has 10 candles. How many candles in 4 boxes?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "?", "b", 18], ["t", 70.4, -6.0, "?", "b", 18], ["t", 118.40000000000002, -6.0, "?", "b", 18], ["t", 166.40000000000003, -6.0, "?", "b", 18]], "crop": [-6, -24, 206, 114]}],
+    ["10, 20, 30, 40. Yousef has 40 candles.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114]}],
+    ["Yousef needs 68. Jump in 10s from 40. How much is 2 jumps?", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 50, "10"], [50, 60, "10"]], "pts": [[68, "68", "r"]]}]],
+    ["2 jumps of 10 is 20.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"]], "pts": [[68, "68", "r"]]}]],
+    ["Now jump the ones from 60 to 68. How many ones?", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"], [60, 68, "?"]], "pts": [[68, "", "r"]]}]],
+    ["So add the tens and the ones you jumped. Write how many more.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"], [60, 68, "?"]], "pts": [[68, "", "r"]]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: is the number 14?",
@@ -320,7 +536,25 @@
    "The number is 86."
   ],
   "answer": "The number is 86 (8 tens and 6 ones), not 14.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1ozdgje",
+   "make": [
+    ["Take 8 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 8, 0, {}]]}],
+    ["Count the rods in 10s. How many is 8 tens?", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "?"}]]}],
+    ["10, 20, 30, 40, 50, 60, 70, 80. 8 tens is 80.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}],
+    ["Take 6 cubes. Put them next to the rods.", {"k": "gk", "p": [["b10", 0, 8, 6, {}]]}],
+    ["Put the tens under T and the ones under O. Is it 14?", [{"k": "gk", "p": [["b10", 0, 8, 6, {}]]}, {"k": "tab", "head": ["T", "O"], "rows": [["?", "?"]]}]]
+   ],
+   "see": [
+    ["Dawood says 14. Look at the rods and the cubes.", {"k": "own"}],
+    ["Dawood counts each piece as 1: 8 rods and 6 cubes.", [{"k": "own", "marks": [["path", "M1 1H184V167H1Z", "b"], ["path", "M195.0 101.0H239.0V167.0H195.0Z", "g"], ["t", 92, -12, "8", "b", 18], ["t", 217.0, 88.0, "6", "g", 18]], "crop": [-6, -22, 258.0, 196.0], "h": 230}, {"k": "eq", "rows": ["8 + 6 = 14"]}]],
+    ["But a rod is not 1. How many cubes make 1 rod?", {"k": "own", "marks": [["path", "M1 1H23V167H1Z", "b"], ["t", 12, -9, "?", "b", 16]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["1 rod is 10. Count all the rods in 10s.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 103, -10, "?", "b", 18]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["10, 20, 30, 40, 50, 60, 70, 80. 8 tens is 80.", {"k": "own", "marks": [["t", 12.0, -6, "10", "b", 19], ["t", 35.0, -6, "20", "b", 19], ["t", 58.0, -6, "30", "b", 19], ["t", 81.0, -6, "40", "b", 19], ["t", 104.0, -6, "50", "b", 19], ["t", 127.0, -6, "60", "b", 19], ["t", 150.0, -6, "70", "b", 19], ["t", 173.0, -6, "80", "b", 19]], "crop": [-6, -22, 258.0, 196.0]}],
+    ["So put 80 and the 6 ones together. Write the number.", [{"k": "own", "marks": [["t", 12.0, -6, "10", "b", 12], ["t", 35.0, -6, "20", "b", 12], ["t", 58.0, -6, "30", "b", 12], ["t", 81.0, -6, "40", "b", 12], ["t", 104.0, -6, "50", "b", 12], ["t", 127.0, -6, "60", "b", 12], ["t", 150.0, -6, "70", "b", 12], ["t", 173.0, -6, "80", "b", 12], ["t", 217.0, 91.0, "6", "r", 24]], "crop": [-6, -22, 258.0, 196.0], "h": 210}, {"k": "eq", "rows": ["80 + 6 = ?"]}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: how many counters, and is it one ten.",
@@ -383,5 +617,31 @@
    "50 comes after 49."
   ],
   "answer": "50 comes after 49."
+ },
+ "pre-2": {
+  "goal": "We decide: which one is the ten?",
+  "steps": [
+   "Count the squares on the rod.",
+   "The rod is 10 squares joined.",
+   "The cube is only 1 square.",
+   "So the ten is the rod. Circle the rod."
+  ],
+  "why": "10 squares joined make 1 ten. The cube is just 1.",
+  "say": [
+   "The rod is 10.",
+   "The cube is 1.",
+   "I circle the rod."
+  ],
+  "answer": "The rod is the ten.",
+  "pic": {
+   "fp": "1jootak",
+   "see": [
+    ["Look at the cube. Look at the rod.", {"k": "own"}],
+    ["How many small squares are on the rod?", {"k": "own", "marks": [["t", 56, 74, "?", "b", 22]], "crop": [-20, -4, 136, 156]}],
+    ["Count: the rod has 10 squares.", {"k": "own", "marks": [["t", 85, 11, "1", "n", 11], ["t", 85, 25, "2", "n", 11], ["t", 85, 39, "3", "n", 11], ["t", 85, 53, "4", "n", 11], ["t", 85, 67, "5", "n", 11], ["t", 85, 81, "6", "n", 11], ["t", 85, 95, "7", "n", 11], ["t", 85, 109, "8", "n", 11], ["t", 85, 123, "9", "n", 11], ["t", 85, 137, "10", "n", 11]], "crop": [-20, -4, 136, 156]}],
+    ["The cube is 1 square.", {"k": "own", "marks": [["t", 17, 17, "1", "w", 22], ["t", 85, 11, "1", "n", 11], ["t", 85, 25, "2", "n", 11], ["t", 85, 39, "3", "n", 11], ["t", 85, 53, "4", "n", 11], ["t", 85, 67, "5", "n", 11], ["t", 85, 81, "6", "n", 11], ["t", 85, 95, "7", "n", 11], ["t", 85, 109, "8", "n", 11], ["t", 85, 123, "9", "n", 11], ["t", 85, 137, "10", "n", 11]], "crop": [-20, -4, 136, 156]}],
+    ["So which one is a ten? Circle it.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["the rod", "the cube"]}]]
+   ]
+  }
  }
 }

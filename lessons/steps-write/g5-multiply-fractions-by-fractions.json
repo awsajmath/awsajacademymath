@@ -324,5 +324,147 @@
   ],
   "answer": "The area is 8/15 m².",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Nasser right?",
+  "steps": [
+   "Multiply the bottoms: 3 × 4 = 12 parts in all.",
+   "Multiply the tops: 2 × 3 = 6 green parts.",
+   "6 of 12 parts is 6/12. The product is correct.",
+   "Look at the 2 bars. 6 is half of 12.",
+   "So 6/12 = 1/2. Circle Yes."
+  ],
+  "why": "6 is half of 12, so 6 of 12 equal parts is half of the square.",
+  "say": [
+   "The product is 6 twelfths.",
+   "6 is half of 12.",
+   "Nasser is right."
+  ],
+  "answer": "Yes, Nasser is right, because 6/12 = 1/2.",
+  "pic": {
+   "fp": "1l9t9vg",
+   "make": [
+    ["Fold a paper square into 3 equal columns. Color 2 columns yellow: 2/3.", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28]]}],
+    ["Fold it into 4 equal rows. Color 3 rows blue: 3/4. How many small parts are there in all?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 202.5, "b"], ["fill", 2185.0, 6, 180.0, 202.5, "w"], ["fill", 2185.0, 6, 180.0, 202.5, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 73.5, 2455.0, 73.5, "k"], ["line", 2185.0, 141.0, 2455.0, 141.0, "k"], ["line", 2185.0, 208.5, 2455.0, 208.5, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 107.25, "3/4", "k", 28]]}],
+    ["12 parts in all. How many parts have 2 colors (green)?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 202.5, "b"], ["fill", 2185.0, 6, 180.0, 202.5, "w"], ["fill", 2185.0, 6, 180.0, 202.5, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 73.5, 2455.0, 73.5, "k"], ["line", 2185.0, 141.0, 2455.0, 141.0, "k"], ["line", 2185.0, 208.5, 2455.0, 208.5, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 107.25, "3/4", "k", 28]]}],
+    ["6 parts have 2 colors. Cut out these 6 parts. Do they cover half of a new square?", [{"k": "own", "crop": [2000, 0, 640, 182], "marks": [["fill", 2235.0, 6, 113.33333333333333, 170, "y"], ["fill", 2235.0, 6, 170, 127.5, "b"], ["fill", 2235.0, 6, 113.33333333333333, 127.5, "w"], ["fill", 2235.0, 6, 113.33333333333333, 127.5, "g"], ["line", 2291.6666666666665, 6, 2291.6666666666665, 176, "k"], ["line", 2348.3333333333335, 6, 2348.3333333333335, 176, "k"], ["line", 2235.0, 48.5, 2405.0, 48.5, "k"], ["line", 2235.0, 91.0, 2405.0, 91.0, "k"], ["line", 2235.0, 133.5, 2405.0, 133.5, "k"], ["path", "M2235.0,6 H2405.0 V176 H2235.0 Z", "k"]]}, {"k": "own", "crop": [2000, 0, 640, 182], "marks": [["line", 2291.6666666666665, 6, 2291.6666666666665, 176, "k"], ["line", 2348.3333333333335, 6, 2348.3333333333335, 176, "k"], ["line", 2235.0, 48.5, 2405.0, 48.5, "k"], ["line", 2235.0, 91.0, 2405.0, 91.0, "k"], ["line", 2235.0, 133.5, 2405.0, 133.5, "k"], ["path", "M2235.0,6 H2405.0 V176 H2235.0 Z", "k"]]}]]
+   ],
+   "see": [
+    ["Look at the card. Nasser says 2/3 × 3/4 = 6/12, and this is equal to 1/2.", {"k": "own", "marks": []}],
+    ["Check 6/12 first. Draw 3 columns and color 2. Draw 4 rows and color 3. How many parts in all?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 202.5, "b"], ["fill", 2185.0, 6, 180.0, 202.5, "w"], ["fill", 2185.0, 6, 180.0, 202.5, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 73.5, 2455.0, 73.5, "k"], ["line", 2185.0, 141.0, 2455.0, 141.0, "k"], ["line", 2185.0, 208.5, 2455.0, 208.5, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 107.25, "3/4", "k", 28]]}],
+    ["There are 12 parts. How many parts have 2 colors (green)?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 202.5, "b"], ["fill", 2185.0, 6, 180.0, 202.5, "w"], ["fill", 2185.0, 6, 180.0, 202.5, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 73.5, 2455.0, 73.5, "k"], ["line", 2185.0, 141.0, 2455.0, 141.0, "k"], ["line", 2185.0, 208.5, 2455.0, 208.5, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 107.25, "3/4", "k", 28]]}],
+    ["6 of 12 parts: 6/12 is correct. Now check 1/2. Draw a bar for each. Are the colored parts the same length?", {"k": "frac", "items": [[6, 12, "6/12"], [1, 2, "1/2", "g"]]}],
+    ["So circle Yes or No. Use the 2 bars to say why.", [{"k": "frac", "items": [[6, 12, "6/12"], [1, 2, "1/2", "g"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 2/3 × 4/5. Then we circle the answer.",
+  "steps": [
+   "Multiply the tops: 2 × 4 = 8.",
+   "Multiply the bottoms: 3 × 5 = 15.",
+   "So 2/3 × 4/5 = 8/15. Circle a)."
+  ],
+  "why": "The top counts the parts with 2 colors. The bottom counts all the parts.",
+  "say": [
+   "Tops: 2 times 4 is 8.",
+   "Bottoms: 3 times 5 is 15.",
+   "The answer is 8 fifteenths."
+  ],
+  "answer": "a) 2/3 × 4/5 = 8/15.",
+  "pic": {
+   "fp": "8ukbxe",
+   "make": [
+    ["Fold a paper square into 3 equal columns. Color 2 columns yellow: 2/3.", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28]]}],
+    ["Fold it into 5 equal rows. Color 4 rows blue: 4/5. How many small parts are there in all?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 216.0, "b"], ["fill", 2185.0, 6, 180.0, 216.0, "w"], ["fill", 2185.0, 6, 180.0, 216.0, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 60.0, 2455.0, 60.0, "k"], ["line", 2185.0, 114.0, 2455.0, 114.0, "k"], ["line", 2185.0, 168.0, 2455.0, 168.0, "k"], ["line", 2185.0, 222.0, 2455.0, 222.0, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 114.0, "4/5", "k", 28]]}],
+    ["15 parts in all. Now count the green parts, with 2 colors. What fraction of the square is it?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 216.0, "b"], ["fill", 2185.0, 6, 180.0, 216.0, "w"], ["fill", 2185.0, 6, 180.0, 216.0, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 60.0, 2455.0, 60.0, "k"], ["line", 2185.0, 114.0, 2455.0, 114.0, "k"], ["line", 2185.0, 168.0, 2455.0, 168.0, "k"], ["line", 2185.0, 222.0, 2455.0, 222.0, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 114.0, "4/5", "k", 28]]}]
+   ],
+   "see": [
+    ["Look at the problem. 2/3 × 4/5 means 2/3 of 4/5.", {"k": "own", "marks": []}],
+    ["Draw a square with 3 columns. Color 2 columns: 2/3.", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28]]}],
+    ["Draw 5 rows. Color 4 rows: 4/5. How many small parts in all? 3 × 5 = ?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 216.0, "b"], ["fill", 2185.0, 6, 180.0, 216.0, "w"], ["fill", 2185.0, 6, 180.0, 216.0, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 60.0, 2455.0, 60.0, "k"], ["line", 2185.0, 114.0, 2455.0, 114.0, "k"], ["line", 2185.0, 168.0, 2455.0, 168.0, "k"], ["line", 2185.0, 222.0, 2455.0, 222.0, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 114.0, "4/5", "k", 28]]}],
+    ["There are 15 small parts. This is the bottom number. Which part has 2 colors?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 216.0, "b"], ["fill", 2185.0, 6, 180.0, 216.0, "w"], ["fill", 2185.0, 6, 180.0, 216.0, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 60.0, 2455.0, 60.0, "k"], ["line", 2185.0, 114.0, 2455.0, 114.0, "k"], ["line", 2185.0, 168.0, 2455.0, 168.0, "k"], ["line", 2185.0, 222.0, 2455.0, 222.0, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 114.0, "4/5", "k", 28]]}],
+    ["The green part has 2 colors: 2 columns and 4 rows. 2 × 4 = ?", [{"k": "own", "crop": [2000, 0, 640, 306], "marks": [["fill", 2205.0, 6, 153.33333333333334, 230, "y"], ["fill", 2205.0, 6, 230, 184.0, "b"], ["fill", 2205.0, 6, 153.33333333333334, 184.0, "w"], ["fill", 2205.0, 6, 153.33333333333334, 184.0, "g"], ["line", 2281.6666666666665, 6, 2281.6666666666665, 236, "k"], ["line", 2358.3333333333335, 6, 2358.3333333333335, 236, "k"], ["line", 2205.0, 52.0, 2435.0, 52.0, "k"], ["line", 2205.0, 98.0, 2435.0, 98.0, "k"], ["line", 2205.0, 144.0, 2435.0, 144.0, "k"], ["line", 2205.0, 190.0, 2435.0, 190.0, "k"], ["path", "M2205.0,6 H2435.0 V236 H2205.0 Z", "k"], ["t", 2281.6666666666665, 274, "2", "k", 28], ["t", 2159.0, 98.0, "4", "k", 28]]}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["So put the green parts over all the parts. Circle that fraction.", [{"k": "own", "crop": [2000, 0, 640, 306], "marks": [["fill", 2205.0, 6, 153.33333333333334, 230, "y"], ["fill", 2205.0, 6, 230, 184.0, "b"], ["fill", 2205.0, 6, 153.33333333333334, 184.0, "w"], ["fill", 2205.0, 6, 153.33333333333334, 184.0, "g"], ["line", 2281.6666666666665, 6, 2281.6666666666665, 236, "k"], ["line", 2358.3333333333335, 6, 2358.3333333333335, 236, "k"], ["line", 2205.0, 52.0, 2435.0, 52.0, "k"], ["line", 2205.0, 98.0, 2435.0, 98.0, "k"], ["line", 2205.0, 144.0, 2435.0, 144.0, "k"], ["line", 2205.0, 190.0, 2435.0, 190.0, "k"], ["path", "M2205.0,6 H2435.0 V236 H2205.0 Z", "k"], ["t", 2281.6666666666665, 274, "2", "k", 28], ["t", 2159.0, 98.0, "4", "k", 28]]}, {"k": "cards", "items": ["a) 8/15", "b) 6/8", "c) 8/5", "d) 6/15"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the missing bottom number.",
+  "steps": [
+   "Multiply the tops: 1 × 1 = 1. This is correct.",
+   "Multiply the bottoms: 10 × ? = 50.",
+   "Count in tens to 50: 10, 20, 30, 40, 50.",
+   "So 10 × 5 = 50. The missing number is 5."
+  ],
+  "why": "The bottom numbers multiply to give the number of parts in all.",
+  "say": [
+   "10 times what is 50?",
+   "10 times 5 is 50.",
+   "The missing number is 5."
+  ],
+  "answer": "The missing number is 5: 1/10 × 1/5 = 1/50.",
+  "pic": {
+   "fp": "9ziem3",
+   "make": [
+    ["Fold a paper strip into 10 equal columns. Color 1 column: 1/10.", {"k": "own", "crop": [2000, 0, 640, 54], "marks": [["fill", 2060, 8, 42, 38, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["t", 2560, 27.0, "10 parts", "k", 26]]}],
+    ["Put 1 more row of 10 under it. That is 2 rows. How many parts are there now?", {"k": "own", "crop": [2000, 0, 640, 92], "marks": [["fill", 2060, 8, 42, 76, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["path", "M2060,46 H2102 V84 H2060 Z", "k"], ["path", "M2102,46 H2144 V84 H2102 Z", "k"], ["path", "M2144,46 H2186 V84 H2144 Z", "k"], ["path", "M2186,46 H2228 V84 H2186 Z", "k"], ["path", "M2228,46 H2270 V84 H2228 Z", "k"], ["path", "M2270,46 H2312 V84 H2270 Z", "k"], ["path", "M2312,46 H2354 V84 H2312 Z", "k"], ["path", "M2354,46 H2396 V84 H2354 Z", "k"], ["path", "M2396,46 H2438 V84 H2396 Z", "k"], ["path", "M2438,46 H2480 V84 H2438 Z", "k"], ["t", 2560, 46.0, "? parts", "k", 26]]}],
+    ["2 rows make 20 parts. We need 50 parts. Put more rows of 10. Stop at 50. Count the rows.", {"k": "own", "crop": [2000, 0, 640, 132], "marks": [["fill", 2060, 8, 42, 76, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["path", "M2060,46 H2102 V84 H2060 Z", "k"], ["path", "M2102,46 H2144 V84 H2102 Z", "k"], ["path", "M2144,46 H2186 V84 H2144 Z", "k"], ["path", "M2186,46 H2228 V84 H2186 Z", "k"], ["path", "M2228,46 H2270 V84 H2228 Z", "k"], ["path", "M2270,46 H2312 V84 H2270 Z", "k"], ["path", "M2312,46 H2354 V84 H2312 Z", "k"], ["path", "M2354,46 H2396 V84 H2354 Z", "k"], ["path", "M2396,46 H2438 V84 H2396 Z", "k"], ["path", "M2438,46 H2480 V84 H2438 Z", "k"], ["t", 2270, 110, "? more rows", "r", 28], ["t", 2560, 46, "20 parts", "k", 26]]}]
+   ],
+   "see": [
+    ["Look at the bottom numbers. 10 × ? must make 50.", {"k": "own", "marks": [["ring", 10, 56, 49, 42], ["ring", 112, 52, 51, 46], ["ring", 214, 56, 53, 42]]}],
+    ["Draw 10 columns. Color 1 column: 1/10. The square needs 50 parts in all.", [{"k": "own", "marks": [], "h": 130}, {"k": "own", "crop": [2000, 0, 640, 54], "marks": [["fill", 2060, 8, 42, 38, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["t", 2560, 27.0, "10 parts", "k", 26]]}]],
+    ["Each new row adds 10 parts. How many parts do 2 rows make?", [{"k": "own", "marks": [], "h": 130}, {"k": "own", "crop": [2000, 0, 640, 92], "marks": [["fill", 2060, 8, 42, 76, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["path", "M2060,46 H2102 V84 H2060 Z", "k"], ["path", "M2102,46 H2144 V84 H2102 Z", "k"], ["path", "M2144,46 H2186 V84 H2144 Z", "k"], ["path", "M2186,46 H2228 V84 H2186 Z", "k"], ["path", "M2228,46 H2270 V84 H2228 Z", "k"], ["path", "M2270,46 H2312 V84 H2270 Z", "k"], ["path", "M2312,46 H2354 V84 H2312 Z", "k"], ["path", "M2354,46 H2396 V84 H2354 Z", "k"], ["path", "M2396,46 H2438 V84 H2396 Z", "k"], ["path", "M2438,46 H2480 V84 H2438 Z", "k"], ["t", 2560, 46.0, "? parts", "k", 26]]}]],
+    ["2 rows make 20 parts. Count in tens. How many more jumps of 10 to reach 50?", [{"k": "own", "crop": [2000, 0, 640, 132], "marks": [["fill", 2060, 8, 42, 76, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["path", "M2060,46 H2102 V84 H2060 Z", "k"], ["path", "M2102,46 H2144 V84 H2102 Z", "k"], ["path", "M2144,46 H2186 V84 H2144 Z", "k"], ["path", "M2186,46 H2228 V84 H2186 Z", "k"], ["path", "M2228,46 H2270 V84 H2228 Z", "k"], ["path", "M2270,46 H2312 V84 H2270 Z", "k"], ["path", "M2312,46 H2354 V84 H2312 Z", "k"], ["path", "M2354,46 H2396 V84 H2354 Z", "k"], ["path", "M2396,46 H2438 V84 H2396 Z", "k"], ["path", "M2438,46 H2480 V84 H2438 Z", "k"], ["t", 2270, 110, "? more rows", "r", 28], ["t", 2560, 46, "20 parts", "k", 26]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "1 row"], [10, 20, "2 rows"]], "ring": [50]}]],
+    ["So count all the rows that make 50. Write that number in the box.", [{"k": "own", "crop": [2000, 0, 640, 132], "marks": [["fill", 2060, 8, 42, 76, "y"], ["path", "M2060,8 H2102 V46 H2060 Z", "k"], ["path", "M2102,8 H2144 V46 H2102 Z", "k"], ["path", "M2144,8 H2186 V46 H2144 Z", "k"], ["path", "M2186,8 H2228 V46 H2186 Z", "k"], ["path", "M2228,8 H2270 V46 H2228 Z", "k"], ["path", "M2270,8 H2312 V46 H2270 Z", "k"], ["path", "M2312,8 H2354 V46 H2312 Z", "k"], ["path", "M2354,8 H2396 V46 H2354 Z", "k"], ["path", "M2396,8 H2438 V46 H2396 Z", "k"], ["path", "M2438,8 H2480 V46 H2438 Z", "k"], ["path", "M2060,46 H2102 V84 H2060 Z", "k"], ["path", "M2102,46 H2144 V84 H2102 Z", "k"], ["path", "M2144,46 H2186 V84 H2144 Z", "k"], ["path", "M2186,46 H2228 V84 H2186 Z", "k"], ["path", "M2228,46 H2270 V84 H2228 Z", "k"], ["path", "M2270,46 H2312 V84 H2270 Z", "k"], ["path", "M2312,46 H2354 V84 H2312 Z", "k"], ["path", "M2354,46 H2396 V84 H2354 Z", "k"], ["path", "M2396,46 H2438 V84 H2396 Z", "k"], ["path", "M2438,46 H2480 V84 H2438 Z", "k"], ["t", 2270, 110, "? more rows", "r", 28], ["t", 2560, 46, "20 parts", "k", 26]]}, {"k": "eq", "rows": ["10 × ? = 50"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the area of the flowers.",
+  "steps": [
+   "The garden is 3 of 8 parts: 3/4 × 1/2 = 3/8.",
+   "Cut the garden into thirds: 3 parts ÷ 3 = 1 part.",
+   "Flowers cover 2 thirds: 2 × 1 part = 2 parts.",
+   "2 of the 8 parts is 2/8. Divide the top and the bottom by 2.",
+   "So 2/8 = 1/4. The flowers cover 1/4 m²."
+  ],
+  "why": "“Of” a fraction means multiply. First find the garden, then find 2/3 of it.",
+  "say": [
+   "The garden is 3 eighths.",
+   "Flowers cover 2 thirds of it.",
+   "That is 1 fourth square meter."
+  ],
+  "answer": "The flowers cover 1/4 m².",
+  "pic": {
+   "fp": "idf29z",
+   "make": [
+    ["Take a paper square. It shows 1 m by 1 m. Fold 4 equal columns and 2 equal rows.", {"k": "own", "crop": [2000, 0, 640, 336], "marks": [["line", 2257.5, 8, 2257.5, 258, "k"], ["line", 2320.0, 8, 2320.0, 258, "k"], ["line", 2382.5, 8, 2382.5, 258, "k"], ["line", 2195, 133.0, 2445, 133.0, "k"], ["path", "M2195,8 H2445 V258 H2195 Z", "k"], ["t", 2507, 133.0, "1 m", "r", 28], ["t", 2320.0, 286, "1 m", "r", 28]]}],
+    ["Color the garden green: 3 columns wide and 1 row tall. How many parts is it?", {"k": "own", "crop": [2000, 0, 640, 336], "marks": [["fill", 2195, 8, 187.5, 125.0, "g"], ["line", 2257.5, 8, 2257.5, 258, "k"], ["line", 2320.0, 8, 2320.0, 258, "k"], ["line", 2382.5, 8, 2382.5, 258, "k"], ["line", 2195, 133.0, 2445, 133.0, "k"], ["path", "M2195,8 H2445 V258 H2195 Z", "k"], ["line", 2198, 271, 2379.5, 271, "g"], ["line", 2182, 11, 2182, 130.0, "g"], ["t", 2288.75, 306, "3/4 m", "k", 28], ["t", 2127, 70.5, "1/2 m", "k", 28], ["t", 2507, 133.0, "1 m", "r", 28]]}],
+    ["The garden is 3 parts. Cut them out. Share them into 3 equal groups. How many parts in 1 group?", {"k": "own", "crop": [2000, 0, 640, 336], "marks": [["fill", 2195, 8, 187.5, 125.0, "g"], ["line", 2257.5, 8, 2257.5, 258, "k"], ["line", 2320.0, 8, 2320.0, 258, "k"], ["line", 2382.5, 8, 2382.5, 258, "k"], ["line", 2195, 133.0, 2445, 133.0, "k"], ["path", "M2195,8 H2445 V258 H2195 Z", "k"], ["line", 2198, 271, 2379.5, 271, "g"], ["line", 2182, 11, 2182, 130.0, "g"], ["t", 2288.75, 306, "3/4 m", "k", 28], ["t", 2127, 70.5, "1/2 m", "k", 28], ["t", 2507, 133.0, "1 m", "r", 28], ["path", "M2200.0,13 H2252.5 V128.0 H2200.0 Z", "r"], ["path", "M2262.5,13 H2315.0 V128.0 H2262.5 Z", "r"], ["path", "M2325.0,13 H2377.5 V128.0 H2325.0 Z", "r"]]}],
+    ["1 part in each group. Flowers cover 2 groups. Put flowers there. What fraction of the square is it?", {"k": "own", "crop": [2000, 0, 640, 336], "marks": [["fill", 2195, 8, 187.5, 125.0, "g"], ["line", 2257.5, 8, 2257.5, 258, "k"], ["line", 2320.0, 8, 2320.0, 258, "k"], ["line", 2382.5, 8, 2382.5, 258, "k"], ["line", 2195, 133.0, 2445, 133.0, "k"], ["path", "M2195,8 H2445 V258 H2195 Z", "k"], ["line", 2198, 271, 2379.5, 271, "g"], ["line", 2182, 11, 2182, 130.0, "g"], ["t", 2288.75, 306, "3/4 m", "k", 28], ["t", 2127, 70.5, "1/2 m", "k", 28], ["t", 2507, 133.0, "1 m", "r", 28], ["path", "M2200.0,13 H2252.5 V128.0 H2200.0 Z", "r"], ["path", "M2262.5,13 H2315.0 V128.0 H2262.5 Z", "r"], ["path", "M2325.0,13 H2377.5 V128.0 H2325.0 Z", "r"]]}]
+   ],
+   "see": [
+    ["Read about the garden. It is 3/4 m by 1/2 m. Flowers cover 2/3 of it.", {"k": "own", "marks": []}],
+    ["Draw a square of 1 m by 1 m. Color the garden. How many parts in all? How many are garden?", {"k": "own", "crop": [2000, 0, 640, 336], "marks": [["fill", 2195, 8, 187.5, 125.0, "g"], ["line", 2257.5, 8, 2257.5, 258, "k"], ["line", 2320.0, 8, 2320.0, 258, "k"], ["line", 2382.5, 8, 2382.5, 258, "k"], ["line", 2195, 133.0, 2445, 133.0, "k"], ["path", "M2195,8 H2445 V258 H2195 Z", "k"], ["line", 2198, 271, 2379.5, 271, "g"], ["line", 2182, 11, 2182, 130.0, "g"], ["t", 2288.75, 306, "3/4 m", "k", 28], ["t", 2127, 70.5, "1/2 m", "k", 28], ["t", 2507, 133.0, "1 m", "r", 28]]}],
+    ["There are 8 parts. 3 are garden: 3/8 of a square meter. Now cut the garden into thirds. 3 parts ÷ 3 = ?", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28]]}, {"k": "eq", "rows": ["3 parts ÷ 3 = ?"]}]],
+    ["Each red part is 1 third of the garden. How many parts do 2 thirds make?", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28], ["path", "M2200.0,13 H2242.5 V108.0 H2200.0 Z", "r"], ["path", "M2252.5,13 H2295.0 V108.0 H2252.5 Z", "r"], ["path", "M2305.0,13 H2347.5 V108.0 H2305.0 Z", "r"]]}, {"k": "eq", "rows": ["2 × 1 part = ?"]}]],
+    ["So color the flowers. Write them as a fraction of the 8 parts. Make it simpler.", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28], ["path", "M2200.0,13 H2242.5 V108.0 H2200.0 Z", "r"], ["path", "M2252.5,13 H2295.0 V108.0 H2252.5 Z", "r"], ["path", "M2305.0,13 H2347.5 V108.0 H2305.0 Z", "r"]]}, {"k": "eq", "rows": ["?/8 = ?/?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
+   ]
+  }
  }
 }

@@ -196,5 +196,346 @@
    "That is backward."
   ],
   "answer": "backward (circle backwards)"
+ },
+ "pre-2": {
+  "goal": "We find: which arrow points left.",
+  "steps": [
+   "Hold up the left hand. It makes an L.",
+   "Arrow A points to the other side.",
+   "So arrow B points left. Circle B."
+  ],
+  "why": "Left is the side of the L-hand.",
+  "say": [
+   "My left hand makes an L.",
+   "Arrow B points left."
+  ],
+  "answer": "Arrow B points left.",
+  "pic": {
+   "fp": "auhqcf",
+   "see": [
+    ["Look at arrow A. Look at arrow B.", {"k": "own", "crop": [-90, -6, 304, 140]}],
+    ["Hold up your left hand. It makes an L. This side is left.", {"k": "own", "marks": [["path", "M-66 72V24Q-65 14 -59 14Q-53 14 -52 24V54H-32Q-23 55 -23 61Q-23 67 -32 68H-40V94H-66Z", "r"], ["t", -46, 112, "left", "r", 24]], "crop": [-90, -6, 304, 140]}],
+    ["So find the arrow that points to the left side. Circle A or B.", {"k": "own", "marks": [["path", "M-66 72V24Q-65 14 -59 14Q-53 14 -52 24V54H-32Q-23 55 -23 61Q-23 67 -32 68H-40V94H-66Z", "r"], ["t", -46, 112, "left", "r", 24]], "crop": [-90, -6, 304, 140]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the route to the house.",
+  "steps": [
+   "The arrow faces right. Count 2 squares forwards.",
+   "At the corner, turn left. Now face up.",
+   "Count the squares from the corner to the house.",
+   "So move 2 squares, turn left, then move 3 squares."
+  ],
+  "why": "Forwards is the way you face. A turn changes the way you face.",
+  "say": [
+   "Move 2 squares forwards.",
+   "Turn left.",
+   "Move 3 squares forwards."
+  ],
+  "answer": "Move 2 squares forwards, turn left, move 3 squares forwards.",
+  "pic": {
+   "fp": "mn4pyl",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 195.0H65.0V251.0H9.0Z", "g"]]}],
+    ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 194.0, 58.0, 58.0, "w"], ["fill", 145.4008, 207.4008, 31.198400000000003, 31.198400000000003, "w"], ["path", "M138.06 223.0A22.94 22.94 0 1 1 183.94 223.0A22.94 22.94 0 1 1 138.06 223.0Z", "b"], ["arrow", 146.12, 223.0, 175.88, 223.0, "b"], ["t", 80.4, 204.4, "1", "b", 22]]}],
+    ["Turn to face the house. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 194.0, 58.0, 58.0, "w"], ["fill", 145.4008, 207.4008, 31.198400000000003, 31.198400000000003, "w"], ["path", "M138.06 223.0A22.94 22.94 0 1 1 183.94 223.0A22.94 22.94 0 1 1 138.06 223.0Z", "b"], ["arrow", 161.0, 237.88, 161.0, 208.12, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["Walk to the house. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 194.0, 58.0, 58.0, "w"], ["fill", 145.4008, 145.4008, 31.198400000000003, 31.198400000000003, "w"], ["path", "M138.06 161.0A22.94 22.94 0 1 1 183.94 161.0A22.94 22.94 0 1 1 138.06 161.0Z", "b"], ["arrow", 161.0, 175.88, 161.0, 146.12, "b"], ["t", 137.4, 138.7, "1", "b", 17], ["t", 161.0, -7.6, "?", "o", 22]], "crop": [-4, -34, 268, 298]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the house.", {"k": "own", "marks": [["path", "M9.0 195.0H65.0V251.0H9.0Z", "g"], ["path", "M133.0 9.0H189.0V65.0H133.0Z", "g"]]}],
+    ["The arrow at the start shows forwards. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 61.8, 223.0, 161.0, 223.0, "r"]]}],
+    ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 61.8, 223.0, 161.0, 223.0, "r"], ["t", 80.4, 204.4, "1", "b", 22], ["t", 142.4, 201.9, "?", "o", 22]]}],
+    ["Now the route turns to the house. Is it left or right?", [{"k": "own", "marks": [["arrow", 61.8, 223.0, 161.0, 223.0, "r"], ["arrow", 161.0, 223.0, 161.0, 161.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["So count from the corner to the house. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 142.4, 142.4, "1", "b", 22], ["t", 161.0, -7.6, "?", "o", 22]], "crop": [-4, -34, 268, 298], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the route to the school.",
+  "steps": [
+   "The arrow faces up. Count 2 squares forwards.",
+   "At the corner, turn right. Now face right.",
+   "Count the squares from the corner to the school.",
+   "So move 2 squares, turn right, then move 3 squares."
+  ],
+  "why": "Forwards is the way you face. A turn changes the way you face.",
+  "say": [
+   "Move 2 squares forwards.",
+   "Turn right.",
+   "Move 3 squares forwards."
+  ],
+  "answer": "Move 2 squares forwards, turn right, move 3 squares forwards.",
+  "pic": {
+   "fp": "12tw8tw",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"]]}],
+    ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 22.3944, 22.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 39.0A24.419999999999998 24.419999999999998 0 1 1 63.42 39.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 39.0Z", "b"], ["arrow", 39.0, 54.84, 39.0, 23.16, "b"], ["t", 19.2, 85.2, "1", "b", 24]]}],
+    ["Turn to face the school. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 22.3944, 22.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 39.0A24.419999999999998 24.419999999999998 0 1 1 63.42 39.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 39.0Z", "b"], ["arrow", 23.16, 39.0, 54.84, 39.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["Walk to the school. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 88.3944, 22.3944, 33.2112, 33.2112, "w"], ["path", "M80.58 39.0A24.419999999999998 24.419999999999998 0 1 1 129.42 39.0A24.419999999999998 24.419999999999998 0 1 1 80.58 39.0Z", "b"], ["arrow", 89.16, 39.0, 120.84, 39.0, "b"], ["t", 79.9, 15.2, "1", "b", 18], ["t", 237.0, -8.5, "?", "o", 24]], "crop": [-4, -34, 284, 248]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the school.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"], ["path", "M207.0 9.0H267.0V69.0H207.0Z", "g"]]}],
+    ["The arrow at the start shows forwards. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 39.0, "r"]]}],
+    ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 39.0, "r"], ["t", 19.2, 85.2, "1", "b", 24], ["t", 60.1, 58.8, "?", "o", 24]]}],
+    ["Now the route turns to the school. Is it left or right?", [{"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 39.0, "r"], ["arrow", 39.0, 39.0, 105.0, 39.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["So count from the corner to the school. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 85.2, 19.2, "1", "b", 24], ["t", 237.0, -8.5, "?", "o", 24]], "crop": [-4, -34, 284, 248], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the route to the tree.",
+  "steps": [
+   "The arrow faces up. Count 1 square forwards.",
+   "At the corner, turn right. Now face right.",
+   "Count the squares from the corner to the tree.",
+   "So move 1 square, turn right, then move 2 squares."
+  ],
+  "why": "Forwards is the way you face. A turn changes the way you face.",
+  "say": [
+   "Move 1 square forwards.",
+   "Turn right.",
+   "Move 2 squares forwards."
+  ],
+  "answer": "Move 1 square forwards, turn right, move 2 squares forwards.",
+  "pic": {
+   "fp": "kjadwk",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 89.0H83.0V163.0H9.0Z", "g"]]}],
+    ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 88.0, 76.0, 76.0, "w"], ["fill", 25.871999999999996, 25.871999999999996, 40.25600000000001, 40.25600000000001, "w"], ["path", "M16.4 46.0A29.6 29.6 0 1 1 75.6 46.0A29.6 29.6 0 1 1 16.4 46.0Z", "b"], ["arrow", 46.0, 65.2, 46.0, 26.8, "b"]]}],
+    ["Turn to face the tree. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 88.0, 76.0, 76.0, "w"], ["fill", 25.871999999999996, 25.871999999999996, 40.25600000000001, 40.25600000000001, "w"], ["path", "M16.4 46.0A29.6 29.6 0 1 1 75.6 46.0A29.6 29.6 0 1 1 16.4 46.0Z", "b"], ["arrow", 26.8, 46.0, 65.2, 46.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["Walk to the tree. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 88.0, 76.0, 76.0, "w"], ["fill", 105.872, 25.871999999999996, 40.25600000000001, 40.25600000000001, "w"], ["path", "M96.4 46.0A29.6 29.6 0 1 1 155.6 46.0A29.6 29.6 0 1 1 96.4 46.0Z", "b"], ["arrow", 106.8, 46.0, 145.2, 46.0, "b"], ["t", 95.6, 17.2, "1", "b", 22], ["t", 206.0, -11.6, "?", "o", 29]], "crop": [-4, -34, 260, 210]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the tree.", {"k": "own", "marks": [["path", "M9.0 89.0H83.0V163.0H9.0Z", "g"], ["path", "M169.0 9.0H243.0V83.0H169.0Z", "g"]]}],
+    ["The arrow at the start shows forwards. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 46.0, 94.0, 46.0, 46.0, "r"]]}],
+    ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 46.0, 94.0, 46.0, 46.0, "r"], ["t", 71.6, 70.0, "?", "o", 29]]}],
+    ["Now the route turns to the tree. Is it left or right?", [{"k": "own", "marks": [["arrow", 46.0, 94.0, 46.0, 46.0, "r"], ["arrow", 46.0, 46.0, 126.0, 46.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["So count from the corner to the tree. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 102.0, 22.0, "1", "b", 29], ["t", 206.0, -11.6, "?", "o", 29]], "crop": [-4, -34, 260, 210], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the route to the house.",
+  "steps": [
+   "The arrow faces right. Count 2 squares forwards.",
+   "At the corner, turn left. Now face up.",
+   "Count the squares from the corner to the house.",
+   "So move 2 squares, turn left, then move 2 squares."
+  ],
+  "why": "Forwards is the way you face. A turn changes the way you face.",
+  "say": [
+   "Move 2 squares forwards.",
+   "Turn left.",
+   "Move 2 squares forwards."
+  ],
+  "answer": "Move 2 squares forwards, turn left, move 2 squares forwards.",
+  "pic": {
+   "fp": "g1eeba",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"]]}],
+    ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 181.0A25.9 25.9 0 1 1 206.9 181.0A25.9 25.9 0 1 1 155.1 181.0Z", "b"], ["arrow", 164.2, 181.0, 197.8, 181.0, "b"], ["t", 90.0, 160.0, "1", "b", 25]]}],
+    ["Turn to face the house. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 181.0A25.9 25.9 0 1 1 206.9 181.0A25.9 25.9 0 1 1 155.1 181.0Z", "b"], ["arrow", 181.0, 197.8, 181.0, 164.2, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["Walk to the house. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 93.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 111.0A25.9 25.9 0 1 1 206.9 111.0A25.9 25.9 0 1 1 155.1 111.0Z", "b"], ["arrow", 181.0, 127.8, 181.0, 94.2, "b"], ["t", 154.4, 85.8, "1", "b", 19], ["t", 181.0, -9.4, "?", "o", 25]], "crop": [-4, -34, 300, 260]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the house.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"], ["path", "M149.0 9.0H213.0V73.0H149.0Z", "g"]]}],
+    ["The arrow at the start shows forwards. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"]]}],
+    ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"], ["t", 90.0, 160.0, "1", "b", 25], ["t", 160.0, 157.2, "?", "o", 25]]}],
+    ["Now the route turns to the house. Is it left or right?", [{"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"], ["arrow", 181.0, 181.0, 181.0, 111.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["So count from the corner to the house. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 160.0, 90.0, "1", "b", 25], ["t", 181.0, -9.4, "?", "o", 25]], "crop": [-4, -34, 300, 260], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the route to the star.",
+  "steps": [
+   "The arrow faces up. Count 1 square forwards.",
+   "At the corner, turn right. Now face right.",
+   "Count the squares from the corner to the star.",
+   "So move 1 square, turn right, then move 3 squares."
+  ],
+  "why": "Forwards is the way you face. A turn changes the way you face.",
+  "say": [
+   "Move 1 square forwards.",
+   "Turn right.",
+   "Move 3 squares forwards."
+  ],
+  "answer": "Move 1 square forwards, turn right, move 3 squares forwards.",
+  "pic": {
+   "fp": "8p85ov",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"]]}],
+    ["Walk to the end of the orange arrow. Count each square.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 22.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 105.0A24.419999999999998 24.419999999999998 0 1 1 63.42 105.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 105.0Z", "b"], ["arrow", 39.0, 120.84, 39.0, 89.16, "b"]]}],
+    ["Turn to face the star. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 22.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 105.0A24.419999999999998 24.419999999999998 0 1 1 63.42 105.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 105.0Z", "b"], ["arrow", 23.16, 105.0, 54.84, 105.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["Walk to the star. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 88.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M80.58 105.0A24.419999999999998 24.419999999999998 0 1 1 129.42 105.0A24.419999999999998 24.419999999999998 0 1 1 80.58 105.0Z", "b"], ["arrow", 89.16, 105.0, 120.84, 105.0, "b"], ["t", 79.9, 81.2, "1", "b", 18], ["t", 237.0, 65.4, "?", "o", 24]], "crop": [-4, -34, 284, 248]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the star.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"], ["path", "M207.0 75.0H267.0V135.0H207.0Z", "g"]]}],
+    ["The arrow at the start shows forwards. Trace the orange arrow.", {"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 105.0, "r"]]}],
+    ["Count the squares it moves. Do not count the start.", {"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 105.0, "r"], ["t", 60.1, 124.8, "?", "o", 24]]}],
+    ["Draw an arrow to the star. Is it a left turn or a right turn?", [{"k": "own", "marks": [["arrow", 39.0, 144.6, 39.0, 105.0, "r"], ["arrow", 39.0, 105.0, 223.8, 105.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
+    ["So count from the corner to the star. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["arrow", 39.0, 105.0, 223.8, 105.0, "b"], ["t", 85.2, 85.2, "1", "b", 24], ["t", 237.0, 65.4, "?", "o", 24]], "crop": [-4, -34, 284, 248], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: where the route goes.",
+  "steps": [
+   "The arrow faces right. Move 1 square right.",
+   "Turn left. Now face up.",
+   "Count 2 squares forwards.",
+   "So draw 1 square right, then 2 squares up. Stop in the top row."
+  ],
+  "why": "A turn changes which way is forwards.",
+  "say": [
+   "Move 1 square forwards.",
+   "Turn left.",
+   "Move 2 squares forwards."
+  ],
+  "answer": "The route goes 1 square right, then 2 squares up. It stops in the top row.",
+  "pic": {
+   "fp": "3t700w",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}],
+    ["Move 1 square forwards.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 96.72, 186.0, 131.28, 186.0, "b"], ["arrow", 20.4, 186.0, 83.8, 186.0, "r"]]}],
+    ["Turn left. Stay in the same square.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 114.0, 203.28, 114.0, 168.72, "b"]]}],
+    ["Move 2 squares forwards. Count: 1, ... Where do you stop?", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 95.8848, 36.2304, 36.2304, "w"], ["path", "M87.36 114.0A26.64 26.64 0 1 1 140.64 114.0A26.64 26.64 0 1 1 87.36 114.0Z", "b"], ["arrow", 114.0, 131.28, 114.0, 96.72, "b"], ["t", 86.6, 88.1, "1", "b", 20]]}]
+   ],
+   "see": [
+    ["Point to the start. The arrow shows forwards.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}],
+    ["Step 1: move 1 square forwards. Draw an arrow.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 92.4, 164.4, "1", "b", 26]]}],
+    ["Step 2: turn left. Which way is forwards now?", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 114.0, 114.0, "?", "o", 34], ["t", 186.0, 186.0, "?", "o", 34]]}],
+    ["Step 3: move 2 squares. Draw the first one.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}],
+    ["So draw 1 more square. Then stop.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}]
+   ]
+  },
+  "note": "The route does not end at the tree. The tree is only on the grid."
+ },
+ "youdo-4": {
+  "goal": "We find: the route to the star.",
+  "steps": [
+   "The arrow faces up. Move 2 squares up.",
+   "Turn right. Now face right.",
+   "Count 3 squares forwards.",
+   "So draw 2 squares up, then 3 squares right. It stops at the star."
+  ],
+  "why": "A turn changes which way is forwards.",
+  "say": [
+   "Move 2 squares forwards.",
+   "Turn right.",
+   "Move 3 squares forwards."
+  ],
+  "answer": "The route goes 2 squares up, then 3 squares right to the star.",
+  "pic": {
+   "fp": "dj9scw",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 207.0H69.0V267.0H9.0Z", "g"]]}],
+    ["Move 2 squares forwards. Count: 1, 2.", {"k": "own", "marks": [["fill", 8.0, 206.0, 62.0, 62.0, "w"], ["fill", 22.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 105.0A24.419999999999998 24.419999999999998 0 1 1 63.42 105.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 105.0Z", "b"], ["arrow", 39.0, 120.84, 39.0, 89.16, "b"], ["t", 19.2, 151.2, "1", "b", 24], ["t", 13.9, 81.2, "2", "b", 18]]}],
+    ["Turn right. Stay in the same square.", {"k": "own", "marks": [["fill", 8.0, 206.0, 62.0, 62.0, "w"], ["fill", 22.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M14.580000000000002 105.0A24.419999999999998 24.419999999999998 0 1 1 63.42 105.0A24.419999999999998 24.419999999999998 0 1 1 14.580000000000002 105.0Z", "b"], ["arrow", 23.16, 105.0, 54.84, 105.0, "b"]]}],
+    ["Move 3 squares forwards. Count: 1, ... Do you get to the star?", {"k": "own", "marks": [["fill", 8.0, 206.0, 62.0, 62.0, "w"], ["fill", 88.3944, 88.3944, 33.2112, 33.2112, "w"], ["path", "M80.58 105.0A24.419999999999998 24.419999999999998 0 1 1 129.42 105.0A24.419999999999998 24.419999999999998 0 1 1 80.58 105.0Z", "b"], ["arrow", 89.16, 105.0, 120.84, 105.0, "b"], ["t", 79.9, 81.2, "1", "b", 18]]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the star.", {"k": "own", "marks": [["path", "M9.0 207.0H69.0V267.0H9.0Z", "g"], ["path", "M207.0 75.0H267.0V135.0H207.0Z", "g"]]}],
+    ["Step 1: move 2 squares forwards. Draw an arrow.", {"k": "own", "marks": [["arrow", 39.0, 210.6, 39.0, 105.0, "r"], ["t", 19.2, 151.2, "1", "b", 24], ["t", 19.2, 85.2, "2", "b", 24]]}],
+    ["Step 2: turn right. Which way is forwards now?", {"k": "own", "marks": [["arrow", 39.0, 210.6, 39.0, 105.0, "r"], ["t", 105.0, 105.0, "?", "o", 34], ["t", 39.0, 39.0, "?", "o", 34]]}],
+    ["Step 3: move 3 squares. Draw the first one.", {"k": "own", "marks": [["arrow", 39.0, 210.6, 39.0, 105.0, "r"], ["arrow", 39.0, 105.0, 105.0, 105.0, "b"], ["t", 85.2, 85.2, "1", "b", 24]]}],
+    ["So keep going. Draw the last 2 squares.", {"k": "own", "marks": [["arrow", 39.0, 210.6, 39.0, 105.0, "r"], ["arrow", 39.0, 105.0, 105.0, 105.0, "b"], ["t", 85.2, 85.2, "1", "b", 24], ["t", 171.0, 105.0, "?", "o", 34]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does Amna get to the house?",
+  "steps": [
+   "Turn left: face up. Move 2 squares up.",
+   "Turn right: face right.",
+   "Move 2 squares right. Look where Amna stops.",
+   "So Amna stops at the house. Circle Yes."
+  ],
+  "why": "We follow each step. A turn changes which way is forwards.",
+  "say": [
+   "Turn left. Move 2 squares.",
+   "Turn right. Move 2 squares.",
+   "Amna gets to the house."
+  ],
+  "answer": "Yes. Amna goes 2 squares up, then 2 squares right. That is the house.",
+  "pic": {
+   "fp": "f8mitw",
+   "make": [
+    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"]]}],
+    ["Do what Amna says. Turn left.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 181.0A25.9 25.9 0 1 1 66.9 181.0A25.9 25.9 0 1 1 15.100000000000001 181.0Z", "b"], ["arrow", 41.0, 197.8, 41.0, 164.2, "b"]]}],
+    ["Move 2 squares forwards. Count: 1, 2.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 23.387999999999998, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 41.0A25.9 25.9 0 1 1 66.9 41.0A25.9 25.9 0 1 1 15.100000000000001 41.0Z", "b"], ["arrow", 41.0, 57.8, 41.0, 24.2, "b"], ["t", 20.0, 90.0, "1", "b", 25], ["t", 14.4, 15.8, "2", "b", 19]]}],
+    ["Turn right. Move 2 squares forwards. Where do you stop?", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 23.387999999999998, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 41.0A25.9 25.9 0 1 1 66.9 41.0A25.9 25.9 0 1 1 15.100000000000001 41.0Z", "b"], ["arrow", 24.2, 41.0, 57.8, 41.0, "b"], ["t", 90, 20, "1", "b", 25]]}]
+   ],
+   "see": [
+    ["Point to the start. Point to the house.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"], ["path", "M149.0 9.0H213.0V73.0H149.0Z", "g"]]}],
+    ["Turn left at the start. Now forwards is up.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 181.0A25.9 25.9 0 1 1 66.9 181.0A25.9 25.9 0 1 1 15.100000000000001 181.0Z", "b"], ["arrow", 41.0, 197.8, 41.0, 164.2, "b"]]}],
+    ["Move 2 squares forwards. Draw an arrow.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 181.0A25.9 25.9 0 1 1 66.9 181.0A25.9 25.9 0 1 1 15.100000000000001 181.0Z", "b"], ["arrow", 41.0, 197.8, 41.0, 164.2, "b"], ["arrow", 41.0, 153.0, 41.0, 41.0, "r"], ["t", 20.0, 90.0, "1", "b", 25], ["t", 20.0, 20.0, "2", "b", 25]]}],
+    ["Turn right. Now move 2 squares. Draw the first one.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 181.0A25.9 25.9 0 1 1 66.9 181.0A25.9 25.9 0 1 1 15.100000000000001 181.0Z", "b"], ["arrow", 41.0, 197.8, 41.0, 164.2, "b"], ["arrow", 41.0, 153.0, 41.0, 41.0, "r"], ["arrow", 41.0, 41.0, 111.0, 41.0, "b"], ["t", 90.0, 20.0, "1", "b", 25]]}],
+    ["So draw 1 more square. Is it the house? Circle Yes or No.", [{"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 23.387999999999998, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M15.100000000000001 181.0A25.9 25.9 0 1 1 66.9 181.0A25.9 25.9 0 1 1 15.100000000000001 181.0Z", "b"], ["arrow", 41.0, 197.8, 41.0, 164.2, "b"], ["arrow", 41.0, 153.0, 41.0, 41.0, "r"], ["arrow", 41.0, 41.0, 111.0, 41.0, "b"], ["t", 90.0, 20.0, "1", "b", 25]], "h": 300}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: do 2 quarter turns left always make a half turn?",
+  "steps": [
+   "Start up. Turn left, then left again. It points down.",
+   "Start right. Turn left 2 times. It points left.",
+   "Each time it points the opposite way.",
+   "So 2 quarter turns left always make a half turn. Circle always."
+  ],
+  "why": "A half turn is 2 quarter turns. The start does not matter.",
+  "say": [
+   "Turn left. Turn left again.",
+   "It points the opposite way.",
+   "It is always a half turn."
+  ],
+  "answer": "Always. 2 quarter turns left make a half turn.",
+  "pic": {
+   "fp": "nt506g",
+   "make": [
+    ["Put an arrow card on the table. It points up.", {"k": "own", "crop": [0, 0, 130, 148]}],
+    ["Turn it left. This is a quarter turn left.", {"k": "own", "crop": [0, 0, 250, 148]}],
+    ["Turn it left again. Does it point the opposite way now?", {"k": "own", "crop": [0, 0, 528, 148]}],
+    ["Try a new start. Point it right. Turn it left 2 times.", {"k": "own", "marks": [["path", "M1106.0 52.0L1070.8 76.8L1070.8 60.8L1026.0 60.8L1026.0 43.2L1070.8 43.2L1070.8 27.2Z", "b"], ["t", 1066, 122, "start", "n", 20], ["path", "M1264.0 12.0L1288.8 47.2L1272.8 47.2L1272.8 92.0L1255.2 92.0L1255.2 47.2L1239.2 47.2Z", "b"], ["t", 1264, 122, "1 turn left", "n", 20], ["t", 1462, 52, "?", "o", 48], ["t", 1462, 122, "2 turns left", "n", 20]], "crop": [1000, -6, 528, 144]}]
+   ],
+   "see": [
+    ["Look at the 2 turns. Find Before and After.", {"k": "own"}],
+    ["First turn: from up, turn left. Where does it point?", {"k": "own", "marks": [["path", "M2 -2H248V144H2Z", "b"]], "crop": [-4, -8, 536, 160]}],
+    ["Second turn: turn left again. Look at the first arrow and the last arrow.", {"k": "own", "marks": [["path", "M282 -2H524V144H282Z", "b"], ["ring", 26, 4, 76, 100]], "crop": [-4, -8, 536, 160]}],
+    ["Try a new start: point right. Turn left, then left again. Is it opposite?", [{"k": "own", "h": 130}, {"k": "own", "marks": [["path", "M1106.0 52.0L1070.8 76.8L1070.8 60.8L1026.0 60.8L1026.0 43.2L1070.8 43.2L1070.8 27.2Z", "b"], ["t", 1066, 122, "start", "n", 20], ["path", "M1264.0 12.0L1288.8 47.2L1272.8 47.2L1272.8 92.0L1255.2 92.0L1255.2 47.2L1239.2 47.2Z", "b"], ["t", 1264, 122, "1 turn left", "n", 20], ["path", "M1422.0 52.0L1457.2 27.2L1457.2 43.2L1502.0 43.2L1502.0 60.8L1457.2 60.8L1457.2 76.8Z", "b"], ["t", 1462, 122, "2 turns left", "n", 20]], "crop": [1000, -6, 528, 144]}]],
+    ["So does it work each time? Circle always, sometimes or never.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["always", "sometimes", "never"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is a quarter turn clockwise the same as a right turn?",
+  "steps": [
+   "Start up. Turn a quarter turn clockwise. It points right.",
+   "Start up again. Turn right.",
+   "It points right again.",
+   "So both turns are the same. Circle True."
+  ],
+  "why": "A right turn goes the same way as the clock hands.",
+  "say": [
+   "A quarter turn clockwise ends right.",
+   "A right turn ends right.",
+   "They are the same."
+  ],
+  "answer": "True. Both turns end the same way.",
+  "pic": {
+   "fp": "17h11hu",
+   "make": [
+    ["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090.0 12.0L1114.8 47.2L1098.8 47.2L1098.8 92.0L1081.2 92.0L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}],
+    ["Turn card 1 a quarter turn clockwise.", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}],
+    ["Turn card 2 to the right. Do they point the same way?", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]
+   ],
+   "see": [
+    ["Look at Before and After. The arrow turned clockwise.", {"k": "own"}],
+    ["Clock hands go clockwise. From 12 to 3 is a quarter turn.", [{"k": "own", "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["path", "M1000.0 -60.0A60 60 0 0 1 1059.3 -9.4", "r"], ["arrow", 1058.0, -15.5, 1060.0, -0.0, "r"], ["line", 1000, 0, 1000.0, -44.0, "r"], ["line", 1000, 0, 1044.0, -0.0, "r"]], "crop": [850, -108, 300, 216], "h": 250}]],
+    ["Now do a right turn. Face up. Then turn to your right side.", {"k": "own", "marks": [["fill", 140, 0, 130, 154, "w"], ["t", -20, 57, "left side", "n", 20], ["t", 142, 57, "right side", "n", 20]], "crop": [-80, 0, 282, 154]}],
+    ["So do both turns end the same way? Circle True or False.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

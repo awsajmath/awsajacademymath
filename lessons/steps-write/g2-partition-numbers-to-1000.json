@@ -368,5 +368,30 @@
    "3 tens is 30."
   ],
   "answer": "The 3 in 38 is worth 30."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams altogether.",
+  "steps": [
+   "Start with the coin worth the most: 25.",
+   "25 + 10 = 35.",
+   "Now count on 5.",
+   "So 35 + 5 = 40. There are 40 dirhams."
+  ],
+  "why": "Start with the coin worth the most. Then we count on less.",
+  "say": [
+   "Start with the biggest value.",
+   "25, 35, 40.",
+   "40 dirhams."
+  ],
+  "answer": "There are 40 dirhams.",
+  "pic": {
+   "fp": "1czu8vk",
+   "see": [
+    ["Read the value of each coin. The 25 dh coin is worth the most.", {"k": "own", "crop": [0, 0, 210, 104]}],
+    ["Start at 25. Count on 10 for the next coin. 25 + 10 = ?", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "?", "r", 24]], "crop": [0, 0, 210, 104]}],
+    ["25 + 10 = 35. Write 35 under the coin.", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "35", "b", 24]], "crop": [0, 0, 210, 104]}],
+    ["So count on 5 more. Write how many dirhams there are.", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "35", "b", 24], ["t", 177, 86, "?", "r", 24]], "crop": [0, 0, 210, 104]}]
+   ]
+  }
  }
 }

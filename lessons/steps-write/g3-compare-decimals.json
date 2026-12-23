@@ -312,15 +312,30 @@
    "Line up the decimal points.",
    "Ones: 0 and 0. The same.",
    "Tenths: 1 and 3. 1 tenth is less than 3 tenths.",
-   "So No. 1 tenth is less than 3 tenths, so 0.16 < 0.3."
+   "So circle No. 0.16 < 0.3."
   ],
-  "why": "0.3 has 3 tenths and 0.16 has only 1 tenth.",
+  "why": "The tenths come first. 0.3 has 3 tenths and 0.16 has only 1 tenth.",
   "say": [
    "Line up the decimal points.",
    "1 tenth is less than 3 tenths.",
    "Khadija is not right."
   ],
-  "answer": "No. 1 tenth is less than 3 tenths, so 0.16 < 0.3."
+  "answer": "No. 1 tenth is less than 3 tenths, so 0.16 < 0.3.",
+  "pic": {
+   "fp": "rm9xmt",
+   "make": [
+    ["Shade 0.16 on a hundred square. 1 column is 1 tenth. Then shade 6 more squares.", {"k": "sq100", "n": [16], "names": ["0.16"]}],
+    ["Shade 0.3 on another hundred square. Shade 3 columns.", {"k": "sq100", "n": [30], "names": ["0.3"]}],
+    ["Put them side by side. Which one has more shaded?", {"k": "sq100", "n": [16, 30], "names": ["0.16", "0.3"]}]
+   ],
+   "see": [
+    ["Read what Khadija says. Khadija looks at 16 and 3.", {"k": "own", "marks": [["ring", 10, 27, 39, 21], ["ring", 48, 47, 27, 20]]}],
+    ["Write both numbers in a chart. Line up the decimal points. The ones are the same.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["O"]}]],
+    ["Look at the tenths. Compare 1 tenth and 3 tenths.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["t"]}]],
+    ["Find both numbers on a number line. Which one is farther from 0?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 0.4, "step": 0.01, "lab": 0.1, "fmt": "d1", "pts": [[0.16, "0.16", "o"], [0.3, "0.3", "g"]]}]],
+    ["So circle Yes or No. Then write the tenths in the sentence.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No", "_ tenth is less than _ tenths"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a digit for 0.34 < 0.3? and a digit for 2.42 > 2.4?.",

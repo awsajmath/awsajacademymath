@@ -275,7 +275,23 @@
    "It is True."
   ],
   "answer": "True. 34 and 36 both have 3 tens, and 4 ones < 6 ones.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ptibzp",
+   "make": [
+    ["Build 34: 3 rods and 4 cubes.", {"k": "own", "crop": [0, 0, 180.5, 246]}],
+    ["Build 36: 3 rods and 6 cubes.", {"k": "own"}],
+    ["The rods are the same. Cover them.", {"k": "own", "marks": [["fill", 15, 16, 78, 158, "w"], ["path", "M16,17 h76 v156 h-76 Z", "k"], ["t", 54, 95, "30", "k", 46], ["fill", 224, 16, 78, 158, "w"], ["path", "M225,17 h76 v156 h-76 Z", "k"], ["t", 263, 95, "30", "k", 46]]}],
+    ["Look at the cubes. Which number has more?", {"k": "own", "marks": [["fill", 15, 16, 78, 158, "w"], ["path", "M16,17 h76 v156 h-76 Z", "k"], ["t", 54, 95, "30", "k", 46], ["fill", 224, 16, 78, 158, "w"], ["path", "M225,17 h76 v156 h-76 Z", "k"], ["t", 263, 95, "30", "k", 46], ["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"]]}]
+   ],
+   "see": [
+    ["Count the tens. 3 tens and 3 tens.", {"k": "own", "crop": [-4, -34, 390, 282], "marks": [["path", "M16,17 h76 v156 h-76 Z", "b"], ["path", "M225,17 h76 v156 h-76 Z", "b"], ["t", 54, -14, "3", "b", 35], ["t", 263, -14, "3", "b", 35]]}],
+    ["Count the ones. 4 ones and 6 ones.", {"k": "own", "crop": [-4, -34, 390, 282], "marks": [["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"], ["t", 115, -14, "4", "b", 35], ["t", 335, -14, "6", "b", 35]]}],
+    ["Match the ones. Are they the same?", [{"k": "own", "h": 170, "marks": [["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "34"], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "36"], ["cu", [[6, "r"]], {"per": 11}]]]]}]],
+    ["Which part tells you the greater number?", [{"k": "own", "crop": [0, 0, 379, 246]}, {"k": "gk", "p": [["opt", ["tens", "ones"]]]}]],
+    ["So check Amna's words. Circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "“The tens are the same. I compare the ones.”", "k", 24], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: <, > or = for 72 and 7 tens 5 ones.",
@@ -306,7 +322,23 @@
    "8 ones is less.",
    "It is False."
   ],
-  "answer": "False. 8 ones is less than 9 ones, so 38 < 39."
+  "answer": "False. 8 ones is less than 9 ones, so 38 < 39.",
+  "pic": {
+   "fp": "1fif592",
+   "make": [
+    ["Build 38: 3 rods and 8 cubes.", {"k": "own", "crop": [0, 0, 189.5, 246]}],
+    ["Build 39: 3 rods and 9 cubes.", {"k": "own"}],
+    ["The rods are the same. Cover them.", {"k": "own", "marks": [["fill", 14, 16, 78, 158, "w"], ["path", "M15,17 h76 v156 h-76 Z", "k"], ["t", 53, 95, "30", "k", 46], ["fill", 243, 16, 78, 158, "w"], ["path", "M244,17 h76 v156 h-76 Z", "k"], ["t", 282, 95, "30", "k", 46]]}],
+    ["Look at the cubes. Which number has more?", {"k": "own", "marks": [["fill", 14, 16, 78, 158, "w"], ["path", "M15,17 h76 v156 h-76 Z", "k"], ["t", 53, 95, "30", "k", 46], ["fill", 243, 16, 78, 158, "w"], ["path", "M244,17 h76 v156 h-76 Z", "k"], ["t", 282, 95, "30", "k", 46], ["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"]]}]
+   ],
+   "see": [
+    ["Read what Majid says: 38 is greater than 39.", [{"k": "own"}, {"k": "gk", "p": [["eq", "38 > 39 ?", 44]]}]],
+    ["Count the tens. 3 tens and 3 tens.", {"k": "own", "crop": [-4, -34, 408, 282], "marks": [["path", "M15,17 h76 v156 h-76 Z", "b"], ["path", "M244,17 h76 v156 h-76 Z", "b"], ["t", 53, -14, "3", "b", 35], ["t", 282, -14, "3", "b", 35]]}],
+    ["Count the ones. 8 ones and 9 ones.", {"k": "own", "crop": [-4, -34, 408, 282], "marks": [["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"], ["t", 125, -14, "8", "b", 35], ["t", 354, -14, "9", "b", 35]]}],
+    ["Match the ones. Which has 1 left?", [{"k": "own", "h": 170, "marks": [["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "38"], ["cu", [[8, "r"]], {"per": 11}]], ["row", ["t", "39"], ["cu", [[9, "r"]], {"per": 11}]]]]}]],
+    ["So check the sign. Circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "38 > 39", 44], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: a number between 54 and 58.",
@@ -368,5 +400,29 @@
    "2 is less than 7."
   ],
   "answer": "2 < 7."
+ },
+ "warm-2": {
+  "goal": "We find: which number the rods and cubes show.",
+  "steps": [
+   "Count the rods: 10, 20, 30. That is 3 tens.",
+   "There are 4 cubes. That is 4 ones.",
+   "Start at 30. Count on 4.",
+   "So 30 and 4 is 34. Circle a) 34."
+  ],
+  "why": "A rod is 10. A cube is 1.",
+  "say": [
+   "3 tens is 30.",
+   "4 ones is 4.",
+   "30 and 4 is 34."
+  ],
+  "answer": "a) 34. 3 tens and 4 ones is 34.",
+  "pic": {
+   "fp": "e9ywem",
+   "see": [
+    ["Count the rods in tens: 10, 20, 30.", {"k": "own", "crop": [-40, 0, 232, 200], "marks": [["t", 28, 190, "10", "b", 27], ["t", 54, 190, "20", "b", 27], ["t", 80, 190, "30", "b", 27]]}],
+    ["Count on the cubes: 31, 32, 33 ...", {"k": "own", "crop": [-40, 0, 232, 200], "marks": [["t", 28, 190, "10", "b", 27], ["t", 54, 190, "20", "b", 27], ["t", 80, 190, "30", "b", 27], ["t", 170, 172, "31", "b", 27], ["t", 170, 152, "32", "b", 27], ["t", 170, 132, "33", "b", 27], ["t", 170, 112, "?", "b", 27]]}],
+    ["So circle the number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["a) 34", "b) 43", "c) 7"]]]}]]
+   ]
+  }
  }
 }

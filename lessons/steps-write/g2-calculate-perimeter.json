@@ -354,5 +354,38 @@
    "Opposite sides are equal."
   ],
   "answer": "Opposite sides of a rectangle are equal."
+ },
+ "wedo-1": {
+  "goal": "We decide: who is right, Reem or Eman?",
+  "steps": [
+   "Perimeter is all the way around. The rectangle has 4 sides.",
+   "Reem added only 2 sides: 6 + 4 = 10.",
+   "Add all 4 sides: 6 + 4 + 6 + 4.",
+   "So 6 + 4 + 6 + 4 = 20. Eman is right. The perimeter is 20 cm. Reem added only 2 sides."
+  ],
+  "why": "A rectangle has 4 sides, so we add 4 numbers to go all the way around.",
+  "say": [
+   "Add all 4 sides.",
+   "All the way around is 20 cm.",
+   "Eman is right."
+  ],
+  "answer": "Eman is right. Reem added only 2 sides. 6 + 4 + 6 + 4 = 20 cm.",
+  "pic": {
+   "fp": "ydle9a",
+   "make": [
+    ["Cut 4 paper strips: 6 cm, 4 cm, 6 cm and 4 cm.", {"k": "bar", "rows": [{"parts": [[6, "6 cm", "b"]]}, {"parts": [[4, "4 cm", "r"]]}, {"parts": [[6, "6 cm", "b"]]}, {"parts": [[4, "4 cm", "r"]]}]}],
+    ["Put the strips around the rectangle, one on each side.", {"k": "own", "marks": [["path", "M12,48 L222,48", "b"], ["path", "M222,48 L222,188", "r"], ["path", "M222,188 L12,188", "b"], ["path", "M12,188 L12,48", "r"], ["t", 117, 212, "6 cm", "b", 28], ["t", -24, 118, "4 cm", "r", 28]], "crop": [-60, 0, 390, 236]}],
+    ["Reem used only 2 strips. Put these 2 strips in a line.", {"k": "bar", "rows": [{"lab": "Reem", "top": "6 + 4 = 10 cm", "parts": [[6, "6 cm", "b"], [4, "4 cm", "r"]]}]}],
+    ["Eman used all 4 strips. Put them in a line. Which line goes all the way around?", {"k": "bar", "rows": [{"lab": "Reem", "parts": [[6, "6 cm", "b"], [4, "4 cm", "r"]]}, {"lab": "Eman", "parts": [[6, "6 cm", "b"], [4, "4 cm", "r"], [6, "6 cm", "b"], [4, "4 cm", "r"]], "under": [[0, 3, "? cm"]]}]}]
+   ],
+   "see": [
+    ["Perimeter is the distance all the way around a shape. Trace all the sides.", {"k": "own", "marks": [["path", "M12,48 L222,48 L222,188 L12,188 Z", "g"]], "crop": [-60, 0, 390, 236]}],
+    ["Opposite sides are the same length. Write 6 cm and 4 cm on the other sides.", {"k": "own", "marks": [["t", 117, 212, "6 cm", "b", 28], ["t", -24, 118, "4 cm", "r", 28]], "crop": [-60, 0, 390, 236]}],
+    ["Reem added only 2 sides: 6 + 4 = ?", {"k": "own", "marks": [["path", "M12,48 L222,48", "b"], ["path", "M222,48 L222,188", "r"], ["t", 117, 212, "6 cm", "b", 28], ["t", -24, 118, "4 cm", "r", 28], ["t", 117, 118, "6 + 4 = ?", "n", 28]], "crop": [-60, 0, 390, 236]}],
+    ["6 + 4 = 10. Look: 2 sides have no color.", {"k": "own", "marks": [["path", "M12,48 L222,48", "b"], ["path", "M222,48 L222,188", "r"], ["t", 117, 212, "6 cm", "b", 28], ["t", -24, 118, "4 cm", "r", 28], ["t", 117, 118, "6 + 4 = 10", "n", 28]], "crop": [-60, 0, 390, 236]}],
+    ["Eman added all 4 sides: 6 + 4 + 6 + 4. Work it out.", [{"k": "own", "marks": [["path", "M12,48 L222,48", "b"], ["path", "M222,48 L222,188", "r"], ["path", "M222,188 L12,188", "b"], ["path", "M12,188 L12,48", "r"], ["t", 117, 212, "6 cm", "b", 28], ["t", -24, 118, "4 cm", "r", 28]], "crop": [-60, 0, 390, 236]}, {"k": "eq", "rows": ["6 + 4 + 6 + 4 = ?"]}]],
+    ["So circle the name of the person who is right. Write why.", [{"k": "own", "marks": [["path", "M12,48 L222,48", "b"], ["path", "M222,48 L222,188", "r"], ["path", "M222,188 L12,188", "b"], ["path", "M12,188 L12,48", "r"], ["t", 117, 222, "6 cm", "b", 28], ["t", -50, 118, "4 cm", "r", 28]], "crop": [-110, 0, 500, 250], "h": 170}, {"k": "cards", "items": [["Reem", "10 cm"], ["Eman", "20 cm"]]}]]
+   ]
+  }
  }
 }

@@ -323,5 +323,63 @@
    "2 quarters make a half turn."
   ],
   "answer": "True, True, False. 2 quarter turns make a half turn."
+ },
+ "pre-2": {
+  "goal": "We find: how many quarters make 1 whole circle.",
+  "steps": [
+   "The parts are all the same size.",
+   "Each part is 1 quarter.",
+   "Go around the circle. Count every quarter.",
+   "So 4 quarters make 1 whole circle."
+  ],
+  "why": "A quarter is 1 of 4 equal parts, so 4 quarters fill the circle.",
+  "say": [
+   "Each part is 1 quarter.",
+   "1, 2, 3, 4.",
+   "4 quarters make 1 whole."
+  ],
+  "answer": "4 quarters make 1 whole circle.",
+  "pic": {
+   "fp": "1c2kmkr",
+   "see": [
+    ["Look at the circle. 2 lines cut it into parts. All the parts are the same size.", {"k": "own"}],
+    ["Look at 1 part. This part is 1 quarter of the circle.", {"k": "own", "marks": [["path", "M78,78 V8 A70,70 0 0 1 148,78 Z", "r"], ["t", 104, 52, "1", "b", 30]]}],
+    ["Go around the circle. The next part is quarter 2.", {"k": "own", "marks": [["path", "M78,78 H148 A70,70 0 0 1 78,148 Z", "r"], ["t", 104, 52, "1", "b", 30], ["t", 104, 104, "2", "b", 30]]}],
+    ["So count on until you are back at the start. Write how many quarters.", {"k": "own", "marks": [["t", 104, 52, "1", "b", 30], ["t", 104, 104, "2", "b", 30], ["t", 52, 52, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Wafa right about the 2 half turns?",
+  "steps": [
+   "A half turn is 2 quarter turns.",
+   "Clockwise: N, E, S. It stops at S.",
+   "Counterclockwise: N, W, S. It stops at S.",
+   "So circle Yes. Both half turns stop at the same place, S."
+  ],
+  "why": "A half turn always faces the opposite way.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "Both arrows stop at S.",
+   "Wafa is right."
+  ],
+  "answer": "Yes, Wafa is right. Both half turns go from N to S.",
+  "pic": {
+   "fp": "y28xv8",
+   "make": [
+    ["Cut out a paper arrow. Point it up to N. Turn it 1 quarter turn clockwise.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M151.5,64 A53,53 0 0 1 193.5,104", "g"], ["path", "M182.5,98 L193.5,106 L200.5,93", "g"]], "crop": [18, 0, 248, 232]}],
+    ["A half turn is 2 quarter turns. Make 1 more quarter turn. Remember where it points.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M193.5,126 A53,53 0 0 1 153.5,168", "g"], ["path", "M164.5,174 L153.5,168 L160.5,157", "g"]], "crop": [18, 0, 248, 232]}],
+    ["Point it to N again. Turn it 1 quarter turn counterclockwise.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M103.5,116 L131.5,98 L131.5,109 L175.5,109 L175.5,123 L131.5,123 L131.5,134 Z", "r"], ["path", "M131.5,64 A53,53 0 0 0 89.5,104", "g"], ["path", "M100.5,98 L89.5,106 L82.5,93", "g"]], "crop": [18, 0, 248, 232]}],
+    ["Make 1 more quarter turn. Does it point to the same place as before?", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M103.5,116 L131.5,98 L131.5,109 L175.5,109 L175.5,123 L131.5,123 L131.5,134 Z", "r"], ["path", "M89.5,126 A53,53 0 0 0 129.5,168", "g"], ["path", "M118.5,174 L129.5,168 L122.5,157", "g"]], "crop": [18, 0, 248, 232]}]
+   ],
+   "see": [
+    ["Look at the 2 compasses. Each arrow starts at N.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M141.5,78 L159.5,106 L148.5,106 L148.5,150 L134.5,150 L134.5,106 L123.5,106 Z", "r"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M378,78 L396,106 L385,106 L385,150 L371,150 L371,106 L360,106 Z", "r"]]}],
+    ["Turn the first arrow clockwise. 1 quarter turn from N goes to which letter?", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M141.5,78 L159.5,106 L148.5,106 L148.5,150 L134.5,150 L134.5,106 L123.5,106 Z", "r"], ["path", "M151.5,64 A53,53 0 0 1 193.5,104", "g"], ["path", "M182.5,98 L193.5,106 L200.5,93", "g"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M378,78 L396,106 L385,106 L385,150 L371,150 L371,106 L360,106 Z", "r"]]}],
+    ["It points to E. This is 1 quarter turn. A half turn is 2 quarter turns.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M151.5,64 A53,53 0 0 1 193.5,104", "g"], ["path", "M182.5,98 L193.5,106 L200.5,93", "g"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M378,78 L396,106 L385,106 L385,150 L371,150 L371,106 L360,106 Z", "r"]]}],
+    ["Turn the other arrow counterclockwise. 1 quarter turn from N goes to which letter?", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M151.5,64 A53,53 0 0 1 193.5,104", "g"], ["path", "M182.5,98 L193.5,106 L200.5,93", "g"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M378,78 L396,106 L385,106 L385,150 L371,150 L371,106 L360,106 Z", "r"], ["path", "M368,64 A53,53 0 0 0 326,104", "g"], ["path", "M337,98 L326,106 L319,93", "g"]]}],
+    ["It points to W. Now each arrow has made 1 quarter turn.", {"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M151.5,64 A53,53 0 0 1 193.5,104", "g"], ["path", "M182.5,98 L193.5,106 L200.5,93", "g"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M340,116 L368,98 L368,109 L412,109 L412,123 L368,123 L368,134 Z", "r"], ["path", "M368,64 A53,53 0 0 0 326,104", "g"], ["path", "M337,98 L326,106 L319,93", "g"]]}],
+    ["So make 1 more quarter turn with each arrow. Do they stop at the same place? Circle Yes or No.", [{"k": "own", "marks": [["fill", 93.5, 68, 96, 96, "w"], ["fill", 78.5, 94, 126, 44, "w"], ["fill", 119.5, 53, 44, 126, "w"], ["fill", 84.5, 80, 114, 72, "w"], ["fill", 105.5, 59, 72, 114, "w"], ["path", "M179.5,116 L151.5,134 L151.5,123 L107.5,123 L107.5,109 L151.5,109 L151.5,98 Z", "r"], ["path", "M193.5,126 A53,53 0 0 1 153.5,168", "g"], ["path", "M164.5,174 L153.5,168 L160.5,157", "g"], ["fill", 330, 68, 96, 96, "w"], ["fill", 315, 94, 126, 44, "w"], ["fill", 356, 53, 44, 126, "w"], ["fill", 321, 80, 114, 72, "w"], ["fill", 342, 59, 72, 114, "w"], ["path", "M340,116 L368,98 L368,109 L412,109 L412,123 L368,123 L368,134 Z", "r"], ["path", "M326,126 A53,53 0 0 0 366,168", "g"], ["path", "M355,174 L366,168 L359,157", "g"]], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

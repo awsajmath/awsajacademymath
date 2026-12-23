@@ -286,5 +286,193 @@
    "3 and 2 make 5."
   ],
   "answer": "3 plus 2 is equal to 5."
+ },
+ "wedo-1": {
+  "goal": "We find: how many candies in total.",
+  "steps": [
+   "Mo has 2 red and 3 yellow: 2 + 3 = 5.",
+   "Rashid has 4 blue.",
+   "Start at 5. Count on 4.",
+   "So 5 + 4 = 9. There are 9 candies in total."
+  ],
+  "why": "First we add Mo's 2 parts. Then we add Rashid's part.",
+  "say": [
+   "2 add 3 is 5.",
+   "5 add 4 is 9.",
+   "9 candies in total."
+  ],
+  "answer": "2 + 3 = 5. Then 5 + 4 = 9. There are 9 candies.",
+  "pic": {
+   "fp": "wb8wqv",
+   "make": [
+    ["Put 2 red and 3 yellow counters for Mo.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "y"]], {"per": 11}]]}],
+    ["Put 4 blue counters for Rashid.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "y"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]}],
+    ["Count Mo's counters. Then count on Rashid's.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "y"], [4, "b"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each color.", {"k": "own", "crop": [-4, -4, 216, 96]}],
+    ["Look at the top row. Count Mo's candies.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,4 H204 V44 H4 Z", "b"], ["t", 24, 24, "1", "w", 24], ["t", 64, 24, "2", "w", 24], ["t", 104, 24, "3", "k", 24], ["t", 144, 24, "4", "k", 24], ["t", 184, 24, "5", "k", 24]]}],
+    ["Look at the blue row. Count Rashid's candies.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,44 H164 V84 H4 Z", "b"], ["t", 24, 64, "1", "w", 24], ["t", 64, 64, "2", "w", 24], ["t", 104, 64, "3", "w", 24], ["t", 144, 64, "4", "w", 24]]}],
+    ["Start at Mo's 5. Count on 4.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["t", 184, 24, "5", "k", 24], ["t", 24, 64, "6", "w", 24], ["t", 64, 64, "7", "w", 24], ["t", 104, 64, "8", "w", 24], ["t", 144, 64, "?", "w", 24]]}],
+    ["So write the 2 number sentences.", [{"k": "own", "h": 150, "crop": [-4, -4, 216, 96]}, {"k": "gk", "p": [["eq", "2 + 3 = [?]", 44], ["eq", "[?] + 4 = [?]", 44]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many more stickers Khadija needs.",
+  "steps": [
+   "Khadija has 5, then gets 2: 5 + 2 = 7.",
+   "Khadija needs 9.",
+   "Start at 7. Jump to 9. Count the jumps.",
+   "So 7 + 2 = 9. Khadija needs 2 more stickers."
+  ],
+  "why": "How many more means add on until you reach 9.",
+  "say": [
+   "5 add 2 is 7.",
+   "Start at 7. Jump to 9.",
+   "Khadija needs 2 more."
+  ],
+  "answer": "5 + 2 = 7. 7 + 2 = 9. Khadija needs 2 more stickers.",
+  "pic": {
+   "fp": "1tftie3",
+   "make": [
+    ["Put 5 red counters for Khadija's stickers.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Put 2 more. How many now?", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"]], {"per": 11}], ["eq", "[?]", 36]]]}],
+    ["Now there are 7.", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"]], {"per": 11}], ["eq", "[7]", 36]]]}],
+    ["Khadija needs 9. Add 1 at a time. Stop at 9.", {"k": "gk", "p": [["cu", [[5, "r"], [2, "b"], [1, "g"]], {"lab": "8, ...", "per": 11}]]}],
+    ["Count only the green counters. How many did you add?", {"k": "gk", "p": [["row", ["cu", [[5, "r"], [2, "b"], [1, "g"]], {"per": 11, "lab": "8, ..."}], ["eq", "[?]", 36]], ["eq", "7 + [?] = 9", 44]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 5 and 9 on the line.", {"k": "own", "crop": [0, -12, 504, 156]}],
+    ["Point to 5. This is the start.", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 252, 80, "b"]]}],
+    ["Jump 2. Where do you land?", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 252, 80, "b"]]}],
+    ["You land on 7.", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["dot", 344, 80, "b"], ["ring", 324, 92, 40, 41]]}],
+    ["Look from 7 to 9. How many more jumps?", {"k": "own", "crop": [0, -12, 504, 156], "marks": [["ring", 324, 92, 40, 41], ["path", "M347,60 V50 H433 V60", "b"], ["t", 390, 24, "?", "b", 34]]}],
+    ["So write how many more in the box.", [{"k": "own", "crop": [0, -12, 504, 156]}, {"k": "gk", "p": [["eq", "7 + [?] = 9", 44]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many candies in total.",
+  "steps": [
+   "Majid has 6 candies.",
+   "Joud has 4 candies.",
+   "Start at 6. Count on 4.",
+   "So 6 + 4 = 10. There are 10 candies in total."
+  ],
+  "why": "In total means both parts together.",
+  "say": [
+   "Majid has 6.",
+   "Joud has 4.",
+   "6 add 4 is 10."
+  ],
+  "answer": "6 + 4 = 10. There are 10 candies.",
+  "pic": {
+   "fp": "1716qss",
+   "make": [
+    ["Put 6 red counters for Majid.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["Put 4 blue counters for Joud.", {"k": "gk", "p": [["tf", 6, 4]]}],
+    ["Start at 6. Count on the blue counters.", {"k": "gk", "p": [["tf", 6, 4], ["eq", "6 + 4 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Majid's candies, then Joud's.", {"k": "own"}],
+    ["Count Majid's candies.", {"k": "own", "marks": [["t", 130, 32, "1", "w", 20], ["t", 178, 32, "2", "w", 20], ["t", 226, 32, "3", "w", 20], ["t", 274, 32, "4", "w", 20], ["t", 322, 32, "5", "w", 20], ["t", 370, 32, "6", "w", 20]]}],
+    ["Count Joud's candies.", {"k": "own", "marks": [["t", 130, 100, "1", "w", 20], ["t", 178, 100, "2", "w", 20], ["t", 226, 100, "3", "w", 20], ["t", 274, 100, "4", "w", 20]]}],
+    ["Start at Majid's 6. Count on Joud's candies.", {"k": "own", "marks": [["t", 370, 32, "6", "w", 20], ["t", 130, 100, "7", "w", 20], ["t", 178, 100, "8", "w", 20], ["t", 226, 100, "9", "w", 20], ["t", 274, 100, "?", "w", 20]]}],
+    ["So write how many candies in total.", [{"k": "own"}, {"k": "gk", "p": [["eq", "6 + 4 = [?]", 44]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many pets in all.",
+  "steps": [
+   "Amal has 2 cats and 2 dogs: 4 pets.",
+   "Bilal has 1 cat and 3 dogs: 4 pets.",
+   "Start at 4. Count on 4.",
+   "So 4 + 4 = 8. There are 8 pets in all."
+  ],
+  "why": "Cats and dogs are all pets. Count every one.",
+  "say": [
+   "Amal has 4 pets.",
+   "Bilal has 4 pets.",
+   "4 add 4 is 8."
+  ],
+  "answer": "Amal has 4. Bilal has 4. 4 + 4 = 8 pets.",
+  "pic": {
+   "fp": "a0g5ar",
+   "make": [
+    ["Amal: put 2 red for cats, 2 blue for dogs.", {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 11}]]}],
+    ["Bilal: put 1 red for the cat, 3 blue for dogs.", {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 11}], ["cu", [[1, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Count Amal's counters. Then count on Bilal's.", {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"], [1, "r"], [3, "b"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Amal's pets, then Bilal's.", {"k": "own"}],
+    ["Count all of Amal's pets.", {"k": "own", "marks": [["t", 132, 36, "1", "w", 24], ["t", 184, 36, "2", "w", 24], ["t", 236, 36, "3", "w", 24], ["t", 288, 36, "4", "w", 24]]}],
+    ["Count all of Bilal's pets.", {"k": "own", "marks": [["t", 132, 107, "1", "w", 24], ["t", 184, 107, "2", "w", 24], ["t", 236, 107, "3", "w", 24], ["t", 288, 107, "4", "w", 24]]}],
+    ["Start at Amal's 4. Count on Bilal's pets.", {"k": "own", "marks": [["t", 288, 36, "4", "w", 24], ["t", 132, 107, "5", "w", 24], ["t", 184, 107, "6", "w", 24], ["t", 236, 107, "7", "w", 24], ["t", 288, 107, "?", "w", 24]]}],
+    ["So write how many pets in all.", [{"k": "own"}, {"k": "gk", "p": [["eq", "4 + 4 = [?] pets", 44]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many more points Khadija needs.",
+  "steps": [
+   "Khadija has 6, then gets 3: 6 + 3 = 9.",
+   "Khadija needs 10. A full ten frame is 10.",
+   "Count the empty boxes.",
+   "So 9 + 1 = 10. Khadija needs 1 more point."
+  ],
+  "why": "The empty boxes show how many more to 10.",
+  "say": [
+   "6 add 3 is 9.",
+   "9 and 1 more is 10.",
+   "Khadija needs 1 more point."
+  ],
+  "answer": "6 + 3 = 9. 9 + 1 = 10. Khadija needs 1 more point.",
+  "pic": {
+   "fp": "1f7b2l7",
+   "make": [
+    ["Put 6 red counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["Khadija gets 3 more. Put 3 blue counters.", {"k": "gk", "p": [["tf", 6, 3]]}],
+    ["Khadija needs 10. A full frame is 10. Fill it.", {"k": "gk", "p": [["tf", 6, 3], ["eq", "9 + [?] = 10", 44]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the red, then the yellow counters.", {"k": "own", "crop": [-4, -4, 246, 108]}],
+    ["Count the red counters. This is 6.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,4 H234 V50 H4 Z", "b"], ["path", "M4,50 H50 V96 H4 Z", "b"], ["t", 27, 27, "1", "w", 26], ["t", 73, 27, "2", "w", 26], ["t", 119, 27, "3", "w", 26], ["t", 165, 27, "4", "w", 26], ["t", 211, 27, "5", "w", 26], ["t", 27, 73, "6", "w", 26]]}],
+    ["Count on the yellow counters: 7, 8, 9.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 73, 73, "7", "k", 26], ["t", 119, 73, "8", "k", 26], ["t", 165, 73, "9", "k", 26]]}],
+    ["A full ten frame is 10. Look for empty boxes.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 211, 73, "?", "b", 34]]}],
+    ["So write how many more points Khadija needs.", [{"k": "own", "crop": [-4, -4, 246, 108]}, {"k": "gk", "p": [["eq", "9 + [?] = 10", 44]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: do Ahmed and Mo both have 8?",
+  "steps": [
+   "Ahmed has 2 pink and 6 blue: 2 + 6 = 8.",
+   "Mo has 7 pink and 1 blue: 7 + 1 = 8.",
+   "So both have 8. Circle True."
+  ],
+  "why": "Different parts can make the same whole.",
+  "say": [
+   "2 add 6 is 8.",
+   "7 add 1 is 8.",
+   "Both have 8."
+  ],
+  "answer": "True. 2 + 6 = 8 and 7 + 1 = 8.",
+  "pic": {
+   "fp": "1f2bhqd",
+   "make": [
+    ["Ahmed: put 2 red and 6 blue counters.", {"k": "gk", "p": [["cu", [[2, "r"], [6, "b"]], {"per": 11}]]}],
+    ["Mo: put 7 red and 1 blue counter.", {"k": "gk", "p": [["cu", [[2, "r"], [6, "b"]], {"per": 11}], ["cu", [[7, "r"], [1, "b"]], {"per": 11}]]}],
+    ["Match 1 to 1. Does one row have more?", {"k": "gk", "p": [["cu", [[2, "r"], [6, "b"]], {"per": 11}], ["cu", [[7, "r"], [1, "b"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Ahmed's row, then Mo's row.", {"k": "own"}],
+    ["Count Ahmed's candies: pink, then blue.", {"k": "own", "marks": [["t", 128, 30, "1", "w", 20], ["t", 172, 30, "2", "w", 20], ["t", 216, 30, "3", "w", 20], ["t", 260, 30, "4", "w", 20], ["t", 304, 30, "5", "w", 20], ["t", 348, 30, "6", "w", 20], ["t", 392, 30, "7", "w", 20], ["t", 436, 30, "?", "w", 20]]}],
+    ["Count Mo's candies: pink, then blue.", {"k": "own", "marks": [["t", 128, 94, "1", "w", 20], ["t", 172, 94, "2", "w", 20], ["t", 216, 94, "3", "w", 20], ["t", 260, 94, "4", "w", 20], ["t", 304, 94, "5", "w", 20], ["t", 348, 94, "6", "w", 20], ["t", 392, 94, "7", "w", 20], ["t", 436, 94, "?", "w", 20]]}],
+    ["Look at both rows. Is each row 8?", {"k": "own", "marks": [["line", 128, 44, 128, 80, "g"], ["line", 172, 44, 172, 80, "g"], ["line", 216, 44, 216, 80, "g"], ["line", 260, 44, 260, 80, "g"], ["line", 304, 44, 304, 80, "g"], ["line", 348, 44, 348, 80, "g"], ["line", 392, 44, 392, 80, "g"], ["line", 436, 44, 436, 80, "g"]]}],
+    ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

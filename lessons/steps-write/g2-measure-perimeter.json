@@ -322,5 +322,70 @@
    "6 + 2 + 6 + 2 = 16."
   ],
   "answer": "True. False: the rectangle has a perimeter of 16 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the sides of a square with a perimeter of 12 cm.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "Try 2 cm: 2 + 2 + 2 + 2 = 8. That is too small.",
+   "Share 12 cm between the 4 equal sides.",
+   "So 12 ÷ 4 = 3. Draw a square with sides of 3 cm."
+  ],
+  "why": "3 + 3 + 3 + 3 = 12, so 3 cm on each side gives 12 cm around.",
+  "say": [
+   "4 equal sides.",
+   "Share 12 between 4 sides.",
+   "Each side is 3 cm."
+  ],
+  "answer": "Each side is 3 cm.",
+  "pic": {
+   "fp": "xvyh8e",
+   "make": [
+    ["Take 12 sticks. Each stick is 1 cm long. They make the edge of the square.", {"k": "own", "marks": [["fill", 1, 1, 330, 244, "w"], ["path", "M46,60 v30", "o"], ["path", "M66,60 v30", "o"], ["path", "M86,60 v30", "o"], ["path", "M106,60 v30", "o"], ["path", "M126,60 v30", "o"], ["path", "M146,60 v30", "o"], ["path", "M166,60 v30", "o"], ["path", "M186,60 v30", "o"], ["path", "M206,60 v30", "o"], ["path", "M226,60 v30", "o"], ["path", "M246,60 v30", "o"], ["path", "M266,60 v30", "o"], ["t", 166, 36, "12 sticks, 1 cm each", "n", 24]], "crop": [0, 0, 332, 150]}],
+    ["A square has 4 equal sides. Give 1 stick to each side. How many sticks are left?", {"k": "own", "marks": [["fill", 1, 1, 330, 244, "w"], ["path", "M32,26 h30", "o"], ["path", "M66,28 v30", "o"], ["path", "M32,62 h30", "o"], ["path", "M30,28 v30", "o"], ["path", "M170,60 v30", "o"], ["path", "M190,60 v30", "o"], ["path", "M210,60 v30", "o"], ["path", "M230,60 v30", "o"], ["path", "M250,60 v30", "o"], ["path", "M270,60 v30", "o"], ["path", "M290,60 v30", "o"], ["path", "M310,60 v30", "o"], ["t", 240, 36, "?", "r", 20]], "crop": [0, 0, 332, 150]}],
+    ["8 sticks are left. Give 1 more to each side. How many are left now?", {"k": "own", "marks": [["fill", 1, 1, 330, 244, "w"], ["path", "M32,26 h30", "o"], ["path", "M100,28 v30", "o"], ["path", "M32,96 h30", "o"], ["path", "M30,28 v30", "o"], ["path", "M66,26 h30", "o"], ["path", "M100,62 v30", "o"], ["path", "M66,96 h30", "o"], ["path", "M30,62 v30", "o"], ["path", "M210,60 v30", "o"], ["path", "M230,60 v30", "o"], ["path", "M250,60 v30", "o"], ["path", "M270,60 v30", "o"], ["t", 240, 36, "?", "r", 22]], "crop": [0, 0, 332, 150]}],
+    ["4 sticks are left. Go on until no sticks are left. How long is each side?", {"k": "own", "marks": [["fill", 1, 1, 330, 244, "w"], ["path", "M32,26 h30", "o"], ["path", "M100,28 v30", "o"], ["path", "M32,96 h30", "o"], ["path", "M30,28 v30", "o"], ["path", "M66,26 h30", "o"], ["path", "M100,62 v30", "o"], ["path", "M66,96 h30", "o"], ["path", "M30,62 v30", "o"], ["path", "M210,60 v30", "o"], ["path", "M230,60 v30", "o"], ["path", "M250,60 v30", "o"], ["path", "M270,60 v30", "o"], ["t", 240, 36, "4 left", "r", 24]], "crop": [0, 0, 332, 150]}]
+   ],
+   "see": [
+    ["Look at the grid. The side of 1 small square is 1 cm.", {"k": "own", "marks": [["ring", -1, 208, 132, 38], ["path", "M6,6 H46", "r"]], "crop": [-6, -6, 344, 256]}],
+    ["The perimeter is the way around. It is 12 cm. A square has 4 equal sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "c": "y"}]}],
+    ["Try sides of 2 cm. Count around. 2 + 2 + 2 + 2 = ?", {"k": "own", "marks": [["path", "M46,46 h80 v80 h-80 Z", "r"]]}],
+    ["2 + 2 + 2 + 2 = 8. That is less than 12 cm. The sides must be longer.", {"k": "own", "marks": [["path", "M46,46 h80 v80 h-80 Z", "r"], ["fill", 64, 72, 44, 28, "w"], ["t", 86, 86, "8 cm", "r", 24]]}],
+    ["So try longer sides. Draw the square with 12 cm around it. Write how long each side is.", {"k": "own", "marks": [["dot", 46, 46, "r"], ["arrow", 46, 46, 84, 46, "r"], ["arrow", 46, 46, 46, 84, "r"], ["t", 106, 28, "?", "r", 22], ["t", 26, 106, "?", "r", 22]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 2 rectangles with a perimeter of 12 cm.",
+  "steps": [
+   "The top and one side are half of the way around.",
+   "Half of 12 is 6.",
+   "Find 2 numbers that make 6. Find 2 different pairs.",
+   "So 1 + 5 = 6 and 2 + 4 = 6. Draw 1 cm by 5 cm and 2 cm by 4 cm."
+  ],
+  "why": "1 + 5 + 1 + 5 = 12 and 2 + 4 + 2 + 4 = 12. Different shapes can have the same perimeter.",
+  "say": [
+   "Half of 12 is 6.",
+   "1 and 5 make 6.",
+   "2 and 4 make 6."
+  ],
+  "answer": "For example, 1 cm by 5 cm and 2 cm by 4 cm.",
+  "pic": {
+   "fp": "1qsgles",
+   "make": [
+    ["Take 12 sticks. Each stick is 1 cm long. They make the edge of the rectangle.", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M86,60 v30", "o"], ["path", "M106,60 v30", "o"], ["path", "M126,60 v30", "o"], ["path", "M146,60 v30", "o"], ["path", "M166,60 v30", "o"], ["path", "M186,60 v30", "o"], ["path", "M206,60 v30", "o"], ["path", "M226,60 v30", "o"], ["path", "M246,60 v30", "o"], ["path", "M266,60 v30", "o"], ["path", "M286,60 v30", "o"], ["path", "M306,60 v30", "o"], ["t", 206, 36, "12 sticks, 1 cm each", "n", 24]], "crop": [0, 0, 412, 150]}],
+    ["Half of the sticks make the top and one side. Make 2 equal groups. How many are in each?", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M66,60 v30", "o"], ["path", "M86,60 v30", "o"], ["path", "M106,60 v30", "o"], ["path", "M126,60 v30", "o"], ["path", "M146,60 v30", "o"], ["path", "M166,60 v30", "o"], ["path", "M236,60 v30", "o"], ["path", "M256,60 v30", "o"], ["path", "M276,60 v30", "o"], ["path", "M296,60 v30", "o"], ["path", "M316,60 v30", "o"], ["path", "M336,60 v30", "o"], ["t", 116, 34, "?", "r", 20], ["t", 286, 34, "?", "r", 20]], "crop": [0, 0, 412, 150]}],
+    ["6 sticks are in each group. The top and one side use 6. The other 2 sides use 6.", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M66,60 v30", "o"], ["path", "M86,60 v30", "o"], ["path", "M106,60 v30", "o"], ["path", "M126,60 v30", "o"], ["path", "M146,60 v30", "o"], ["path", "M166,60 v30", "o"], ["path", "M236,60 v30", "o"], ["path", "M256,60 v30", "o"], ["path", "M276,60 v30", "o"], ["path", "M296,60 v30", "o"], ["path", "M316,60 v30", "o"], ["path", "M336,60 v30", "o"], ["t", 116, 36, "6", "r", 22], ["t", 286, 36, "6", "r", 22]], "crop": [0, 0, 412, 150]}],
+    ["Use 6 sticks for the top and one side. Make the other 2 sides the same. Then make a different rectangle.", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M90,30 h30", "o"], ["path", "M86,34 v30", "o"], ["path", "M200,60 v30", "o"], ["path", "M220,60 v30", "o"], ["path", "M240,60 v30", "o"], ["path", "M260,60 v30", "o"], ["t", 106, 14, "top", "b", 22], ["t", 60, 50, "side", "b", 22], ["t", 230, 36, "4 left", "r", 24]], "crop": [0, 0, 412, 150]}]
+   ],
+   "see": [
+    ["Look at the grid. The side of 1 small square is 1 cm. Around the rectangle must be 12 cm.", {"k": "own", "marks": [["path", "M6,6 H46", "r"], ["ring", -1, 248, 132, 36]], "crop": [-6, -6, 424, 296]}],
+    ["The red part is half of the way around. The blue part is the other half. Half of 12 = ?", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M80,190 V70 H320", "r"], ["path", "M320,70 V190 H80", "b"], ["t", 200, 44, "? cm", "r", 26], ["t", 200, 216, "? cm", "b", 26]]}],
+    ["Half of 12 is 6. The top and one side make 6 cm together.", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M80,190 V70 H320", "r"], ["path", "M320,70 V190 H80", "b"], ["t", 200, 44, "6 cm", "r", 26], ["t", 200, 216, "6 cm", "b", 26]]}],
+    ["Find 2 numbers that make 6. Start with 1. What goes with it?", [{"k": "own", "marks": [["path", "M46,86 V46 H86", "r"], ["arrow", 86, 46, 126, 46, "r"], ["t", 166, 45, "?", "r", 22], ["t", 24, 66, "1", "r", 22]], "h": 220}, {"k": "eq", "rows": ["1 + ? = 6", "2 + ? = 6"]}]],
+    ["So draw one rectangle for each pair. Count around each one. It must be 12 cm.", [{"k": "own", "h": 260}, {"k": "eq", "rows": ["1 + ? = 6", "2 + ? = 6"]}]]
+   ]
+  },
+  "note": "3 cm by 3 cm (a square) is also correct. Any way of turning the rectangles is correct."
  }
 }

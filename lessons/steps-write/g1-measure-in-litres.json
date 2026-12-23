@@ -267,5 +267,189 @@
    "A big bottle: 1 liter."
   ],
   "answer": "b) A big bottle holds about 1 liter."
+ },
+ "pre-2": {
+  "goal": "We find: the glass that is full.",
+  "steps": [
+   "Full means the water is at the top.",
+   "Look at the top of glass A and glass B.",
+   "So the water is at the top in A. Circle A."
+  ],
+  "why": "No more water can go in a full glass.",
+  "say": [
+   "Look at the top.",
+   "Glass A is full."
+  ],
+  "answer": "Glass A is full.",
+  "pic": {
+   "fp": "1guw92a",
+   "see": [
+    ["Look at the 2 glasses. Full means the water is at the top.", {"k": "own", "crop": [-4, -6, 244, 180]}],
+    ["Look at the top of glass A. Is the water near the top?", {"k": "own", "marks": [["ring", 4, 2, 92, 28]], "crop": [-4, -6, 244, 180]}],
+    ["Look at the top of glass B. Is the water near the top?", {"k": "own", "marks": [["ring", 136, 2, 92, 28]], "crop": [-4, -6, 244, 180]}],
+    ["So circle the glass that is full.", {"k": "own", "crop": [-4, -6, 244, 180]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many liters in all.",
+  "steps": [
+   "Each bottle holds 2 L.",
+   "Count in 2s, 1 time for each bottle.",
+   "3 bottles hold 6 L. There is 1 more bottle.",
+   "So 6 + 2 = 8. The total is 8 L."
+  ],
+  "why": "Each bottle adds 2 L.",
+  "say": [
+   "Count in 2s.",
+   "2, 4, 6, 8.",
+   "The total is 8 L."
+  ],
+  "answer": "The total is 8 L.",
+  "pic": {
+   "fp": "rrvomu",
+   "make": [
+    ["Take 4 bottles. Each one holds 2 L.", {"k": "own"}],
+    ["Pour 1 bottle into a big tub.", {"k": "jug", "jugs": [{"max": 12, "step": 2, "lev": 2, "unit": "L", "t": "big tub"}]}],
+    ["Pour 1 more. 2 + 2 = ?", {"k": "jug", "jugs": [{"max": 12, "step": 2, "lev": 2, "unit": "L", "t": "2 L and 2 L more"}]}],
+    ["2 + 2 = 4. Now 4 L is in the tub.", {"k": "jug", "jugs": [{"max": 12, "step": 2, "lev": 4, "unit": "L", "t": "big tub"}]}],
+    ["2 bottles are left. Pour them in. Where does the water stop?", {"k": "jug", "jugs": [{"max": 12, "step": 2, "lev": 4, "unit": "L", "t": "2 bottles to pour"}]}]
+   ],
+   "see": [
+    ["Point to each bottle. Each one holds 2 L.", {"k": "own", "crop": [-6, -44, 488, 262]}],
+    ["Start with 1 bottle: 2 L. Then 2 more. 2 + 2 = ?", {"k": "own", "marks": [["path", "M128.3 0H219.3V212H128.3Z", "g"], ["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}],
+    ["2 + 2 = 4. Then 2 more. 4 + 2 = ?", {"k": "own", "marks": [["path", "M255.6 0H346.6V212H255.6Z", "g"], ["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "4", "r", 34], ["t", 301.6, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}],
+    ["4 + 2 = 6. Now the last bottle. 6 + 2 = ?", {"k": "own", "marks": [["path", "M382.9 0H473.9V212H382.9Z", "g"], ["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "4", "r", 34], ["t", 301.6, -22, "6", "r", 34], ["t", 428.9, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}],
+    ["So write the total in liters.", {"k": "own", "marks": [["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "4", "r", 34], ["t", 301.6, -22, "6", "r", 34], ["t", 428.9, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the capacity of the bucket.",
+  "steps": [
+   "Half of the bucket holds 3 L.",
+   "The other half holds 3 L too.",
+   "Capacity is how much a full bucket holds.",
+   "So 3 + 3 = 6. The capacity is 6 L."
+  ],
+  "why": "2 equal halves make the whole bucket.",
+  "say": [
+   "Half is 3 L.",
+   "3 and 3 make 6.",
+   "The capacity is 6 L."
+  ],
+  "answer": "The capacity of the bucket is 6 L.",
+  "pic": {
+   "fp": "108vuvt",
+   "make": [
+    ["Pour 3 L of water in a bucket. It is half full.", {"k": "own", "crop": [40, 10, 310, 320]}],
+    ["Pour 3 L more on top. Now it is full.", {"k": "own", "marks": [["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "3 L more", "r", 24], ["t", 236, 255, "3 L", "r", 32]], "crop": [40, 10, 310, 320]}],
+    ["Say 3. Count on 3 more. Where do you stop?", "="]
+   ],
+   "see": [
+    ["Look at the bucket. The water is 3 L. It is half full.", {"k": "own", "marks": [["ring", 78, 172, 62, 30]], "crop": [40, 10, 310, 320]}],
+    ["The water is 1 half. The empty part is the other half.", {"k": "own", "marks": [["t", 236, 255, "3 L", "r", 32], ["path", "M147 50H291V187H147Z", "g"]], "crop": [40, 10, 310, 320]}],
+    ["The 2 halves are the same size. How much fits on top?", {"k": "own", "marks": [["t", 236, 255, "3 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "?", "b", 32]], "crop": [40, 10, 310, 320]}],
+    ["3 L more fits on top.", {"k": "own", "marks": [["t", 236, 255, "3 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "3 L", "r", 32]], "crop": [40, 10, 310, 320]}],
+    ["So add the 2 halves. Write the capacity.", [{"k": "own", "marks": [["t", 236, 255, "3 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "3 L", "r", 32]], "h": 200, "crop": [40, 10, 310, 320]}, {"k": "eq", "rows": ["3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the line for 6 L.",
+  "steps": [
+   "Read the numbers up the bucket: 2, 4, 6.",
+   "Find the 6 L line.",
+   "Start at the bottom.",
+   "So shade the bucket up to the 6 L line."
+  ],
+  "why": "The top of the water shows how many liters.",
+  "say": [
+   "Find 6 L.",
+   "Shade from the bottom.",
+   "Stop at the 6 L line."
+  ],
+  "answer": "Shade up to the 6 L line, the 3rd line.",
+  "pic": {
+   "fp": "6x0ixg",
+   "make": [
+    ["Pour 2 L of water in the bucket.", {"k": "own", "marks": [["fill", 147, 269.2, 149, 54, "b"]], "crop": [60, 10, 300, 320]}],
+    ["Pour 2 L more. 2 + 2 = ?", {"k": "own", "marks": [["fill", 147, 269.2, 149, 54, "b"], ["arrow", 225, 262, 225, 222, "r"]], "crop": [60, 10, 300, 320]}],
+    ["2 + 2 = 4. The water is at 4 L.", {"k": "own", "marks": [["fill", 147, 214.4, 149, 109, "b"]], "crop": [60, 10, 300, 320]}],
+    ["Pour more. Stop at 6 L. Which line is it?", {"k": "own", "marks": [["fill", 147, 214.4, 149, 109, "b"], ["arrow", 225, 207, 225, 170, "r"]], "crop": [60, 10, 300, 320]}]
+   ],
+   "see": [
+    ["Look at the lines on the bucket. Read up: 2, 4 ...", {"k": "own", "marks": [["ring", 78, 254, 62, 30], ["ring", 78, 199, 62, 30]], "crop": [60, 10, 300, 320]}],
+    ["Find 6 L.", {"k": "own", "marks": [["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]}],
+    ["Put your finger on the 6 L line. Go across the bucket.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["arrow", 150, 159.6, 290, 159.6, "r"]], "crop": [60, 10, 300, 320]}],
+    ["So shade from the bottom. Stop at the 6 L line.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 296, 149, 27, "b"], ["arrow", 225, 290, 225, 250, "b"]], "crop": [60, 10, 300, 320]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many liters in all.",
+  "steps": [
+   "Each bottle holds 10 L.",
+   "Count in 10s, 1 time for each bottle.",
+   "2 bottles hold 20 L. There is 1 more bottle.",
+   "So 20 + 10 = 30. The total is 30 L."
+  ],
+  "why": "Each bottle adds 10 L.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30.",
+   "The total is 30 L."
+  ],
+  "answer": "The total is 30 L.",
+  "pic": {
+   "fp": "1ag2jhu",
+   "make": [
+    ["Take 3 bottles. Each one holds 10 L.", {"k": "own"}],
+    ["Pour 1 bottle into a big tub.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 10, "unit": "L", "t": "big tub"}]}],
+    ["Pour 1 more. 10 + 10 = ?", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 10, "unit": "L", "t": "10 L and 10 L more"}]}],
+    ["10 + 10 = 20.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 20, "unit": "L", "t": "big tub"}]}],
+    ["Pour the last bottle. Where does the water stop?", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 20, "unit": "L", "t": "20 L and 10 L more"}]}]
+   ],
+   "see": [
+    ["Point to each bottle. Each one holds 10 L.", {"k": "own", "crop": [-6, -44, 360, 262]}],
+    ["Start with 1 bottle: 10 L. Then 10 more. 10 + 10 = ?", {"k": "own", "marks": [["path", "M128.3 0H219.3V212H128.3Z", "g"], ["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "?", "b", 34]], "crop": [-6, -44, 360, 262]}],
+    ["10 + 10 = 20.", {"k": "own", "marks": [["path", "M128.3 0H219.3V212H128.3Z", "g"], ["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "20", "r", 34]], "crop": [-6, -44, 360, 262]}],
+    ["Now the last bottle. 20 + 10 = ?", {"k": "own", "marks": [["path", "M255.6 0H346.6V212H255.6Z", "g"], ["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "20", "r", 34], ["t", 301.6, -22, "?", "b", 34]], "crop": [-6, -44, 360, 262]}],
+    ["So write the total in liters.", {"k": "own", "marks": [["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "20", "r", 34], ["t", 301.6, -22, "?", "b", 34]], "crop": [-6, -44, 360, 262]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Khadija right that each line is worth 1 L?",
+  "steps": [
+   "There are 5 lines and the top is 10 L.",
+   "With 1 L each, the top is only 5 L. This is wrong.",
+   "With 2 L each: 2, 4, 6, 8, 10. This fits.",
+   "The water is at the 3rd line.",
+   "So count 2, 4, 6. The water is 6 L. Circle False."
+  ],
+  "why": "5 lines make 10 L, so each line is 2 L.",
+  "say": [
+   "5 lines make 10 L.",
+   "Each line is 2 L.",
+   "The water is 6 L."
+  ],
+  "answer": "False. Each line is worth 2 L, so the volume is 6 L.",
+  "pic": {
+   "fp": "d46l6a",
+   "make": [
+    ["Take 10 cubes for 10 L. Make 5 cups for the 5 lines.", {"k": "grp", "n": 5, "each": 0, "as": "cube", "left": 10}],
+    ["Put 1 cube in each cup. Did you use all 10?", {"k": "grp", "n": 5, "each": 1, "as": "cube", "left": 5}],
+    ["No. 5 cubes are left. Share them too. How many in each cup?", "="]
+   ],
+   "see": [
+    ["Look at the bucket. The top line is 10 L.", {"k": "own", "marks": [["ring", 56, 35, 84, 31]], "crop": [48, 10, 314, 320]}],
+    ["Count the lines from the bottom. How many lines?", {"k": "own", "marks": [["t", 205, 269.2, "1", "r", 28], ["t", 205, 214.4, "2", "r", 28], ["t", 205, 50, "?", "r", 28]], "crop": [48, 10, 314, 320]}],
+    ["There are 5 lines. Count 1 L each, like Khadija. What is at the top?", {"k": "own", "marks": [["t", 205, 269.2, "1", "r", 28], ["t", 205, 214.4, "2", "r", 28], ["t", 205, 159.6, "3", "r", 28], ["t", 205, 104.8, "4", "r", 28], ["t", 205, 50, "?", "r", 28]], "crop": [48, 10, 314, 320]}],
+    ["You get 5, but the top is 10 L. This does not fit.", {"k": "own", "marks": [["t", 205, 269.2, "1", "r", 28], ["t", 205, 214.4, "2", "r", 28], ["t", 205, 159.6, "3", "r", 28], ["t", 205, 104.8, "4", "r", 28], ["t", 205, 50, "5", "r", 28], ["ring", 56, 35, 84, 31], ["ring", 187, 34, 36, 32]], "crop": [48, 10, 314, 320]}],
+    ["Share 10 L between the 5 lines. How much is 1 line?", {"k": "own", "marks": [["t", 205, 269.2, "?", "r", 28], ["ring", 56, 35, 84, 31], ["arrow", 240, 322, 240, 272, "r"]], "crop": [48, 10, 314, 320]}],
+    ["So circle True or False. Count up to the water.", [{"k": "own", "marks": [["t", 205, 159.6, "?", "b", 30]], "h": 200, "crop": [48, 10, 314, 320]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

@@ -68,11 +68,10 @@
  "wedo-1": {
   "goal": "We find: the missing numbers. Count in 3s: 3, 6, ?, ... 27",
   "steps": [
-   "Start at 3, then 6. Each jump is +3.",
+   "Start at 3, then 6. Each jump is 3 more.",
    "6 + 3 = 9. 9 + 3 = 12.",
-   "Keep jumping +3: 15, 18, 21, 24.",
-   "Check: 24 + 3 = 27.",
-   "So the missing numbers are 9, 12, 15, 18, 21 and 24."
+   "12 + 3 = 15. 15 + 3 = 18. 18 + 3 = 21.",
+   "So 21 + 3 = 24. The missing numbers are 9, 12, 15, 18, 21 and 24."
   ],
   "why": "Each number is 3 more. 24 + 3 = 27, the last number.",
   "say": [
@@ -80,7 +79,23 @@
    "3, 6, 9, 12, 15,",
    "18, 21, 24, 27."
   ],
-  "answer": "The missing numbers are 9, 12, 15, 18, 21 and 24."
+  "answer": "The missing numbers are 9, 12, 15, 18, 21 and 24.",
+  "pic": {
+   "fp": "1ex0i2h",
+   "make": [
+    ["Put 3 counters on a plate. Count: 3.", {"k": "grp", "n": 1, "each": 3, "names": ["3"]}],
+    ["Add a plate of 3. Count on: 4, 5, 6.", {"k": "grp", "n": 2, "each": 3, "names": ["3", "6"]}],
+    ["Add a plate of 3. Count on from 6. How many now?", {"k": "grp", "n": 3, "each": 3, "names": ["3", "6", "?"]}],
+    ["Add a plate each time. Say each number. Stop at 27.", {"k": "grp", "n": 9, "each": 3, "names": ["3", "6", "?", "?", "?", "?", "?", "?", "27"]}]
+   ],
+   "see": [
+    ["Read the numbers you see: 3, 6 and 27.", {"k": "own"}],
+    ["Jump from 3 to 6. The jump is 3 more.", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}],
+    ["Jump 3 more from 6. Count on: 7, 8, ... Where do you land?", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}],
+    ["Jump 3 more each time. Say each number.", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["path", "M355 2Q382.0 -28 409 2", "r"], ["t", 382.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}],
+    ["So fill in all the boxes. Check: do you end at 27?", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["path", "M355 2Q382.0 -28 409 2", "r"], ["t", 382.0, -27, "+3", "r", 26], ["path", "M409 2Q436.0 -28 463 2", "r"], ["t", 436.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the missing numbers. Count back in 3s: 39, 36, ?, ... 15",
@@ -104,18 +119,33 @@
   "goal": "We find: the number Dalal misses in the 3s count.",
   "steps": [
    "Count in 3s. Touch each colored number.",
-   "3, 6, 9, 12, 15 are colored.",
-   "15 + 3 = 18. 18 is not colored.",
-   "So Dalal misses 18."
+   "3, 6, 9, 12 and 15 are colored.",
+   "Count 3 more from 15. Is that number colored?",
+   "So 18 is in the 3s count, but it has no color. Dalal misses 18."
   ],
-  "why": "18 is in the 3s count, but it is not colored.",
+  "why": "Every number in the 3s count must be colored.",
   "say": [
    "Count in 3s.",
-   "Each 3s number is colored.",
    "12, 15, 18.",
+   "18 has no color.",
    "Dalal misses 18."
   ],
-  "answer": "Dalal misses 18."
+  "answer": "Dalal misses 18.",
+  "pic": {
+   "fp": "195ibhj",
+   "make": [
+    ["Look at Dalal's hundred square. Put a counter on 3.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"]]}],
+    ["Count 3 more squares each time. Put counters on 6 and 9.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"]]}],
+    ["Keep going to 30. Which counter has no color under it?", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"], ["path", "M39 53A14 14 0 1 0 67 53A14 14 0 1 0 39 53Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the numbers Dalal colors.", {"k": "own"}],
+    ["Count in 3s. Touch each number: 3, 6, 9.", {"k": "own", "marks": [["path", "M70 2H104V36H70Z", "r"], ["path", "M172 2H206V36H172Z", "r"], ["path", "M274 2H308V36H274Z", "r"]]}],
+    ["Look at the next row. Keep counting: 12, 15.", {"k": "own", "marks": [["path", "M36 36H70V70H36Z", "r"], ["path", "M138 36H172V70H138Z", "r"]]}],
+    ["Start at 15. Count 3 more squares. Is that square colored?", {"k": "own", "marks": [["path", "M138 36H172V70H138Z", "r"]]}],
+    ["So write the number Dalal misses.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: the wrong number in Rami's count in 3s.",
@@ -427,5 +457,28 @@
    "20 and 7 is 27."
   ],
   "answer": "2 tens and 7 ones is 27."
+ },
+ "pre-2": {
+  "goal": "We find: how many counters are on each plate.",
+  "steps": [
+   "There are 4 plates.",
+   "Each plate has the same number of counters.",
+   "So count 1 plate: 1, 2, 3. There are 3 counters on each plate."
+  ],
+  "why": "The plates are equal groups. Each group has the same number.",
+  "say": [
+   "4 plates.",
+   "Each plate has the same.",
+   "3 on each plate."
+  ],
+  "answer": "There are 3 counters on each plate.",
+  "pic": {
+   "fp": "1m6ry66",
+   "see": [
+    ["Point to each plate. Count the plates.", {"k": "own", "marks": [["t", 33, 80, "1", "r", 28], ["t", 105, 80, "2", "r", 28], ["t", 177, 80, "3", "r", 28], ["t", 249, 80, "4", "r", 28]], "crop": [0, 0, 282, 92]}],
+    ["Look at the plates. Does each plate have the same?", {"k": "own"}],
+    ["So count the counters on 1 plate. Write how many.", {"k": "own", "marks": [["ring", 1, 1, 64, 64]], "crop": [-4, -4, 290, 74]}]
+   ]
+  }
  }
 }

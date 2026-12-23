@@ -3143,7 +3143,7 @@
       '<ellipse cx="' + x + '" cy="' + y + '" rx="' + w * 0.56 + '" ry="' + s * 0.24 + '" fill="#8b5a2b" stroke="#222" stroke-width="1.3"/></g>';
   }
   function tenFramesPic5(k, form, perMax) {
-    var F = TFR_FORM[form] || TFR_FORM.frames, s = 30, W = 5 * s + 12, H = 2 * s + 12, gap = 18, per = perMax ? Math.min(k, perMax) : k <= 4 ? k : k <= 6 ? 3 : 5, body = '';
+    var F = TFR_FORM[form] || TFR_FORM.frames, s = 30, W = 5 * s + 12, H = 2 * s + 12, gap = 18, per = perMax ? Math.min(k, perMax) : k <= 4 ? k : k <= 6 ? 3 : 4 /* 5 in a row printed small */, body = '';
     for (var g = 0; g < k; g++) {
       var x0 = 6 + (g % per) * (W + gap), y0 = 6 + Math.floor(g / per) * (H + gap), cell = '';
       cell += '<rect x="' + x0 + '" y="' + y0 + '" width="' + W + '" height="' + H + '" rx="8" fill="' + F.box + '" stroke="#222" stroke-width="2.5"/>';

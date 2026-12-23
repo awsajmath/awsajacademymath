@@ -376,5 +376,28 @@
    "15:45."
   ],
   "answer": "3:45 pm is 15:45."
+ },
+ "warm-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Fold a paper to make a right-angle checker.",
+   "Put its corner on the dot. Turn it until one edge is on one line.",
+   "Look at the other edge. It is exactly on the other line.",
+   "So the angle fits the checker. Yes, it is a right angle."
+  ],
+  "why": "A right angle can be turned. It is still a right angle.",
+  "say": [
+   "The checker fits both lines.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle.",
+  "pic": {
+   "fp": "jzef7",
+   "see": [
+    ["Look at the angle. Put your finger on the dot. The 2 lines meet there.", {"k": "own", "marks": [["ring", 71, 119, 36, 36]]}],
+    ["Fold a paper 2 times to make a square corner. This is a right-angle checker.", {"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"]], "crop": [-10, 0, 360, 180]}],
+    ["So put the checker's corner on the dot. Turn it to fit one line. Does the other line fit too?", [{"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"], ["arrow", 244, 152, 104, 140, "o"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

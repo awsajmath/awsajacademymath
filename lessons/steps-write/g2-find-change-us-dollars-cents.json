@@ -347,5 +347,36 @@
    "It is true."
   ],
   "answer": "True. The change is QR 2 and 50 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: which breakfast Ms Noor buys.",
+  "steps": [
+   "The price is QR 9 take away the change.",
+   "Count up from QR 4 and 25 dh. 75 dh more makes QR 5.",
+   "QR 4 more makes QR 9.",
+   "So the price is QR 4 and 75 dh. Ms Noor buys the waffles."
+  ],
+  "why": "The price and the change together make the money Ms Noor had, QR 9.",
+  "say": [
+   "Count up from the change.",
+   "75 dh, then QR 4.",
+   "It is the waffles."
+  ],
+  "answer": "Ms Noor buys the waffles for QR 4 and 75 dh.",
+  "pic": {
+   "fp": "3swu7p",
+   "make": [
+    ["Lay out QR 9: 8 notes of QR 1 and 4 coins of 25 dh. The 4 coins make QR 1.", {"k": "money", "items": ["25 dh", "25 dh", "25 dh", "25 dh", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
+    ["Take away the change. First take away QR 4.", {"k": "money", "items": ["25 dh", "25 dh", "25 dh", "25 dh", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 4}],
+    ["Now take away 25 dh too. Count the money left. Find this price on the menu.", [{"k": "money", "items": ["25 dh", "25 dh", "25 dh", "25 dh", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 4}, {"k": "own", "h": 110}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle the 2 amounts in it. Then look at the menu prices.", [{"k": "own", "h": 150}, {"k": "story", "nums": ["QR 9", "QR 4 and 25 dh"], "q": "Which breakfast does Ms Noor buy?"}]],
+    ["Draw a bar for QR 9. One part is the change. The other part is the breakfast.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "QR 9", "parts": [[4.25, "change", "g"], [4.75, "breakfast: ?", "w", "d"]], "under": [[0, 0, "QR 4 and 25 dh"]]}]}]],
+    ["Find the breakfast part. Count up from the change: 75 dh more makes QR 5.", [{"k": "own", "h": 120}, {"k": "open", "stops": ["QR 4 and 25 dh", "QR 5", "QR 9"], "at": [0, 3, 7], "jumps": [[0, 1, "75 dh"]]}]],
+    ["Count up from QR 5 to QR 9. It is QR 4 more.", [{"k": "own", "h": 120}, {"k": "open", "stops": ["QR 4 and 25 dh", "QR 5", "QR 9"], "at": [0, 3, 7], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 4"]]}]],
+    ["So put the 2 jumps together. Find this price on the menu. Circle the breakfast.", [{"k": "own", "h": 120}, {"k": "open", "stops": ["QR 4 and 25 dh", "QR 5", "QR 9"], "at": [0, 3, 7], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 4"], [0, 2, "QR ?", "b"]]}]]
+   ]
+  }
  }
 }

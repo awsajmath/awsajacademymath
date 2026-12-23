@@ -157,7 +157,22 @@
    "Circle A."
   ],
   "answer": "Circle A.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "5gw504",
+   "make": [
+    ["Fill 2 ten frames. This is 20.", {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}],
+    ["Look at A. Is it the same as yours?", [{"k": "own", "crop": [-6, -6, 178, 214], "h": 190}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
+    ["Look at B. Is it the same as yours?", [{"k": "own", "crop": [222, -6, 178, 214], "h": 190}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at the ten frames in A and B.", {"k": "own", "crop": [-6, -6, 406, 214], "h": 300}],
+    ["20 is 2 tens. How many full frames is that?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210}, {"k": "gk", "p": [["eq", "20 = [?] full frames", 34]]}]],
+    ["20 is 2 full frames. Look at A. Any empty spaces?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210, "marks": [["path", "M1,-1 h164 v164 h-164 Z", "b"]]}, {"k": "gk", "p": [["eq", "20 = 2 full frames", 34]]}]],
+    ["Look at B. Any empty spaces?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210, "marks": [["path", "M229,-1 h164 v164 h-164 Z", "b"]]}, {"k": "gk", "p": [["eq", "20 = 2 full frames", 34]]}]],
+    ["So circle the one with 2 full frames.", {"k": "own", "crop": [-6, -6, 406, 214], "h": 300}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: which number do the rods show?",
@@ -174,7 +189,22 @@
    "Circle 20."
   ],
   "answer": "Circle c) 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1jd3x56",
+   "make": [
+    ["Take 2 ten rods.", {"k": "gk", "p": [["b10", 0, 2, 0]]}],
+    ["Count in tens: 10 ... What comes next?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 50}]]}],
+    ["Look for single cubes. How many ones?", {"k": "gk", "p": [["b10", 0, 2, 0], ["pv", ["Tens", "Ones"], [["2", "?"]]]]}]
+   ],
+   "see": [
+    ["Look at the rods. Each rod is 1 ten.", {"k": "own", "crop": [-70, -6, 228, 280], "h": 300}],
+    ["Count the rods. How many tens?", [{"k": "own", "crop": [-70, -6, 228, 280], "h": 220, "marks": [["path", "M1,1 h32 v266 h-32 Z", "b"], ["path", "M41,1 h32 v266 h-32 Z", "b"]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", ""]]]]}]],
+    ["There are 2 tens. Write 2 under Tens.", [{"k": "own", "crop": [-70, -6, 228, 280], "h": 220}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", ""]]]]}]],
+    ["Look for single cubes. How many ones?", [{"k": "own", "crop": [-70, -6, 228, 280], "h": 220}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]]]}]],
+    ["So write the ones. Then circle the number.", [{"k": "own", "crop": [-70, -6, 228, 280], "h": 200}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]], ["opt", ["a) 2", "b) 02", "c) 20"]]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many tens?",
@@ -191,7 +221,21 @@
    "2 tens."
   ],
   "answer": "There are 2 tens.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gba18",
+   "make": [
+    ["Count 10 pencils. Tie them. This is 1 ten.", {"k": "own", "crop": [-20, -6, 146, 178], "h": 230}],
+    ["Tie one more pack of 10.", {"k": "own", "crop": [-20, -6, 276, 178], "h": 230}],
+    ["Count your packs. How many tens?", [{"k": "own", "crop": [-20, -6, 276, 178], "h": 230}, {"k": "gk", "p": [["eq", "[?] tens", 38]]}]]
+   ],
+   "see": [
+    ["Look at the packs of pencils.", {"k": "own", "crop": [-20, -30, 276, 200], "h": 300}],
+    ["Look at 1 pack. How many pencils? Read the number.", {"k": "own", "crop": [-20, -30, 276, 200], "h": 300, "marks": [["path", "M-1,2 h105 v158 h-105 Z", "b"]]}],
+    ["10 pencils is 1 ten. Count the packs: 1 ...", {"k": "own", "crop": [-20, -30, 276, 200], "h": 300, "marks": [["t", 52, -14, "1", "b", 26], ["t", 182, -14, "?", "b", 26]]}],
+    ["So write how many tens.", [{"k": "own", "crop": [-20, -30, 276, 200], "h": 220}, {"k": "gk", "p": [["eq", "[?] tens", 38]]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: how many tens?",
@@ -208,7 +252,22 @@
    "2 tens."
   ],
   "answer": "There are 2 tens.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "13gba18",
+   "make": [
+    ["Fill a ten frame. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Fill one more ten frame.", {"k": "gk", "p": [["tf", 20, 0]]}],
+    ["Count your tens. How many tens?", {"k": "gk", "p": [["tf", 20, 0], ["eq", "[?] tens", 38]]}]
+   ],
+   "see": [
+    ["Look at the rods.", {"k": "own", "crop": [-70, -42, 228, 316], "h": 320}],
+    ["Look at 1 rod. How many cubes are in it?", {"k": "own", "crop": [-70, -42, 228, 316], "h": 320, "marks": [["path", "M1,1 h32 v266 h-32 Z", "b"], ["t", -32, 134, "?", "b", 30]]}],
+    ["10 cubes. 1 rod is 1 ten.", {"k": "own", "crop": [-70, -42, 228, 316], "h": 320, "marks": [["path", "M1,1 h32 v266 h-32 Z", "b"], ["t", -34, 134, "10", "b", 30]]}],
+    ["Count the tens: 1 ...", {"k": "own", "crop": [-70, -42, 228, 316], "h": 320, "marks": [["t", 4, -20, "1", "b", 26], ["t", 76, -20, "?", "b", 26]]}],
+    ["So write how many tens.", [{"k": "own", "crop": [-70, -64, 228, 338], "h": 230, "marks": [["t", 4, -34, "1", "b", 26], ["t", 82, -34, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "[?] tens", 38]]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: how many tens.",
@@ -309,7 +368,21 @@
    "It shows 2."
   ],
   "answer": "False. It shows 2.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "dr79s5",
+   "make": [
+    ["Take 2 ten frames. Put 1 counter on each.", {"k": "gk", "p": [["row", ["tf", 1, 0], ["tf", 1, 0], {"gap": 30}]]}],
+    ["Now make 20. Fill 2 more ten frames.", {"k": "gk", "p": [["row", ["tf", 1, 0], ["tf", 1, 0], {"gap": 30}], ["tf", 20, 0], ["t", "20", "k", 26]]}],
+    ["Are they the same? Count the counters on top.", {"k": "gk", "p": [["row", ["tf", 1, 0], ["tf", 1, 0], {"gap": 30}], ["tf", 20, 0], ["t", "20", "k", 26], ["opt", ["Yes", "No"]]]}]
+   ],
+   "see": [
+    ["Rashid says this is 20. Look at the 2 ten frames.", {"k": "own"}],
+    ["This is 20: 2 full frames. Are Rashid's frames full?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
+    ["No. Count the counters: 1 ...", {"k": "own", "marks": [["t", 27, 74, "1", "b", 26], ["t", 287, 74, "?", "b", 26]]}],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130, "marks": [["t", 27, 74, "1", "b", 26], ["t", 287, 74, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "“This shows 20.”", 36], ["opt", ["True", "False"]], ["eq", "It shows [?]", 36]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 10 + ? = 20",
@@ -343,7 +416,23 @@
    "Circle A and B."
   ],
   "answer": "A and B show 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "dg3cq3",
+   "make": [
+    ["Fill 2 ten frames. This is 20.", {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}],
+    ["Look at A. Is it the same as yours?", [{"k": "own", "crop": [-4, 66, 194, 232], "h": 180}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
+    ["Look at B. Each rod is 10. Is it the same number?", [{"k": "own", "crop": [190, -6, 176, 304], "h": 200}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
+    ["Look at C. Is it the same as yours?", [{"k": "own", "crop": [378, 66, 194, 232], "h": 180}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at A, B and C. We want 20: 2 full tens.", {"k": "own", "crop": [-6, -42, 580, 336]}],
+    ["Look at A. Any empty spaces?", {"k": "own", "crop": [-6, -42, 580, 336], "marks": [["path", "M3,73 h180 v176 h-180 Z", "b"]]}],
+    ["Look at B. Count in tens: 10 ...", {"k": "own", "crop": [-6, -48, 580, 342], "marks": [["path", "M241,-1 h72 v250 h-72 Z", "b"], ["t", 244, -26, "10", "b", 22], ["t", 312, -26, "?", "b", 22]]}],
+    ["Look at C. Any empty spaces?", {"k": "own", "crop": [-6, -42, 580, 336], "marks": [["path", "M385,73 h180 v176 h-180 Z", "b"]]}],
+    ["So circle all the pictures with 2 full tens.", {"k": "own", "crop": [-6, -42, 580, 336]}]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We decide: who has 20?",
@@ -359,7 +448,23 @@
    "2 tens is 20.",
    "Both have 20."
   ],
-  "answer": "Circle c) both."
+  "answer": "Circle c) both.",
+  "pic": {
+   "fp": "1sm60t0",
+   "make": [
+    ["Make Amir's 20 ones. Put out 20 cubes.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "side": "Amir"}],
+    ["Make Noor's 2 tens. Put out 2 ten rods.", [{"k": "arr", "r": 2, "c": 10, "as": "cube", "side": "Amir"}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "Noor"}]]}]],
+    ["Snap 10 of Amir's cubes. Lay them by a rod.", {"k": "bar", "rows": [{"lab": "Amir", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "Noor", "parts": [[10, "1 ten", "r"], [10, "1 ten", "r"]]}]}],
+    ["Snap the next 10. Now who has 20?", [{"k": "bar", "rows": [{"lab": "Amir", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [10, "?", "w", "d"]]}, {"lab": "Noor", "parts": [[10, "1 ten", "r"], [10, "1 ten", "r"]]}]}, {"k": "gk", "p": [["opt", ["a) Amir", "b) Noor", "c) both"]]]}]]
+   ],
+   "see": [
+    ["Look at Amir's cubes and Noor's rods.", {"k": "own", "crop": [-60, -38, 390, 328], "h": 320}],
+    ["Amir has 20 ones. Put a ring around 10 ones.", {"k": "own", "crop": [-60, -38, 390, 328], "h": 320, "marks": [["path", "M5,64 h150 v57 h-150 Z", "b"]]}],
+    ["10 ones is 1 ten. Ring the next 10.", {"k": "own", "crop": [-60, -38, 390, 328], "h": 320, "marks": [["path", "M5,64 h150 v57 h-150 Z", "b"], ["path", "M5,124 h150 v57 h-150 Z", "b"], ["t", -32, 93, "1 ten", "b", 18], ["t", -32, 153, "?", "b", 26]]}],
+    ["Noor has 2 tens. Count in tens: 10 ...", {"k": "own", "crop": [-60, -38, 390, 328], "h": 320, "marks": [["path", "M5,64 h150 v57 h-150 Z", "b"], ["path", "M5,124 h150 v57 h-150 Z", "b"], ["t", -32, 93, "1 ten", "b", 18], ["t", -32, 153, "?", "b", 26], ["t", 232, -22, "10", "b", 22], ["t", 296, -22, "?", "b", 22]]}],
+    ["So who has 20? Circle.", [{"k": "own", "crop": [-60, -38, 390, 328], "h": 230}, {"k": "gk", "p": [["opt", ["a) Amir", "b) Noor", "c) both"]]]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: which ten frames show 20?",
@@ -376,7 +481,22 @@
    "Circle B."
   ],
   "answer": "Circle B.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "5gw504",
+   "make": [
+    ["Fill 2 ten frames. This is 20.", {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}],
+    ["Look at A. Is it the same as yours?", [{"k": "own", "crop": [-6, -6, 178, 214], "h": 190}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
+    ["Look at B. Is it the same as yours?", [{"k": "own", "crop": [222, -6, 178, 214], "h": 190}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at the ten frames in A and B.", {"k": "own", "crop": [-6, -6, 406, 214], "h": 300}],
+    ["20 is 2 tens. How many full frames is that?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210}, {"k": "gk", "p": [["eq", "20 = [?] full frames", 34]]}]],
+    ["20 is 2 full frames. Look at A. Any empty spaces?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210, "marks": [["path", "M1,-1 h164 v164 h-164 Z", "b"]]}, {"k": "gk", "p": [["eq", "20 = 2 full frames", 34]]}]],
+    ["Look at B. Any empty spaces?", [{"k": "own", "crop": [-6, -6, 406, 214], "h": 210, "marks": [["path", "M229,-1 h164 v164 h-164 Z", "b"]]}, {"k": "gk", "p": [["eq", "20 = 2 full frames", 34]]}]],
+    ["So circle the one with 2 full frames.", {"k": "own", "crop": [-6, -6, 406, 214], "h": 300}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: how many counters fill a ten frame.",
@@ -408,5 +528,30 @@
    "16, 17, 18, 19."
   ],
   "answer": "The missing number is 19."
+ },
+ "warm-2": {
+  "goal": "We find: how many counters are on each plate.",
+  "steps": [
+   "There are 4 counters and 4 plates.",
+   "Share fairly. Every plate gets the same.",
+   "Share until no counters are left.",
+   "So 4 ÷ 4 = 1. There is 1 counter on each plate."
+  ],
+  "why": "Fair sharing gives every plate the same number.",
+  "say": [
+   "4 counters, 4 plates.",
+   "Share fairly.",
+   "1 on each plate."
+  ],
+  "answer": "There is 1 counter on each plate.",
+  "pic": {
+   "fp": "5rv4xb",
+   "see": [
+    ["Look at the 4 plates. Here are 4 counters.", [{"k": "own", "crop": [-4, -4, 442, 112], "marks": [["fill", 35, 35, 34, 34, "w"], ["fill", 145, 35, 34, 34, "w"], ["fill", 255, 35, 34, 34, "w"], ["fill", 365, 35, 34, 34, "w"]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]],
+    ["Share fairly. Put a counter on the first plate.", [{"k": "own", "crop": [-4, -4, 442, 112], "marks": [["fill", 145, 35, 34, 34, "w"], ["fill", 255, 35, 34, 34, "w"], ["fill", 365, 35, 34, 34, "w"]]}, {"k": "gk", "p": [["cu", [[3, "r"]], {"lab": "3 to share", "per": 11}]]}]],
+    ["Now the next plate. Give the same.", [{"k": "own", "crop": [-4, -4, 442, 112], "marks": [["fill", 255, 35, 34, 34, "w"], ["fill", 365, 35, 34, 34, "w"]]}, {"k": "gk", "p": [["cu", [[2, "r"]], {"lab": "2 to share", "per": 11}]]}]],
+    ["So share them all. Write how many on each plate.", [{"k": "own", "crop": [-4, -4, 442, 112], "marks": [["fill", 255, 35, 34, 34, "w"], ["fill", 365, 35, 34, 34, "w"]]}, {"k": "gk", "p": [["cu", [[2, "r"]], {"lab": "2 to share", "per": 11}], ["eq", "Each plate: [?]", 38]]}]]
+   ]
+  }
  }
 }

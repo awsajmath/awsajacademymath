@@ -49,19 +49,36 @@
  "ido-1": {
   "goal": "We find: 16 × 3, using a factor pair of 16.",
   "steps": [
-   "Pick a factor pair of 16: 8 × 2.",
-   "16 × 3 is 8 × 2 × 3.",
-   "Do 2 × 3 first: 6.",
-   "Then 8 × 6.",
-   "So 16 × 3 = 48."
+   "Pick a factor pair of 16: 8 × 2 = 16.",
+   "Write 8 × 2 for 16. Now it is 8 × 2 × 3.",
+   "Multiply the small numbers first: 2 × 3 = 6.",
+   "So 8 × 6 = 48. 16 × 3 = 48."
   ],
-  "why": "2 × 3 = 6 and 8 × 6 = 48. Check: 16 + 16 + 16 = 48.",
+  "why": "16 is 8 × 2. We can multiply 3 numbers in any order, so we start with the easy part.",
   "say": [
-   "I split 16 into 8 × 2.",
-   "2 × 3 = 6.",
-   "8 × 6 = 48."
+   "16 is 8 times 2.",
+   "2 times 3 is 6.",
+   "8 times 6 is 48."
   ],
-  "answer": "2 × 3 = 6 and 8 × 6 = 48, so 16 × 3 = 48."
+  "answer": "16 × 3 = 8 × 2 × 3 = 8 × 6 = 48.",
+  "note": "Other factor pairs work too: 4 × 4 × 3 = 4 × 12 = 48.",
+  "pic": {
+   "fp": "retsdi",
+   "make": [
+    ["Make 2 rows of 8 cubes. This is 8 × 2 = 16.", {"k": "arr", "r": 2, "c": 8, "as": "cube", "side": "2 rows", "top": "8"}],
+    ["Make 3 of these groups. This is 16 × 3.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "rcuts": [2, 4], "top": "8"}],
+    ["Push the groups together. How many rows of 8? 2 × 3 = ?", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "? rows", "top": "8"}],
+    ["2 × 3 = 6. There are 6 rows of 8. Now find all the cubes.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "6 rows", "top": "8"}]
+   ],
+   "see": [
+    ["Look at the factor rainbow for 16. The numbers on 1 curve multiply to 16.", {"k": "own", "crop": [-4, -4, 336, 164]}],
+    ["Pick 8 and 2. 8 × 2 = 16, so 16 × 3 is 8 × 2 × 3.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 170}, {"k": "eq", "rows": ["16 × 3 = 8 × 2 × 3"]}]],
+    ["Draw 3 groups. Each group has 2 rows of 8 dots.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 140}, {"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8"}]],
+    ["First multiply 2 × 3. How many rows of 8 are there? 2 × 3 = ?", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "? rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × ?"]}]],
+    ["2 × 3 = 6. There are 6 rows of 8.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × 6"]}]],
+    ["So multiply 8 × 6. Write the answer to 16 × 3.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["16 × 3 = 8 × 6 = ?"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: 14 × 6. We split 14 and change the order.",

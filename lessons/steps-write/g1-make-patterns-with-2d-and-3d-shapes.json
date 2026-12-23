@@ -290,5 +290,151 @@
    "The 10th is a circle."
   ],
   "answer": "The 10th shape is a circle."
+ },
+ "pre-0": {
+  "goal": "We decide: which shape is 2D?",
+  "steps": [
+   "A 2D shape is flat. A 3D shape is solid.",
+   "B is a pyramid. It is solid.",
+   "So A is flat. It is a triangle. Circle A."
+  ],
+  "why": "2D means flat. 3D means solid.",
+  "say": [
+   "2D is flat.",
+   "A is flat.",
+   "Circle A."
+  ],
+  "answer": "A. The triangle is flat.",
+  "pic": {
+   "fp": "7loawl",
+   "see": [
+    ["Look at A and B. One is flat. One is solid.", {"k": "own"}],
+    ["A 2D shape is flat, like a drawing. A 3D shape is solid, like a box.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["Look at A. Is it flat like the square, or solid like the cube?", [{"k": "own", "marks": [["path", "M4 40H78V108H4Z", "r"]], "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["Look at B. Is it flat like the square, or solid like the cube?", [{"k": "own", "marks": [["path", "M86 32H160V108H86Z", "r"]], "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["So circle the 2D shape: A or B.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: which solid is the cone?",
+  "steps": [
+   "A cone has 1 circle and 1 point.",
+   "A has circles, but no point. It is a cylinder.",
+   "C has a point, but no circle. It is a pyramid.",
+   "So B has 1 circle and 1 point. Circle B."
+  ],
+  "why": "A cone has a circle at the bottom and a point at the top.",
+  "say": [
+   "1 circle and 1 point.",
+   "That is a cone.",
+   "Circle B."
+  ],
+  "answer": "B. It has 1 circle and 1 point.",
+  "pic": {
+   "fp": "17og1zv",
+   "see": [
+    ["Look at A, B and C. A cone has 1 circle and 1 point.", {"k": "own"}],
+    ["Look at A. Can you find a circle? Can you find a point?", {"k": "own", "marks": [["t", 38, 114, "circle: ?", "r", 19], ["t", 38, 136, "point: ?", "r", 19]], "crop": [-24, 0, 276, 150]}],
+    ["A has a circle. It has no point. Now look at C.", {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: ?", "r", 19], ["t", 190, 136, "point: ?", "r", 19]], "crop": [-24, 0, 276, 150]}],
+    ["C has a point. It has no circle.", {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: no", "b", 19], ["t", 190, 136, "point: yes", "b", 19]], "crop": [-24, 0, 276, 150]}],
+    ["So find the solid with 1 circle and 1 point. Circle A, B or C.", [{"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: no", "b", 19], ["t", 190, 136, "point: yes", "b", 19]], "crop": [-24, 0, 276, 150]}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the name of the 4th shape.",
+  "steps": [
+   "Start at shape 1. Count in order.",
+   "1st, 2nd, 3rd: these are a cube, a sphere, a cylinder.",
+   "Move 1 more. This is the 4th shape.",
+   "So the 4th shape is a cube. Circle cube."
+  ],
+  "why": "1st, 2nd, 3rd, 4th tell the place in a row.",
+  "say": [
+   "1st, 2nd, 3rd, 4th.",
+   "The 4th shape is a cube."
+  ],
+  "answer": "The 4th shape is a cube.",
+  "pic": {
+   "fp": "twqkc5",
+   "make": [
+    ["Take a cube, a sphere and a cylinder. Say the names.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"]]]}],
+    ["Put solids in a row like the picture.", {"k": "own"}],
+    ["Touch the 1st solid. Then touch the 2nd and the 3rd.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["path", "M175 4H255V124H175Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["Touch the 4th solid. Find the same solid here. Say its name.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"]]]}]]
+   ],
+   "see": [
+    ["Look at the row of shapes. We want the 4th shape.", {"k": "own"}],
+    ["Put a finger on shape 1. It is the 1st shape.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["path", "M3 4H83V124H3Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["Move to shape 2. What do we say?", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "?", "r", 24], ["path", "M89 4H169V124H89Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["It is the 2nd shape. Shape 3 is the 3rd.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["path", "M175 4H255V124H175Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["So move to the 4th shape. Circle its name.", [{"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24]], "crop": [0, -34, 516, 160]}, {"k": "cards", "items": ["cube", "sphere", "cylinder"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the mistake in the pattern.",
+  "steps": [
+   "The rule is cube, cone, sphere. Then it repeats.",
+   "A, B, C: cube, cone, sphere. They match.",
+   "D is a cube and F is a sphere. They match.",
+   "So E is the mistake. It is a pyramid, not a cone. Circle E."
+  ],
+  "why": "A pattern repeats the same part again and again.",
+  "say": [
+   "Cube, cone, sphere.",
+   "E must be a cone.",
+   "E is a pyramid."
+  ],
+  "answer": "E. It is a pyramid, not a cone.",
+  "pic": {
+   "fp": "9zhj6n",
+   "make": [
+    ["Take a cube, a cone and a sphere. Say the names.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Put them in a row. Say the rule. Then say it again.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"], ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Look at a cone and a pyramid. The cone has a circle. The pyramid has flat sides.", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Look at Laith's solids. Say the rule and touch each one. Do they all match?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the solids A to F. Say the rule: cube, cone, sphere.", {"k": "own"}],
+    ["Write the rule under A, B and C.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}],
+    ["The rule starts again at D. What do we write under D, E and F?", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "?", "r", 22], ["t", 378, 130, "?", "r", 22], ["t", 462, 130, "?", "r", 22]], "crop": [0, 0, 504, 156]}],
+    ["Cube, cone, sphere again.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "cube", "b", 22], ["t", 378, 130, "cone", "b", 22], ["t", 462, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}],
+    ["So look at each solid and its word. Circle the letter that does not match.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "cube", "b", 22], ["t", 378, 130, "cone", "b", 22], ["t", 462, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which row goes cylinder, pyramid, pyramid?",
+  "steps": [
+   "A starts with a pyramid. No.",
+   "C goes cylinder, pyramid, cylinder. No.",
+   "So B goes cylinder, pyramid, pyramid. Circle B."
+  ],
+  "why": "The solids must be in the same order as the words.",
+  "say": [
+   "Say each row.",
+   "Cylinder, pyramid, pyramid.",
+   "It is row B."
+  ],
+  "answer": "B.",
+  "pic": {
+   "fp": "jte7o7",
+   "make": [
+    ["Take 1 cylinder.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}],
+    ["Put 2 pyramids next to it. Say: cylinder, pyramid, pyramid.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Make it again next to the first part.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"], ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Which row looks the same as yours?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at rows A, B and C. Say the first solid in each row.", {"k": "own"}],
+    ["This is the rule: cylinder, pyramid, pyramid.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Look at row A. Which solid comes first? Does it fit the rule?", [{"k": "own", "marks": [["path", "M52 14H116V76H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Row A starts with a pyramid. The rule starts with a cylinder.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Look at rows B and C. Point to the first 3 solids. Say the names.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"], ["path", "M52 108H244V170H52Z", "r"], ["path", "M52 202H244V264H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["So circle the row that goes cylinder, pyramid, pyramid.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
  }
 }
