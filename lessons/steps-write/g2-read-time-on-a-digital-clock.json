@@ -326,7 +326,7 @@
   "steps": [
    "Add the tens: 30 + 40 = 70.",
    "Add the ones: 0 + 5 = 5.",
-   "Put them together: 70 + 5 = 75.",
+   "Put them together: 70 + 5.",
    "So 30 + 45 = 75."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -334,7 +334,8 @@
    "Add the tens.",
    "30 + 45 = 75."
   ],
-  "answer": "30 + 45 = 75."
+  "answer": "30 + 45 = 75.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 0}], ["eq", "30 + 40 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 5 = {b:5}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 5 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"], ["7", "5"]], {"names": [" ", "+", "="]}], ["eq", "70 + 5 = {b:75}", 38]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 20 past 4 written 20:4?",

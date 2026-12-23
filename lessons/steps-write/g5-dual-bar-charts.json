@@ -483,7 +483,8 @@
     ["So find the last 2 differences. Circle the sport with a difference of 3.", [{"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}, {"k": "cards", "items": ["a) Football", "b) Basketball", "c) Swimming", "d) Running"]}]]
    ]
   },
-  "fill": ["4", "3"]
+  "fill": ["4", "3"],
+  "mid": {"3": ["4", null]}
  },
  "youdo-7": {
   "goal": "We decide: why is Mo wrong?",

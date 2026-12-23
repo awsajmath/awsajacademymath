@@ -9,9 +9,15 @@ html.ly44 #aphdr .fl-seg button.fl-nf svg{color:var(--ly-gold)}
 html.ly44 #aphdr .fl-seg button.fl-nf.on svg{color:var(--ly-ink)}
 html.ly44 #aphdr .fl-seg button{padding:0 10px;gap:5px}
 html.ly44 #aphdr .fl-seg button span{white-space:nowrap}
-/* the switch takes room from the title: the title may wrap onto two shorter lines instead of being cut short */
-html.coach.ly44.fl-sw #aphdr .ttl b{font-size:16px;line-height:1.1;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* re-audit 23 Dec (S08, option A): the title stays on ONE line, cut with "…" (the whole title is in its hover tip, coach.js
+   words()), so the top bar keeps one height on every lesson and the VIEW label keeps a clear gap. "Number Fluency" in SHOW
+   reads "Fluency" up to 1600 px wide, to leave the title room. */
+html.coach.ly44.fl-sw #aphdr .ttl b{font-size:16px;line-height:1.2;white-space:nowrap;display:block;overflow:hidden;text-overflow:ellipsis}
 html.coach.ly44.fl-sw #aphdr .ttl{gap:2px}
+html.ly44 #aphdr .ly-gl{min-width:0;overflow:hidden}
+html.ly44 #aphdr .ly-gl #apBack{flex:none}
+html.ly44 #aphdr .ly-gl .ttl{min-width:0;flex:1 1 0}
+@media (max-width:1600px){html.ly44 #aphdr .fl-seg button.fl-nf span::before{content:'Fluency';font-size:15px}html.ly44 #aphdr .fl-seg button.fl-nf span{font-size:0}}
 @media (max-width:1400px){html.ly44 #aphdr .fl-seg button{padding:0 8px}}
 @media (max-width:1300px){html.ly44 #aphdr .ly-show{gap:0}}
 /* a narrow screen (as the old button did): "Fluency", and the Lesson half without its icon */

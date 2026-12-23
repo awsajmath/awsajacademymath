@@ -303,7 +303,7 @@
   "goal": "We find: how many fourths are in 1 whole.",
   "steps": [
    "Cut 1 whole into equal fourths.",
-   "Count the parts: 1, 2, 3, 4.",
+   "Count the parts.",
    "So 4 fourths make 1 whole."
   ],
   "why": "A fourth is 1 of 4 equal parts.",
@@ -311,7 +311,8 @@
    "Count the fourths.",
    "4 fourths make 1 whole."
   ],
-  "answer": "There are 4 fourths in 1 whole."
+  "answer": "There are 4 fourths in 1 whole.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 whole", [[4, "1", "o"]]], ["fourths", [[1, "", "k"], [1, "", "k"], [1, "", "k"], [1, "", "k"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 whole", [[4, "1", "o"]]], ["fourths", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "?", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 whole", [[4, "1", "o"]]], ["fourths", [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"]]]], {}], ["eq", "{b:4} fourths = 1 whole", 32]]}]
  },
  "pre-1": {
   "goal": "We find: the fraction that is shaded.",

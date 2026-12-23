@@ -1,18 +1,517 @@
 {
  "warm-2": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger along each side. Count the sides.",
-   "Check: are all 4 sides the same?",
-   "So the square is on the right. Circle it."
+   "Trace the sides. Which have 4?",
+   "Which has 4 sides all the same?",
+   "So shape C is the square. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "4 sides, all the same.",
+   "This is a square."
   ],
-  "answer": "I circle the square on the right."
+  "answer": "The blue shape, C, is the square.",
+  "pic": {
+   "fp": "1k1pd5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 553, 117]},
+    {"k": "own", "crop": [-4, -6, 553, 117], "marks": [["path", "M63 22h107.5v60.5h-107.5Z", "r"], ["path", "M463.9 20.2h64v64h-64Z", "r"], ["path", "M318 17L359 88L277 88Z", "r"], ["t", 116.75, 24, "1", "k", 22], ["t", 170.5, 52.25, "2", "k", 22], ["t", 116.75, 82.5, "3", "k", 22], ["t", 63, 52.25, "4", "k", 22], ["t", 495.9, 22.2, "1", "k", 22], ["t", 527.9, 52.2, "2", "k", 22], ["t", 495.9, 84.2, "3", "k", 22], ["t", 463.9, 52.2, "4", "k", 22], ["t", 341, 50, "1", "k", 22], ["t", 318, 87, "2", "k", 22], ["t", 294, 50, "3", "k", 22]]},
+    {"k": "own", "crop": [-4, -6, 553, 117], "marks": [["path", "M63 22h107.5v60.5h-107.5Z", "r"], ["path", "M463.9 20.2h64v64h-64Z", "r"], ["path", "M63 8h107.5a14 14 0 0 1 14 14v60.5a14 14 0 0 1 -14 14h-107.5a14 14 0 0 1 -14 -14v-60.5a14 14 0 0 1 14 -14Z", "y"], ["path", "M463.9 6h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 553, 117], "marks": [["path", "M463.9 5h64a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 32.6, "2", "k", 34], ["t", 69, 69, "3", "k", 34], ["t", 32.6, 105.4, "4", "k", 34], ["t", 105.4, 105.4, "?", "k", 34]]},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 32.6, "2", "k", 34], ["t", 69, 69, "3", "k", 34], ["t", 32.6, 105.4, "4", "k", 34], ["t", 105.4, 105.4, "5", "b", 42]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the plate with zero.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Look inside. Which plate has nothing?",
+   "So plate A has zero. Circle it."
+  ],
+  "why": "Zero means nothing is there.",
+  "say": [
+   "Zero means nothing.",
+   "Plate A has zero."
+  ],
+  "answer": "Plate A has zero. It is empty.",
+  "pic": {
+   "fp": "1cvuld1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 535, 134]},
+    {"k": "own", "crop": [-4, -4, 535, 134], "marks": [["oval", 71, 19, 160, 88], ["oval", 349, 19, 160, 88]]},
+    {"k": "own", "crop": [-4, -4, 535, 134], "marks": [["path", "M71 3h162a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Point and say: apple, banana, apple, banana.",
+   "This part repeats. What comes next?",
+   "So an apple comes next. Circle the apple."
+  ],
+  "why": "The pattern repeats: apple, banana.",
+  "say": [
+   "Apple, banana. Apple, banana.",
+   "Next is an apple."
+  ],
+  "answer": "An apple (B) comes next.",
+  "pic": {
+   "fp": "1rozpao",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 466, 198]},
+    {"k": "own", "crop": [-4, -8, 466, 198], "marks": [["path", "M65 -1h105a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-105a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"], ["path", "M209 -1h105a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-105a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 466, 198], "marks": [["path", "M65 -1h105a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-105a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"], ["path", "M209 -1h105a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-105a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"], ["fill", 353, 10, 50, 50, "w"], ["paint", "M358 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M378 20C376 14 380 8 384 7L386 9C382 12 381 16 381 20Z", "o", 1], ["paint", "M383 13Q392 5 402 12Q393 19 383 13Z", "g", 1], ["path", "M223 95h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the heavier thing.",
+  "steps": [
+   "Look at the teddy and the feather.",
+   "Look at both sides. Which is down?",
+   "So the teddy is heavier. Circle it."
+  ],
+  "why": "The heavier thing pulls its side down.",
+  "say": [
+   "This side is down.",
+   "The teddy is heavier."
+  ],
+  "answer": "The teddy is heavier. Its side is down.",
+  "pic": {
+   "fp": "j1mvk9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 40, 300, 172]},
+    {"k": "own", "crop": [-6, 40, 300, 172], "marks": [["ring", 0, 161, 128, 24], ["ring", 158, 126, 128, 24]]},
+    {"k": "own", "crop": [-6, 40, 300, 172], "marks": [["path", "M45 88h42a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Look at the cubes.",
+   "Touch each cube. Count. How many?",
+   "So there are 5 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 cubes."
+  ],
+  "answer": "There are 5 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 35, 35, "1", "k", 36], ["t", 109, 35, "2", "k", 36], ["t", 183, 35, "3", "k", 36], ["t", 257, 35, "4", "k", 36], ["t", 331, 35, "?", "k", 36]]},
+    {"k": "own", "marks": [["t", 35, 35, "1", "k", 36], ["t", 109, 35, "2", "k", 36], ["t", 183, 35, "3", "k", 36], ["t", 257, 35, "4", "k", 36], ["t", 331, 35, "5", "b", 44]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many cubes weigh the same as the apple.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the apple weighs 3 cubes."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3. 3 cubes."
+  ],
+  "answer": "The apple weighs the same as 3 cubes.",
+  "pic": {
+   "fp": "9gcnqt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 40, 404, 232]},
+    {"k": "own", "crop": [-4, 40, 404, 232], "marks": [["t", 307.5, 167.5, "1", "k", 30], ["t", 307.5, 121.3, "2", "k", 30], ["t", 307.5, 75.1, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 40, 404, 232], "marks": [["t", 307.5, 167.5, "1", "k", 30], ["t", 307.5, 121.3, "2", "k", 30], ["t", 307.5, 75.1, "3", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes weigh the same as the strawberry.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the strawberry weighs 1 cube."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1. 1 cube."
+  ],
+  "answer": "The strawberry weighs the same as 1 cube.",
+  "pic": {
+   "fp": "9gcnqt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 48, 404, 196]},
+    {"k": "own", "crop": [-4, 48, 404, 196], "marks": [["t", 307.5, 139, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 48, 404, 196], "marks": [["t", 307.5, 139, "1", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many cubes weigh the same as the ball.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the ball weighs 5 cubes."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3, 4, 5. 5 cubes."
+  ],
+  "answer": "The ball weighs the same as 5 cubes.",
+  "pic": {
+   "fp": "9gcnqt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 20, 404, 230]},
+    {"k": "own", "crop": [-4, 20, 404, 230], "marks": [["t", 284.4, 144.4, "1", "k", 30], ["t", 330.6, 144.4, "2", "k", 30], ["t", 284.4, 98.2, "3", "k", 30], ["t", 330.6, 98.2, "4", "k", 30], ["t", 284.4, 52, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 20, 404, 230], "marks": [["t", 284.4, 144.4, "1", "k", 30], ["t", 330.6, 144.4, "2", "k", 30], ["t", 284.4, 98.2, "3", "k", 30], ["t", 330.6, 98.2, "4", "k", 30], ["t", 284.4, 52, "5", "b", 38]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many cubes weigh the same as the pear.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the pear weighs 2 cubes. Circle 2."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2. 2 cubes."
+  ],
+  "answer": "The pear weighs the same as 2 cubes.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 46, 296, 238]},
+    {"k": "own", "crop": [-4, 46, 296, 238], "marks": [["t", 222, 115.2, "1", "k", 30], ["t", 222, 81.6, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 46, 296, 238], "marks": [["t", 222, 115.2, "1", "k", 30], ["t", 222, 81.6, "2", "b", 38], ["path", "M130 206h28a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes weigh the same as the teddy.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the teddy weighs 4 cubes. Circle 4."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3, 4. 4 cubes."
+  ],
+  "answer": "The teddy weighs the same as 4 cubes.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 50, 296, 234]},
+    {"k": "own", "crop": [-4, 50, 296, 234], "marks": [["t", 205.2, 81.6, "1", "k", 30], ["t", 238.8, 81.6, "2", "k", 30], ["t", 205.2, 115.2, "3", "k", 30], ["t", 238.8, 115.2, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 50, 296, 234], "marks": [["t", 205.2, 81.6, "1", "k", 30], ["t", 238.8, 81.6, "2", "k", 30], ["t", 205.2, 115.2, "3", "k", 30], ["t", 238.8, 115.2, "4", "b", 38], ["path", "M130 206h28a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many cubes weigh the same as the orange.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the orange weighs 3 cubes. Circle 3."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3. 3 cubes."
+  ],
+  "answer": "The orange weighs the same as 3 cubes.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 44, 296, 261]},
+    {"k": "own", "crop": [-4, 44, 296, 261], "marks": [["t", 222, 136, "1", "k", 30], ["t", 222, 102.4, "2", "k", 30], ["t", 222, 68.8, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 44, 296, 261], "marks": [["t", 222, 136, "1", "k", 30], ["t", 222, 102.4, "2", "k", 30], ["t", 222, 68.8, "3", "b", 38], ["path", "M130 226.8h28a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many cubes weigh the same as the toy car.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the toy car weighs 5 cubes. Circle 5."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3, 4, 5. 5 cubes."
+  ],
+  "answer": "The toy car weighs the same as 5 cubes.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 26, 296, 262]},
+    {"k": "own", "crop": [-4, 26, 296, 262], "marks": [["t", 205.2, 119.2, "1", "k", 30], ["t", 238.8, 119.2, "2", "k", 30], ["t", 205.2, 85.6, "3", "k", 30], ["t", 238.8, 85.6, "4", "k", 30], ["t", 205.2, 52, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 26, 296, 262], "marks": [["t", 205.2, 119.2, "1", "k", 30], ["t", 238.8, 119.2, "2", "k", 30], ["t", 205.2, 85.6, "3", "k", 30], ["t", 238.8, 85.6, "4", "k", 30], ["t", 205.2, 52, "5", "b", 38], ["path", "M130 210h28a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes weigh the same as the plum.",
+  "steps": [
+   "Look. The scale is balanced.",
+   "Touch each cube. Count. How many?",
+   "So the plum weighs 3 cubes. Circle 3."
+  ],
+  "why": "Balanced means both sides weigh the same.",
+  "say": [
+   "The scale is balanced.",
+   "1, 2, 3. 3 cubes."
+  ],
+  "answer": "The plum weighs the same as 3 cubes.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 42, 680, 208]},
+    {"k": "own", "crop": [-6, 42, 680, 208], "marks": [["t", 279, 157, "1", "k", 24], ["t", 279, 115, "2", "k", 24], ["t", 279, 73, "?", "k", 15]]},
+    {"k": "own", "crop": [-6, 42, 680, 208], "marks": [["t", 279, 157, "1", "k", 24], ["t", 279, 115, "2", "k", 24], ["t", 279, 73, "3", "b", 32], ["path", "M520 85h36a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the scale that is balanced.",
+  "steps": [
+   "Look at the 2 scales.",
+   "Look at the yellow lines. Which is flat?",
+   "So the scale on the right is balanced."
+  ],
+  "why": "Balanced means both sides weigh the same. The line is flat.",
+  "say": [
+   "This line is flat.",
+   "This scale is balanced."
+  ],
+  "answer": "The scale on the right is balanced. The other scale tips.",
+  "pic": {
+   "fp": "17t4fx4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 38, 704, 198]},
+    {"k": "own", "crop": [-6, 38, 704, 198], "marks": [["paint", "M112 154.8L230 128.4L230 136.4L112 162.8Z", "y", 1], ["paint", "M475 145.4L594 145.4L594 153.4L475 153.4Z", "y", 1]]},
+    {"k": "own", "crop": [-6, 38, 704, 198], "marks": [["paint", "M475 145.4L594 145.4L594 153.4L475 153.4Z", "y", 1], ["path", "M375 43h296a14 14 0 0 1 14 14v158a14 14 0 0 1 -14 14h-296a14 14 0 0 1 -14 -14v-158a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the scale that is balanced.",
+  "steps": [
+   "Look at the 2 scales.",
+   "Look at the yellow lines. Which is flat?",
+   "So the bottom scale is balanced. Circle it."
+  ],
+  "why": "Balanced means both sides weigh the same. The line is flat.",
+  "say": [
+   "This line is flat.",
+   "This scale is balanced."
+  ],
+  "answer": "The bottom scale is balanced. Its line is flat.",
+  "pic": {
+   "fp": "1q8q5la",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 282, 438]},
+    {"k": "own", "crop": [-4, -4, 282, 438], "marks": [["paint", "M99 137.1L188 116.8L188 124.8L99 145.1Z", "y", 1], ["paint", "M99 352.6L188 352.6L188 360.6L99 360.6Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -4, 282, 438], "marks": [["paint", "M99 352.6L188 352.6L188 360.6L99 360.6Z", "y", 1], ["path", "M17 224.4h240a14 14 0 0 1 14 14v174.2a14 14 0 0 1 -14 14h-240a14 14 0 0 1 -14 -14v-174.2a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the scale that is balanced.",
+  "steps": [
+   "Look at the 2 scales.",
+   "Look at the yellow lines. Which is flat?",
+   "So the top scale is balanced. Circle it."
+  ],
+  "why": "Balanced means both sides weigh the same. The line is flat.",
+  "say": [
+   "This line is flat.",
+   "This scale is balanced."
+  ],
+  "answer": "The top scale is balanced. Its line is flat.",
+  "pic": {
+   "fp": "1q8q5la",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 282, 420]},
+    {"k": "own", "crop": [-4, -4, 282, 420], "marks": [["paint", "M99 113.0L188 113.0L188 121.0L99 121.0Z", "y", 1], ["paint", "M99 343.1L188 322.8L188 330.8L99 351.1Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -4, 282, 420], "marks": [["paint", "M99 113.0L188 113.0L188 121.0L99 121.0Z", "y", 1], ["path", "M17 3h240a14 14 0 0 1 14 14v156a14 14 0 0 1 -14 14h-240a14 14 0 0 1 -14 -14v-156a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the scale that is balanced.",
+  "steps": [
+   "Look at the 2 scales.",
+   "Look at the yellow lines. Which is flat?",
+   "So the bottom scale is balanced. Circle it."
+  ],
+  "why": "Balanced means both sides weigh the same. The line is flat.",
+  "say": [
+   "This line is flat.",
+   "This scale is balanced."
+  ],
+  "answer": "The bottom scale is balanced. The top scale has too many cubes.",
+  "pic": {
+   "fp": "1q8q5la",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 282, 420]},
+    {"k": "own", "crop": [-4, -4, 282, 420], "marks": [["paint", "M84 116.3L174 136.8L174 144.8L84 124.3Z", "y", 1], ["paint", "M84 334.4L188 334.4L188 342.4L84 342.4Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -4, 282, 420], "marks": [["paint", "M84 334.4L188 334.4L188 342.4L84 342.4Z", "y", 1], ["path", "M17 224.4h240a14 14 0 0 1 14 14v156a14 14 0 0 1 -14 14h-240a14 14 0 0 1 -14 -14v-156a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: which one needs more cubes.",
+  "steps": [
+   "Look at the feather and the shell.",
+   "Count the cubes. Which needs more?",
+   "So the shell needs more cubes. Circle it."
+  ],
+  "why": "3 cubes is more than 1 cube. The small shell is heavier.",
+  "say": [
+   "The feather needs 1 cube.",
+   "The shell needs 3 cubes.",
+   "The shell needs more."
+  ],
+  "answer": "The small shell needs more cubes. It is heavier.",
+  "pic": {
+   "fp": "z2p6v2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 34, 644, 216]},
+    {"k": "own", "crop": [-6, 34, 644, 216], "marks": [["t", 222, 125.6, "1", "k", 22], ["t", 560, 136, "1", "k", 22], ["t", 560, 102.4, "2", "k", 22], ["t", 560, 68.8, "?", "k", 13]]},
+    {"k": "own", "crop": [-6, 34, 644, 216], "marks": [["t", 222, 125.6, "1", "k", 22], ["t", 560, 136, "1", "k", 20], ["t", 560, 102.4, "2", "k", 20], ["t", 560, 68.8, "3", "b", 28], ["path", "M352 40h262a14 14 0 0 1 14 14v178a14 14 0 0 1 -14 14h-262a14 14 0 0 1 -14 -14v-178a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the apple and the ball.",
+   "Count the cubes for the apple.",
+   "3 cubes. Now count for the ball.",
+   "So the ball is heavier. Circle it."
+  ],
+  "why": "The heavier one needs more cubes. 5 is more than 3.",
+  "say": [
+   "3 cubes and 5 cubes.",
+   "5 is more than 3.",
+   "The ball is heavier."
+  ],
+  "answer": "The ball is heavier. It needs 5 cubes.",
+  "pic": {
+   "fp": "j1mvk9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 46, 268, 342]},
+    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "?", "k", 14]]},
+    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "3", "k", 24], ["t", 184.1, 322.8, "1", "k", 24], ["t", 214.3, 322.8, "2", "k", 24], ["t", 184.1, 292.5, "3", "k", 24], ["t", 214.3, 292.5, "4", "k", 24], ["t", 184.1, 262.3, "?", "k", 14]]},
+    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "3", "k", 24], ["t", 184.1, 322.8, "1", "k", 24], ["t", 214.3, 322.8, "2", "k", 24], ["t", 184.1, 292.5, "3", "k", 24], ["t", 214.3, 292.5, "4", "k", 24], ["t", 184.1, 262.3, "5", "b", 32], ["oval", 26, 272, 68, 68, "b"]]}
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the teddy and the ball.",
+   "Count the cubes for the teddy.",
+   "4 cubes. Now count for the ball.",
+   "So the ball is lighter. Circle it."
+  ],
+  "why": "The lighter one needs fewer cubes. 2 is fewer than 4.",
+  "say": [
+   "4 cubes and 2 cubes.",
+   "2 is fewer than 4.",
+   "The ball is lighter."
+  ],
+  "answer": "The ball is lighter. It needs 2 cubes.",
+  "pic": {
+   "fp": "3g3vht",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 50, 268, 316]},
+    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "?", "k", 14]]},
+    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "4", "k", 24], ["t", 199.2, 300.5, "1", "k", 24], ["t", 199.2, 270.2, "?", "k", 14]]},
+    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "4", "k", 24], ["t", 199.2, 300.5, "1", "k", 24], ["t", 199.2, 270.2, "2", "b", 32], ["oval", 26, 249, 68, 68, "b"]]}
+   ]
+  }
  }
 }

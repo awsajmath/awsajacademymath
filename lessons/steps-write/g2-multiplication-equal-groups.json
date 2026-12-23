@@ -193,7 +193,8 @@
    "4 and 4 are equal.",
    "Equal means the same."
   ],
-  "answer": "Equal means the same."
+  "answer": "Equal means the same.",
+  "keep": [0, 1, {"k": "gk", "p": [["grp", 2, 4, {"lab": "4"}], ["eq", "equal = {b:the same}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: how many counters are in the group.",

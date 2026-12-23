@@ -88,7 +88,8 @@
    "10 + 5 = 15."
   ],
   "answer": "8 + 5 + 2 = 15.",
-  "note": "Exit key is empty on the card; the answer 15 is from the teaching point (8 and 2 make 10, 10 + 5 = 15)."
+  "note": "Exit key is empty on the card; the answer 15 is from the teaching point (8 and 2 make 10, 10 + 5 = 15).",
+  "keep": [{"k": "gk", "p": [["tf", 8, 2], ["eq", "{r:8} + 5 + {b:2}", 38]]}, {"k": "gk", "p": [["nl", 5, 17, 1, {"j": [[8, 10, "+2"]], "m": {"8": "r"}, "l": 1}], ["eq", "8 + 5 + 2 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 17, 1, {"j": [[8, 10, "+2", 0], [10, 15, "+5"]], "m": {"8": "r", "15": "?"}, "l": 1}], ["eq", "8 + 5 + 2 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 17, 1, {"j": [[8, 10, "+2", 0], [10, 15, "+5", 0]], "m": {"8": "r", "15": "b"}, "l": 1}], ["eq", "8 + 5 + 2 = {b:15}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 8 + ? = 15",
@@ -311,7 +312,8 @@
    "Both sides are 13.",
    "It is True."
   ],
-  "answer": "True. Both sides are 13."
+  "answer": "True. Both sides are 13.",
+  "keep": [{"k": "gk", "p": [["row", ["tf", 4, 6], ["cu", [[3, "y"]], {}], {"gap": 40}], ["eq", "{r:4} + 3 + {b:6} = 13", 38]]}, {"k": "gk", "p": [["row", ["tf", 6, 4], ["cu", [[3, "y"]], {}], {"gap": 40}], ["eq", "{r:6} + 3 + {b:4} = 13", 38]]}, {"k": "gk", "p": [["eq", "4 + 3 + 6 = {b:13}", 38], ["eq", "6 + 3 + 4 = {b:13}", 38]]}, {"k": "gk", "p": [["eq", "4 + 3 + 6 = 6 + 3 + 4", 38], ["eq", "{b:13} = {b:13}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-6": {
   "goal": "We decide: true or false, for each one.",

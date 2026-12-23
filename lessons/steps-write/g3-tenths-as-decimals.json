@@ -364,7 +364,8 @@
    "0.5 is 5 tenths."
   ],
   "answer": "5/10 and 0.5 show 5 tenths.",
-  "note": "The card's choice list runs together in the lesson text (\"5/10 0.5550\"); read with the key as 5/10, 0.5, 5, 50."
+  "note": "The card's choice list runs together in the lesson text (\"5/10 0.5550\"); read with the key as 5/10, 0.5, 5, 50.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["fr", [[5, 10, "5/10"]]], ["pv", ["Tens", "Ones", "Tenths"], [["", "0", "5"], ["", "5", ""], ["5", "0", ""]], {"names": ["0.5", "5", "50"], "pt": 1, "hl": 2}], ["opt", [["5/10", "now"], ["0.5", "now"], "5", "50"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: 0.7, 0.2, 0.9 and 0.4 in order, smallest first.",

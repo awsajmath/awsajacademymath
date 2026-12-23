@@ -201,7 +201,16 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   // lessons with no Number Fluency level: no Fluency chip on their row (lessons/_kit/build_number_fluency.py writes the list)
   const nfOf = root => getJson(root + 'home/nf_index.json').then(d => { const o = {}; ((d && d.none) || []).forEach(k => { o[k] = 1; }); return o; });
   const NF_ZAP = 'M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z';
-  const xpOf = root => getJson(root + 'home/xp_index.json').then(d => { const o = {}; ((d && d.xp) || []).forEach(k => { o[k] = 1; }); return o; });
+  // Extra Practice (S03 A, Tim 23 Dec): home/xp_index.json is made from the lesson folders (lessons/_kit/build_xp_index.py);
+  // a lesson missing from it is checked in its folder (extra.html or extra.pdf) before its "coming" chip stays (xpLate)
+  const xpOf = root => getJson(root + 'home/xp_index.json').then(d => { const o = {}; ((d && d.xp) || []).forEach(k => { o[k] = 1; });
+    return Object.defineProperty(o, '$ready', { value: true }); });   // $ready: the list has been read (or failed): check the rest
+  const xpDir = {};
+  const xpLate = (dir, html) => {
+    const go = xpDir[dir] = xpDir[dir] || ['extra.html', 'extra.pdf'].reduce((q, f) =>
+      q.then(ok => ok || fetch(dir + f, { method: 'HEAD', cache: 'no-store' }).then(r => r.ok).catch(() => false)), Promise.resolve(false));
+    go.then(ok => { if (ok) document.querySelectorAll('span.ll-off[data-xp-dir]').forEach(el => { if (el.dataset.xpDir === dir) el.outerHTML = html; }); });
+  };
 
   // ---- the paperclip: the lesson's outside resources from the grade level Weekly Pacing (Tim, 5 Dec). Not here: the
   // presentation, student sheet, print and extra practice (buttons on the row) and the Tools (handoff/intervention-look/TOOLS.csv)
@@ -239,27 +248,25 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function mrHtml(c, slug, grade) {
     const secs0 = (c && c.secs) || [], secs1 = secs0.some(s => /IXL/.test(s.h)) || !window.AwsajStd ? secs0 : secs0.concat([{ h: 'PRACTICE · IXL', links: [] }]), secs = secs1.some(s => s.chips) || !window.AwsajStd ? secs1 : secs1.concat([{ h: 'STANDARDS · CC + EE', chips: [] }]), grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F', ixl = /IXL/.test(s.h);
       // the standards: CCSS and EE chips from home/std_index.json, each opens the list of its lessons (home/stdpop.js, Q1, Q2)
-      // IXL (Q5): this skill and prerequisite skills from home/ixl_links.json (home/stdpop.js)
+      // IXL: this skill, related and prerequisite skills as picture tiles, from home/ixl_links.json (home/stdpop.js)
       if (ixl && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-ixl-for="${esc(slug)}" data-ixl-grade="${esc(grade || '')}" hidden></div>`;
       if (s.chips && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-std-group><div class="mr-l" style="color:${tone}">STANDARDS</div><div class="mr-cs" data-std-chips="${esc(slug)}" data-std-grade="${esc(grade || '')}">${window.AwsajStd.chips(slug, grade)}</div></div>`;
       const body = s.links ? s.links.map(l => ixl && !/ixl\.com\/search/.test(l.u) ? `<a class="mr-c ixl" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">◆ ${esc(ixlName(l))}</a>`
         : `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
         : (s.chips || []).map(t => `<span class="mr-c std">${esc(t)}</span>`).join('');
       return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}"><div class="mr-l" style="color:${tone}">${esc(MR_LAB[s.h] || s.h)}</div><div class="mr-cs">${body}</div></div>`; };
-    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest = secs.filter(s => !s.ws && wr.indexOf(s) < 0),
+    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest0 = secs.filter(s => !s.ws && wr.indexOf(s) < 0),
+      // the IXL and MW4K picture tiles go across the whole panel, under the two columns (Tim, 23 Dec)
+      ixls = window.AwsajStd ? rest0.filter(s => /IXL/.test(s.h)) : [], rest = rest0.filter(s => ixls.indexOf(s) < 0),
       ws = secs.find(s => s.ws) || (window.AwsajWs && window.AwsajWs.extra && window.AwsajWs.extra(slug) ? { ws: { c: [], p: [], r: [] } } : null);
-    const wsBox = (lists, left) => `<div class="mr-g mr-ws"${left ? ' hidden' : ''}><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS${left ? ' · MORE' : ''}</div><div ${left ? 'data-ws-left ' : ''}data-ws-lists>${lists}</div></div>`;
+    const wsBox = lists => `<div class="mr-g mr-ws"><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS</div><div data-ws-lists>${lists}</div></div>`;
     return `<div class="mr-c1"><div class="mr-h">${CLIP_SVG}MORE RESOURCES<button type="button" class="mr-x" data-mr-close aria-label="Close More resources">×</button></div>` +
-      (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + (ws ? wsBox('', 1) : '') + `</div>` +
-      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1, slug }) : '') : ''}</div>`;
+      (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + `</div><div class="mr-c2"></div>` +
+      `<div class="mr-c3">${ixls.map(s => grp(s)).join('')}${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1, slug }) : '') : ''}</div>`;
   }
-  // even columns: a sheet list moves left while the right is taller, a small group moves right while the left is taller
+  // even columns: a small group moves right while the left is taller
   function mrEven(P) {
     const c1 = P.querySelector('.mr-c1'), c2 = P.querySelector('.mr-c2'); if (!c1 || !c2) return;
-    const to = c1.querySelector('[data-ws-left]'), from = c2.querySelector('[data-ws-lists]');
-    for (let i = 0; i < 4 && to && from; i++) { const ls = from.querySelectorAll(':scope > .ws-list'); if (ls.length < 2) break; const last = ls[ls.length - 1], d = c2.offsetHeight - c1.offsetHeight;
-      if (d <= 0 || last.offsetHeight > d) break; to.insertBefore(last, to.firstChild); }
-    if (to) to.parentNode.hidden = !to.children.length;
     for (let i = 0; i < 4; i++) { const g = c1.querySelectorAll(':scope > [data-mr-tail]'), lg = g[g.length - 1], d = c1.offsetHeight - c2.offsetHeight;
       if (!lg || d <= 0 || lg.offsetHeight + 10 > d) break; c2.appendChild(lg); }
   }
@@ -351,7 +358,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // a lesson's buttons: PDF, Slides, Print, Fluency, Group, HW, Extra Practice, Answer key, More resources
     const btns = (l, grade, pw, id, sup) => {
       const p = root + l.path, k = slugOf(l.path), hw = ctx.hw[k], xp = (ctx.xp || {})[k];     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
-      // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (PDF), More resources
+      // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (its slides), More resources
       const PDF = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet PDF, in the lesson', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : ''),
         SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
         PRINT = lb(p + '#print', 'print', 'Print', 'Print: tick the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
@@ -359,8 +366,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         GROUP = lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`),
         HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`),
-        XP = (xp ? lb(p + 'extra.pdf', 'sheet', 'Extra Practice', 'Extra Practice: more problems for this lesson (PDF)', '', ` data-xp-lesson="${esc(l.path)}"`)
-          : `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice · coming</span>`),
+        // Extra Practice (S03 A): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra, lessons/player/nav.js)
+        XPA = lb(p + '#extra' + pw, 'sheet', 'Extra Practice', 'Extra Practice: opens the lesson at its Extra Practice slides (for early finishers or another day)', '', ` data-xp-lesson="${esc(l.path)}"`),
+        XP = (xp ? XPA : ((ctx.xp || {}).$ready && setTimeout(() => xpLate(p, XPA), 0),
+          `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" data-xp-dir="${esc(p)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice · coming</span>`)),
         KEY = (l.sheet ? lb(p + 'sheet.html?key', 'key', 'Answer key', 'Answer key: the student sheet, Extra Practice and homework with the answers in red, ready to print or save as PDF', 'll-akey', ` data-key-lesson="${esc(l.path)}"`) : ''),
         MR = `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
       // the standard lesson row in three labeled groups (Tim, 19 Dec, mockup 07 B; the same as index.html maRowGroups):

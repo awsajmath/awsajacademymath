@@ -262,7 +262,8 @@
    "Start at 0.",
    "Then read the other end."
   ],
-  "answer": "We start measuring at 0."
+  "answer": "We start measuring at 0.",
+  "keep": [0, {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "space"], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 6, "pencil"], "u": "cm"}], ["eq", "Start at {b:0}.", 38]]}]
  },
  "wedo-1": {
   "goal": "We find: the perimeter of a sticky note.",

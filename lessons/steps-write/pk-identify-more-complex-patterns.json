@@ -1,0 +1,420 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count.",
+   "So there are 6 dots. Circle 6."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "soeaq4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 398, 134]},
+    {"k": "own", "crop": [-8, -8, 398, 134], "marks": [["paint", "M15.2 28.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 28.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M15.2 59a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 59a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M15.2 89.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 89.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 28.2, 28.2, "1", "k", 24], ["t", 89.8, 28.2, "2", "k", 24], ["t", 28.2, 59, "3", "k", 24], ["t", 89.8, 59, "4", "k", 24], ["t", 28.2, 89.8, "5", "k", 24], ["t", 89.8, 89.8, "?", "k", 24]]},
+    {"k": "own", "crop": [-8, -8, 398, 134], "marks": [["paint", "M15.2 28.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 28.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M15.2 59a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 59a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M15.2 89.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M76.8 89.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 28.2, 28.2, "1", "k", 24], ["t", 89.8, 28.2, "2", "k", 24], ["t", 28.2, 59, "3", "k", 24], ["t", 89.8, 59, "4", "k", 24], ["t", 28.2, 89.8, "5", "k", 24], ["t", 89.8, 89.8, "6", "b", 32], ["path", "M243 17h44a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the shape that stacks.",
+  "steps": [
+   "Look at the ball and the cube.",
+   "Look at each one. Which has flat faces?",
+   "So the cube stacks. Circle it."
+  ],
+  "why": "Flat faces stack. A round ball rolls off.",
+  "say": [
+   "The cube has flat faces.",
+   "The cube stacks."
+  ],
+  "answer": "The cube stacks.",
+  "pic": {
+   "fp": "8y9ujq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 284, 124]},
+    {"k": "own", "crop": [-8, -8, 284, 124], "marks": [["path", "M175 30L205 14L250 25L222 43Z", "r"]]},
+    {"k": "own", "crop": [-8, -8, 284, 124], "marks": [["path", "M176 2h74a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. Count.",
+   "So there are 9 apples. Circle 9."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1 to 9.",
+   "9 apples."
+  ],
+  "answer": "There are 9 apples.",
+  "pic": {
+   "fp": "1133v8b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 766, 200]},
+    {"k": "own", "crop": [-8, -8, 766, 200], "marks": [["t", 39, 46, "1", "k", 26], ["t", 123, 46, "2", "k", 26], ["t", 207, 46, "3", "k", 26], ["t", 291, 46, "4", "k", 26], ["t", 375, 46, "5", "k", 26], ["t", 459, 46, "6", "k", 26], ["t", 543, 46, "7", "k", 26], ["t", 627, 46, "8", "k", 26], ["t", 711, 46, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 766, 200], "marks": [["t", 39, 46, "1", "k", 26], ["t", 123, 46, "2", "k", 26], ["t", 207, 46, "3", "k", 26], ["t", 291, 46, "4", "k", 26], ["t", 375, 46, "5", "k", 26], ["t", 459, 46, "6", "k", 26], ["t", 543, 46, "7", "k", 26], ["t", 627, 46, "8", "k", 26], ["t", 711, 46, "9", "b", 34], ["path", "M350 97h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find each ball. Is it under the top?",
+   "So the right ball is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "This ball is under the table."
+  ],
+  "answer": "The second picture. The ball is under the table.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 436, 186]},
+    {"k": "own", "crop": [-10, -10, 436, 186], "marks": [["oval", 72.8, 33.599999999999994, 50.4, 50.4, "y"], ["oval", 292.8, 94.6, 50.4, 50.4, "y"], ["line", 265, 82, 371, 82, "o"], ["line", 45, 82, 151, 82, "o"]]},
+    {"k": "own", "crop": [-10, -10, 436, 186], "marks": [["path", "M230 -4h176a14 14 0 0 1 14 14v146a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-146a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the color that comes next.",
+  "steps": [
+   "Say the colors: red, blue, red, blue.",
+   "Find the part that repeats.",
+   "Blue is last. What comes next?",
+   "So red comes next. Circle it."
+  ],
+  "why": "Red, blue repeats. After blue comes red.",
+  "say": [
+   "Red, blue, red, blue.",
+   "Red comes next."
+  ],
+  "answer": "Red comes next.",
+  "pic": {
+   "fp": "wlp5kr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 364, 154], "marks": [["paint", "M300 4h48v48h-48Z", "w", 1], ["t", 324, 28, "?", "k", 40]]},
+    {"k": "own", "crop": [-8, -8, 364, 154], "marks": [["paint", "M300 4h48v48h-48Z", "w", 1], ["t", 324, 28, "?", "k", 40], ["ring", 0, 0, 104, 56]]},
+    {"k": "own", "crop": [-8, -8, 364, 154], "marks": [["paint", "M300 4h48v48h-48Z", "w", 1], ["t", 324, 28, "?", "k", 40], ["ring", 240, 0, 112, 56]]},
+    {"k": "own", "crop": [-8, -8, 364, 154], "marks": [["paint", "M300 4h48v48h-48Z", "r", 1], ["path", "M64 70h44a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each picture.",
+   "Find the next apple.",
+   "So apple, banana repeats. Circle it."
+  ],
+  "why": "A pattern has a part that comes again and again.",
+  "say": [
+   "Apple, banana.",
+   "Apple, banana again."
+  ],
+  "answer": "Apple, banana is the part that repeats.",
+  "pic": {
+   "fp": "u6uwq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 410, 80]},
+    {"k": "own", "crop": [-8, -8, 410, 80], "marks": [["ring", 138, 2, 52, 62]]},
+    {"k": "own", "crop": [-8, -8, 410, 80], "marks": [["path", "M16 -4h98a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So clap, clap, stamp repeats. Circle it."
+  ],
+  "why": "The part clap, clap, stamp comes again and again.",
+  "say": [
+   "Clap, clap, stamp.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is clap, clap, stamp.",
+  "pic": {
+   "fp": "pfe2uw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 900, 116]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["ring", 294, 0, 302, 100]]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["path", "M12 -4h270a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-270a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So clap, stamp, stamp repeats. Circle it."
+  ],
+  "why": "Here 1 clap and 2 stamps repeat.",
+  "say": [
+   "Clap, stamp, stamp.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is clap, stamp, stamp.",
+  "pic": {
+   "fp": "pfe2uw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 900, 116]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["ring", 294, 0, 302, 100]]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["path", "M12 -4h270a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-270a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So head, jump, stamp repeats. Circle it."
+  ],
+  "why": "All 3 actions are different. Then head comes again.",
+  "say": [
+   "Head, jump, stamp.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is head, jump, stamp.",
+  "pic": {
+   "fp": "1gmipz8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 900, 116]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["ring", 294, 0, 302, 100]]},
+    {"k": "own", "crop": [-8, -8, 900, 116], "marks": [["path", "M12 -4h270a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-270a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So clap, clap, jump, jump repeats. Circle it."
+  ],
+  "why": "The part is 4 long: clap, clap, jump, jump.",
+  "say": [
+   "Clap, clap, jump, jump.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is clap, clap, jump, jump.",
+  "pic": {
+   "fp": "1gmipz8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 802, 116]},
+    {"k": "own", "crop": [-8, -8, 802, 116], "marks": [["ring", 392, 0, 400, 100]]},
+    {"k": "own", "crop": [-8, -8, 802, 116], "marks": [["path", "M12 -4h368a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So stamp, clap, clap, stamp repeats. Circle it."
+  ],
+  "why": "The part starts and ends with a stamp. Then it starts again.",
+  "say": [
+   "Stamp, clap, clap, stamp.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is stamp, clap, clap, stamp.",
+  "pic": {
+   "fp": "1babl8u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 802, 116]},
+    {"k": "own", "crop": [-8, -8, 802, 116], "marks": [["ring", 392, 0, 400, 100]]},
+    {"k": "own", "crop": [-8, -8, 802, 116], "marks": [["path", "M12 -4h368a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each card. Do it.",
+   "Find where it starts again.",
+   "So clap, clap, stamp repeats. Circle it."
+  ],
+  "why": "The part clap, clap, stamp comes again and again.",
+  "say": [
+   "Clap, clap, stamp.",
+   "Then it starts again."
+  ],
+  "answer": "The part that repeats is clap, clap, stamp.",
+  "pic": {
+   "fp": "u6uwq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 606, 116]},
+    {"k": "own", "crop": [-8, -8, 606, 116], "marks": [["ring", 294, 0, 302, 100]]},
+    {"k": "own", "crop": [-8, -8, 606, 116], "marks": [["path", "M12 -4h270a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-270a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each picture.",
+   "When does the fish come again?",
+   "So fish, star, flower, duck repeats. Circle it."
+  ],
+  "why": "The part ends just before the fish comes again.",
+  "say": [
+   "Fish, star, flower, duck.",
+   "4 things repeat."
+  ],
+  "answer": "Fish, star, flower, duck is the part that repeats.",
+  "pic": {
+   "fp": "1cz9r6r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 658, 98]},
+    {"k": "own", "crop": [-10, -10, 658, 98], "marks": [["ring", 318, 4, 76, 64]]},
+    {"k": "own", "crop": [-10, -10, 658, 98], "marks": [["path", "M10 -6h294a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-294a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say each picture.",
+   "When does duck, duck come again?",
+   "So duck, duck, fish repeats. Circle it."
+  ],
+  "why": "The part ends just before duck, duck comes again.",
+  "say": [
+   "Duck, duck, fish.",
+   "Then it starts again."
+  ],
+  "answer": "Duck, duck, fish (the first 3) is the part that repeats.",
+  "pic": {
+   "fp": "u6uwq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 684, 92]},
+    {"k": "own", "crop": [-10, -10, 684, 92], "marks": [["ring", 220, 0, 150, 68]]},
+    {"k": "own", "crop": [-10, -10, 684, 92], "marks": [["path", "M10 -6h196a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the fruit that comes next.",
+  "steps": [
+   "Say each picture.",
+   "Find the part that repeats.",
+   "Banana is last. What comes next?",
+   "So a pear comes next. Circle it."
+  ],
+  "why": "Apple, banana, pear repeats. After banana comes pear.",
+  "say": [
+   "Apple, banana, pear.",
+   "A pear comes next."
+  ],
+  "answer": "A pear comes next.",
+  "pic": {
+   "fp": "1bp1rv8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 644, 196]},
+    {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["ring", 4, 0, 204, 70]]},
+    {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["ring", 490, 4, 68, 64], ["ring", 560, 0, 68, 68]]},
+    {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["fill", 568, 8, 52, 52, "w"], ["paint", "M594 8a6 6 0 0 1 0 0Q606 12 604 24Q620 36 616 48Q612 62 594 62Q576 62 572 48Q568 36 584 24Q582 12 594 8Z", "g"], ["line", 594, 8, 596, 2, "k"], ["path", "M412 83h72a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the toy that comes next.",
+  "steps": [
+   "Say each picture.",
+   "Find the part that repeats.",
+   "Ball is last. What comes next?",
+   "So a car comes next. Circle it."
+  ],
+  "why": "Ball, car, car repeats. After the ball comes a car.",
+  "say": [
+   "Ball, car, car.",
+   "A car comes next."
+  ],
+  "answer": "A car comes next.",
+  "pic": {
+   "fp": "1bp1rv8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 606, 204]},
+    {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["ring", 4, 6, 226, 62]]},
+    {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["ring", 448, 4, 64, 64], ["ring", 516, -2, 76, 76]]},
+    {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["fill", 528, 10, 52, 52, "w"], ["paint", "M538 22h30v14h-30Z", "r", 1], ["paint", "M526 34h54v18h-54Z", "r", 1], ["dot", 538, 53, "k"], ["dot", 568, 53, "k"], ["path", "M336 87h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the mistake in the pattern.",
+  "steps": [
+   "Say each picture.",
+   "Check each part: star, star, flower.",
+   "Check the last part. Is it right?",
+   "So the 8th one is wrong. Circle it."
+  ],
+  "why": "Star, star, flower repeats. Place 8 should be a star.",
+  "say": [
+   "Star, star, flower.",
+   "Place 8 should be a star."
+  ],
+  "answer": "The flower in place 8 is the mistake. It should be a star.",
+  "pic": {
+   "fp": "x8fwrr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 644, 84]},
+    {"k": "own", "crop": [-8, -8, 644, 84], "marks": [["ring", 4, -2, 204, 70], ["ring", 214, -2, 204, 70]]},
+    {"k": "own", "crop": [-8, -8, 644, 84], "marks": [["ring", 424, -2, 204, 70]]},
+    {"k": "own", "crop": [-8, -8, 644, 84], "marks": [["path", "M504 -4h40a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

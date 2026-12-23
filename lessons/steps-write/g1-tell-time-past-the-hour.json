@@ -223,14 +223,15 @@
    "At 15 minutes past, the long hand points to 3.",
    "From 12 to 3 is a quarter of the way around.",
    "The time is after 9, not before 9.",
-   "So it is a) quarter past 9."
+   "So circle a) quarter past 9."
   ],
   "why": "15 minutes is a quarter of an hour.",
   "say": [
    "15 minutes is a quarter hour.",
    "It is quarter past 9."
   ],
-  "answer": "15 minutes past 9 is a) quarter past 9."
+  "answer": "15 minutes past 9 is a) quarter past 9.",
+  "keep": [{"k": "gk", "p": [["clk", 9, 15, {"lab": "15 minutes past 9", "r": 92}]]}, {"k": "gk", "p": [["clk", 9, 15, {"lab": "15 minutes past 9", "r": 92, "a": [0, 15]}]]}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "9 o’clock", "r": 80}], ["clk", 9, 15, {"lab": "15 minutes past 9", "r": 80, "a": [0, 15]}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 9, 15, {"lab": "15 minutes past 9", "r": 70, "a": [0, 15]}], ["col", ["opt", ["a) quarter past 9"], {}], ["opt", ["b) quarter to 9"], {}], ["opt", ["c) half past 9"], {}]], {"gap": 40}]]}]
  },
  "pre-2": {
   "goal": "We find: is the minute hand long or short?",
@@ -244,7 +245,8 @@
    "The long hand shows the minutes.",
    "The short hand shows the hour."
   ],
-  "answer": "The minute hand is long."
+  "answer": "The minute hand is long.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 9, 15, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 9, 15, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}], ["bar", [["minute hand", [[10, "?", "r"]]], ["hour hand", [[6, "short", "b"]]]], {}]]}, {"k": "gk", "p": [["row", ["clk", 9, 15, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}], ["bar", [["minute hand", [[10, "long", "r"]]], ["hour hand", [[6, "short", "b"]]]], {}]]}]
  },
  "warm-2": {
   "goal": "We decide: is it a quarter turn or a half turn?",

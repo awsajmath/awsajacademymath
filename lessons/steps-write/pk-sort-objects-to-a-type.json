@@ -1,0 +1,478 @@
+{
+ "warm-0": {
+  "goal": "We find: the green crayon.",
+  "steps": [
+   "Look at the 3 crayons.",
+   "This one is red. Which one is green?",
+   "So this crayon is green. Circle it."
+  ],
+  "why": "Color tells us which crayon to circle.",
+  "say": [
+   "Red, blue, green.",
+   "This crayon is green."
+  ],
+  "answer": "The crayon on the right is green.",
+  "pic": {
+   "fp": "o9288p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -12, 540, 134]},
+    {"k": "own", "crop": [-6, -12, 540, 134], "marks": [["ring", 88, 17, 32, 82]]},
+    {"k": "own", "crop": [-6, -12, 540, 134], "marks": [["path", "M421 -5h91a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-91a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger that is up. How many?",
+   "So 2 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 fingers."
+  ],
+  "answer": "2 fingers are up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -26, 137, 172]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 53, -7, "1", "k", 34], ["t", 83, -1, "?", "k", 34]]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 53, -7, "1", "k", 34], ["t", 83, -1, "2", "b", 42]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the one that does not belong.",
+  "steps": [
+   "Look at the 3 pictures.",
+   "We eat these. Do we eat the ball?",
+   "So the ball does not belong. Circle it."
+  ],
+  "why": "We eat a sandwich and an apple. We do not eat a ball.",
+  "say": [
+   "We eat these.",
+   "We do not eat a ball."
+  ],
+  "answer": "The ball does not belong.",
+  "pic": {
+   "fp": "897tmf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 374, 118]},
+    {"k": "own", "crop": [-8, -8, 374, 118], "marks": [["ring", 12, 12, 78, 78], ["ring", 141, 9, 76, 82]]},
+    {"k": "own", "crop": [-8, -8, 374, 118], "marks": [["path", "M267 -3h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the frog.",
+   "Look at the cat. Is it the same?",
+   "So this frog is the same. Circle it."
+  ],
+  "why": "Same means they look alike.",
+  "say": [
+   "A frog and a frog.",
+   "They are the same."
+  ],
+  "answer": "The frog on the right is the same.",
+  "pic": {
+   "fp": "1g0oewt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 422, 136], "marks": [["ring", 12, 25, 86, 74]]},
+    {"k": "own", "crop": [-8, -6, 422, 136], "marks": [["ring", 188, 24, 68, 72]]},
+    {"k": "own", "crop": [-8, -6, 422, 136], "marks": [["path", "M307 11h74a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: if they are the same or different.",
+  "steps": [
+   "Look at the leaf and the stone.",
+   "Look at the color and shape. Same?",
+   "So they are different. Circle different."
+  ],
+  "why": "The leaf is green with 2 points. The stone is gray and round.",
+  "say": [
+   "A leaf and a stone.",
+   "They are different."
+  ],
+  "answer": "The leaf and the stone are different.",
+  "pic": {
+   "fp": "sozi23",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -4, 456, 292]},
+    {"k": "own", "crop": [-10, -4, 456, 292], "marks": [["ring", 80, 12, 108, 80], ["ring", 252, 15, 106, 77]]},
+    {"k": "own", "crop": [-10, -4, 456, 292], "marks": [["path", "M248 134h178a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-178a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the red leaf.",
+  "steps": [
+   "Look at the 2 leaves.",
+   "This leaf is green. Which one is red?",
+   "So this leaf is red. Circle it."
+  ],
+  "why": "Color tells us which leaf to circle.",
+  "say": [
+   "A green leaf.",
+   "A red leaf."
+  ],
+  "answer": "The leaf on the right is red.",
+  "pic": {
+   "fp": "1awxr1l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 0, 308, 110]},
+    {"k": "own", "crop": [-6, 0, 308, 110], "marks": [["ring", 2, 14, 112, 86]]},
+    {"k": "own", "crop": [-6, 0, 308, 110], "marks": [["path", "M193 14h84a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: a way to sort these.",
+  "steps": [
+   "Look at all the things.",
+   "Look at this one. Is it a leaf?",
+   "These are leaves. Is this a leaf?",
+   "So these are leaves. These are not leaves."
+  ],
+  "why": "Each thing is a leaf or not a leaf.",
+  "say": [
+   "These are leaves.",
+   "These are not leaves."
+  ],
+  "answer": "3 things are leaves. 5 things are not leaves.",
+  "pic": {
+   "fp": "szu5ll",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 24, 520, 234]},
+    {"k": "own", "crop": [0, 24, 520, 234], "marks": [["ring", 14, 60, 80, 62]]},
+    {"k": "own", "crop": [0, 24, 520, 234], "marks": [["ring", 14, 60, 80, 62], ["ring", 107, 29, 80, 62], ["ring", 235, 58, 80, 62], ["oval", 334, 54, 78, 60], ["t", 385, 136, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 24, 520, 234], "marks": [["path", "M10.0 72.0Q10 56 25.3 51.2L89.7 30.8Q105 26 120.9 27.8L299.1 48.2Q315 50 315.0 66.0L315.0 110.0Q315 126 299.0 126.2L26.0 129.8Q10 130 10.0 114.0Z", "b"], ["path", "M328.0 68.0Q328 52 343.8 49.7L424.2 38.3Q440 36 456.0 36.0L490.0 36.0Q506 36 506.0 52.0L506.0 206.0Q506 222 490.0 222.2L108.0 225.8Q92 226 92.0 210.0L92.0 196.0Q92 180 107.9 178.1L144.1 173.9Q160 172 175.7 168.9L254.3 153.1Q270 150 285.5 146.0L312.5 139.0Q328 135 328.0 119.0Z", "g"], ["t", 190, 143, "leaves", "b", 24], ["t", 300, 243, "not leaves", "g", 24]]}
+   ]
+  },
+  "note": "Other sorting rules are right too."
+ },
+ "ido-1": {
+  "goal": "We find: what is in each hoop.",
+  "steps": [
+   "Look at the 2 hoops.",
+   "Look in this hoop. What are they?",
+   "Look in this hoop. Are they leaves?",
+   "So these are leaves. These are not leaves."
+  ],
+  "why": "Everything in 1 hoop fits the same rule.",
+  "say": [
+   "These are leaves.",
+   "These are not leaves."
+  ],
+  "answer": "3 leaves are in one hoop. The other things are not leaves.",
+  "pic": {
+   "fp": "ucoere",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 560, 322]},
+    {"k": "own", "crop": [-4, -4, 560, 322], "marks": [["ring", 22, 160, 216, 66]]},
+    {"k": "own", "crop": [-4, -4, 560, 322], "marks": [["oval", 303, 69, 238, 136]]},
+    {"k": "own", "crop": [-4, -4, 560, 322], "marks": [["t", 129, 296, "leaves", "b", 30], ["t", 422, 238, "not leaves", "b", 30]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where the leaf and the stick go.",
+  "steps": [
+   "A leaf and a stick are left.",
+   "Is this a leaf? Where does it go?",
+   "Put the leaf in. Is this a leaf?",
+   "So put the stick in the other hoop."
+  ],
+  "why": "A stick is not a leaf.",
+  "say": [
+   "These are leaves.",
+   "These are not leaves."
+  ],
+  "answer": "The leaf goes with the leaves. The stick goes in the other hoop.",
+  "pic": {
+   "fp": "1jz7c8m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 8, 560, 392]},
+    {"k": "own", "crop": [-4, 8, 560, 392], "marks": [["ring", 145, 12, 94, 68]]},
+    {"k": "own", "crop": [-4, 8, 560, 392], "marks": [["fill", 148, 12, 88, 66, "w"], ["paint", "M106.0 289.0Q113.5 256.3 150.0 261.3Q143.7 296.5 106.0 289.0Z", "g", 1], ["paint", "M106.0 289.0L143.7 265.1Z", "g", 1], ["arrow", 212, 78, 205, 240], ["ring", 308, 16, 102, 54]]},
+    {"k": "own", "crop": [-4, 8, 560, 392], "marks": [["fill", 148, 12, 88, 66, "w"], ["paint", "M106.0 289.0Q113.5 256.3 150.0 261.3Q143.7 296.5 106.0 289.0Z", "g", 1], ["paint", "M106.0 289.0L143.7 265.1Z", "g", 1], ["arrow", 212, 78, 205, 240], ["fill", 310, 16, 98, 54, "w"], ["path", "M388 316L456 298M424 306L431 294", "o"], ["arrow", 360, 70, 396, 178]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: what is brown and what is not brown.",
+  "steps": [
+   "Look at all the things.",
+   "Look at this one. Is it brown?",
+   "These are brown. Is this one brown?",
+   "So these are brown. These are not brown."
+  ],
+  "why": "We look only at the color.",
+  "say": [
+   "Look at the color.",
+   "Brown or not brown."
+  ],
+  "answer": "The brown leaf, the acorn and the stick are brown. The others are not.",
+  "pic": {
+   "fp": "1gr4joe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [8, 0, 508, 232]},
+    {"k": "own", "crop": [8, 0, 508, 232], "marks": [["ring", 142, 37, 86, 64]]},
+    {"k": "own", "crop": [8, 0, 508, 232], "marks": [["ring", 142, 37, 86, 64], ["ring", 30, 94, 90, 52], ["ring", 290, 19, 66, 82], ["oval", 418, 28, 82, 58], ["t", 460, 112, "?", "k", 30]]},
+    {"k": "own", "crop": [8, 0, 508, 232], "marks": [["path", "M18.0 104.0Q18 88 32.3 80.8L125.7 33.2Q140 26 155.9 24.1L274.1 9.9Q290 8 306.0 8.0L346.0 8.0Q362 8 362.0 24.0L362.0 88.0Q362 104 346.0 104.8L251.0 109.2Q235 110 220.0 115.5L135.0 146.5Q120 152 104.0 152.3L34.0 153.7Q18 154 18.0 138.0Z", "b"], ["path", "M410.6 35.9Q412 20 428.0 20.0L492.0 20.0Q508 20 508.0 36.0L508.0 79.0Q508 95 497.7 107.3L442.3 173.7Q432 186 416.1 187.8L285.9 202.2Q270 204 254.0 204.0L194.0 204.0Q178 204 178.0 188.0L178.0 166.0Q178 150 193.3 145.3L234.7 132.7Q250 128 265.8 125.5L322.2 116.5Q338 114 353.7 110.7L389.3 103.3Q405 100 406.4 84.1Z", "g"], ["t", 52, 34, "brown", "b", 26], ["t", 420, 214, "not brown", "g", 26]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: what is red and what is not red.",
+  "steps": [
+   "Look at the 6 buttons.",
+   "Look at this one. Is it red?",
+   "These are red. Is this one red?",
+   "So these are red. These are not red."
+  ],
+  "why": "We look only at the color.",
+  "say": [
+   "Look at the color.",
+   "Red or not red."
+  ],
+  "answer": "3 buttons are red. 3 buttons are not red.",
+  "pic": {
+   "fp": "1mms73p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [16, 8, 480, 222]},
+    {"k": "own", "crop": [16, 8, 480, 222], "marks": [["oval", 279, 51, 78, 78]]},
+    {"k": "own", "crop": [16, 8, 480, 222], "marks": [["oval", 279, 51, 78, 78], ["oval", 396, 32, 78, 78], ["oval", 394, 135, 78, 78], ["oval", 163, 127, 78, 78], ["t", 130, 166, "?", "k", 30]]},
+    {"k": "own", "crop": [16, 8, 480, 222], "marks": [["path", "M272.0 62.0Q272 46 287.8 43.2L369.2 28.8Q385 26 401.0 26.0L468.0 26.0Q484 26 484.0 42.0L484.0 204.0Q484 220 468.0 220.0L406.0 220.0Q390 220 382.4 205.9L352.6 150.1Q345 136 329.0 136.0L288.0 136.0Q272 136 272.0 120.0Z", "b"], ["path", "M26.0 34.0Q26 18 42.0 18.3L206.0 21.7Q222 22 225.8 37.5L242.2 104.5Q246 120 246.0 136.0L246.0 196.0Q246 212 230.0 212.0L174.0 212.0Q158 212 153.0 196.8L130.0 127.2Q125 112 109.0 111.0L42.0 107.0Q26 106 26.0 90.0Z", "g"], ["t", 312, 168, "red", "b", 28], ["t", 80, 150, "not red", "g", 28]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the animals and the cars.",
+  "steps": [
+   "Look at all the toys.",
+   "Look at this one. Is it an animal?",
+   "These are animals. What is this one?",
+   "So these are animals. These are cars."
+  ],
+  "why": "Animals go in one box. Cars go in the other box.",
+  "say": [
+   "Animals in this box.",
+   "Cars in this box."
+  ],
+  "answer": "The cow, the sheep and the cat are animals. The other 3 are cars.",
+  "pic": {
+   "fp": "ci3blu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [8, 4, 492, 240]},
+    {"k": "own", "crop": [8, 4, 492, 240], "marks": [["ring", 192, 61, 86, 80]]},
+    {"k": "own", "crop": [8, 4, 492, 240], "marks": [["ring", 192, 61, 86, 80], ["ring", 364, 31, 86, 72], ["ring", 294, 126, 74, 84], ["oval", 80, 20, 106, 70], ["t", 50, 54, "?", "k", 30]]},
+    {"k": "own", "crop": [8, 4, 492, 240], "marks": [["path", "M188.0 72.0Q188 56 203.7 53.0L340.3 27.0Q356 24 372.0 24.0L440.0 24.0Q456 24 456.0 40.0L456.0 94.0Q456 110 440.2 112.4L393.8 119.6Q378 122 377.3 138.0L374.7 194.0Q374 210 358.0 210.0L304.0 210.0Q288 210 287.0 194.0L285.0 164.0Q284 148 268.0 148.0L204.0 148.0Q188 148 188.0 132.0Z", "b"], ["path", "M80.0 32.0Q80 16 96.0 16.0L166.0 16.0Q182 16 182.0 32.0L182.0 80.0Q182 96 172.3 108.7L165.7 117.3Q156 130 156.0 146.0L156.0 204.0Q156 220 172.0 220.0L372.0 220.0Q388 220 388.0 204.0L388.0 152.0Q388 136 404.0 136.0L472.0 136.0Q488 136 488.0 152.0L488.0 224.0Q488 240 472.0 240.0L68.0 240.0Q52 240 52.0 224.0L52.0 141.0Q52 125 62.9 113.3L69.1 106.7Q80 95 80.0 79.0Z", "g"], ["t", 262, 22, "animals", "b", 26], ["t", 44, 50, "cars", "g", 26]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: another way to sort these.",
+  "steps": [
+   "Look at all the things.",
+   "Look at this one. Is it a stone?",
+   "These are stones. Is this a stone?",
+   "So here is 1 way: stones and not stones."
+  ],
+  "why": "We can use a new rule to make new groups.",
+  "say": [
+   "These are stones.",
+   "These are not stones."
+  ],
+  "answer": "3 things are stones. 3 things are not stones.",
+  "pic": {
+   "fp": "8isn4s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-18, 0, 516, 254]},
+    {"k": "own", "crop": [-18, 0, 516, 254], "marks": [["ring", 228, 30, 83, 61]]},
+    {"k": "own", "crop": [-18, 0, 516, 254], "marks": [["ring", 228, 30, 83, 61], ["ring", 341, 44, 83, 61], ["ring", 203, 150, 83, 61], ["ring", 112, 18, 64, 80], ["t", 80, 56, "?", "k", 30]]},
+    {"k": "own", "crop": [-18, 0, 516, 254], "marks": [["path", "M222.0 40.0Q222 24 238.0 25.1L410.0 36.9Q426 38 426.4 54.0L427.6 94.0Q428 110 412.0 110.2L316.0 111.8Q300 112 298.4 127.9L291.6 198.1Q290 214 274.0 214.0L214.0 214.0Q198 214 198.5 198.0L199.5 161.0Q200 145 206.4 130.4L215.6 109.6Q222 95 222.0 79.0Z", "b"], ["path", "M108.0 28.0Q108 12 124.0 12.0L162.0 12.0Q178 12 178.0 28.0L178.0 84.0Q178 100 178.8 116.0L183.2 210.0Q184 226 200.0 226.0L380.0 226.0Q396 226 396.4 210.0L397.6 154.0Q398 138 414.0 138.0L474.0 138.0Q490 138 490.0 154.0L490.0 234.0Q490 250 474.0 250.0L66.0 250.0Q50 250 50.0 234.0L50.0 138.0Q50 122 65.0 116.3L93.0 105.7Q108 100 108.0 84.0Z", "g"], ["t", 345, 16, "stones", "b", 26], ["t", 42, 70, "not stones", "g", 26]]}
+   ]
+  },
+  "note": "Any one clear rule is right, such as smooth and not smooth."
+ },
+ "youdo-0": {
+  "goal": "We find: all the acorns.",
+  "steps": [
+   "Look at all the things.",
+   "Here is an acorn. Can you find more?",
+   "So these 3 are acorns. Circle them."
+  ],
+  "why": "An acorn has a hat.",
+  "say": [
+   "An acorn has a hat.",
+   "3 acorns."
+  ],
+  "answer": "There are 3 acorns.",
+  "pic": {
+   "fp": "w0vfso",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 396, 208]},
+    {"k": "own", "crop": [2, 2, 396, 208], "marks": [["ring", 24, 12, 70, 88]]},
+    {"k": "own", "crop": [2, 2, 396, 208], "marks": [["path", "M38 12h42a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"], ["path", "M201 12h42a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"], ["path", "M148 114h42a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: all the star buttons.",
+  "steps": [
+   "Look at the 5 buttons.",
+   "Here is a star. Can you find more?",
+   "So these 3 are stars. Circle them."
+  ],
+  "why": "A star has 5 points.",
+  "say": [
+   "A star has 5 points.",
+   "3 star buttons."
+  ],
+  "answer": "There are 3 star buttons.",
+  "pic": {
+   "fp": "tkwt68",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 4, 396, 206]},
+    {"k": "own", "crop": [4, 4, 396, 206], "marks": [["ring", 70, 10, 98, 92]]},
+    {"k": "own", "crop": [4, 4, 396, 206], "marks": [["path", "M84 10h70a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 112h71a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"], ["path", "M306 112h71a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: all the leaves.",
+  "steps": [
+   "Look at all the things.",
+   "Here is a leaf. Can you find more?",
+   "So these 3 are leaves. Circle them."
+  ],
+  "why": "Leaves can be red, brown or green.",
+  "say": [
+   "Look at the shape.",
+   "3 leaves."
+  ],
+  "answer": "There are 3 leaves.",
+  "pic": {
+   "fp": "136agj6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 8, 648, 150]},
+    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]},
+    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: all the cars.",
+  "steps": [
+   "Look at all the toys.",
+   "Here is a car. Can you find more?",
+   "So these 3 are cars. Circle them."
+  ],
+  "why": "A car has wheels.",
+  "say": [
+   "These are cars.",
+   "These are not cars."
+  ],
+  "answer": "There are 3 cars.",
+  "pic": {
+   "fp": "fsm0d4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [20, 8, 458, 202]},
+    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["ring", 224, 24, 104, 81]]},
+    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["path", "M238 24h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M381 36h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M167 126h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the hoop for each thing.",
+  "steps": [
+   "Look at each hoop. Leaves here. Stones here.",
+   "Look at this leaf. Where does it go?",
+   "Draw a line. Where do the stones go?",
+   "So the leaf goes here. Stones go here."
+  ],
+  "why": "The picture on the hoop tells what goes in.",
+  "say": [
+   "Leaves go with leaves.",
+   "Stones go with stones."
+  ],
+  "answer": "The leaf goes to the leaf hoop. The 2 stones go to the stone hoop.",
+  "pic": {
+   "fp": "1prd91b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 37, 138, 124, 124], ["ring", 271, 138, 124, 124]]},
+    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 168, 11, 92, 68]]},
+    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["ring", 14, 14, 90, 66], ["ring", 327, 14, 90, 66]]},
+    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["path", "M84 74Q215 130 278 304", "b"], ["path", "M396 74Q428 180 386 302", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more thing that belongs.",
+  "steps": [
+   "Look in the hoop. What are these?",
+   "These are fruit. What can you draw?",
+   "So draw 1 more fruit. Here is 1 way."
+  ],
+  "why": "A fruit belongs with fruit.",
+  "say": [
+   "Apple, pear, banana.",
+   "1 more fruit."
+  ],
+  "answer": "1 more fruit is in the hoop, like an orange.",
+  "pic": {
+   "fp": "1pbdz8m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 396, 226]},
+    {"k": "own", "crop": [-4, -4, 396, 226], "marks": [["t", 246, 172, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 396, 226], "marks": [["paint", "M248.0 156.0Q251.1 142.6 266.0 144.7Q263.4 159.1 248.0 156.0Z", "g", 1], ["paint", "M248.0 156.0L263.4 146.2Z", "g", 1], ["paint", "M226 175a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "o", 1]]}
+   ]
+  },
+  "note": "Any fruit is right."
+ }
+}

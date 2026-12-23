@@ -124,13 +124,71 @@
     body.appendChild(hdr);
     // Back (Tim, 29 Nov): to the exact place on the website the teacher opened this lesson from (index.html saves it in
     // localStorage awsajReturn: the page, its grade / tab / unit are remembered by the site itself, plus the scroll)
-    function goBack() {
-      let href = new URL('../../index.html', location.href).href;
-      try { const r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); if (r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5) href = r.href; } catch (x) { }
-      try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
-      location.href = href;
+    // Re-audit 23 Dec (S08, option A): Back names its target ("Back to the Tigers week", "Back to Grade 3", "Back to Home").
+    // backTarget() says where Back goes and what it is called:
+    //  - opened from another page of the site that is not Home (a strand page, Number Fluency, ...): that page (document.referrer),
+    //    kept for this tab in sessionStorage awsajBackTo so the next lesson opened from the player still goes back there;
+    //  - opened from the website (index.html): awsajReturn as before; its name is awsajReturn.label when the site saves one,
+    //    else read from the site's view (localStorage awsaj_route: null = Home, {g} = a grade, {p} = a page);
+    //  - else Home.
+    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', ccss: 'Common Core coverage', fluency: 'Fluency Up!', boost: 'Power Up!', howto: 'How we teach', progress: 'Progress', flashback: 'Flashback' };
+    const STRANDS = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
+      'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', measurement: 'Measurement', geometry: 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
+    const gradeWord = id => { id = String(id || '').toUpperCase(); return id === 'PK' ? 'PK4' : id === 'K' ? 'Kindergarten' : /^G\d$/.test(id) ? 'Grade ' + id.slice(1) : ''; };
+    const isSite = u => /^\/(?:.*\/)?(?:index\.html)?$/.test(u.pathname) && !/\/lessons\//.test(u.pathname);
+    const isLessonPage = u => /\/lessons\/[^/]+\/(?:index\.html|group\.html)?$/.test(u.pathname) && !/\/lessons\/intervention\/$/.test(u.pathname);
+    function pageName(u) {
+      const p = u.pathname, s = (p.match(/\/lessons\/intervention\/([a-z-]+)\//) || [])[1];
+      if (s) return STRANDS[s] || s.replace(/-/g, ' ');
+      if (/\/lessons\/intervention\/(?:index\.html)?$/.test(p)) return 'all strands';
+      if (/number-fluency\.html$/.test(p)) return 'Number Fluency';
+      if (/assess/i.test(p)) return 'Assessments';
+      return 'the last page';
     }
-    A.goBack = goBack;
+    function siteName(r) {
+      if (r && r.label) return String(r.label);
+      let v = null; try { v = JSON.parse(localStorage.getItem('awsaj_route') || 'null'); } catch (x) { }
+      if (!v) return 'Home';
+      if (v.g) return gradeWord(v.g) || 'Home';
+      if (v.p === 'track') {             // My Teaching: the week of the one group this lesson belongs to, when only one fits
+        const S = window.AwsajSeq, Q = S && S.seq ? S.seq() : null, x = Q && Q.items && Q.items[Q.cur] ? Q.items[Q.cur].it : null;
+        const grade = (x && x.g) || String(L.grade || '').toUpperCase(), strand = Q && Q.kind === 'intervention' ? Q.strand : '';
+        let gs = []; try { gs = (JSON.parse(localStorage.getItem('awsaj_my_teaching_v1') || 'null') || {}).groups || []; } catch (x) { }
+        gs = gs.filter(g => g && g.name);
+        // a grade-level group of this lesson's grade (or an Intervention group on this strand); else, when no grade-level group
+        // teaches this grade, the one Intervention group (its lessons come from lower grades: Falcons' "Count in 5s" is K)
+        let on = gs.filter(g => g.path === 'iv' ? !!strand && g.strand === strand : !!grade && g.grade === grade);
+        if (!on.length) on = gs.filter(g => g.path === 'iv');
+        return on.length === 1 ? 'the ' + on[0].name + ' week' : 'My Teaching';
+      }
+      return SITE_PAGES[v.p] || 'Home';
+    }
+    function backTarget() {
+      const home = new URL('../../index.html', location.href).href;
+      let r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (x) { }
+      let fresh = false; try { fresh = !!(r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5); } catch (x) { }
+      let ref = null; try { ref = document.referrer ? new URL(document.referrer) : null; if (ref && ref.origin !== location.origin) ref = null; } catch (x) { ref = null; }
+      if (ref && !isSite(ref) && !isLessonPage(ref)) {
+        const t = { href: ref.href, name: pageName(ref), site: false };
+        try { sessionStorage.setItem('awsajBackTo', JSON.stringify(t)); } catch (x) { }
+        return t;
+      }
+      if (ref && isSite(ref)) { try { sessionStorage.removeItem('awsajBackTo'); } catch (x) { } }
+      else { let s = null; try { s = JSON.parse(sessionStorage.getItem('awsajBackTo') || 'null'); } catch (x) { }
+        if (s && s.href && s.name) return s;
+        // a strand page opens lessons in a new tab with no referrer, but adds pw=<strand> to the address (#slides&pw=...)
+        const pw = decodeURIComponent((location.search.match(/[?&]pw=([^&#]+)/) || location.hash.match(/(?:^#|&)pw=([^&]+)/) || [])[1] || '');
+        if (STRANDS[pw]) { const t = { href: new URL('../intervention/' + pw + '/', location.href).href, name: STRANDS[pw], site: false };
+          try { sessionStorage.setItem('awsajBackTo', JSON.stringify(t)); } catch (x) { }
+          return t; } }
+      return { href: fresh ? r.href : home, name: siteName(fresh ? r : null), site: true };
+    }
+    function goBack() {
+      const t = backTarget();
+      if (t.site) try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
+      location.href = t.href;
+    }
+    A.goBack = goBack; A.backTarget = backTarget;
     $('#apBack').onclick = goBack;
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';

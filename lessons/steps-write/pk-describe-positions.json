@@ -1,0 +1,403 @@
+{
+ "warm-0": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. How many?",
+   "So there are 6 apples."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 apples."
+  ],
+  "answer": "There are 6 apples.",
+  "pic": {
+   "fp": "1x0ndg0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 220, 144]},
+    {"k": "own", "crop": [0, 0, 220, 144], "marks": [["t", 34, 37, "1", "k", 40], ["t", 110, 37, "2", "k", 40], ["t", 186, 37, "3", "k", 40], ["t", 34, 113, "4", "k", 40], ["t", 110, 113, "5", "k", 40], ["t", 186, 113, "?", "k", 40]]},
+    {"k": "own", "crop": [0, 0, 220, 144], "marks": [["t", 34, 37, "1", "k", 40], ["t", 110, 37, "2", "k", 40], ["t", 186, 37, "3", "k", 40], ["t", 34, 113, "4", "k", 40], ["t", 110, 113, "5", "k", 40], ["t", 186, 113, "6", "b", 48]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Which side went down?",
+   "So teddy is heavier. Circle teddy."
+  ],
+  "why": "The heavier one pushes its side down.",
+  "say": [
+   "Teddy went down.",
+   "Teddy is heavier."
+  ],
+  "answer": "The teddy is heavier than the leaf.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 24, 376, 184]},
+    {"k": "own", "crop": [-6, 24, 376, 184], "marks": [["arrow", 8, 104, 8, 44], ["arrow", 350, 86, 350, 150]]},
+    {"k": "own", "crop": [-6, 24, 376, 184], "marks": [["path", "M260 54h58a14 14 0 0 1 14 14v91a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-91a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the dots on the dice.",
+   "How many on each? Which are the same?",
+   "So 2 and 2 is the double. Circle it."
+  ],
+  "why": "A double has the same number 2 times.",
+  "say": [
+   "2 and 2 are the same.",
+   "2 and 3 are not.",
+   "2 and 2 is a double."
+  ],
+  "answer": "2 and 2 is the double. It is the pair on the left.",
+  "pic": {
+   "fp": "1ezp2wj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 404, 145.9]},
+    {"k": "own", "crop": [-8, -8, 404, 145.9], "marks": [["t", 50, 118, "2", "k", 34], ["t", 136, 118, "2", "k", 34], ["t", 252, 118, "2", "k", 34], ["t", 338, 118, "3", "k", 34]]},
+    {"k": "own", "crop": [-8, -8, 404, 145.9], "marks": [["t", 50, 115, "2", "b", 32], ["t", 136, 115, "2", "b", 32], ["path", "M11 -3h164a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-164a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Trace the sides. Which has 4?",
+   "So the square has 4 sides. Circle it."
+  ],
+  "why": "A square has 4 straight sides, all the same.",
+  "say": [
+   "Count the sides.",
+   "1, 2, 3, 4 sides.",
+   "It is a square."
+  ],
+  "answer": "The square (B) is in the middle.",
+  "pic": {
+   "fp": "76bzfl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 502, 120]},
+    {"k": "own", "crop": [-6, -8, 502, 120], "marks": [["path", "M240.3 24h56v56h-56Z", "r"], ["path", "M437.3 23L402 83L472.6 83Z", "r"]]},
+    {"k": "own", "crop": [-6, -8, 502, 120], "marks": [["t", 268.3, 33, "1", "k", 20], ["t", 288, 52, "2", "k", 20], ["t", 268.3, 71, "3", "k", 20], ["t", 248.5, 52, "4", "k", 20], ["path", "M233.5 3.5h69.5a14 14 0 0 1 14 14v69a14 14 0 0 1 -14 14h-69.5a14 14 0 0 1 -14 -14v-69a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the teddy in front of the box.",
+  "steps": [
+   "Look at the 2 teddies.",
+   "Can you see all of teddy? Where?",
+   "So this teddy is in front. Circle it."
+  ],
+  "why": "In front means nothing hides teddy. We see all of teddy.",
+  "say": [
+   "The box hides this teddy.",
+   "We see all of this teddy.",
+   "This teddy is in front."
+  ],
+  "answer": "The teddy in the second picture is in front of the box.",
+  "pic": {
+   "fp": "1sr4gzq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 490, 224]},
+    {"k": "own", "crop": [-8, -6, 490, 224], "marks": [["path", "M110 68h22a10 10 0 0 1 10 10v6a10 10 0 0 1 -10 10h-22a10 10 0 0 1 -10 -10v-6a10 10 0 0 1 10 -10Z", "y"], ["path", "M344 125h38a10 10 0 0 1 10 10v54a10 10 0 0 1 -10 10h-38a10 10 0 0 1 -10 -10v-54a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 490, 224], "marks": [["path", "M263 -3h200a14 14 0 0 1 14 14v190a14 14 0 0 1 -14 14h-200a14 14 0 0 1 -14 -14v-190a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the slide and the swing.",
+  "steps": [
+   "Look. Where is the slide?",
+   "This is the slide. Where is the swing?",
+   "So this is the swing. Point to it."
+  ],
+  "why": "We say the names first. Then we can say where things are.",
+  "say": [
+   "This is the slide.",
+   "This is the swing."
+  ],
+  "answer": "We point to the slide, then to the swing.",
+  "pic": {
+   "fp": "4u95v8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 330, 220]},
+    {"k": "own", "crop": [-4, -4, 330, 220], "marks": [["path", "M31 88h101a10 10 0 0 1 10 10v88a10 10 0 0 1 -10 10h-101a10 10 0 0 1 -10 -10v-88a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 330, 220], "marks": [["path", "M204 82h83a14 14 0 0 1 14 14v85a14 14 0 0 1 -14 14h-83a14 14 0 0 1 -14 -14v-85a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: where the children are.",
+  "steps": [
+   "Find the children. Where are they?",
+   "Point to the school. What is in front?",
+   "So the children are in front of the school."
+  ],
+  "why": "In front means nothing hides the children.",
+  "say": [
+   "Point to the school.",
+   "The children are in front."
+  ],
+  "answer": "The children are in front of the school.",
+  "pic": {
+   "fp": "1t2rfzz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 380, 260]},
+    {"k": "own", "crop": [0, 0, 380, 260], "marks": [["path", "M113 187.5H82V79H70L190 50L310 79H298V187.5H267", "y"]]},
+    {"k": "own", "crop": [0, 0, 380, 260], "marks": [["path", "M115 166h150a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-150a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: where the plums are.",
+  "steps": [
+   "Find the plums. Where are they?",
+   "Point to the bananas. Now look down.",
+   "So the plums are under the bananas."
+  ],
+  "why": "Under means lower down.",
+  "say": [
+   "Point to the bananas.",
+   "The plums are lower.",
+   "They are under the bananas."
+  ],
+  "answer": "The plums are under the bananas.",
+  "pic": {
+   "fp": "bnemew",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 360, 278]},
+    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M23 14h314a10 10 0 0 1 10 10v52a10 10 0 0 1 -10 10h-314a10 10 0 0 1 -10 -10v-52a10 10 0 0 1 10 -10Z", "y"], ["arrow", 180, 88, 180, 132]]},
+    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M27 102h306a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-306a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "“The plums are above the apples” is right too."
+ },
+ "wedo-0": {
+  "goal": "We find: where the trees are.",
+  "steps": [
+   "Find the trees. Where are they?",
+   "Point to the slide. Point to the swing.",
+   "So the trees are behind the slide and swing."
+  ],
+  "why": "Behind means at the back. The slide and the swing are in front.",
+  "say": [
+   "The slide and swing are in front.",
+   "The trees are at the back.",
+   "The trees are behind."
+  ],
+  "answer": "The trees are behind the slide and the swing. They are behind the playground.",
+  "pic": {
+   "fp": "bqcje2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 8, 400, 240]},
+    {"k": "own", "crop": [0, 8, 400, 240], "marks": [["path", "M24 106h138a10 10 0 0 1 10 10v114a10 10 0 0 1 -10 10h-138a10 10 0 0 1 -10 -10v-114a10 10 0 0 1 10 -10Z", "y"], ["path", "M252 97h120a10 10 0 0 1 10 10v121a10 10 0 0 1 -10 10h-120a10 10 0 0 1 -10 -10v-121a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [0, 8, 400, 240], "marks": [["path", "M48 18h64a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M170 18h60a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-60a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"], ["path", "M288 18h64a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: where the apples are.",
+  "steps": [
+   "Find the apples. Where are they?",
+   "Point to the strawberries. Now look up.",
+   "So the apples are above the strawberries."
+  ],
+  "why": "Above means higher up.",
+  "say": [
+   "Point to the strawberries.",
+   "The apples are higher.",
+   "They are above the strawberries."
+  ],
+  "answer": "The apples are above the strawberries.",
+  "pic": {
+   "fp": "suv40r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 360, 278]},
+    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M23 190h314a10 10 0 0 1 10 10v52a10 10 0 0 1 -10 10h-314a10 10 0 0 1 -10 -10v-52a10 10 0 0 1 10 -10Z", "y"], ["arrow", 180, 188, 180, 144]]},
+    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M27 102h306a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-306a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "“The apples are under the pears” is right too."
+ },
+ "wedo-2": {
+  "goal": "We find: where the bird is.",
+  "steps": [
+   "Find the bird. Where is it?",
+   "Point to the bus. Now look up.",
+   "So the bird is above the bus."
+  ],
+  "why": "Above means higher up, over the bus.",
+  "say": [
+   "Point to the bus.",
+   "The bird is higher up.",
+   "The bird is above the bus."
+  ],
+  "answer": "The bird is above the bus.",
+  "pic": {
+   "fp": "1bp5dq2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [20, 30, 320, 220]},
+    {"k": "own", "crop": [20, 30, 320, 220], "marks": [["path", "M80 135h200a10 10 0 0 1 10 10v93a10 10 0 0 1 -10 10h-200a10 10 0 0 1 -10 -10v-93a10 10 0 0 1 10 -10Z", "y"], ["arrow", 250, 130, 250, 70]]},
+    {"k": "own", "crop": [20, 30, 320, 220], "marks": [["path", "M166 41h36a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the dog under the bench.",
+  "steps": [
+   "Look at the 2 dogs.",
+   "Point to the seats. Which dog is lower?",
+   "So this dog is under the bench. Circle it."
+  ],
+  "why": "Under means lower down, below the seat.",
+  "say": [
+   "Look at the seat.",
+   "This dog is lower down.",
+   "It is under the bench."
+  ],
+  "answer": "The dog in the picture on the right is under the bench.",
+  "pic": {
+   "fp": "1xxxq90",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 540, 254]},
+    {"k": "own", "crop": [-8, -6, 540, 254], "marks": [["path", "M24 147h204a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-204a4 4 0 0 1 -4 -4v-10a4 4 0 0 1 4 -4Z", "y"], ["path", "M296 147h204a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-204a4 4 0 0 1 -4 -4v-10a4 4 0 0 1 4 -4Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 540, 254], "marks": [["path", "M283 -3h230a14 14 0 0 1 14 14v220a14 14 0 0 1 -14 14h-230a14 14 0 0 1 -14 -14v-220a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the place for the ball: in front of the school.",
+  "steps": [
+   "Look at the school.",
+   "Find the door. The ball goes in front.",
+   "So draw the ball in front of the school."
+  ],
+  "why": "In front means nothing hides the ball.",
+  "say": [
+   "Find the door.",
+   "The ball goes on the grass.",
+   "It is in front of the school."
+  ],
+  "answer": "The ball is in front of the school, on the grass.",
+  "pic": {
+   "fp": "1df38wq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 340, 260]},
+    {"k": "own", "crop": [0, 0, 340, 260], "marks": [["path", "M155 135h30a10 10 0 0 1 10 10v37a10 10 0 0 1 -10 10h-30a10 10 0 0 1 -10 -10v-37a10 10 0 0 1 10 -10Z", "y"], ["arrow", 170, 194, 170, 238]]},
+    {"k": "own", "crop": [0, 0, 340, 260], "marks": [["paint", "M149 216a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "y", 1], ["paint", "M150 215Q170 202.98 190 215Q170 202.98 150 215Z", "y", 1]]}
+   ]
+  },
+  "note": "The ball can be at any place on the grass in front of the school."
+ },
+ "exit-0": {
+  "goal": "We find: where the ball is.",
+  "steps": [
+   "Find the ball. Where is it?",
+   "Point to the slide. Point to the swing.",
+   "So the ball is between the slide and swing."
+  ],
+  "why": "Between means in the middle of 2 things.",
+  "say": [
+   "The slide is on this side.",
+   "The swing is on that side.",
+   "The ball is between them."
+  ],
+  "answer": "The ball is in between the slide and the swing.",
+  "pic": {
+   "fp": "4kxhaa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 20, 460, 250]},
+    {"k": "own", "crop": [0, 20, 460, 250], "marks": [["path", "M32 114h146a10 10 0 0 1 10 10v126a10 10 0 0 1 -10 10h-146a10 10 0 0 1 -10 -10v-126a10 10 0 0 1 10 -10Z", "y"], ["path", "M294 105h130a10 10 0 0 1 10 10v134a10 10 0 0 1 -10 10h-130a10 10 0 0 1 -10 -10v-134a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [0, 20, 460, 250], "marks": [["path", "M217.5 206.5h25a12 12 0 0 1 12 12v25a12 12 0 0 1 -12 12h-25a12 12 0 0 1 -12 -12v-25a12 12 0 0 1 12 -12Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the fruit just under the bananas.",
+  "steps": [
+   "Find the bananas.",
+   "Look 1 shelf down. What is there?",
+   "So strawberries are just under. Circle them."
+  ],
+  "why": "Just under means 1 shelf down.",
+  "say": [
+   "Point to the bananas.",
+   "Go 1 shelf down.",
+   "The strawberries are there."
+  ],
+  "answer": "The strawberries are just under the bananas.",
+  "pic": {
+   "fp": "3l60v7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 330, 260]},
+    {"k": "own", "crop": [0, 0, 330, 260], "marks": [["path", "M23 16h284a10 10 0 0 1 10 10v43a10 10 0 0 1 -10 10h-284a10 10 0 0 1 -10 -10v-43a10 10 0 0 1 10 -10Z", "y"], ["arrow", 165, 81, 165, 125]]},
+    {"k": "own", "crop": [0, 0, 330, 260], "marks": [["path", "M27 97h276a14 14 0 0 1 14 14v37a14 14 0 0 1 -14 14h-276a14 14 0 0 1 -14 -14v-37a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the place for the sun: above the bus.",
+  "steps": [
+   "Look at the bus.",
+   "Point to the bus. Now look up.",
+   "So draw the sun above the bus."
+  ],
+  "why": "Above means higher up, over the bus.",
+  "say": [
+   "Point to the bus.",
+   "Go up to the sky.",
+   "The sun is above the bus."
+  ],
+  "answer": "The sun is above the bus, up in the sky.",
+  "pic": {
+   "fp": "1bdubjn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 340, 270]},
+    {"k": "own", "crop": [0, 0, 340, 270], "marks": [["path", "M66 140h208a10 10 0 0 1 10 10v97a10 10 0 0 1 -10 10h-208a10 10 0 0 1 -10 -10v-97a10 10 0 0 1 10 -10Z", "y"], ["arrow", 170, 134, 170, 60]]},
+    {"k": "own", "crop": [0, 0, 340, 270], "marks": [["line", 206.0, 62.0, 222.0, 62.0, "o"], ["line", 195.45584412271572, 87.45584412271572, 206.76955262170048, 98.76955262170047, "o"], ["line", 170.0, 98.0, 170.0, 114.0, "o"], ["line", 144.54415587728428, 87.45584412271572, 133.23044737829952, 98.76955262170048, "o"], ["line", 134.0, 62.00000000000001, 118.0, 62.00000000000001, "o"], ["line", 144.54415587728428, 36.54415587728429, 133.23044737829952, 25.23044737829953, "o"], ["line", 170.0, 26.0, 170.0, 10.0, "o"], ["line", 195.4558441227157, 36.54415587728428, 206.76955262170046, 25.230447378299523, "o"], ["paint", "M142 62a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1]]}
+   ]
+  },
+  "note": "The sun can be at any place over the bus. It does not touch the bus."
+ }
+}

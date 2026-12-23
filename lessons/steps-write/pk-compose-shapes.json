@@ -1,0 +1,440 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Count the dots. How many?",
+   "So there are 6 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 150, 150]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 32.6, 69, "3", "k", 30], ["t", 105.4, 69, "4", "k", 30], ["t", 32.6, 105.4, "5", "k", 30], ["t", 105.4, 105.4, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 32.6, 69, "3", "k", 30], ["t", 105.4, 69, "4", "k", 30], ["t", 32.6, 105.4, "5", "k", 30], ["t", 105.4, 105.4, "6", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many apples there are now.",
+  "steps": [
+   "Here are 4 apples. 1 more comes.",
+   "Count all the apples. How many?",
+   "So there are 5 apples."
+  ],
+  "why": "1 more than 4 is the next number.",
+  "say": [
+   "4 apples. 1 more comes.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "There are 5 apples. 1 more than 4 is 5.",
+  "pic": {
+   "fp": "1vgldd9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 376, 176]},
+    {"k": "own", "crop": [-6, -6, 376, 176], "marks": [["t", 39, 43, "1", "k", 30], ["t", 125, 43, "2", "k", 30], ["t", 39, 129, "3", "k", 30], ["t", 125, 129, "4", "k", 30], ["t", 325, 86, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 376, 176], "marks": [["t", 39, 43, "1", "k", 30], ["t", 125, 43, "2", "k", 30], ["t", 39, 129, "3", "k", 30], ["t", 125, 129, "4", "k", 30], ["t", 325, 86, "5", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the set with more.",
+  "steps": [
+   "Look at the 2 sets of buttons.",
+   "Count the buttons on the left. How many?",
+   "There are 7. Now count the right.",
+   "So 9 is more than 7. Circle the 9."
+  ],
+  "why": "More means a bigger number.",
+  "say": [
+   "7 buttons and 9 buttons.",
+   "9 is more than 7."
+  ],
+  "answer": "The set on the right has more. It has 9 buttons.",
+  "pic": {
+   "fp": "12t0kc3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 498, 238]},
+    {"k": "own", "crop": [-8, -6, 498, 238], "marks": [["t", 45, 45, "1", "k", 30], ["t", 113, 45, "2", "k", 30], ["t", 181, 45, "3", "k", 30], ["t", 45, 113, "4", "k", 30], ["t", 113, 113, "5", "k", 30], ["t", 181, 113, "6", "k", 30], ["t", 45, 181, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 498, 238], "marks": [["t", 45, 45, "1", "k", 30], ["t", 113, 45, "2", "k", 30], ["t", 181, 45, "3", "k", 30], ["t", 45, 113, "4", "k", 30], ["t", 113, 113, "5", "k", 30], ["t", 181, 113, "6", "k", 30], ["t", 45, 181, "7", "k", 30], ["t", 301, 45, "1", "k", 30], ["t", 369, 45, "2", "k", 30], ["t", 437, 45, "3", "k", 30], ["t", 301, 113, "4", "k", 30], ["t", 369, 113, "5", "k", 30], ["t", 437, 113, "6", "k", 30], ["t", 301, 181, "7", "k", 30], ["t", 369, 181, "8", "k", 30], ["t", 437, 181, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 498, 238], "marks": [["t", 45, 45, "1", "k", 30], ["t", 113, 45, "2", "k", 30], ["t", 181, 45, "3", "k", 30], ["t", 45, 113, "4", "k", 30], ["t", 113, 113, "5", "k", 30], ["t", 181, 113, "6", "k", 30], ["t", 45, 181, "7", "k", 30], ["t", 301, 45, "1", "k", 30], ["t", 369, 45, "2", "k", 30], ["t", 437, 45, "3", "k", 30], ["t", 301, 113, "4", "k", 30], ["t", 369, 113, "5", "k", 30], ["t", 437, 113, "6", "k", 30], ["t", 301, 181, "7", "k", 30], ["t", 369, 181, "8", "k", 30], ["t", 437, 181, "9", "b", 38], ["path", "M267 -3h204a14 14 0 0 1 14 14v204a14 14 0 0 1 -14 14h-204a14 14 0 0 1 -14 -14v-204a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is under?",
+   "So this ball is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "The ball is under the table."
+  ],
+  "answer": "The ball is under the table in the picture on the right.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 428, 178]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["oval", 72, 33, 52, 52, "y"], ["oval", 292, 94, 52, 52, "y"]]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["path", "M231 -3h174a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many triangles there are.",
+  "steps": [
+   "Look at the triangles.",
+   "Count the triangles. How many?",
+   "So there are 3 triangles."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 triangles."
+  ],
+  "answer": "There are 3 triangles.",
+  "pic": {
+   "fp": "qdjue4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 360, 96]},
+    {"k": "own", "crop": [-6, -4, 360, 96], "marks": [["t", 48, 55, "1", "k", 30], ["t", 174, 55, "2", "k", 30], ["t", 300, 55, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -4, 360, 96], "marks": [["t", 48, 55, "1", "k", 30], ["t", 174, 55, "2", "k", 30], ["t", 300, 55, "3", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape that fits the space.",
+  "steps": [
+   "Look at the empty space.",
+   "Trace the space. How many sides?",
+   "It has 3 sides. Which shape fits?",
+   "So the triangle fits. Circle it."
+  ],
+  "why": "The space and the triangle have 3 sides.",
+  "say": [
+   "The space has 3 sides.",
+   "The triangle fits."
+  ],
+  "answer": "The triangle (B) fits the space.",
+  "pic": {
+   "fp": "19va5u3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 586, 276]},
+    {"k": "own", "crop": [-6, -6, 586, 276], "marks": [["path", "M341.7 8L341.7 118L231.7 118Z", "o"], ["t", 362, 62, "1", "k", 26], ["t", 292, 137, "2", "k", 26], ["t", 261, 37, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -6, 586, 276], "marks": [["path", "M341.7 8L341.7 118L231.7 118Z", "o"], ["path", "M61 146h90a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "y"], ["path", "M240 143h97a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "y"], ["path", "M423 148h139a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-139a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 586, 276], "marks": [["paint", "M341.7 8L341.7 118L231.7 118Z", "o", 1], ["path", "M240 143h97a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many pieces make the triangle.",
+  "steps": [
+   "Look at the big triangle.",
+   "Put the red shape at the bottom.",
+   "Put the green triangle on top. How many?",
+   "So 2 pieces make the triangle."
+  ],
+  "why": "The 2 pieces fit. There are no gaps.",
+  "say": [
+   "I used 2 shapes",
+   "to make a triangle."
+  ],
+  "answer": "I used 2 shapes to make a triangle.",
+  "pic": {
+   "fp": "4h4ffm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 678, 236]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L248 215.8L188 111.9L68 111.9Z", "r", 1]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L248 215.8L188 111.9L68 111.9Z", "r", 1], ["paint", "M68 111.9L188 111.9L128 8Z", "g", 1], ["t", 128, 168, "1", "k", 30], ["t", 128, 78, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L248 215.8L188 111.9L68 111.9Z", "r", 1], ["paint", "M68 111.9L188 111.9L128 8Z", "g", 1], ["t", 128, 168, "1", "k", 30], ["t", 128, 78, "2", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: a new way to make the triangle.",
+  "steps": [
+   "Look at the same big triangle.",
+   "Put a green triangle in the corner.",
+   "Put the blue shape next to it.",
+   "So put 1 on top. We used 3 pieces."
+  ],
+  "why": "The big triangle is the same. The pieces are new.",
+  "say": [
+   "2 green and 1 blue.",
+   "I used 3 shapes",
+   "to make a triangle."
+  ],
+  "answer": "I used 3 shapes to make a triangle: 2 green triangles and 1 blue shape.",
+  "pic": {
+   "fp": "hma3sy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 678, 236]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1], ["paint", "M128 215.8L248 215.8L188 111.9L68 111.9Z", "b", 1]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1], ["paint", "M128 215.8L248 215.8L188 111.9L68 111.9Z", "b", 1], ["paint", "M68 111.9L188 111.9L128 8Z", "g", 1], ["t", 68, 182, "1", "k", 30], ["t", 158, 164, "2", "k", 30], ["t", 128, 78, "3", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how to make the triangle with 4 pieces.",
+  "steps": [
+   "Look at the big triangle.",
+   "Put 3 at the bottom. 1 points down.",
+   "Put 1 on top. How many pieces?",
+   "So 4 green triangles make the big triangle."
+  ],
+  "why": "1 triangle turns to fill the gap.",
+  "say": [
+   "1 triangle points down.",
+   "I used 4 triangles."
+  ],
+  "answer": "4 green triangles make the big triangle. 1 points down.",
+  "pic": {
+   "fp": "ztb3t7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 678, 236]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1], ["paint", "M68 111.9L188 111.9L128 215.8Z", "g", 1], ["paint", "M128 215.8L248 215.8L188 111.9Z", "g", 1]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1], ["paint", "M68 111.9L188 111.9L128 215.8Z", "g", 1], ["paint", "M128 215.8L248 215.8L188 111.9Z", "g", 1], ["paint", "M68 111.9L188 111.9L128 8Z", "g", 1], ["t", 68, 182, "1", "k", 30], ["t", 128, 144, "2", "k", 30], ["t", 188, 182, "3", "k", 30], ["t", 128, 78, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 678, 236], "marks": [["paint", "M8 215.8L128 215.8L68 111.9Z", "g", 1], ["paint", "M68 111.9L188 111.9L128 215.8Z", "g", 1], ["paint", "M128 215.8L248 215.8L188 111.9Z", "g", 1], ["paint", "M68 111.9L188 111.9L128 8Z", "g", 1], ["t", 68, 182, "1", "k", 30], ["t", 128, 144, "2", "k", 30], ["t", 188, 182, "3", "k", 30], ["t", 128, 78, "4", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how to make a bigger triangle.",
+  "steps": [
+   "Look at this bigger triangle.",
+   "Put the yellow shape in the middle.",
+   "Put green on each corner. How many pieces?",
+   "So 4 pieces make a bigger triangle."
+  ],
+  "why": "It still has 3 sides and 3 corners.",
+  "say": [
+   "1 yellow and 3 green.",
+   "I used 4 pieces."
+  ],
+  "answer": "1 yellow shape and 3 green triangles make a bigger triangle. That is 4 pieces.",
+  "pic": {
+   "fp": "1vb4ikx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 317, 270]},
+    {"k": "own", "crop": [-8, -4, 317, 270], "marks": [["paint", "M8 254.8L103 254.8L55.5 172.5Z", "w", 1], ["paint", "M198 254.8L293 254.8L245.5 172.5Z", "w", 1], ["paint", "M103 90.3L198 90.3L150.5 8Z", "w", 1]]},
+    {"k": "own", "crop": [-8, -4, 317, 270], "marks": [["t", 150.5, 172, "1", "k", 30], ["t", 55.5, 228, "2", "k", 30], ["t", 245.5, 228, "3", "k", 30], ["t", 150.5, 64, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -4, 317, 270], "marks": [["t", 150.5, 172, "1", "k", 30], ["t", 55.5, 228, "2", "k", 30], ["t", 245.5, 228, "3", "k", 30], ["t", 150.5, 64, "4", "b", 38]]}
+   ]
+  },
+  "note": "Other ways to make a bigger triangle are right too."
+ },
+ "wedo-2": {
+  "goal": "We find: how to make a hexagon with 2 shapes.",
+  "steps": [
+   "Look at the yellow hexagon.",
+   "Put 1 red shape at the top.",
+   "Put 1 more red shape. How many?",
+   "So 2 red shapes make a hexagon."
+  ],
+  "why": "The 2 red shapes fit. There are no gaps.",
+  "say": [
+   "I used 2 shapes",
+   "to make a hexagon."
+  ],
+  "answer": "I used 2 shapes to make a hexagon.",
+  "pic": {
+   "fp": "dqh0fc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 515, 171]},
+    {"k": "own", "crop": [-8, -6, 515, 171], "marks": [["paint", "M8 79.4L173 79.4L131.8 8L49.2 8Z", "r", 1]]},
+    {"k": "own", "crop": [-8, -6, 515, 171], "marks": [["paint", "M8 79.4L173 79.4L131.8 8L49.2 8Z", "r", 1], ["paint", "M8 79.4L173 79.4L131.8 150.9L49.3 150.9Z", "r", 1], ["t", 90.5, 46, "1", "k", 30], ["t", 90.5, 114, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 515, 171], "marks": [["paint", "M8 79.4L173 79.4L131.8 8L49.2 8Z", "r", 1], ["paint", "M8 79.4L173 79.4L131.8 150.9L49.3 150.9Z", "r", 1], ["t", 90.5, 46, "1", "k", 30], ["t", 90.5, 114, "2", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: new ways to make the hexagon.",
+  "steps": [
+   "Look at the 2 hexagons.",
+   "Count the blue pieces. How many?",
+   "3 blue pieces. Now count the green.",
+   "So 3 blue or 6 green make it."
+  ],
+  "why": "We can make 1 shape in many ways.",
+  "say": [
+   "3 blue shapes make it.",
+   "6 green triangles make it."
+  ],
+  "answer": "3 blue shapes make the hexagon. 6 green triangles make it too.",
+  "pic": {
+   "fp": "1bz6n6w",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 428, 167]},
+    {"k": "own", "crop": [-8, -6, 428, 167], "marks": [["t", 108, 43, "1", "k", 30], ["t", 48, 77.3, "2", "k", 30], ["t", 108, 112, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 428, 167], "marks": [["t", 108, 43, "1", "k", 30], ["t", 48, 77.3, "2", "k", 30], ["t", 108, 112, "3", "k", 30], ["t", 324, 29.299999999999997, "1", "k", 27], ["t", 365.568, 53.3, "2", "k", 27], ["t", 365.568, 101.3, "3", "k", 27], ["t", 324, 125.3, "4", "k", 27], ["t", 282.432, 101.3, "5", "k", 27], ["t", 282.432, 53.3, "?", "k", 20]]},
+    {"k": "own", "crop": [-8, -6, 428, 167], "marks": [["paint", "M91 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 108, 43, "1", "k", 30], ["t", 48, 77.3, "2", "k", 30], ["t", 108, 112, "3", "b", 38], ["t", 324, 29.299999999999997, "1", "k", 27], ["t", 365.568, 53.3, "2", "k", 27], ["t", 365.568, 101.3, "3", "k", 27], ["t", 324, 125.3, "4", "k", 27], ["t", 282.432, 101.3, "5", "k", 27], ["t", 282.432, 53.3, "6", "b", 35]]}
+   ]
+  },
+  "note": "1 new way is enough. Mixed ways, such as 2 blue shapes and 2 green triangles, are right too."
+ },
+ "youdo-0": {
+  "goal": "We find: how many pieces are in the triangle.",
+  "steps": [
+   "Look at the pieces in the triangle.",
+   "Count the pieces. How many?",
+   "So there are 3 pieces. Circle 3."
+  ],
+  "why": "We count each piece 1 time.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 pieces."
+  ],
+  "answer": "There are 3 pieces in the triangle.",
+  "pic": {
+   "fp": "qgqxbr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 322, 340]},
+    {"k": "own", "crop": [-6, -2, 322, 340], "marks": [["t", 155, 74, "1", "k", 30], ["t", 100, 168, "2", "k", 30], ["t", 182, 152, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -2, 322, 340], "marks": [["paint", "M162 152a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 155, 74, "1", "k", 30], ["t", 100, 168, "2", "k", 30], ["t", 182, 152, "3", "b", 38], ["path", "M124 228.5h62a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many pieces are in the hexagon.",
+  "steps": [
+   "Look at the pieces in the hexagon.",
+   "Count the pieces. How many?",
+   "So there are 6 pieces. Circle 6."
+  ],
+  "why": "We count each piece 1 time.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 pieces."
+  ],
+  "answer": "There are 6 pieces in the hexagon.",
+  "pic": {
+   "fp": "qgqxbr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 322, 304]},
+    {"k": "own", "crop": [-6, -2, 322, 304], "marks": [["t", 155, 33, "1", "k", 30], ["t", 200.898, 59.5, "2", "k", 30], ["t", 200.898, 112.5, "3", "k", 30], ["t", 155, 139, "4", "k", 30], ["t", 109.102, 112.5, "5", "k", 30], ["t", 109.102, 59.5, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -2, 322, 304], "marks": [["t", 155, 33, "1", "k", 30], ["t", 200.898, 59.5, "2", "k", 30], ["t", 200.898, 112.5, "3", "k", 30], ["t", 155, 139, "4", "k", 30], ["t", 109.102, 112.5, "5", "k", 30], ["t", 109.102, 59.5, "6", "b", 38], ["path", "M236 194h62a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 shapes that make the triangle.",
+  "steps": [
+   "Look at the big triangle.",
+   "Which shape fits at the bottom?",
+   "Red fits. Which shape fits on top?",
+   "So red and green fit. Circle both."
+  ],
+  "why": "The 2 pieces fit. There are no gaps.",
+  "say": [
+   "Red at the bottom.",
+   "Green on top.",
+   "2 shapes make the triangle."
+  ],
+  "answer": "The red shape and the green triangle make the big triangle.",
+  "pic": {
+   "fp": "n79mf6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-26, -4, 400, 474]},
+    {"k": "own", "crop": [-26, -4, 400, 474], "marks": [["path", "M74 181.2L274 181.2L224 94.6L124 94.6Z", "o"]]},
+    {"k": "own", "crop": [-26, -4, 400, 474], "marks": [["paint", "M74 181.2L274 181.2L224 94.6L124 94.6Z", "r", 1], ["path", "M124 94.6L224 94.6L174 8Z", "o"]]},
+    {"k": "own", "crop": [-26, -4, 400, 474], "marks": [["paint", "M74 181.2L274 181.2L224 94.6L124 94.6Z", "r", 1], ["paint", "M124 94.6L224 94.6L174 8Z", "g", 1], ["path", "M11 206h190a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-190a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M54 346h104a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the 2 shapes that make the triangle.",
+  "steps": [
+   "Look at the big triangle.",
+   "Which shape fits at the bottom?",
+   "Red fits. Which shape fits on top?",
+   "So red and green fit. Circle both."
+  ],
+  "why": "The 2 pieces fit. There are no gaps.",
+  "say": [
+   "Red at the bottom.",
+   "Green on top.",
+   "2 shapes make the triangle."
+  ],
+  "answer": "The red shape and the green triangle make the big triangle.",
+  "pic": {
+   "fp": "1v91edx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 652, 250]},
+    {"k": "own", "crop": [-6, -6, 652, 250], "marks": [["path", "M8 222.5L248 222.5L188 118.6L68 118.6Z", "o"]]},
+    {"k": "own", "crop": [-6, -6, 652, 250], "marks": [["paint", "M8 222.5L248 222.5L188 118.6L68 118.6Z", "r", 1], ["path", "M68 118.6L188 118.6L128 14.7Z", "o"]]},
+    {"k": "own", "crop": [-6, -6, 652, 250], "marks": [["paint", "M8 222.5L248 222.5L188 118.6L68 118.6Z", "r", 1], ["paint", "M68 118.6L188 118.6L128 14.7Z", "g", 1], ["path", "M317 -3h170a14 14 0 0 1 14 14v85a14 14 0 0 1 -14 14h-170a14 14 0 0 1 -14 -14v-85a14 14 0 0 1 14 -14Z", "b"], ["path", "M533 -2.5h94a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "The other green triangle is right too. Then make the triangle a different way with real blocks and count the pieces."
+ },
+ "youdo-3": {
+  "goal": "We find: how to make 4 small triangles.",
+  "steps": [
+   "Find the 3 red dots.",
+   "Draw a line from dot to dot.",
+   "Draw 2 more lines. How many triangles?",
+   "So 3 lines make 4 small triangles."
+  ],
+  "why": "Each small triangle has 3 sides.",
+  "say": [
+   "3 lines.",
+   "4 small triangles."
+  ],
+  "answer": "3 lines join the dots and make 4 small triangles.",
+  "pic": {
+   "fp": "tvytb8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["oval", 75, 129.9, 28, 28, "y"], ["oval", 225, 129.9, 28, 28, "y"], ["oval", 150, 259.8, 28, 28, "y"]]},
+    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"]]},
+    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"], ["line", 89, 143.9, 164, 273.8, "b"], ["line", 239, 143.9, 164, 273.8, "b"], ["t", 164, 106, "1", "k", 30], ["t", 89, 234, "2", "k", 30], ["t", 164, 184, "3", "k", 30], ["t", 239, 234, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"], ["line", 89, 143.9, 164, 273.8, "b"], ["line", 239, 143.9, 164, 273.8, "b"], ["t", 164, 106, "1", "k", 30], ["t", 89, 234, "2", "k", 30], ["t", 164, 184, "3", "k", 30], ["t", 239, 234, "4", "b", 38]]}
+   ]
+  }
+ }
+}

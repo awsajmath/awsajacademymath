@@ -4245,7 +4245,8 @@
       const first = (P.slice(0, m.index).match(/□/g) || []).length, n = (m[0].match(/□/g) || []).length, sh = m[0].replace(/\s+/g, ''); const nth = seen[sh] = (seen[sh] || 0) + 1;
       if (i < first || i >= first + n || n < 1) continue;
       const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.split(/([×÷+−=])/).map(t => t === '+' ? '\\+' : t === '□' ? '(\\d[\\d,]*)' : t).join('\\s*') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
-      for (let j = steps.length - 1; j >= 0; j--) { const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
+      const est = /\bestimated?(?: \w+)?\s*:?\s*$/i.test(P.slice(0, m.index));   // "Estimate: □ + □ = □": only the sum a step calls the estimate, never the exact sum or its ones
+      for (let j = steps.length - 1; j >= 0; j--) { if (est && !/\bestimat|\babout\b|\bround/i.test(steps[j].text || '')) continue; const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
           return o.length === 1 && near({ '×': a[0] * a[1], '÷': a[0] / a[1], '+': a[0] + a[1], '−': a[0] - a[1] }[o[0]], Number(t[1])); });
         if (h.length >= nth) return h[nth - 1][1 + i - first].replace(/,$/, ''); }
       return ''; }
@@ -4798,13 +4799,17 @@
         if (Number.isInteger(v) && v >= 0 && !was(fmt(v), t.slice(0, at), true)) best = { text: t.slice(0, at) + ' = ?', res: fmt(v), more: v > 9 && v < 100 ? [String(v % 10), String(Math.floor(v / 10))] : [], at: t.length, only: true }; } }
     return best;
   }
-  const picTexts = host => [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')).map(t => t.textContent.trim());
+  // where a number stands in its drawing (0 to 1 across and down), so that a 1 that was there is told from a new 1 of the same picture
+  const textAt = (host, t) => { const v = t.closest('svg'), o = v.ownerSVGElement || v, r = o.getBoundingClientRect(), b = t.getBoundingClientRect(); return [[...host.querySelectorAll('svg')].indexOf(o), (b.x + b.width / 2 - r.x) / (r.width || 1), (b.y + b.height / 2 - r.y) / (r.height || 1)]; };
+  const picTexts = host => { const T = [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')), L = T.map(t => t.textContent.trim()); L.at_ = T.map(t => textAt(host, t)); return L; };
   // the result in the picture: a number that is new in this step's drawing shows as ?, what is written after it waits
   function askMask(host, ask, before) {
     const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
     const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w, eq) => { if (eq && !t.children.length) { const c = t.textContent, i = c.lastIndexOf('=') + 1; if (has(c.slice(i), n)) { t.textContent = c.slice(0, i) + c.slice(i).replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); return; } } const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
     { const ts = [...host.querySelectorAll('svg text')].map(t => t.textContent.trim()).filter(x => /\d/.test(x)), kept = ts.filter(x => was[x]).length; if (ask.res != null && was[ask.res] && kept * 3 <= ts.length) delete was[ask.res]; }   // another picture: 24 there and here are not the same 24
-    const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
+    const stay = new Set(), P0 = (before || []).at_ || [], used = {};   // the same number in the same place was there before
+    if (P0.length) [...host.querySelectorAll('svg text')].forEach(t => { const x = t.textContent.trim(); if (!(was[x] > 0)) return; const p = textAt(host, t), j = P0.findIndex((q, i) => !used[i] && before[i] === x && q[0] === p[0] && Math.abs(q[1] - p[1]) < .015 && Math.abs(q[2] - p[2]) < .015); if (j >= 0) { used[j] = 1; was[x]--; stay.add(t); } });
+    const fresh = [...host.querySelectorAll('svg text')].filter(t => { if (stay.has(t)) return false; const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
     if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : ask.res === '1' && mine.length > 2 ? [] : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
     const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(ask.res || '');   // a stacked fraction: 3 over 5 shows as ? over 5 (a whole number before it waits)
     if (fr && !n0) { const all = [...host.querySelectorAll('svg text')], c = t => { const b = t.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height, l: b.x, r: b.right }; }, is = (t, s) => t.textContent.trim() === s;

@@ -238,7 +238,8 @@
    "25 is in the 5s.",
    "25 is not in the 10s."
   ],
-  "answer": "True. False: 25 is a multiple of 5 but not of 10."
+  "answer": "True. False: 25 is a multiple of 5 but not of 10.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "5", "b"], [5, "5", "b"]]]], {"top": "10"}], ["eq", "10 = 5 + 5", 38]]}, 1, {"k": "gk", "p": [["t", "multiples of 10", "r", 24], ["trk", ["10", "20", "30"], {}], ["t", "multiples of 5", "b", 24], ["trk", ["5", "10", "15", "20", "25", "30"], {"now": [0, 2, 4]}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30"], {}], ["eq", "All are in the 5s: {b:True}", 30], ["trk", ["5", "10", "15", "20", "25", "30"], {"now": [0, 2, 4]}], ["eq", "All are in the 10s: {b:False}", 30]]}]
  },
  "youdo-2": {
   "goal": "We find: the ones digits of multiples of 10 and 5.",
@@ -252,7 +253,8 @@
    "Multiples of 10 end in 0.",
    "The 5s end in 5 or 0."
   ],
-  "answer": "A multiple of 10 has a 0. A multiple of 5 has a 5 or a 0."
+  "answer": "A multiple of 10 has a 0. A multiple of 5 has a 5 or a 0.",
+  "keep": [1, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {"j": "+5"}]]}, {"k": "gk", "p": [["row", ["t", "10s", "k", 24], ["trk", ["10", "20", "30", "40"], {}], {"gap": 40}], ["row", ["t", "5s", "k", 24], ["trk", ["5", "10", "15", "20"], {}], {"gap": 40}], ["tbl", [["", "Ones digit"], ["multiple of 10", "0"], ["multiple of 5", "5 or 0"]], {"hl": [[1, 1], [2, 1]]}]]}]
  },
  "youdo-7": {
   "goal": "We find: two pairs that add to 65.",

@@ -33,7 +33,8 @@
    "than sevenths.",
    "4 fifths is greater."
   ],
-  "answer": "4/5 is greater, because fifths are bigger parts than sevenths."
+  "answer": "4/5 is greater, because fifths are bigger parts than sevenths.",
+  "keep": [0, 1, {"k": "gk", "p": [["fr", [[1, 5, "1/5"], [1, 7, "1/7", "g"]]], ["eq", "1/5 > 1/7", 36]]}, 2, {"k": "gk", "p": [["fr", [[4, 5, "4/5"], [4, 7, "4/7", "g"]]], ["eq", "4/5 {b:>} 4/7", 36], ["opt", [["4/5", "now"], "4/7"], {}]]}]
  },
  "ido-0": {
   "goal": "We decide: < or > for 5/7 and 2/7.",

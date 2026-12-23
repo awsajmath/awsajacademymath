@@ -1,0 +1,520 @@
+{
+ "warm-0": {
+  "goal": "We find: the red balloon.",
+  "steps": [
+   "Look at the 3 balloons.",
+   "Say each color. Which is red?",
+   "So balloon B is red. Circle it."
+  ],
+  "why": "Red is a color. Only 1 balloon is red.",
+  "say": [
+   "Green, red, blue.",
+   "This balloon is red."
+  ],
+  "answer": "The balloon in the middle (B) is red.",
+  "pic": {
+   "fp": "87wu7z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 530, 126]},
+    {"k": "own", "crop": [-4, -8, 530, 126], "marks": [["oval", 72.2, 12, 64, 68], ["oval", 253.39999999999998, 12, 64, 68], ["oval", 434.6, 12, 64, 68]]},
+    {"k": "own", "crop": [-4, -8, 530, 126], "marks": [["path", "M241.4 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch and count. How many?",
+   "So there are 2 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 dots."
+  ],
+  "answer": "There are 2 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 105.4, "?", "k", 34]]},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 105.4, "2", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the picture that matches.",
+  "steps": [
+   "Look at the top. It is a car.",
+   "Look below. Which one is the same?",
+   "So the car matches. Circle it."
+  ],
+  "why": "A match is the same thing.",
+  "say": [
+   "Car and car.",
+   "They are the same."
+  ],
+  "answer": "The car matches.",
+  "pic": {
+   "fp": "1g0oewt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 356, 240], "marks": [["path", "M122 -3h96a12 12 0 0 1 12 12v96a12 12 0 0 1 -12 12h-96a12 12 0 0 1 -12 -12v-96a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 356, 240], "marks": [["path", "M13 131h70a12 12 0 0 1 12 12v70a12 12 0 0 1 -12 12h-70a12 12 0 0 1 -12 -12v-70a12 12 0 0 1 12 -12Z", "y"], ["path", "M135 131h70a12 12 0 0 1 12 12v70a12 12 0 0 1 -12 12h-70a12 12 0 0 1 -12 -12v-70a12 12 0 0 1 12 -12Z", "y"], ["path", "M257 131h70a12 12 0 0 1 12 12v70a12 12 0 0 1 -12 12h-70a12 12 0 0 1 -12 -12v-70a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 356, 240], "marks": [["path", "M12 128h72a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the card that matches.",
+  "steps": [
+   "Look at the top. It is a fish.",
+   "Look below. Which one is the same?",
+   "So the fish matches. Circle it."
+  ],
+  "why": "A match is the same thing.",
+  "say": [
+   "Fish and fish.",
+   "They are the same."
+  ],
+  "answer": "The fish card matches.",
+  "pic": {
+   "fp": "s9txbx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 300, 228], "marks": [["path", "M94 -3h96a12 12 0 0 1 12 12v96a12 12 0 0 1 -12 12h-96a12 12 0 0 1 -12 -12v-96a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 300, 228], "marks": [["path", "M13 131h58a12 12 0 0 1 12 12v58a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-58a12 12 0 0 1 12 -12Z", "y"], ["path", "M113 131h58a12 12 0 0 1 12 12v58a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-58a12 12 0 0 1 12 -12Z", "y"], ["path", "M213 131h58a12 12 0 0 1 12 12v58a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-58a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 300, 228], "marks": [["path", "M212 128h60a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-60a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the name of this food.",
+  "steps": [
+   "Look at the picture.",
+   "Find the bread. What food is it?",
+   "So I can see a sandwich."
+  ],
+  "why": "A sandwich has bread and food inside.",
+  "say": [
+   "Look at the bread.",
+   "I can see a sandwich."
+  ],
+  "answer": "I can see a sandwich.",
+  "pic": {
+   "fp": "1uhj44q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-46, 0, 250, 186]},
+    {"k": "own", "crop": [-46, 0, 250, 186], "marks": [["path", "M79 15L20 105L138 105Z", "o"]]},
+    {"k": "own", "crop": [-46, 0, 250, 186], "marks": [["t", 79, 167, "sandwich", "b", 34]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the yellow box. It is a drink.",
+   "Look at each one. Which is the same?",
+   "So the drink is the same. Circle it."
+  ],
+  "why": "The same means it looks just like it.",
+  "say": [
+   "Drink and drink.",
+   "They are the same."
+  ],
+  "answer": "The drink in the middle is the same.",
+  "pic": {
+   "fp": "1q420mn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 614, 154], "marks": [["path", "M10 4h110a12 12 0 0 1 12 12v110a12 12 0 0 1 -12 12h-110a12 12 0 0 1 -12 -12v-110a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 614, 154], "marks": [["path", "M206 14h90a12 12 0 0 1 12 12v90a12 12 0 0 1 -12 12h-90a12 12 0 0 1 -12 -12v-90a12 12 0 0 1 12 -12Z", "y"], ["path", "M346 14h90a12 12 0 0 1 12 12v90a12 12 0 0 1 -12 12h-90a12 12 0 0 1 -12 -12v-90a12 12 0 0 1 12 -12Z", "y"], ["path", "M486 14h90a12 12 0 0 1 12 12v90a12 12 0 0 1 -12 12h-90a12 12 0 0 1 -12 -12v-90a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 614, 154], "marks": [["path", "M345 11h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what a set is.",
+  "steps": [
+   "Look in the lunch box.",
+   "Name each thing. Do they go together?",
+   "So they go together. This is a set."
+  ],
+  "why": "A set is things that go together.",
+  "say": [
+   "A sandwich, an apple, a drink.",
+   "They go together.",
+   "This is a set."
+  ],
+  "answer": "A sandwich, an apple and a drink are a lunch set.",
+  "pic": {
+   "fp": "4kzfsp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 388, 210]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M34 38h60a12 12 0 0 1 12 12v52a12 12 0 0 1 -12 12h-60a12 12 0 0 1 -12 -12v-52a12 12 0 0 1 12 -12Z", "y"], ["path", "M160 34h60a12 12 0 0 1 12 12v56a12 12 0 0 1 -12 12h-60a12 12 0 0 1 -12 -12v-56a12 12 0 0 1 12 -12Z", "y"], ["path", "M300 32h36a12 12 0 0 1 12 12v58a12 12 0 0 1 -12 12h-36a12 12 0 0 1 -12 -12v-58a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M30 28h310a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-310a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: if the 2 sets are the same.",
+  "steps": [
+   "Look at the 2 lunch boxes.",
+   "Draw a line. Sandwich to sandwich.",
+   "Match the apple and the drink. All matched?",
+   "So yes, the 2 sets are the same."
+  ],
+  "why": "Each thing has a match in the other box.",
+  "say": [
+   "Sandwich, apple, drink.",
+   "Each thing has a match.",
+   "The sets are the same."
+  ],
+  "answer": "Yes. Both sets have a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "1ek1lt1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -52, 648, 238]},
+    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"]]},
+    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"]]},
+    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"], ["path", "M36 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"], ["path", "M376 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the lunch box that is a set.",
+  "steps": [
+   "We do not eat a ball. Not a set.",
+   "Look in this box. Do we eat these?",
+   "So this box is a set. Circle it."
+  ],
+  "why": "We eat all the things in a lunch set.",
+  "say": [
+   "We do not eat a ball.",
+   "We eat all of these.",
+   "This box is a set."
+  ],
+  "answer": "The second lunch box is a set. It has a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "vrcbrv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 18, 726, 190], "marks": [["path", "M130 33h70a12 12 0 0 1 12 12v64a12 12 0 0 1 -12 12h-70a12 12 0 0 1 -12 -12v-64a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-6, 18, 726, 190], "marks": [["path", "M424 38h44a12 12 0 0 1 12 12v40a12 12 0 0 1 -12 12h-44a12 12 0 0 1 -12 -12v-40a12 12 0 0 1 12 -12Z", "y"], ["path", "M518 34h54a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-54a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["path", "M639 34h28a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-28a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-6, 18, 726, 190], "marks": [["path", "M389 26h308a14 14 0 0 1 14 14v148a14 14 0 0 1 -14 14h-308a14 14 0 0 1 -14 -14v-148a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: if this is a lunch set.",
+  "steps": [
+   "Name each thing in the box.",
+   "A ball, a pencil. Do we eat them?",
+   "So no. It is not a lunch set."
+  ],
+  "why": "We do not eat a ball or a pencil.",
+  "say": [
+   "We eat a sandwich.",
+   "We do not eat these.",
+   "Not a lunch set."
+  ],
+  "answer": "No. We do not eat a ball or a pencil.",
+  "pic": {
+   "fp": "13bd39z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 388, 210]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M161 42h58a12 12 0 0 1 12 12v50a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-50a12 12 0 0 1 12 -12Z", "y"], ["path", "M305.5 36h23.0a11.5 11.5 0 0 1 11.5 11.5v57.0a11.5 11.5 0 0 1 -11.5 11.5h-23.0a11.5 11.5 0 0 1 -11.5 -11.5v-57.0a11.5 11.5 0 0 1 11.5 -11.5Z", "y"]]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["x", 154, 50, 72, 64], ["x", 291, 46, 52, 68]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the thing that is missing.",
+  "steps": [
+   "Look. One place is empty.",
+   "Sandwich and drink are here. What is missing?",
+   "So the apple is missing. Put it in."
+  ],
+  "why": "A lunch set has a sandwich, a drink and an apple.",
+  "say": [
+   "Sandwich, drink, apple.",
+   "The apple is missing."
+  ],
+  "answer": "The apple is missing. Now the lunch set is done.",
+  "pic": {
+   "fp": "1fjb9de",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M284 33h66a12 12 0 0 1 12 12v56a12 12 0 0 1 -12 12h-66a12 12 0 0 1 -12 -12v-56a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M34 38h60a12 12 0 0 1 12 12v52a12 12 0 0 1 -12 12h-60a12 12 0 0 1 -12 -12v-52a12 12 0 0 1 12 -12Z", "y"], ["path", "M172 32h36a12 12 0 0 1 12 12v58a12 12 0 0 1 -12 12h-36a12 12 0 0 1 -12 -12v-58a12 12 0 0 1 12 -12Z", "y"], ["t", 317, 77, "?", "k", 34]]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M317 48q1 -7.75 3.7199999999999998 -13.02", "o"], ["paint", "M286 77a31 31 0 1 0 62 0a31 31 0 1 0 -62 0Z", "r", 1], ["paint", "M320.72 40.42q10.85 -12.4 23.25 -3.7199999999999998q-9.299999999999999 12.4 -23.25 3.7199999999999998Z", "g", 1]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the missing apple.",
+  "steps": [
+   "Look. One place is empty.",
+   "Look in the box. What is missing?",
+   "So draw an apple. The set is done."
+  ],
+  "why": "A lunch set has a sandwich, a drink and an apple.",
+  "say": [
+   "Sandwich, drink, apple.",
+   "The apple is missing."
+  ],
+  "answer": "The apple is missing. Now the lunch set is done.",
+  "pic": {
+   "fp": "17yj0z4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 12, 348, 192], "marks": [["path", "M252 29h60a12 12 0 0 1 12 12v50a12 12 0 0 1 -12 12h-60a12 12 0 0 1 -12 -12v-50a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, 12, 348, 192], "marks": [["path", "M35 38h52a12 12 0 0 1 12 12v42a12 12 0 0 1 -12 12h-52a12 12 0 0 1 -12 -12v-42a12 12 0 0 1 12 -12Z", "y"], ["path", "M155 32h30a12 12 0 0 1 12 12v48a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-48a12 12 0 0 1 12 -12Z", "y"], ["t", 282, 70, "?", "k", 34]]},
+    {"k": "own", "crop": [-4, 12, 348, 192], "marks": [["path", "M282 44q1 -7.0 3.36 -11.76", "o"], ["paint", "M254 70a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "r", 1], ["paint", "M285.36 36.96q9.799999999999999 -11.200000000000001 21.0 -3.36q-8.4 11.200000000000001 -21.0 3.36Z", "g", 1]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a red, a blue and a yellow button.",
+  "steps": [
+   "Find a red button.",
+   "Find a yellow button.",
+   "We need 1 more color. Find blue.",
+   "So red, yellow and blue make a set."
+  ],
+  "why": "The set needs 1 red, 1 blue and 1 yellow.",
+  "say": [
+   "1 red. 1 yellow. 1 blue.",
+   "This is a set."
+  ],
+  "answer": "A red, a blue and a yellow button make the set.",
+  "pic": {
+   "fp": "15qbnj6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80]]},
+    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80], ["oval", 325, 19, 80, 80]]},
+    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["oval", 427, 19, 80, 80], ["oval", 325, 19, 80, 80], ["oval", 529, 19, 80, 80]]},
+    {"k": "own", "crop": [-4, -4, 636, 126], "marks": [["path", "M334 14h267a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-267a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Any red, any blue and the yellow button are right."
+ },
+ "wedo-4": {
+  "goal": "We find: the set that does not match.",
+  "steps": [
+   "Look at the 3 sets of buttons.",
+   "Look for blue. Which set has none?",
+   "So the last set does not match."
+  ],
+  "why": "Each set needs red, blue and yellow.",
+  "say": [
+   "Red, blue, yellow.",
+   "This set has no blue.",
+   "It does not match."
+  ],
+  "answer": "The last set does not match. It has 2 red buttons and no blue button.",
+  "pic": {
+   "fp": "ql13as",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 766, 106]},
+    {"k": "own", "crop": [-8, -8, 766, 106], "marks": [["oval", 88, 16, 58, 58], ["oval", 346, 16, 58, 58]]},
+    {"k": "own", "crop": [-8, -8, 766, 106], "marks": [["path", "M528 -2h210a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-210a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "To fix the set, put a blue button in place of 1 red button."
+ },
+ "youdo-0": {
+  "goal": "We find: the lunch box that is a set.",
+  "steps": [
+   "Look in the 2 lunch boxes.",
+   "Find the pencil. Do we eat it?",
+   "So the first box is a set. Circle it."
+  ],
+  "why": "We do not eat a pencil, so it does not belong.",
+  "say": [
+   "We do not eat a pencil.",
+   "The first box is a set."
+  ],
+  "answer": "The first lunch box is a set. It has a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "vrcbrv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 16, 600, 164]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["path", "M434.5 22h21.0a10.5 10.5 0 0 1 10.5 10.5v45.0a10.5 10.5 0 0 1 -10.5 10.5h-21.0a10.5 10.5 0 0 1 -10.5 -10.5v-45.0a10.5 10.5 0 0 1 10.5 -10.5Z", "y"]]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["x", 425, 28, 40, 54], ["path", "M11 20h248a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-248a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the lunch box that is a set.",
+  "steps": [
+   "Look in the 2 lunch boxes.",
+   "Find the duck. Is it for lunch?",
+   "So the second box is a set. Circle it."
+  ],
+  "why": "A duck is not for lunch, so it does not belong.",
+  "say": [
+   "A duck is not for lunch.",
+   "The second box is a set."
+  ],
+  "answer": "The second lunch box is a set. It has a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "vrcbrv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 16, 600, 164]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["path", "M26 32h58a12 12 0 0 1 12 12v32a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-32a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["x", 28, 38, 54, 46], ["path", "M321 20h248a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-248a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the lunch box that is a set.",
+  "steps": [
+   "Look in the 2 lunch boxes.",
+   "Find the teddy. Do we eat it?",
+   "So the first box is a set. Circle it."
+  ],
+  "why": "We do not eat a teddy, so it does not belong.",
+  "say": [
+   "We do not eat a teddy.",
+   "The first box is a set."
+  ],
+  "answer": "The first lunch box is a set. It has a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "vrcbrv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 16, 600, 164]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["path", "M424 24h42a12 12 0 0 1 12 12v40a12 12 0 0 1 -12 12h-42a12 12 0 0 1 -12 -12v-40a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["x", 420, 32, 50, 52], ["path", "M11 20h248a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-248a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the lunch box that is a set.",
+  "steps": [
+   "Look in the 2 lunch boxes.",
+   "Find the car. Do we eat it?",
+   "So the second box is a set. Circle it."
+  ],
+  "why": "We do not eat a car, so it does not belong.",
+  "say": [
+   "We do not eat a car.",
+   "The second box is a set."
+  ],
+  "answer": "The second lunch box is a set. It has a sandwich, an apple and a drink.",
+  "pic": {
+   "fp": "vrcbrv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 16, 600, 164]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["path", "M110 42h50a12 12 0 0 1 12 12v22a12 12 0 0 1 -12 12h-50a12 12 0 0 1 -12 -12v-22a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-10, 16, 600, 164], "marks": [["x", 110, 46, 50, 38], ["path", "M321 20h248a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-248a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: if this is a lunch set.",
+  "steps": [
+   "Name each thing in the box.",
+   "Find the pencil. Do we eat it?",
+   "So no. The pencil does not belong."
+  ],
+  "why": "We do not eat a pencil, so this is not a set.",
+  "say": [
+   "We do not eat a pencil.",
+   "It does not belong.",
+   "It is not a set."
+  ],
+  "answer": "It is not a set. The pencil does not belong.",
+  "pic": {
+   "fp": "1wrkhq7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 388, 210]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M305.5 36h23.0a11.5 11.5 0 0 1 11.5 11.5v57.0a11.5 11.5 0 0 1 -11.5 11.5h-23.0a11.5 11.5 0 0 1 -11.5 -11.5v-57.0a11.5 11.5 0 0 1 11.5 -11.5Z", "y"]]},
+    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["x", 291, 46, 52, 68]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the one that does not belong.",
+  "steps": [
+   "Name each thing.",
+   "Look at each one. Which is not food?",
+   "So the pencil does not belong. Circle it."
+  ],
+  "why": "We do not eat a pencil.",
+  "say": [
+   "We eat lunch things.",
+   "We do not eat a pencil."
+  ],
+  "answer": "The pencil does not belong.",
+  "pic": {
+   "fp": "eziid6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 534, 126]},
+    {"k": "own", "crop": [-8, -8, 534, 126], "marks": [["path", "M12 0h86a12 12 0 0 1 12 12v86a12 12 0 0 1 -12 12h-86a12 12 0 0 1 -12 -12v-86a12 12 0 0 1 12 -12Z", "y"], ["path", "M148 0h86a12 12 0 0 1 12 12v86a12 12 0 0 1 -12 12h-86a12 12 0 0 1 -12 -12v-86a12 12 0 0 1 12 -12Z", "y"], ["path", "M284 0h86a12 12 0 0 1 12 12v86a12 12 0 0 1 -12 12h-86a12 12 0 0 1 -12 -12v-86a12 12 0 0 1 12 -12Z", "y"], ["path", "M420 0h86a12 12 0 0 1 12 12v86a12 12 0 0 1 -12 12h-86a12 12 0 0 1 -12 -12v-86a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 534, 126], "marks": [["path", "M419 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the set that matches mine.",
+  "steps": [
+   "My set has red, blue and yellow.",
+   "Look below. Which set has all 3 colors?",
+   "So this set matches. Circle it."
+  ],
+  "why": "The same set has the same colors.",
+  "say": [
+   "Red, blue, yellow.",
+   "This set has all 3.",
+   "They match."
+  ],
+  "answer": "The set on the right matches. It has red, blue and yellow.",
+  "pic": {
+   "fp": "lzw63c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M130 -3h224a12 12 0 0 1 12 12v76a12 12 0 0 1 -12 12h-224a12 12 0 0 1 -12 -12v-76a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M10 118h202a12 12 0 0 1 12 12v66a12 12 0 0 1 -12 12h-202a12 12 0 0 1 -12 -12v-66a12 12 0 0 1 12 -12Z", "y"], ["path", "M272 118h202a12 12 0 0 1 12 12v66a12 12 0 0 1 -12 12h-202a12 12 0 0 1 -12 -12v-66a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M274 118h198a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-198a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}
