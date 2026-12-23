@@ -119,7 +119,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: day, hour, midnight.
 
 attach(L, {
     "prereq": [
-        N("In this problem we say the days in a week.", "Monday to Sunday is 7 days: 1 week.", ["Say the days.", "Count them.", "Write 7."],
+        N("In this problem we say the days in a week.", "Sunday to Saturday is 7 days: 1 week.", ["Say the days.", "Count them.", "Write 7."],
           "Frame: “1 week = 7 days.”", "Give 7 day cards.", "Writing 5 (school days). Response: “Count Saturday and Sunday too.”"),
         N("In this problem we count the hours on a clock.", "A clock face shows 12 hours, from 1 to 12.", ["Picture a clock.", "Count 1 to 12.", "Circle 12."],
           "Frame: “A clock has 12 numbers.”", "Give a real clock.", "Writing 24. Response: “Count the big numbers.”", tools=[CK("12:00")]),

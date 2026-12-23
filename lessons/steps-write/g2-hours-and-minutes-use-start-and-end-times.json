@@ -34,7 +34,7 @@
   "goal": "We find: the minutes from 3:00 to 3:30.",
   "steps": [
    "Start at 3:00.",
-   "Count on in 5s to 3:30: 05, 10, 15, 20, 25, 30.",
+   "Count on in 5s to 3:30: 5, 10, 15, 20, 25, 30.",
    "Count the jumps: 6 jumps of 5.",
    "So from 3:00 to 3:30 is 30 minutes."
   ],
@@ -203,7 +203,7 @@
   "goal": "We find: the minutes from 6:00 to 6:30.",
   "steps": [
    "Start at 6:00.",
-   "Count on in 5s to 6:30: 05, 10, 15, 20, 25, 30.",
+   "Count on in 5s to 6:30: 5, 10, 15, 20, 25, 30.",
    "Count the jumps: 6 jumps of 5.",
    "So from 6:00 to 6:30 is 30 minutes."
   ],
