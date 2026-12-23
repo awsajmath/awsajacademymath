@@ -33,4 +33,30 @@ r('font:400 11.5pt/1.35 Andika','font:400 11.5pt/1.5 Andika')
 r('.dg p .f{','.dg p .hy,.dg p .hb,.dg p .ho{padding:0 .8mm!important;line-height:1.15;display:inline-block}.dg p .f{')
 r('“I change 1/2 to 3/6. Then 3/6 + 1/6 = 4/6.”','“Make sixths. 3/6 + 1/6 = 4/6.”')
 r('svg{width:29mm;','svg{width:31mm;')
-exec(compile(s,'mk5','exec'))
+r("three('e4',","""
+XA={'e4':[[eq(0,'4/15 + 2/5 ='),eq(0,'3/4 + 3/16 =')],[eq(0,'3/5 + ___ = 14/15'),eq(0,'___ + 1/6 = 11/12')],[wd(0,'Sara uses 1/4 kg of rice. Then Sara uses 5/8 kg. How much rice does Sara use in all?'),wd(0,'Khalid fills 3/10 of a tank. Then he fills 2/5 more. How much of the tank is full?')]],
+'e3':[[eq(0,'79 × 8 ='),eq(0,'96 × 9 =')],[wd(0,'Ali says 58 × 4 = 232. Is Ali right? Why?'),wd(0,'Mariam says 73 × 5 = 355. Is Mariam right? Why?')],[wd(0,'One shelf holds 24 books. There are 6 shelves. How many books are there in all?'),wd(0,'One box has 45 eggs. How many eggs are in 3 boxes?')]]}
+CSS+='<style>.wk{position:relative;background:#fff;align-items:center;justify-content:center}.wk small{position:absolute;left:3mm;top:2mm;font:400 10.5pt Andika;color:#555}.wk svg{width:50mm;height:auto}</style>'
+def two(cells):
+    o=[]
+    for c in cells:
+        m=re.search('<svg.*?</svg>',c,re.S);g=m[0] if m else ''
+        o+=[c.replace(g,'') if g else c,f'<div class="pc wk"><small>Work here</small>{g}</div>']
+    return o
+def renum(ps):
+    k=[0]
+    def f(m):k[0]+=1;return f'<span class="n">{k[0]}</span>'
+    return [re.sub('<span class="n">[0-9]+</span>',f,p) for p in ps]
+_three=three
+def three(name,ft,g,fs,ch,parts,ex2,cls):
+    _three(name,ft,g,fs,ch,parts,ex2,cls)
+    a=[];b=[]
+    for k in range(3):
+        a.append(page(ft,g,2*k+1,bar('sec-m','Mastery Practice',f'Type {k+1} of 3, front: read the chart, then finish it.')+ch[k]+FIN+grid(two(parts[k][0]),1),fs))
+        a.append(page(ft,g,2*k+2,bar('sec-m','Mastery Practice',f'Type {k+1} of 3, back: on your own. Show your work.')+'<div style="height:3mm"></div>'+grid(parts[k][1]+XA[name][k],1),fs))
+        b.append(page(ft,g,k+1,bar('sec-m','Mastery Practice',f'Type {k+1} of 3: read the chart, finish it, then work on your own.')+ch[k]+FIN+grid(two(parts[k][0][:1]),1.25 if k==2 else 1)+OWN+grid(two(parts[k][1][:1]),1),fs))
+    doc(name+'A',renum(a),cls);doc(name+'B',renum(b),cls)
+three('e4',""")
+exec(compile(s,'mk6','exec'))
+from fractions import Fraction as Q
+assert Q(9,15)+Q(5,15)==Q(14,15) and Q(9,12)+Q(1,6)==Q(11,12) and Q(1,4)+Q(5,8)==Q(7,8) and 58*4==232 and 73*5==365
