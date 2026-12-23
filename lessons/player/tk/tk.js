@@ -977,7 +977,7 @@
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
-    const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[.?!:”]\s*)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }

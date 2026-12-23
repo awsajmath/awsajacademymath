@@ -102,7 +102,7 @@
       const V = +t; if (!Number.isFinite(V) || L.length < 2) return null; const k = nums(Q.K); if (k.length && !k.includes(V)) return null;
       return L.map((x, i) => sum(x, i < L.length - 1 ? '' : `So ${m[1].trim()} = ${b(txt(V))}.${m[2] && num(m[2]) !== V ? ` ${b('False.')} It is not ${m[2]}.` : ''}`)); },
     // 3 or 4 two-digit numbers: one more number at a time
-    Q => { const m = Q.W.match(/\b(?:Find|says|Work out)\b[^\d]*(\d+(?: \+ \d+){2,3})(?! ?[+\d])/); if (!m) return null; const n = m[1].split(' + ').map(Number), L = []; let a = n[0]; for (let i = 1; i < n.length; i++) { L.push(sum(`${a} + ${n[i]}`, i < n.length - 1 ? `Next, add ${b(n[i + 1])}.` : `So ${m[1]} = ${b(a + n[i])}.`, { whole: 1 })); a += n[i]; } return L; },
+    Q => { const m = Q.W.match(/\b(?:Find|says|Work out)\b[^\d]*(\d+(?: \+ \d+){2,3})(?! ?[+\d])/); if (!m) return null; const n = m[1].split(' + ').map(Number), L = []; let a = n[0]; if (/^\W*(?:No|False)\b/i.test(Q.K) && Q.W.includes(`${m[1]} = ${n.reduce((p, q) => p + q, 0)}`)) return null;   /* a true sum, a wrong idea */ for (let i = 1; i < n.length; i++) { L.push(sum(`${a} + ${n[i]}`, i < n.length - 1 ? `Next, add ${b(n[i + 1])}.` : `So ${m[1]} = ${b(a + n[i])}.`, { whole: 1 })); a += n[i]; } return L; },
     // "Solve 2s + 2 = 10."
     Q => { const m = Q.W.match(/(\d+)([a-z]) \+ (\d+) = (\d+)/); if (!m || !/solve/i.test(Q.W)) return null; const [k, l, c, t] = [+m[1], m[2], +m[3], +m[4]], u = t - c; if (u % k) return null; return [sum(`${t} − ${c}`, `Take away the ${c} extra. So ${k}${l} = ${b(u)}.`), sum(`${u} ÷ ${k}`, `Share by ${k}. So ${l} = ${b(u / k)}.`)]; },
     // a factor tree: 30 = 2 × 15, 15 = 3 × 5

@@ -15,6 +15,10 @@ const C = [
   ['g4-compare-and-order-numbers-to-100000', 'youdo-5', 'pvchart', 4, 'Yes. Circle 51,000.'],
   ['g3-subtract-two-fractions', 'youdo-6', 'fractionbar', 2, '3/12'],
   ['g4-order-fractions-less-than-1', 'youdo-6', 'fractionstrips', 2, 'is one answer.'],
+  ['k-compare-numbers', 'exit-1', 'numberline', 3, '8 and 8 are the same. Not 8.'],
+  ['g5-problem-solving-across-strands', 'youdo-4', 'array', 1, '8 + 6 + 8 + 6 = 28 cm.'],
+  ['g2-apply-number-bonds-within-10', 'youdo-6', 'base10', 3, 'One more way.'],
+  ['g1-recognise-tens-and-ones', 'youdo-8', 'bundles', 1, '28 more candles.'],
 ];
 let ok = 0, bad = 0; const T = (c, w) => { if (c) ok++; else { bad++; console.log('FAIL', w); } };
 const num = t => t.replace(/,/g, '').trim().split(' ').reduce((a, x) => { const [n, d] = x.split('/'); return a + (d ? n / d : +n); }, 0);
