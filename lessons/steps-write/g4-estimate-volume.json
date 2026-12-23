@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 463 rounded to the nearest 10.",
   "steps": [
-   "463 is between 460 and 470.",
-   "Mark halfway: 465.",
-   "463 is before halfway.",
-   "463 is nearer 460 than 470.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 6.",
+   "The digit to the right of the tens becomes 0.",
    "So 463 rounds to 460."
   ],
   "why": "463 is before halfway, 465, so it is nearer 460.",
   "say": [
-   "463 is between 460 and 470.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "463 rounds to 460."
   ],
   "answer": "463 rounds to 460."

@@ -17,16 +17,17 @@
  "warm-3": {
   "goal": "We find: 734 rounded to the nearest 10.",
   "steps": [
-   "734 is between 730 and 740.",
-   "Mark halfway: 735.",
-   "734 is before halfway.",
-   "734 is nearer 730 than 740.",
+   "Circle the tens digit: 3.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 3.",
+   "The digit to the right of the tens becomes 0.",
    "So 734 rounds to 730."
   ],
   "why": "734 is before halfway, 735, so it is nearer 730.",
   "say": [
-   "734 is between 730 and 740.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "734 rounds to 730."
   ],
   "answer": "734 rounds to 730."

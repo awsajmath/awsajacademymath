@@ -66,16 +66,17 @@
  "warm-2": {
   "goal": "We find: 3,748,215 rounded to the nearest 100,000.",
   "steps": [
-   "3,748,215 is between 3,700,000 and 3,800,000.",
-   "Mark halfway: 3,750,000.",
-   "3,748,215 is before halfway.",
-   "3,748,215 is nearer 3,700,000 than 3,800,000.",
+   "Circle the hundred thousands digit: 7.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundred thousands digit stays the same: 7.",
+   "Every digit to the right of the hundred thousands becomes 0.",
    "So 3,748,215 rounds to 3,700,000."
   ],
   "why": "3,748,215 is before halfway, 3,750,000, so it is nearer 3,700,000.",
   "say": [
-   "3,748,215 is between 3,700,000 and 3,800,000.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "3,748,215 rounds to 3,700,000."
   ],
   "answer": "3,748,215 rounds to 3,700,000."

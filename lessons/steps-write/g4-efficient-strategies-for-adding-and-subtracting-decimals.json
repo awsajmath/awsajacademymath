@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 682 rounded to the nearest 10.",
   "steps": [
-   "682 is between 680 and 690.",
-   "Mark halfway: 685.",
-   "682 is before halfway.",
-   "682 is nearer 680 than 690.",
+   "Circle the tens digit: 8.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 8.",
+   "The digit to the right of the tens becomes 0.",
    "So 682 rounds to 680."
   ],
   "why": "682 is before halfway, 685, so it is nearer 680.",
   "say": [
-   "682 is between 680 and 690.",
-   "It is before halfway.",
+   "2 is 4 or less.",
+   "Let it rest.",
    "682 rounds to 680."
   ],
   "answer": "682 rounds to 680."

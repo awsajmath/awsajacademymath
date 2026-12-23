@@ -435,16 +435,17 @@
  "warm-2": {
   "goal": "We find: 4,562 rounded to the nearest 1,000.",
   "steps": [
-   "4,562 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500.",
-   "4,562 is after halfway.",
-   "4,562 is nearer 5,000 than 4,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 4,562 rounds to 5,000."
   ],
   "why": "4,562 is after halfway, 4,500, so it is nearer 5,000.",
   "say": [
-   "4,562 is between 4,000 and 5,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "4,562 rounds to 5,000."
   ],
   "answer": "4,562 rounds to 5,000."

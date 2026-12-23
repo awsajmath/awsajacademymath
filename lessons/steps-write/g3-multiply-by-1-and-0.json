@@ -55,15 +55,17 @@
  "warm-3": {
   "goal": "We find: 238 rounded to the nearest 100.",
   "steps": [
-   "238 is between 200 and 300.",
-   "Look at the tens digit: 3.",
-   "3 is less than 5. Round down.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 2.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 238 to the nearest 100 is 200."
   ],
   "why": "238 is closer to 200 than to 300.",
   "say": [
-   "238 is between 200 and 300.",
-   "3 tens. Round down.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "238 rounds to 200."
   ],
   "answer": "238 to the nearest 100 is 200."

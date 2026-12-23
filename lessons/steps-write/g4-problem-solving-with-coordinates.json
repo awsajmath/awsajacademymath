@@ -48,16 +48,17 @@
  "warm-1": {
   "goal": "We find: 4,862 rounded to the nearest hundred.",
   "steps": [
-   "4,862 is between 4,800 and 4,900.",
-   "Mark halfway: 4,850.",
-   "4,862 is after halfway.",
-   "4,862 is nearer 4,900 than 4,800.",
+   "Circle the hundreds digit: 8.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "8 hundreds and 1 more is how many? || 9 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,862 rounds to 4,900."
   ],
   "why": "4,862 is after halfway, 4,850, so it is nearer 4,900.",
   "say": [
-   "4,862 is between 4,800 and 4,900.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "4,862 rounds to 4,900."
   ],
   "answer": "4,862 rounds to 4,900."

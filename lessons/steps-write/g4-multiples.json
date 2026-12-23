@@ -500,16 +500,17 @@
  "warm-0": {
   "goal": "We find: 372 rounded to the nearest 100.",
   "steps": [
-   "372 is between 300 and 400.",
-   "Mark halfway: 350.",
-   "372 is after halfway.",
-   "372 is nearer 400 than 300.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "3 hundreds and 1 more is how many? || 4 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 372 rounds to 400."
   ],
   "why": "372 is after halfway, 350, so it is nearer 400.",
   "say": [
-   "372 is between 300 and 400.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "372 rounds to 400."
   ],
   "answer": "372 rounds to 400."

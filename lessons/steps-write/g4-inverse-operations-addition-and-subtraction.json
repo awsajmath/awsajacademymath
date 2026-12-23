@@ -2,16 +2,17 @@
  "pre-0": {
   "goal": "We find: 6,212 rounded to the nearest 100.",
   "steps": [
-   "6,212 is between 6,200 and 6,300.",
-   "Mark halfway: 6,250.",
-   "6,212 is before halfway.",
-   "6,212 is nearer 6,200 than 6,300.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 1. The neighbor decides.",
+   "Look at 1. Is it 4 or less, or 5 or more? || 1 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 2.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 6,212 rounds to 6,200."
   ],
   "why": "6,212 is before halfway, 6,250, so it is nearer 6,200.",
   "say": [
-   "6,212 is between 6,200 and 6,300.",
-   "It is before halfway.",
+   "1 is 4 or less.",
+   "Let it rest.",
    "6,212 rounds to 6,200."
   ],
   "answer": "6,212 rounds to 6,200."
@@ -74,8 +75,12 @@
  "pre-1": {
   "goal": "We find: an estimate for 5,993 + 4,011.",
   "steps": [
-   "5,993 is very near 6,000.",
-   "4,011 is very near 4,000.",
+   "5,993: circle the thousands digit, 5. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 5,993 rounds to 6,000.",
+   "4,011: circle the thousands digit, 4. Its neighbor is 0.",
+   "0 is 4 or less. Let it rest. 4,011 rounds to 4,000.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "6,000 + 4,000 = 10,000.",
    "So this is the estimate: 6,000 + 4,000 = 10,000."
   ],
   "why": "Round numbers are easy to add. The estimate shows about how big the answer is.",
@@ -84,19 +89,7 @@
    "4,011 is about 4,000."
   ],
   "answer": "5,993 + 4,011 is about 10,000.",
-  "pic": {
-   "fp": "3rx5rg",
-   "see": [
-    ["Mark 5,993 on a line. Find the nearest thousand.", {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]}],
-    ["Mark 4,011 on a line. Find the nearest thousand.", {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]}],
-    ["So add the 2 nearest thousands. Write the estimate.", [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}]]
-   ],
-   "write": [
-    {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]},
-    {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]},
-    [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}, {"k": "gk", "p": [["eq", "6,000 + 4,000 = {b:10,000}", 34]]}]
-   ]
-  }
+  "pic": {"fp": "3rx5rg", "see": [["Mark 5,993 on a line. Find the nearest thousand.", {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]}], ["Mark 4,011 on a line. Find the nearest thousand.", {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]}], ["So add the 2 nearest thousands. Write the estimate.", [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["5,993", 3], ["4,011", 3]], "op": "+"}, "at": "end"}]}
  },
  "warm-2": {
   "goal": "We find: the time 25 minutes after 2:40.",

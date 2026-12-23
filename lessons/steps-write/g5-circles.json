@@ -460,16 +460,17 @@
  "warm-3": {
   "goal": "We find: 3.47 rounded to the nearest tenth.",
   "steps": [
-   "Count in tenths: 3.47 is between 3.4 and 3.5.",
-   "Mark halfway: 3.45.",
-   "3.47 is after halfway.",
-   "3.47 is nearer 3.5 than 3.4.",
+   "Circle the tenths digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tenths and 1 more is how many? || 5 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
    "So 3.47 rounds to 3.5."
   ],
   "why": "3.47 is after halfway, 3.45, so it is nearer 3.5.",
   "say": [
-   "3.47 is between 3.4 and 3.5.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "3.47 rounds to 3.5."
   ],
   "answer": "3.47 rounds to 3.5."
