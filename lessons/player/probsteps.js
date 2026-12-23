@@ -4194,8 +4194,16 @@
   }
   function ansVal(data, i) {
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
-    const v = keyVal(data, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
+  }
+  // the box holds only its own answer, never the sentence said after it: "3. “There are 4 here...”" is 3, "<: the tens are the same"
+  // is <, and "No: the winner has the fewest seconds" after "I know because" is the reason
+  function inBox(v, P, i) {
+    const t = String(v == null ? '' : v).trim(), at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
+    const say = /^(\d[\d,]*(?:\.\d+)?)\.\s+[“"]/.exec(t) || /^([<>=])\s*[:.]\s+\S/.exec(t); if (say && at) return say[1];
+    if (/\bbecause\s*$/i.test(pre)) return t.replace(/^(?:Yes|No)\s*[:.,]\s+(?=\S)/i, '');
+    return v;
   }
   function keyVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
