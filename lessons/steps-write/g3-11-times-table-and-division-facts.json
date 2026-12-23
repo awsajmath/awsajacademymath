@@ -196,17 +196,17 @@
  "wedo-3": {
   "goal": "We decide: is it true that the 11s always have 2 digits the same?",
   "steps": [
-   "Up to 99, each 11s number repeats one digit: 22, 33.",
-   "10 × 11 = 110. It is not one digit repeated.",
-   "11 × 11 = 121. It is not one digit repeated.",
+   "99, 110 and 121 each have 2 digits the same.",
+   "Try the next one: 12 × 11 = 132.",
+   "The digits are 1, 3 and 2. No 2 digits are the same.",
    "One number that breaks the rule makes it false.",
    "So Fatima is wrong. Circle False."
   ],
-  "why": "110 and 121 are in the 11s, but they do not repeat one digit.",
+  "why": "132 is in the 11s, but its 3 digits are all different.",
   "say": [
-   "10 × 11 = 110.",
-   "11 × 11 = 121.",
-   "No repeated digit. Fatima is wrong."
+   "12 × 11 = 132.",
+   "1, 3 and 2 are all different.",
+   "Fatima is wrong."
   ],
   "answer": "Fatima is wrong, so we circle False."
  },

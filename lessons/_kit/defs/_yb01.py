@@ -234,7 +234,7 @@ def wtrack(lead, vals, ans, strand="Counting", when="last month"):
 
 
 def wtens(n):
-    return dict(q=f'Count the tens.{vis(rods(n, s=15, gap=7))}{big("{B}")}', a=str(n * 10), slide=f"Count the tens: {n} rods of 10.",
+    return dict(q=f'Count in tens. How many cubes?{vis(rods(n, s=15, gap=7))}{big("{B}")}', a=str(n * 10), slide="Count in tens. How many cubes?",
                 strand="Place value", when="last week")
 
 

@@ -64,7 +64,7 @@
   }
   async function getSheetMap(dir) {       // the lesson player's sheet map: [{ q, p, t, b, l, r }] (page index, fractions from the top)
     try { const r = await fetch(dir + 'index.html'); if (!r.ok) return null;
-      const m = (await r.text()).match(/"sheetMap":\s*(\[[^\]]*\])/); return m ? JSON.parse(m[1]) : null;
+      const L = window.awsajLessonOf && window.awsajLessonOf(await r.text()); return (L && L.sheetMap) || null;
     } catch (e) { return null; }
   }
 

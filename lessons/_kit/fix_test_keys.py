@@ -14,7 +14,7 @@ Three parts, all safe to run again:
     python3 lessons/_kit/fix_test_keys.py             correct the pages and question lists, print what changed
     python3 lessons/_kit/fix_test_keys.py --check     exit 1 if anything is still to correct
     /tmp/v/bin/python lessons/_kit/fix_test_keys.py --pdf    also print the changed pages again (weasyprint 70.0)
-The builders of the tests run all three at the end (fix_built)."""
+Then the questions above the grade are swapped (swap_questions.py). The builders of the tests run all of it at the end (fix_built)."""
 import glob, hashlib, html as H, json, os, re, sys
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +22,7 @@ ROOT = os.path.abspath(os.path.join(B, '..', '..'))
 TESTS = os.path.join(B, '..', 'tests')
 TABLE = os.path.join(B, 'tests', 'test_key_fixes.json')
 RED = '#c62828'
+SWAPPED = {}                                                           # folder -> ids of the questions swapped in this run: their pictures are made again
 
 
 PICK_CSS = f'<style>.pick.kc {{ outline: 0.9mm solid {RED}; outline-offset: 0.6mm; border-radius: 2mm; color: {RED}; }}</style>'
@@ -226,6 +227,8 @@ def forms(J, d):
 
 def fix_dir(d, table, write=True, log=print):
     """correct one assessment folder. Returns the changed pages."""
+    import swap_questions as S
+    SW, swapped = S.load(), []
     jf = os.path.join(d, 'items.json'); s = open(jf, encoding='utf-8').read(); J = json.loads(s); before = json.dumps(J); changed = []
     for f in forms(J, d):
         base, its, p1 = f[0], list(f[1]), list(f[2]) if len(f) > 2 else []
@@ -247,6 +250,11 @@ def fix_dir(d, table, write=True, log=print):
             if n < len(its): online(its[n], e)
             rows.append((number(c), e))
         for num, e in rows: h = teacher_row(h, num, e)
+        places = SW.get((os.path.basename(d), base))
+        if places:                                                     # questions above the grade: another one in their place (swap_questions.py)
+            tg = J.get('grade') or (re.search(r'-(pk|k|g\d)$', os.path.basename(d)) or re.search(r'^(pk|k|g\d)-', os.path.basename(d)) or ['', ''])[1]
+            g, h, ids = S.swap_form(g, h, its, places, os.path.basename(d), tg)
+            swapped += ids
         if 'class="pick kc"' in h and '.pick.kc' not in h: h = h.replace('</head>', PICK_CSS + '</head>', 1)   # the ring was in the page, not drawn
         for p, t, t0 in ((bf, g, g0), (kf, h, h0)):
             if t != t0:
@@ -258,6 +266,7 @@ def fix_dir(d, table, write=True, log=print):
             m = re.match(r'\{\n( +)', s)
             open(jf, 'w', encoding='utf-8').write(json.dumps(J, ensure_ascii=False, indent=len(m.group(1)) if m else None,
                                                              separators=None if m or '": ' in s[:200] else (',', ':')) + ('\n' if s.endswith('\n') else ''))
+    if swapped and write: SWAPPED.setdefault(os.path.abspath(d), set()).update(swapped)
     return changed
 
 
@@ -271,7 +280,7 @@ def pictures(d, table):
         if len(f) > 2 and len(cs) > len(its): its = list(f[2]) + its
         for (a, z), it in zip(cs, its):
             e = table.get(sig(g[a:z]))
-            if e and re.search(r'<(?:text|rect|line|path|circle|g|svg|polygon)\b|</text>|\bx="|\d,\d+\.\d', str(e.get('student') or '')) and '/img/' in str(it.get('image')):
+            if it['id'] in SWAPPED.get(os.path.abspath(d), ()) and '/img/' in str(it.get('image')) or e and re.search(r'<(?:text|rect|line|path|circle|g|svg|polygon)\b|</text>|\bx="|\d,\d+\.\d', str(e.get('student') or '')) and '/img/' in str(it.get('image')):
                 sv = max(SVG.findall(g[a:z]), key=len, default='')
                 if sv: todo[it['id']] = dict(svg=re.sub(r'(<svg\b[^>]*?) style="[^"]*"', r'\1', sv, count=1), work=it.get('answer_line'))
     if not todo: return 0

@@ -2,7 +2,7 @@
  "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
  "scripts": {
   "060e6ef269": "9 sixes is / 10 sixes *take away 1 six*. | 10 × 6 = 60. / 60 − 6 = [54]. / 9 × 6 = [54].",
-  "e9a4a648f2": "I compare the *tenths* first. / 2.5 is 2.50. | 4 tenths is less / than 5 tenths. / 2.47 [<] 2.5.",
+  "e9a4a648f2": "I compare the *tenths* first. / 2.5 is 2.50. | 4 tenths is [less] / than 5 tenths. / 2.47 [<] 2.5.",
   "16b5722eae": "The tens and hundreds are 0, / so I *exchange* / from the thousands first. | Ones: 15 − 8 = [7]. / 4,005 − 1,238 = [2,767].",
   "c25fe726aa": "A square has / *4 equal sides*. | 28 ÷ 4 = [7]. / One side is [7] cm.",
   "aa592a055b": "10 × 10 = 100. / Then *× 10 again*. | 100 × 10 = [1,000].",
@@ -25,6 +25,8 @@
   "14ed191a53": "10¹ = 10. / Digits move *1 place right*. | The 8 goes to the [tenths]. / 68 ÷ 10 = [6.8].",
   "34c29bd13a": "I count the *places* / the digits move. / That is the exponent. | 2.5 to 2,500: [3] places. / 47 to 0.47: [2] places. / 0.08 to 0.8: [1] place.",
   "e5efdaba2e": "I work each one out, / then order *least to greatest*. | A [650], B [65], C [6.5]. / Order: [C], [B], [A].",
-  "96b1e5b35c": "Mass of 1 means *share*. / 10³ = 1,000. / Digits move 3 places right. | 640 ÷ 1,000 = [0.64]. / 1 paper clip is [0.64] g."
+  "96b1e5b35c": "Mass of 1 means *share*. / 10³ = 1,000. / Digits move 3 places right. | 640 ÷ 1,000 = [0.64]. / 1 paper clip is [0.64] g.",
+  "d4c9926fcb": "10 × 10 = [100]. / Then *× 10 again*. | [100] × 10 = [1,000].",
+  "720c82552a": "10³ = 1,000. / Digits move [3 places right]. | 45 ÷ 1,000 = [0.045]. / [3] places to the [right]."
  }
 }

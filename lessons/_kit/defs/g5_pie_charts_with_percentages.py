@@ -18,6 +18,11 @@ WARM4 = [
     Wm(wq("An angle is 120°. Circle the type.") + choices(["acute", "right", "obtuse"]), "obtuse", "An angle is 120°. Circle the type.", "Angles", "last term"),
 ]
 
+FKEY = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 180" width="190" height="180">' + "".join(
+    f'<rect x="2" y="{y}" width="30" height="30" fill="{c}" stroke="#222" stroke-width="2" data-cell="0"/>'
+    f'<text x="42" y="{y + 25}" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="start">{t}</text>'
+    for y, c, t in ((48, "#7fb6e8", "Football"), (96, "#f6c85f", "Other"))) + '</svg>')      # the color key of the 2 class pies
+
 L = dict(
     id="G5_Pie_charts_with_percentages", warm_h=30, check_h=46,
     tools=["decimalgrid", "barmodel", "datatable", "grid"],
@@ -49,11 +54,12 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, prompt="40 children chose a fruit. Find how many chose each fruit.", svg=piechart([("Apple", 50), ("Banana", 25), ("Orange", 25)], r=130),
-             work=fr("Apple {B} Banana {B}"), a="20; 10 (orange is also 10)"),
+             work=fr("Apple {B} Banana {B} Orange {B}"), a="20; 10; 10"),
         dict(prompt="A 10% part is worth 9. Find the total.", work=fr("Total = {B}"), a="90 (10 × 9)"),
         dict(wide=True, prompt="Class A has 20 children. Class B has 40 children. Dana says: “The same number chose football.” Circle True or False. Explain.",
              svg=raw_row([piechart([("Football", 50), ("Other", 50, "")], r=80, key=False, title="Class A"),
-                          piechart([("Football", 50), ("Other", 50, "")], r=80, key=False, title="Class B")], gap=60, letters=False),
+                          piechart([("Football", 50), ("Other", 50, "")], r=80, key=False, title="Class B"),
+                          FKEY], gap=50, letters=False).replace('font-size="30" font-weight="700" fill="#222" text-anchor="middle">50%', 'font-size="26" font-weight="700" fill="#222" text-anchor="middle">50%').replace('x="138.0"', 'x="131.0"'),
              work=TF, a="False. 50% of 20 is 10. 50% of 40 is 20. The totals are different."),
         dict(prompt="300 people chose a color. Red is 20%. Circle how many chose red.", work=mc(["20", "60", "30", "150"]), a="b) 60"),
     ],

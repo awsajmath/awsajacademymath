@@ -4877,8 +4877,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count the shells. Circle how many.",
-       "form_prompt": "Count the shells. Circle how many.",
+       "prompt": "What comes after 24? Circle it.",
+       "form_prompt": "What comes after 24? Circle it.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4887,10 +4887,10 @@
         "25"
        ],
        "paper_answer": "25",
-       "answer_full": "25 (in the middle)",
+       "answer_full": "25 (on the left; 52 = the digits swapped). Then: count on from 18 aloud: 18, 19, 20, 21, 22, 23, 24, 25",
        "points": 1,
-       "help": "Count the shells. Circle how many.",
-       "read_aloud": "Count the shells. Circle how many.",
+       "help": "What comes after 24? Circle it.",
+       "read_aloud": "What comes after 24? Circle it.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4906,11 +4906,11 @@
         "url": "/lessons/pk-verbal-counting-beyond-20/",
         "slug": "pk-verbal-counting-beyond-20",
         "week": "Week 13",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

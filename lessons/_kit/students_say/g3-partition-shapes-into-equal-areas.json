@@ -1,9 +1,9 @@
 {
  "slug": "g3-partition-shapes-into-equal-areas",
  "scripts": {
-  "2da72f5a45": "× 4 is *double*, / then double again. | Double 9 is [18]. / Double 18 is [36]. / 4 × 9 = [36].",
+  "2da72f5a45": "× 4 is *double*, / then double again. | Double 9 is [18]. / Double [18] is [36]. / 4 × 9 = [36].",
   "8e9a6364fa": "503 has 0 tens. / I *exchange* 1 hundred / for 10 tens. | 503 − 10 = [493].",
-  "4bff206422": "I count the note, / then the coins, / *greatest* first. | QR 1, then 50, 75, 85 dh. / It is [QR 1 and 85 dh].",
+  "4bff206422": "I count the note, / then the coins, / *greatest* first. | QR 1, then 50, 75, [85] dh. / It is [QR 1 and 85 dh].",
   "7eb5db3225": "The *short hand* shows the hour. / The long hand shows minutes. | I count in 5s: [40]. / It is [6:40].",
   "f20ceb06a6": "I count each *square* once. | [8] squares cover it.",
   "0050b099de": "*Halves* are 2 equal parts. | I circle [A].",
@@ -19,12 +19,14 @@
   "37347840f4": "I count the parts. / Are they *equal*? | [6] equal parts. / The shaded part / is [1 sixth] of the area.",
   "7df711291c": "I count the parts. / Are they *equal*? | [8] equal parts. / The shaded part / is [1 eighth] of the area.",
   "c820097c39": "Equal area, / *different shapes*. | [4] squares each. / [3] equal parts. / Each is [1 third] of the area.",
-  "6bac183ea2": "1 fourth of the *same whole* / is the same area. | Both are [1 fourth]. / They shaded [the same].",
+  "6bac183ea2": "[1 fourth] of the *same whole* / is the same area. | Both are [1 fourth]. / They shaded [the same].",
   "666705f718": "3 *equal parts*. | Each part is [1 third] / of the area.",
   "78e07bca56": "I count the *squares* / in each part. | [3] squares in each part. / The parts are [equal].",
   "8f8ef48db4": "*Equal parts* are / the same size. | [A] and [C] / have equal parts.",
   "78dd0c55af": "16 squares, / *4 equal parts*. | 16 ÷ 4 = [4]. / Each part has [4] squares. / I shade [1] part.",
-  "c0e6017210": "3 parts are thirds / only if they are *equal*. | 2, 2 and 4 squares. / Rashid is [not right]. / I circle [No].",
-  "2ec6c9f2a9": "Equal parts can be / *different shapes*. | 12 ÷ 3 = [4]. / Each part has [4] squares."
+  "c0e6017210": "3 parts are thirds / only if they are *equal*. | [2, 2 and 4] squares. / Rashid is [not right]. / I circle [No].",
+  "6fedf9a12f": "Equal parts can be / *different shapes*. | 12 ÷ 3 = [4]. / Each part has [4] squares.",
+  "b7825bf57f": "The parts are *equal*. / There are [4] parts. | 1 of [4] equal parts / is [1 fourth].",
+  "1082aed247": "[3] *equal parts*. | Each part is [1 third] / of the area."
  }
 }

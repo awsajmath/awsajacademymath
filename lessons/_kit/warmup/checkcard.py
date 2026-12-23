@@ -12,7 +12,7 @@ import re
 from . import catalog as C
 
 NUM = r'-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d+(?:\.\d+)?'
-TOKEN = re.compile(rf'^(?:\$?(?:{NUM})(?:\s?(?:cm|m|mm|km|g|kg|ml|l|L|°C|¢|p))?|\d+/\d+|\d+ \d+/\d+|\d{{1,2}}:\d\d|[<>=])(?=$|[\s.;,(])')
+TOKEN = re.compile(rf'^(?:\$?(?:{NUM})(?:\s?(?:cm|m|mm|km|g|kg|ml|l|L|°C|¢|p))|\d+ r \d+|\d+ \d+/\d+|\d+/\d+|(?:{NUM})|\d{{1,2}}:\d\d|[<>=])(?=$|[\s.;,(])')
 
 
 def plain(s):
@@ -53,6 +53,67 @@ def _answer_token(a):
     return m.group(0).strip() if m else None
 
 
+PARTS = {'half': 2, 'third': 3, 'quarter': 4, 'fourth': 4, 'fifth': 5, 'sixth': 6, 'eighth': 8, 'tenth': 10}
+
+
+def whole_answer(prompt, work, a_plain, tok):
+    """The answer of a one-box question, when the first number of the lesson's answer is not all of it:
+    "1, 3, 5, 15" is a list, "6,000 + 4,000 = 10,000" ends in its answer, "7 > 4" asked for the sign."""
+    a = a_plain.split('(')[0].strip()
+    if re.fullmatch(rf'(?:{NUM})(?:, (?:{NUM}))+', a): return a
+    m = re.fullmatch(rf'(?:{NUM}) [+−×÷] (?:{NUM}) = ({NUM})', a)
+    if m: return m.group(1)
+    m = re.fullmatch(rf'(?:{NUM}) ([<>=]) (?:{NUM})', a)
+    if m and re.search(r'[<>]', prompt): return m.group(1)
+    return tok
+
+
+def settle(work, a_plain, boxes):
+    """The value of each answer box, as it reads with what the paper prints round it (22 Dec). The words and marks already
+    printed are not written again: "[5] cm", not "[5 cm] cm"; "[50] over 100", not "[50/100] over 100"; and a list or
+    "3 remainder 1" gives each box its number, never a comma or a piece of a word."""
+    w = re.sub(r'<svg\b.*?</svg>', ' ', work, flags=re.S)
+    box = r'<span class="box[^"]*"[^>]*></span>'
+    n = len(re.findall(box, w))
+    if n != len(boxes): return boxes
+    a = a_plain.split('(')[0]
+    if n == 2 and re.search(rf'{box}\s*×\s*{box}', w) and ' or ' in a: a = a.split(' or ')[-1]     # any one pair will do
+    clean = lambda x: re.fullmatch(rf'[-−]?(?:{NUM})|\d+/\d+|\d+ \d+/\d+|\d+ r \d+|\d{{1,2}}:\d\d|[<>=+−×÷]', x)
+    toks = [t.strip('.,;()') for t in re.split(r'[\s/]+|,(?!\d)', a)]
+    nums = re.findall(NUM, a)
+    part = lambda x: re.fullmatch(NUM, x) and x not in toks                                         # "5" cut from "5,000"
+    if len(nums) == n and any(part(x) or (not clean(x) and re.search(r'\d|^\W|^emainder', x)) for x in boxes) \
+            and not re.fullmatch(rf'(?:{NUM})(?:, (?:{NUM}))+', boxes[0]): boxes = nums
+    # a fraction with its bar and one of its numbers already printed
+    k, out = 0, list(boxes)
+    for m in re.finditer(rf'<span class="fn">(.*?)</span>\s*<span class="fd">(.*?)</span>(?=</span>)|{box}', w, re.S):
+        if not m.group(0).startswith('<span class="f'): k += 1; continue
+        top, bot = (re.search(box, m.group(i) + '</span>') for i in (1, 2))
+        if top and not bot and k < n:
+            f = re.fullmatch(r'(\d+)/(\d+)', out[k])
+            if f and f.group(2) == plain(m.group(2)): out[k] = f.group(1)
+        if bot and not top and k < n and plain(m.group(1)) == '1':
+            f = re.match(r'1 (' + '|'.join(PARTS) + r')\b', a)
+            if f and out[k] == '1': out[k] = str(PARTS[f.group(1)])
+        k += bool(top) + bool(bot)
+    return out
+
+
+def one_box(prompt, work, a_plain, tok=None):
+    """(answer, [the box's value]) of a question with one answer box"""
+    tok = whole_answer(prompt, work, a_plain, tok or _answer_token(a_plain))
+    boxes = settle(work, a_plain, [tok])
+    if re.fullmatch(NUM, tok) and boxes[0] != tok: tok = f'1/{boxes[0]}'          # 1/[4]: "1 quarter"
+    return tok, boxes
+
+
+def several(a_plain, chs):
+    """the answer when more than one choice is right ("Circle the multiples of 6": "12, 24 and 36"), else None"""
+    a = a_plain.split('(')[0].strip()
+    many = [x for x in re.split(r', | and ', a) if x]
+    return a if len(many) > 1 and all([norm(c) for c in chs].count(norm(x)) == 1 for x in many) else None
+
+
 def _wrap_top_svgs(h):
     """Put every TOP-LEVEL drawing that is not inside a picture box or a line into <div class="vis"> (nested svgs kept)."""
     out, i, depth_div = '', 0, 0
@@ -86,7 +147,9 @@ def check_item(slug, i):
     picks = [plain(x) for x in re.findall(r'<span class="pick">(.*?)</span>', work, re.S)]
     tok = _answer_token(a)
     box_answers, pick_answers, kind, answer = [], [], 'text', a_plain
-    if chs:
+    if chs and several(a_plain, chs):
+        kind, answer = 'circle', several(a_plain, chs)
+    elif chs:
         hit = [j for j, c in enumerate(chs) if norm(c) == norm(a_plain) or (tok and norm(c) == norm(tok))
                or norm(a_plain).startswith(norm(c) + ' ') or norm(a_plain).startswith(norm(c) + ' (')]
         if len(hit) != 1: return None
@@ -100,19 +163,19 @@ def check_item(slug, i):
         work += '<p class="big"><span class="box"></span></p>'; nbox = 1
     if nbox == 1:
         if not tok: return None
-        box_answers = [tok]
-        if re.fullmatch(NUM, tok): kind = 'number'
-        answer = tok
+        answer, box_answers = one_box(prompt, work, a_plain, tok)
+        if re.fullmatch(NUM, answer): kind = 'number'
     elif nbox > 1:
         frame = plain(work)
         if frame.count('___') == nbox:
             pat = r'\s*'.join(re.escape(x) for x in frame.split()).replace(re.escape('___'), r'(.+?)')
-            m = re.search(pat + r'(?=$|[.;,(]|\s)', a_plain)
+            m = re.search(pat + r'(?=$|[.;(]|,(?!\d)|\s)', a_plain)
             if m: box_answers = [x.strip() for x in m.groups()]
         if len(box_answers) != nbox:
             parts = [x.strip() for x in re.split(r',\s|\band\b', a_plain.split('(')[0]) if x.strip()]
             if len(parts) == nbox and all(TOKEN.match(x) for x in parts): box_answers = parts
         if len(box_answers) != nbox: return None
+        box_answers = settle(work, a_plain, box_answers)
     if not chs and not picks and not nbox and '<svg' not in work and not tok: return None
 
     def box(m, k=iter(range(nbox))):

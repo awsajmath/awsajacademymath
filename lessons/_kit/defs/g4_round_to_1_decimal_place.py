@@ -69,7 +69,7 @@ L = dict(
         dict(stars=1, prompt="Round 8.57 to 1 decimal place.", svg=rl(8.5, 8.57), work=fr("{B}"), a="8.6"),
         dict(stars=1, prompt="Round to 1 decimal place.", work=frs("4.26: {B}", "7.92: {B}"), a="4.3; 7.9"),
         dict(stars=2, prompt="Circle all the numbers that round to 2.5.", work=mc(["2.45", "2.54", "2.56", "2.49"]), a="a) 2.45, b) 2.54 and d) 2.49"),
-        dict(stars=2, prompt="Round 3,086.157 to the nearest tenth.", work=big("{B}"), a="3,086.2 (5 hundredths: halfway rounds up)"),
+        dict(stars=2, prompt="Round 3,086.157 to the nearest tenth.", work=big("{B}"), a="3,086.2 (5 hundredths: round up)"),
         dict(stars=2, prompt="A bottle holds 1.68 L. Round it to 1 decimal place.", work=fr("{B} L"), a="1.7 L"),
         dict(stars=3, prompt="A number has 2 decimal places. It rounds to 4.3. Find the smallest and the largest number it can be.",
              work=frs("smallest: {B}", "largest: {B}"), a="4.25 and 4.34"),

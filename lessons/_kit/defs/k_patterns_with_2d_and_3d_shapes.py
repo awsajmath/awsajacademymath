@@ -40,6 +40,15 @@ WARM4 = [
        "the sphere (in the middle)", "Circle the sphere.", "3D shapes", "last term"),
 ]
 
+
+def _room(s, more=8):
+    """room under the letters A, B, C: the slide draws a choice box round each one."""
+    import re
+    w, h = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', s).groups()
+    n = round(float(h) + more, 1)
+    return s.replace(f'viewBox="0 0 {w} {h}"', f'viewBox="0 0 {w} {n}"', 1).replace(f'height="{h}"', f'height="{n}"', 1)
+
+
 L = dict(
     id="K_Patterns_with_2D_and_3D_shapes", warm_h=30, check_h=46,
     tools=["patternmaker", "shapes2d", "shapes3d", "cube"],
@@ -90,11 +99,11 @@ L = dict(
         dict(stars=1, prompt="Draw the next 2 shapes.", svg=prow([("circle", "blue"), ("circle", "yellow")] * 2, blanks=2, s=54),
              a="blue circle, yellow circle"),
         dict(stars=1, prompt="Draw the next shape.", svg=prow([RE, ("square", "green"), RE], blanks=1, s=56), a="square"),
-        dict(stars=1, prompt="Circle the next shape.", svg=prow([("tri", "red"), ("square", "blue")] * 2 + [("tri", "red")], s=56),
-             work=vis(opts([("tri", "red")], [("square", "blue")], [("circle", "green")], s=60)) + choices(["A", "B", "C"]), a="B (square)"),
+        dict(stars=1, prompt="Circle the next shape.", svg=nc(__import__("svg").stack(prow([("tri", "red"), ("square", "blue")] * 2 + [("tri", "red")], s=56),
+                                                  _room(opts([("tri", "red")], [("square", "blue")], [("circle", "green")], s=60)), gap=34)), work=choices(["A", "B", "C"]), a="B (square)"),
         dict(stars=2, prompt="Which 2 shapes fit the gap? Circle A, B or C.",
-             svg=prow([TR, CI, TR, CI], blanks=2, s=54),
-             work=vis(opts([TR, CI], [CI, TR], [TR, TR], s=50)) + choices(["A", "B", "C"]), a="A (triangle, circle)"),
+             svg=nc(__import__("svg").stack(prow([TR, CI, TR, CI], blanks=2, s=54), _room(opts([TR, CI], [CI, TR], [TR, TR], s=50)), gap=34)),
+             work=choices(["A", "B", "C"]), a="A (triangle, circle)"),
         dict(stars=2, prompt="Circle the next shape.", svg=prow([CU, CY, CU, CY, CU], s=56), work=choices(["cube", "cylinder"]), a="cylinder"),
         dict(stars=2, prompt="Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
              svg=prow([], blanks=6, s=52, gap=10), a="circle, circle, square, circle, circle, square"),

@@ -23,6 +23,6 @@
   {"n": 21, "say": "Put one in each box, then go around again.", "ask": "How many are in each box?", "look_for": {"right": "4 in each box · 40 ÷ 10 = 4", "mistake": "Writes 10, the number of boxes."}},
   {"n": 22, "say": "Count in 10s to find the answer.", "ask": "How many 10s make 50?", "look_for": {"right": "5", "mistake": "Writes 40, taking away 10."}},
   {"n": 23, "say": "Count the jumps of 10 to 100.", "ask": "How many 10s make 100?", "look_for": {"right": "10", "mistake": "Circles 90, taking away 10."}},
-  {"n": 24, "say": "First take away the 20, then find the 10s.", "ask": "What is 80 − 20?", "look_for": {"right": "80 − 20 = 60 · 60 ÷ 10 = 6 coins", "mistake": "Writes 8, forgetting the 20 dh coin."}},
+  {"n": 24, "say": "First take away the 50, then find the 10s.", "ask": "What is 80 − 50?", "look_for": {"right": "80 − 50 = 30 · 30 ÷ 10 = 3 coins", "mistake": "Writes 8, forgetting the 50 dh coin."}},
   {"n": 25, "say": "Work out each side, and if they match it is true.", "ask": "What is 20 ÷ 2?", "look_for": {"right": "True. 100 ÷ 10 = 10 and 20 ÷ 2 = 10.", "mistake": "Says False because the numbers look different."}}
  ]}

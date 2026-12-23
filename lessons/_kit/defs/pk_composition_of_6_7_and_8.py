@@ -28,7 +28,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'Count the counters. How many?{V(grid_of("counter", 8, per=4, s=50, gap=16))}', a="8", slide="Count the counters. How many?"),
-        dict(q=f'How many dots? Do not count.{V(side(die(3, s=90), die(2, s=90), gap=40))}', a="3 and 2", slide="How many dots? Do not count."),
+        dict(q=f'How many dots? Do not count.{V(side(die(3, s=90), die(2, s=90), gap=40))}', a="5 (3 and 2)", slide="How many dots? Do not count."),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("in all", "all of them")],
@@ -65,7 +65,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="The whole is 6. How many spots on the other wing?", svg=_bug(4, 0, n=6, s=230), work="",
-             a="2 (4 is a part and 2 is a part. The whole is 6.); then splits 6 counters 2 ways, for example 5 and 1, 3 and 3"),
+             a="2 (4 is a part and 2 is a part. The whole is 6.)"),
     ],
 )
 L["warm4"] = [
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds new counters:</b> “Use the same counters. Slide one across.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Counters and a ladybug template on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: build the whole, split it, say the stem. Leave the missing part (★★) and 2 ways (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>4 spots on one wing of a 6 ladybug: “How many on the other wing?” (2)</li><li>Split 6 counters 2 ways and say the stem.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>4 spots on one wing of a 6 ladybug: “How many on the other wing?” (2)</li><li>If time, out loud: split 6 counters 2 ways and say the stem.</li></ul>
 <h4>Show call</h4><p>A ladybug with 5 and 3. “Say the parts and the whole. Now find another way to make 8.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“___ is a part and ___ is a part. The whole is ___.” “It is still 6. I just moved them.”</p>
@@ -124,9 +124,9 @@ attach(L,
             tier2="Move each counter as you count.",
             watch="Missing one in the second row. Response: “Touch each one. Go row by row, then the last number is how many.”",
             stuck="Gate: if counting 6 to 8 is not secure, revisit Steps 1 and 2 first."),
-        _gd(intro="In this problem we see small groups without counting.", steps=["Look at each dice.", "Say how many: 3, 2."],
+        _gd(intro="In this problem we see small groups without counting.", steps=["Look at each dice.", "Say how many: 3 and 2. That is 5."],
             tools=[{"k": "dice", "n": 2, "values": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2], "flash": 2}],
-            point="We see 3 and 2 at a glance: 3 makes a line or a triangle; 2 is a pair.", say="“How many dots? Do not count. How did you see it?”", ell="Frame: “I see 3. I see 2.”",
+            point="We see 3 and 2 at a glance: 3 makes a line or a triangle; 2 is a pair.", say="“How many dots? Do not count. How did you see it?”", ell="Frame: “I see 3 and 2. That is 5.”",
             tier2="Flash real dice for 1, 2 and 3.",
             watch="Counting each dot. Response: “Look. What shape do they make? A pair is 2.”"),
     ],
@@ -187,9 +187,9 @@ attach(L,
             watch="The same way twice. Response: “Move one spot to the other wing. A new way, still 8.”", reveals="Sees 8 composed in different ways. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we find the other part of 6.", steps=["Count the spots: 4.", "Count on to 6: 5, 6.", "Say: “The other part is 2.”", "Split 6 counters 2 ways."],
+        _gd(intro="In this problem we find the other part of 6.", steps=["Count the spots: 4.", "Count on to 6: 5, 6.", "Say: “The other part is 2.”"],
             tools=[{"k": "partwhole", "whole": 6, "parts": [4, "?"], "answer": 2}],
-            point="Find the missing part of a whole by counting on; split 6 in 2 ways.", reveals="Says 2 and uses the stem; finds 2 splits of 6. Note who recounts from 1.",
+            point="Find the missing part of a whole by counting on.", reveals="Says 2 and uses the stem. Note who recounts from 1.",
             ell="Frame: “___ is a part and ___ is a part. The whole is ___.”", tier2="Allow 6 real counters.",
             watch="Saying 6 for the other part. Note it; do not correct during the exit ticket."),
     ],
@@ -229,7 +229,7 @@ _add26(L, {
     "prereq": [
         _S(["Count out 8 counters in a line.", "Move each one as you count: 1 to 8."], ["Put the counters in a ten frame: 5 on top, 3 below.", "5 and 3 more: 6, 7, 8."],
            "“One touch, one number. The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "tenframe", "count": 8}]),
-        _S(["Make 3 dots and 2 dots with counters, like the dice.", "Cover them. Lift your hand for a second. Say each group."], ["Look at each dice: a line of 3, a pair of 2.", "Say: “3 and 2.”"],
+        _S(["Make 3 dots and 2 dots with counters, like the dice.", "Cover them. Lift your hand for a second. Say each group."], ["Look at each dice: a line of 3, a pair of 2.", "Say: “3 and 2. That is 5.”"],
            "“3 is a line. 2 is a pair. We see them without counting.”", [{"k": "dice", "n": 2, "values": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2], "flash": 2}]),
     ],
     "ido": [_bugS(6, 3, 3), _bugS(6, 4, 2, move=True)],
@@ -310,7 +310,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'countmat', 'n': 8, 'kind': 'counter', 'layout': 'line'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 and 2', tool={'k': 'dice', 'n': 2, 'values': [3, 2]}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (3 and 2)', tool={'k': 'dice', 'n': 2, 'values': [3, 2]}),
     ],
     "ido": [
         dict(mode='build', prompt='Put 6 spots on the ladybug.', correct_when='Builds it: “3 is a part and 3 is a part. The whole is 6.”', tool={'k': 'partmat', 'whole': 6, 'parts': [3, 3], 'start': 'whole', 'kind': 'ladybug spot'}),
@@ -329,7 +329,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put the counters 2 ways.', correct_when='Builds it: two different ways, for example 4 and 4, 5 and 3, 6 and 2, 7 and 1', tool={'k': 'partmat', 'whole': 8, 'parts': [4, 4], 'start': 'whole', 'kind': 'ladybug spot'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many spots on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 (4 is a part and 2 is a part. The whole is 6.); then splits 6 ...', tool={'k': 'partmat', 'whole': 6, 'parts': [4, 2], 'start': 'whole', 'kind': 'ladybug spot', 'hide': 'part'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many spots on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 (4 is a part and 2 is a part. The whole is 6.)', tool={'k': 'partmat', 'whole': 6, 'parts': [4, 2], 'start': 'whole', 'kind': 'ladybug spot', 'hide': 'part'}),
     ],
 })
 

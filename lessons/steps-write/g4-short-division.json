@@ -828,5 +828,22 @@
     ]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the digit in the hundreds place of 552 ÷ 6.",
+  "steps": [
+   "Write 552 under the division bar and 6 in front.",
+   "Hundreds: 5 ÷ 6 = 0 r 5. Write 0 above. Exchange: 5 small before the next digit.",
+   "Tens: 55 ÷ 6 = 9 r 1. Write 9 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 6 = 2. Write 2 above.",
+   "So the hundreds digit is 0, and 552 ÷ 6 = 92."
+  ],
+  "why": "5 hundreds is not enough to make groups of 6 hundreds, so we write 0 and exchange.",
+  "say": [
+   "Divide each place from the left.",
+   "Not enough? Write 0. Exchange.",
+   "552 ÷ 6 = 92."
+  ],
+  "answer": "0, 92"
  }
 }

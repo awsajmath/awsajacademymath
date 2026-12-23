@@ -139,8 +139,8 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Draw counters to show half of 8.",
-       "form_prompt": "Draw counters to show half of 8. 8 ÷ 2 = ___",
+       "prompt": "Draw the double. Complete.",
+       "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -148,13 +148,13 @@
        "accept": [
         "4"
        ],
-       "paper_answer": "4 in each box",
-       "answer_full": "4 in each box. 8 ÷ 2 = 4",
+       "paper_answer": "Draw 2 more cubes",
+       "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
        "points": 1,
-       "help": "Draw counters to show half of 8. What is 8 divided by 2?",
-       "read_aloud": "Draw counters to show half of 8. What is 8 divided by 2?",
+       "help": "Draw the double. Complete.",
+       "read_aloud": "Draw the double. Complete.",
        "model_boxes": false,
-       "answer_line": "8 ÷ 2 = ___",
+       "answer_line": "2 + 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -168,12 +168,15 @@
         "url": "/lessons/g1-doubling-and-halving/",
         "slug": "g1-doubling-and-halving",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "pair"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "4": "2",
+        "8": "4"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -187,25 +190,22 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Max says half of 12 is 10. Is Max correct? Circle Yes or No.",
-       "form_prompt": "Max says half of 12 is 10. Is Max correct? Type Yes or No: (a) ___ 12 ÷ 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Draw the double. Complete.",
+       "form_prompt": "Draw the double. Complete. 3 + 3 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "No; 6",
+       "answer": "6",
        "accept": [
-        "No; 6",
-        "no; 6",
-        "No, 6",
-        "no, 6"
+        "6"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. Max took away 2. Half of 12 = 6",
+       "paper_answer": "Draw 3 more cubes",
+       "answer_full": "Draw 3 more cubes (6 in all). 3 + 3 = 6",
        "points": 1,
-       "help": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. What is 12 divided by 2?",
-       "read_aloud": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. What is 12 divided by 2?",
+       "help": "Draw the double. Complete.",
+       "read_aloud": "Draw the double. Complete.",
        "model_boxes": false,
-       "answer_line": "Yes No 12 ÷ 2 = ___",
+       "answer_line": "3 + 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -219,12 +219,15 @@
         "url": "/lessons/g1-doubling-and-halving/",
         "slug": "g1-doubling-and-halving",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "stack"
+        "problem": "You Do 1",
+        "helper": "pair"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "4": "3",
+        "8": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

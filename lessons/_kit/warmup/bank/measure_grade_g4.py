@@ -540,8 +540,6 @@ def g4_perim_rectil(g, lv, rng, title=''):
     which = rng.choice([1, 2])
     labs = [W - cw, None, None, H - ch, W, H]
     labs[which] = 'a'
-    if which == 1: labs[2] = cw
-    else: labs[1] = ch
     ans = ch if which == 1 else cw
     pic = D.shape(Pts, u, labs, unit=u_)
     p = 'Find the length of side a.'

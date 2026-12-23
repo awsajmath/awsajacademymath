@@ -41,7 +41,7 @@ L = dict(
              a="12 (10 and 2)", slide="Count the counters. Circle the number."),
     ],
     intro=dict(
-        vocab=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it repeats: 10 and 1, 10 and 2, 10 and 3")],
+        vocab=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it follows a rule: 1 more each time")],
         svg=kids_count([10, 11, 12, 13], h=150, gap=110),
         rule="After 10 we say 11, 12, 13.",
         stem="___ comes after ___.",
@@ -57,7 +57,7 @@ L = dict(
                    "Start again from 0. Keep going until one child is standing."),
     ],
     wedo=[
-        dict(prompt="Which number comes next? 11, 12, ...", svg=ntrack(9, 13, s=84, hide=(13,)),
+        dict(prompt="Which number comes next? 11, 12, ... Say it.", svg=ntrack(9, 13, s=84, hide=(13,)),
              a="13. “13 is the next number.”",
              notes="Point and count along the track: '9, 10, 11, 12.' ASK: 'Which number comes next?' A child points to the gap. "
                    "All say: '13 is the next number.'"),
@@ -66,9 +66,9 @@ L = dict(
              notes="Point to the full ten frame in each row: 'ten.' Then the blue counters: '1, 2, 3.' SAY: '10 and 1 is 11. 10 and 2 is 12. 10 and 3 is 13.' "
                    "ASK: 'What pattern can you see?' (1 more each time)"),
         dict(prompt="Roll the dice. Count on to 13.", svg=ntrack(1, 13, s=60, ring=(10,)),
-             a="from 10, roll 2: 11, 12. Land on 12",
-             notes="Play the track game: a counter on 10. Roll a 1 to 3 dice: 2. Count on: '11, 12.' Do not count the square you are on. "
-                   "ASK: 'What do you need to roll to get to 13?' (1) The first to land on 13 wins."),
+             a="from 10, roll 3: 11, 12, 13. If you roll 1 or 2, count on that many, then roll again.",
+             notes="Play the track game: a counter on 10. Roll a 1 to 3 dice: 3. Count on: '11, 12, 13.' Do not count the square you are on. "
+                   "ASK: 'What do you need to roll from 10 to get to 13?' (3) If the roll is 1 or 2, count on that many, then roll again. The first to land on 13 wins."),
         dict(prompt="Eman counts: 10, 11, 13. Fix it.", svg=ntrack(9, 13, s=84, hide=(12,), q=True),
              a="12 is missing: 10, 11, 12, 13",
              notes="SAY: 'Eman counts: 10, 11, 13.' ASK: 'Is that right?' Children count along: '10, 11, 12, 13.' "
@@ -107,7 +107,7 @@ L["guide"] = gdict(
     warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: the cube (3-D shapes), the full glass (capacity), the pattern (patterns), the double (doubles).",
     check=["Count on: 6, 7, 8, 9, what comes next?", "Show 12 as 10 and 2."],
     gate="if a child cannot count 0 to 10 in order, count on and back to 10 on a number track before asking what comes after 10.",
-    words=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it repeats: 10 and 1, 10 and 2, 10 and 3")],
+    words=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it follows a rule: 1 more each time")],
     tw=["“What number comes after ___?”", "“Which number comes next?”", "“What pattern can you see?”", "“What do you notice about that number?”"],
     routine="Point to the number, count on, say it, move the counter.",
     ido=["Count around the circle: what comes after 10?", "After 12: the child who says 13 sits down."],
@@ -169,10 +169,10 @@ attach(L,
             ell="Frame: “I can see 1 ten and ___.”", tier2="Build each row with counters.",
             watch="Counting the full frame each time. Response: “It is full: 10. It does not change. Count on.”"),
         _gd(intro="In this problem we roll the dice and count on.",
-            steps=["Put a counter on 10.", "Roll the dice: 2.", "Count on: 11, 12.", "Say where you land."],
-            tools=[NT(1, 13, marker=10), {"k": "dice", "n": 1, "value": 2}],
-            point="Count on the number we roll: each jump is 1 more.", say="“Where do you land? How do you know?”", student="“I land on 12.”",
-            ell="Count each jump aloud.", tier2="Roll a 1 or 2 only.",
+            steps=["Put a counter on 10.", "Roll the dice: 3.", "Count on: 11, 12, 13.", "Say where you land."],
+            tools=[NT(1, 13, marker=10), {"k": "dice", "n": 1, "value": 3}],
+            point="Count on the number we roll: each jump is 1 more.", say="“Where do you land? How do you know?”", student="“I land on 13.”",
+            ell="Count each jump aloud.", tier2="Roll a 1 or 2 first, then roll again.",
             watch="Counting the square you are on. Response: “That square is already counted. Jump to the next square first.”"),
         _gd(intro="In this problem we fix Eman's counting.",
             steps=["Listen: 10, 11, 13.", "Count along the track: 10, 11, 12, 13.", "Find the gap: 12.", "Say: “12 comes after 11.”"],
@@ -253,9 +253,9 @@ _add26(L, {
              _S(["Make 10 and 1, 10 and 2, 10 and 3 with counters in ten frames.", "Say each one: 11, 12, 13."],
                 ["Point to the full frame in each row: 10.", "Count the extra counters: 1, 2, 3. 1 more each time."],
                 "“10 and 1 is 11. 10 and 2 is 12. 10 and 3 is 13.” Each number is 1 more.", [TF(11), TF(12), TF(13)]),
-             _S(["Put a counter on 10 on a floor number track.", "Roll the dice: 2. Step on 2 boxes: 11, 12.", "Do not count the box you are on."],
-                ["Draw 2 jumps on the number track from 10.", "Land on 12."], "“I am on 10. I count on 2: 11, 12.”",
-                [NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]]), {"k": "dice", "n": 1, "value": 2}]),
+             _S(["Put a counter on 10 on a floor number track.", "Roll the dice: 3. Step on 3 boxes: 11, 12, 13.", "Do not count the box you are on."],
+                ["Draw 3 jumps on the number track from 10.", "Land on 13."], "“I am on 10. I count on 3: 11, 12, 13.”",
+                [NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""], [12, 13, ""]]), {"k": "dice", "n": 1, "value": 3}]),
              _S(["Lay number cards 9 to 13 in a line, without 12.", "Count along: 10, 11, ... the gap!", "Put the 12 card in the gap."],
                 ["Point to each box on the track.", "11, then 12, then 13. Write 12 in the gap."], "“12 comes after 11. Eman missed 12.”",
                 [NT(9, 13, hide=[12]), {"k": "numcards", "from": 9, "to": 13, "hide": [12]}])],
@@ -315,7 +315,7 @@ set_best(L, {
     "wedo": [
         [b.NT(9, 13, marker=12, hide=[13]), b.CT(10, 2), _TT(3)],
         [_TT(1), _TT(3), b.RK(12)],
-        [b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]]), b.DI(2), {"k": "numberline", "from": 8, "to": 13, "marks": [10], "jumps": [[10, 11, "+1"], [11, 12, "+1"]]}],
+        [b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""], [12, 13, ""]]), b.DI(3), {"k": "numberline", "from": 8, "to": 13, "marks": [10], "jumps": [[10, 11, "+1"], [11, 12, "+1"], [12, 13, "+1"]]}],
         [b.NC(9, 13, hide=[12]), b.NT(9, 13, hide=[12]), _TT(2)],
     ],
     "youdo": [
@@ -333,7 +333,7 @@ set_support_tools(L, {
              (b.PAT("AB", repeats=2, blanks=0, items="shapes"), b.PAT("AB", repeats=2, blanks=0, items="shapes")), (b.ML(3, 3, "spot", "spot"), b.DC(6, "domino", parts=[3, 3]))],
     "prereq": [(b.CT(9), b.NT(1, 10, marker=9, hide=[10])), (_TT(2), b.NT(8, 13, marker=10, hide=[12]))],
     "ido": [(b.NT(8, 13, marker=10, hide=[11]), b.NT(8, 13, marker=10, hide=[11])), (b.NT(10, 13, marker=12, hide=[13]), _TT(3))],
-    "wedo": [(b.CT(10, 3), b.NT(9, 13, marker=12, hide=[13])), ([_TT(1), _TT(3)], [_TT(1), _TT(3)]), (b.DI(2), b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]])),
+    "wedo": [(b.CT(10, 3), b.NT(9, 13, marker=12, hide=[13])), ([_TT(1), _TT(3)], [_TT(1), _TT(3)]), (b.DI(3), b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""], [12, 13, ""]])),
              (b.NC(9, 13, hide=[12]), b.NT(9, 13, hide=[12]))],
     "youdo": [(b.CT(10, 2), b.NT(9, 12, marker=11, hide=[12])), (b.CT(10, 3), b.NT(10, 13, marker=12, hide=[13])), (b.NC(9, 13, hide=[11]), b.NT(9, 13, hide=[11])), (_TT(3), _TT(3))],
     "exit": [(b.NT(10, 13, marker=12, hide=[13]), b.NT(10, 13, marker=12, hide=[13]))],
@@ -361,7 +361,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[12, 13, 14], answer=13, correct_when='Points to or taps 13: 13. “13 is the next number.”', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 12, 'hide': [13]}),
         dict(mode='say', prompt='What do you notice?', frame='It is ___.', correct_when='Says it (or points while the adult says it): 11, 12, 13: a full ten and 1 more each time', tool={'k': 'tenframe', 'count': 10, 'count2': 1, 'frames': 2}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to from 10, roll 2: 11, 12. Land on 12', tool={'k': 'numbertrack', 'from': 1, 'to': 13, 'marker': 10, 'jumps': [[10, 11, ''], [11, 12, '']]}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Counts on from 10 for the roll. For a roll of 3: 11, 12, 13', tool={'k': 'numbertrack', 'from': 1, 'to': 13, 'marker': 10, 'jumps': [[10, 11, ''], [11, 12, ''], [12, 13, '']]}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[11, 12, 14], answer=12, correct_when='Points to or taps 12: 12 is missing: 10, 11, 12, 13', tool={'k': 'numcards', 'from': 9, 'to': 13, 'hide': [12]}),
     ],
     "youdo": [

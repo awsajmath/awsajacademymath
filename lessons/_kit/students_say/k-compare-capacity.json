@@ -15,15 +15,15 @@
   "b68ef3f35b": "The open side / faces the *greater* number. | 4 is [less than] 6. / 4 [<] 6.",
   "80515e6d3a": "Fewer cups / means it *holds less*. | 2 is less than 5. / [A] has smaller capacity.",
   "960d67fc24": "To compare, / I use the *same* unit. | Marbles and cubes / are not the same. / I circle [No].",
-  "f85c0f0b3c": "More cups / means it *holds more*. | 5 is more than 2. / [B] has greater capacity.",
-  "89cd6083b3": "More cups / means it *holds more*. | 6 is more than 3. / [A] has greater capacity.",
-  "396e7f102e": "I *count cups*, / not width. | 2 is less than 4. / [B] has smaller capacity.",
+  "f85c0f0b3c": "More cups / means it *holds more*. | 5 is [more] than 2. / [B] has greater capacity.",
+  "89cd6083b3": "More cups / means it *holds more*. | 6 is [more] than 3. / [A] has greater capacity.",
+  "396e7f102e": "I *count cups*, / not width. | 2 is [less] than 4. / [B] has smaller capacity.",
   "1cce640770": "*Equal* means / the same amount. | 5 is [equal to] 5. / 5 [=] 5.",
   "e79aae9328": "The open side / faces the *greater* number. | 3 is [less than] 6. / 3 [<] 6.",
   "9e98634fb1": "More cups / means it *holds more*. | [A] has greater capacity.",
   "8c919719df": "The *most* cups / holds the most. | [B] has the / greatest capacity.",
-  "8ea6492fd7": "The *same* capacity / means the same cups. | A holds 4 cups. / B holds [4] cups.",
-  "7506d697f1": "*Tall* does not / always hold more. | B holds 5 cups. / It is [false].",
+  "8ea6492fd7": "The *same* capacity / means the same cups. | A holds [4] cups. / B holds [4] cups.",
+  "7506d697f1": "*Tall* does [not] / always hold more. | B holds [5] cups. / It is [false].",
   "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups."
  }
 }

@@ -338,3 +338,6 @@ set_support_tools(L, {
 # Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
 from defs._pic_size import enlarge as _enlarge  # noqa: E402
 _enlarge(L, [('prereq', 2), ('ido', 2)], 40, 170)
+
+# the question gives the words "7 tenths", so the answer keeps the fraction (finish() writes answers in words)
+L["exit"][0]["a"] = "7/10 and 0.7"

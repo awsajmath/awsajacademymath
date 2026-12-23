@@ -79,18 +79,38 @@ def apply_text(text, slug):
 def apply_lesson(L, slug):
     """Every string in the lesson dict, before it is rendered."""
     if slug not in fixes() and slug not in fixes(BACK): return 0
-    n = [0]
-    def walk(o):
+    n, seen = [0], set()
+    def walk(o, fn):
         if isinstance(o, str):
             if 'gbest' not in o: return o
-            t, k, _ = _sub(o, slug, False); n[0] += k
+            t = fn(o)
             return type(o)(t) if type(o) is not str else t
         if isinstance(o, list):
-            for i, v in enumerate(o): o[i] = walk(v)
+            for i, v in enumerate(o): o[i] = walk(v, fn)
         elif isinstance(o, dict):
-            for k2, v in o.items(): o[k2] = walk(v)
+            for k2, v in o.items(): o[k2] = walk(v, fn)
         return o
-    walk(L)
+    def full(o):
+        t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK)) for f in F.get(slug) or [] if f['q'] not in m)
+        return t
+    walk(L, full)
+    # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson
+    # source: such a row is found by the 60 characters on each side, when only 1 row of the lesson has them
+    for name in ('best_fixes_smd.json', BACK):
+        for f in fixes(name).get(slug) or []:
+            if f['q'] in seen: continue
+            near = dict(f, pre=f['pre'][-60:], post=f['post'][:60]); hits = [0]
+            if len(near['pre']) + len(near['post']) < 60: continue
+            def count(o):
+                hits[0] += sum(o.endswith(near['pre'], 0, m.start()) and o.startswith(near['post'], m.end()) for m in GB_RAW.finditer(o))
+                return o
+            walk(L, count)
+            if hits[0] != 1: continue
+            def patch(o):
+                t, k, _ = _pass(o, [near], False); n[0] += k
+                return t
+            walk(L, patch)
     return n[0]
 
 

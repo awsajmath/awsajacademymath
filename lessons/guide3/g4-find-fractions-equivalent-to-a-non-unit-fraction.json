@@ -213,7 +213,7 @@
    "say": "Check the top arrow and the bottom arrow.",
    "ask": "Is 2/7 equal to 10/30?",
    "look_for": {
-    "right": "No. 7 × 5 = 35, not 30. 2/7 = 10/35.",
+    "right": "No. The bottom arrow must be × 5 too. 7 × 5 = 35, not 30. 2/7 = 10/35.",
     "mistake": "Says yes: checks only the top."
    }
   },

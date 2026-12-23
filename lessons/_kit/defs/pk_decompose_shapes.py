@@ -116,7 +116,7 @@ L = dict(
         dict(stars=1, prompt="Cut on the line. Circle the shapes you make.", svg=stack(cut("tri", 190, "#f2c300"), grid2([TWO_TRI, TWO_SQ, TWO_CIRC], gap=16), gap=20),
              a="the 2 triangles (on the left)"),
         dict(stars=1, prompt="Cut on the line. Circle the shapes you make.", svg=stack(cut("sq_h", 170, "#3fae5a"), grid2([TWO_TRI, TWO_RECT_H, TWO_CIRC], gap=16), gap=20),
-             a="the 2 rectangles (in the middle)"),
+             a="the 2 rectangles (top right)"),
         dict(stars=2, prompt="Circle the shape the 2 triangles make.", svg=stack(pieces("2tri", 80, 26, PU), grid2([tall_tri(70), shp("circle", 100), shp("hex", 110)]), gap=24),
              a="the big triangle"),
         dict(stars=3, prompt="Draw 1 line. Make 2 triangles.", svg=draw([P(rect(0, 0, 1, 1), kind="line")], u=200, write=True), a="a line from corner to corner"),
@@ -390,7 +390,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shapes you make.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the 2 triangles (on the left)', tool={'k': 'paperfold', 'shape': 'rectangle', 'folds': ['diagonal'], 'cut': True}),
-        dict(mode='point', prompt='Point to the shapes you make.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the 2 rectangles (in the middle)', tool={'k': 'paperfold', 'shape': 'square', 'folds': ['half'], 'cut': True}),
+        dict(mode='point', prompt='Point to the shapes you make.', correct_when='Points to the 2 rectangles (top right)', tool={'k': 'paperfold', 'shape': 'square', 'folds': ['half'], 'cut': True}),
         dict(mode='point', prompt='Point to the shape the 2 triangles make.', correct_when='Points to the big triangle', tool={'k': 'shapes2d', 'shapes': ['right triangle', 'right triangle', 'triangle'], 'show': ['sides']}),
         dict(mode='build', prompt='Put 1 counter.', correct_when='Builds it: a line from corner to corner', tool={'k': 'paperfold', 'shape': 'square', 'folds': ['diagonal']}),
     ],
