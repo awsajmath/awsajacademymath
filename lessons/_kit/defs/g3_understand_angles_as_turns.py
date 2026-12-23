@@ -52,7 +52,7 @@ L = dict(
     wrm="WRM Year 4 · Summer Block 4 · Step 1",
     prereq=[
         dict(q=wq("Write the way the arrow points.", arrow("right", 120)) + big("{B}"), a="right", slide="up, down, left or right?"),
-        dict(q=wq("Circle the right angle.", angles_row([(50, 10), (90, 0), (140, 0)], R=100)) + fr(pick("A", "B", "C")), a="B",
+        dict(q=wq("Circle the right angle.", angles_row([(50, 10), (90, 0), (140, 0)], R=100, mark=False)) + fr(pick("A", "B", "C")), a="B",
              slide="Which angle is a right angle?"),
         dict(q=wq("How many quarters make 1 whole?", quarters_circle()) + big("{B} quarters"), a="4", slide="___ quarters make 1 whole."),
     ],

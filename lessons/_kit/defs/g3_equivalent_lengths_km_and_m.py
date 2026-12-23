@@ -65,7 +65,7 @@ L = dict(
              work=frs("4 km = {B} m", "{B} km = 8,000 m"), a="4,000 m; 8 km"),
         dict(prompt="Write 3,500 m in km and m.", svg=bar_parts("3,500 m", ["1,000 m", "1,000 m", "1,000 m", "500 m"]),
              work=fr("3,500 m = {B} km {B} m"), a="3 km 500 m"),
-        dict(prompt="1 km is split into 4 equal parts. Find 1 part.", svg=bar_parts("1 km = 1,000 m", ["250 m", "250 m", "?", "250 m"], blank=2),
+        dict(prompt="1 km is split into 4 equal parts. Find 1 part.", svg=bar_parts("1 km = 1,000 m", ["?", "", "", ""], blank=0),
              work=fr("{B} m"), a="250 m"),
     ],
     youdo=[

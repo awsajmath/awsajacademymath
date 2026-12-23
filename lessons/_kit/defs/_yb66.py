@@ -74,12 +74,13 @@ def loose(total, r=15, gap=6, per=10, col=RED):
 
 # ---------------------------------------------------------------- number lines
 def nline(lo, hi, step, label_every=None, dp=None, w=680, fs=30, arrows=(), boxes=(), mid=None, jumps=None, hl=None,
-          top=None, letters=(), ends_only=False, label_list=None, minor=None):
+          top=None, letters=(), ends_only=False, label_list=None, minor=None, hide=()):
     """a general number line from lo to hi with a mark every `step`; numbers on every `label_every` (default every
     mark), written with a true minus sign and dp decimal places. arrows: [(value, text)] a red arrow down onto the
     value with the text above it. boxes: values whose number is an empty box. mid: a value drawn as a tall dashed blue
     mark (the halfway point). jumps: (start, size, count) blue arcs above the line (size < 0 jumps back).
     hl: (a, b) a thick green band on the line from a to b. letters: [(value, letter)] a letter above a point."""
+    # hide: values whose number is left out (the student reads it)
     label_every = label_every or step
     n = int(round((hi - lo) / step))
     edge = max(34, max(len(num(lo, dp)), len(num(hi, dp))) * fs * 0.3 + 10)
@@ -112,7 +113,7 @@ def nline(lo, hi, step, label_every=None, dp=None, w=680, fs=30, arrows=(), boxe
         if any(abs(v - q) < 1e-6 for q in boxes):
             bw = max(64, (len(num(v, dp)) + 1) * fs * 0.58)
             b += _box(xv - bw / 2, y + 20, bw, fs * 1.5)
-        elif show:
+        elif show and not any(abs(v - q) < 1e-6 for q in hide):
             b += T(xv, lab_y, num(v, dp), fs)
     if mid is not None:
         xm = X(mid)
