@@ -163,8 +163,19 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 </style>
 
 <div id="root"></div>
-<!-- small link to the feedback inbox at the very bottom (Tim 18 Dec; the inbox itself opens for Tim only) -->
-<div id="fbInbox" style="text-align:center;padding:22px 0 26px;font:11px/1.4 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em"><a href="lessons/feedback.html" style="color:var(--ink-3,#8a7f6d);text-decoration:underline">feedback inbox (Tim only)</a></div>
+<!-- small link to the feedback inbox at the very bottom (Tim 18 Dec; the inbox itself opens for Tim only). S11 A (Tim 23 Dec):
+     hidden unless this browser is signed in as Tim (the sign-in lessons/feedback.html saves: localStorage awsaj_trk, teacher 1
+     or an admin); other teachers see no link. Tim's way in on a new computer: bookmark lessons/feedback.html. -->
+<div id="fbInbox" hidden style="text-align:center;padding:22px 0 26px;font:11px/1.4 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em"><a href="lessons/feedback.html" style="color:var(--ink-3,#8a7f6d);text-decoration:underline">feedback inbox (Tim only)</a></div>
+<script>(function () {
+  var box = document.getElementById('fbInbox');
+  function show() {
+    var a = null; try { a = JSON.parse(localStorage.getItem('awsaj_trk') || 'null'); } catch (e) { }
+    var t = a && a.token && a.teacher;
+    box.hidden = !(t && (+t.id === 1 || t.isAdmin === true));
+  }
+  show(); window.addEventListener('storage', function (e) { if (!e.key || e.key === 'awsaj_trk') show(); });
+})();</script>
 <div id="boot" style="position:fixed;inset:0;display:grid;place-items:center;font:14px system-ui;color:#6b6355;background:#FBF7EF">Loading curriculum…</div>
 <script>/**
  * @license React
@@ -1057,9 +1068,18 @@ function MaHwBtn({ path }) {
   // Tim 15 Dec: HW opens the printable paper (Print or Save as PDF), not the player
   return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src) + "&print=sheet.html", target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, ready to print or save as PDF" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
 }
-// Extra Practice (Tim 15 Dec): the lesson's extra.pdf (home/xp_index.json lists the lessons that have one)
+// Extra Practice (S03 A, Tim 23 Dec): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra,
+// lessons/player/nav.js). home/xp_index.json lists the lessons that have it, made from the lesson folders by
+// lessons/_kit/build_xp_index.py (publish.py --write); a lesson missing from the list is checked in its folder
+// (extra.html or extra.pdf) before it shows "coming", so a stale list never hides ready Extra Practice.
 let MA_XP = null;
 function maXp() { if (!MA_XP) MA_XP = fetch("home/xp_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.xp || [])).catch(() => new Set()); return MA_XP; }
+const MA_XP_DIR = {};
+function maXpHas(path) {
+  const dir = String(path).replace(/[?#].*$/, "").replace(/\/?$/, "/"), sl = dir.replace(/\/$/, "").split("/").pop();
+  return maXp().then(x => x.has(sl) || (MA_XP_DIR[dir] = MA_XP_DIR[dir] || ["extra.html", "extra.pdf"].reduce((p, f) =>
+    p.then(ok => ok || fetch(dir + f, { method: "HEAD", cache: "no-store" }).then(r => r.ok).catch(() => false)), Promise.resolve(false))));
+}
 // the Fluency chip (MA_ROW_BTNS "nf"): on every lesson but the few in home/nf_index.json (built lessons with no fluency level)
 let MA_NF = null;
 function maNf() { if (!MA_NF) MA_NF = fetch("home/nf_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.none || [])).catch(() => new Set()); return MA_NF; }
@@ -1073,9 +1093,9 @@ function MaNfBtn({ cl, label, href, title }) {
 }
 function MaXpBtn({ path }) {
   const sl = String(path).replace(/\/$/, "").split("/").pop(), [on, setOn] = React.useState(undefined);
-  React.useEffect(() => { let ok = true; maXp().then(x => { if (ok) setOn(x.has(sl)); }); return () => { ok = false; }; }, [sl]);
+  React.useEffect(() => { let ok = true; maXpHas(path).then(x => { if (ok) setOn(!!x); }); return () => { ok = false; }; }, [path]);
   if (!on) return React.createElement("span", { className: "ll-b ll-off", "data-xp-lesson": path, "aria-disabled": "true", title: on === undefined ? "Checking for Extra Practice" : "Extra Practice: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), on === undefined ? "Extra Practice" : "Extra Practice · coming");
-  return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "extra.pdf", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: more problems for this lesson (PDF)" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Extra Practice");
+  return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#extra", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: opens the lesson at its Extra Practice slides (for early finishers or another day)" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Extra Practice");
 }
 // ---- the at-a-glance pop-up (Tim, 5 Dec, SPED_ELL_DECISIONS "Interactive at-a-glance strips"): what a square, unit bar,
 // other lesson box or assessment marker stands for. Opens on a tap or click only (no hover), one at a time (any other pop-up
@@ -1763,7 +1783,11 @@ Object.assign(window,{App});const __root=ReactDOM.createRoot(document.getElement
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var u = lessonLink(a); if (!u) return;
     var row = rowOf(a), r = row.getBoundingClientRect();
-    try { localStorage.setItem('awsajReturn', JSON.stringify({ href: location.href, y: window.scrollY, t: Date.now(), row: { cls: row.className && typeof row.className === 'string' ? row.className.split(' ')[0] : '', tag: row.tagName, text: key(row), top: Math.round(r.top) } })); } catch (x) {}
+    // S08 (Tim, 23 Dec): the lesson's Back names where it goes: a My Teaching group card = that group's week, Home's groups = Your groups
+    var lab = ''; try { var mg = a.closest('[data-mt-group]'), hg = a.closest('[data-hm2-group],#hm2Groups');
+      if (mg && window.AwsajTeaching) { var G = (AwsajTeaching.store.get().groups || []).find(function (g) { return g.id === mg.getAttribute('data-mt-group'); }); if (G && G.name) lab = 'the ' + G.name + ' week'; }
+      else if (hg) lab = 'Your groups'; } catch (e) { }
+    try { localStorage.setItem('awsajReturn', JSON.stringify({ href: location.href, y: window.scrollY, t: Date.now(), label: lab || undefined, row: { cls: row.className && typeof row.className === 'string' ? row.className.split(' ')[0] : '', tag: row.tagName, text: key(row), top: Math.round(r.top) } })); } catch (x) {}
     if (a.target === '_blank' && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) { e.preventDefault(); location.href = u.href; }
   }, true);
   // home.js reads (and clears) the lesson's Back mark first and leaves it in window.AwsajBackNav

@@ -60,6 +60,8 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(/Week 15/.test(HM.k || ''), 'Home: Tigers next lesson in Week 15: ' + HM.k);
   ok(HM.l === 'Lesson 38 of 40 in this domain · Operations and Algebra, lesson 2 of 4', 'Home: lesson 38 of 40 + unit lesson 2 of 4: ' + HM.l);
   ok(HM.req >= 2, 'Home: REQUIRED / SUGGESTED tags on the group cards: ' + HM.req);
+  const HS = await p.evaluate(() => { const c = document.querySelector('[data-hm2-group="gT"] [data-hm2-up]'); return { top: (c.querySelector('[data-aw-req]') || {}).dataset, sug: !!c.querySelector('[data-aw-sug] [data-aw-sug-skip]') }; });
+  ok(HS.top && HS.top.awReq === '1' && HS.sug, 'S02 Home: the REQUIRED assessment on top of Upcoming, the suggested one as a small line with Skip: ' + JSON.stringify(HS));
   ok(/Grade 3 · Operations & Algebraic Thinking/.test(HM.where || ''), 'Home: the unit and domain line under the upcoming assessment: ' + HM.where);
   ok(homeRule.indexOf(H.rule) >= 0 && !HM.old, 'Home: the rule chip replaces "at the start of each unit"');
 
@@ -73,13 +75,17 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(/in 3 school days/.test(MT.fw || ''), 'My Teaching: Falcons domain assessment in 3 school days (Wed 6 Jan): ' + MT.fw);
   ok(MT.req >= 1 && MT.sug >= 1, 'My Teaching: REQUIRED and SUGGESTED tags: ' + MT.req + ' / ' + MT.sug);
   ok(MT.where >= 3, 'My Teaching: unit and domain lines: ' + MT.where);
-  ok(MT.skip >= 1, 'My Teaching: Skip next to Mark given on a suggested one');
+  ok(MT.skip >= 1, 'My Teaching: Skip on a suggested one (S02: the small suggested line under the required Upcoming assessment)');
   ok(MT.rule, 'My Teaching: the rule chip near Coming up');
-  // Skip a suggested one: it stops being Upcoming
-  const up0 = await p.evaluate(() => (document.querySelector('[data-mt-group="gT"] [data-mt-up] [data-mt-test]') || {}).dataset);
-  await p.click('[data-mt-group="gT"] [data-mt-up] [data-mt-skip]'); await p.waitForTimeout(400);
-  const up1 = await p.evaluate(() => (document.querySelector('[data-mt-group="gT"] [data-mt-up] [data-mt-test]') || {}).dataset);
-  ok(up0 && up1 && up0.mtTest !== up1.mtTest && /^(exam:|wq:G3:W15)/.test(up1.mtTest), 'Skip: the suggested unit assessment stops being Upcoming; next is the W15 quiz (no longer skipped) or the domain assessment: ' + (up0 && up0.mtTest) + ' -> ' + (up1 && up1.mtTest));
+  // S02 A (23 Dec): the REQUIRED one is always Upcoming; the next suggested one waits under it as a small line with Paper and Skip.
+  // Skip it: it stops showing there, the next suggested one takes its place, the required one stays on top
+  const UPS = () => p.evaluate(() => { const u = document.querySelector('[data-mt-group="gT"] [data-mt-up]'), t = u && u.querySelector('[data-mt-test]'), s = u && u.querySelector('[data-aw-sug]');
+    return { up: t && t.dataset.mtTest, req: !!(t && t.querySelector('.mt-upt [data-aw-req="1"]')), sug: s && s.dataset.awSug, skip: !!(s && s.querySelector('[data-mt-skip]')), paper: !!(s && s.querySelector('a.aw-sugp')) }; });
+  const up0 = await UPS();
+  ok(up0.req && up0.sug && up0.skip, 'S02: Upcoming = the REQUIRED domain assessment, with the next suggested one under it (Skip): ' + JSON.stringify(up0));
+  await p.click('[data-mt-group="gT"] [data-mt-up] [data-aw-sug] [data-mt-skip]'); await p.waitForTimeout(400);
+  const up1 = await UPS();
+  ok(up1.up === up0.up && up1.req && up1.sug !== up0.sug, 'Skip: the suggested one stops showing under Upcoming; the required one stays on top: ' + up0.sug + ' -> ' + up1.sug);
   await p.click('[data-mt-group="gT"] [data-mt-past]').catch(() => { }); await p.waitForTimeout(200);
   await p.evaluate(() => { const b = document.querySelector('[data-mt-group="gT"] [data-mt-skip][aria-pressed="true"]'); if (b) b.click(); }); await p.waitForTimeout(300);
 
@@ -88,7 +94,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   const GP = await p.evaluate(() => { const U = document.querySelector('#maUnits');
     return { days: U.querySelector('[data-gp-days]').textContent, meta: U.querySelector('[data-block-summary]').textContent, pace: (U.querySelector('[data-pace-count=Standard]') || {}).textContent,
       req: U.querySelectorAll('.gp-cd [data-aw-req]').length, where: U.querySelectorAll('.gp-cd [data-aw-where]').length, rule: !!U.querySelector('.gp-cd [data-aw-rule]'), txt: U.querySelector('.gp-big').textContent }; });
-  ok(GP.days === '4', 'grade page: 4 school days before the domain assessment (Sun 10 Jan): ' + GP.days);
+  ok(GP.days === '3', 'grade page: 3 school days before the domain assessment (Wed 6 Jan, S01 B): ' + GP.days);
   ok(/school days before the domain assessment/.test(GP.txt), 'grade page: countdown wording: ' + GP.txt);
   ok(/40 lessons/.test(GP.meta) && GP.pace === '40 lessons', 'grade page: the domain has 40 lessons, as Home and My Teaching: ' + GP.meta + ' / ' + GP.pace);
   ok(GP.req >= 2 && GP.where >= 2 && GP.rule, 'grade page: tags, unit and domain lines and the rule chip in the countdown: ' + GP.req + ' ' + GP.where + ' ' + GP.rule);
@@ -107,7 +113,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
     req: document.querySelectorAll('[data-pw-count] [data-aw-req="1"]').length, where: document.querySelectorAll('[data-pw-count] [data-aw-where]').length,
     rule: !!document.querySelector('[data-strand-test] [data-aw-rule]'), stop: /Stop after the grade where the student gets 0 or 1 right\. Start there\./.test(document.body.innerText),
     old: /Give it once, before the first lesson of this strand/.test(document.body.innerText) }));
-  ok(SP.days === '4' && /before the domain assessment/.test(SP.txt), 'strand page: 4 school days before the domain assessment: ' + SP.days + ' · ' + SP.txt);
+  ok(SP.days === '3' && /before the domain assessment/.test(SP.txt), 'strand page: 3 school days before the domain assessment: ' + SP.days + ' · ' + SP.txt);
   ok(SP.req >= 2 && SP.where >= 2, 'strand page: REQUIRED tags and unit and domain lines on the countdown: ' + SP.req + ' / ' + SP.where);
   ok(SP.rule && SP.stop && !SP.old, 'strand page: the rule chip, the stop rule kept, the old "Give it once" wording gone');
 

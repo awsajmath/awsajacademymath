@@ -120,7 +120,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // ----- the assessment day (Sun 10 Jan: Grade 3 Operations & Algebraic Thinking's domain assessment on its own day in the
   // pacing, the school day after its last lessons). Its lessons ended on Wed 6, so the stop pop-up opens too: Keep going for now
-  await day('2027-01-10');
+  await day('2027-01-06');   // S01 B (23 Dec): the domain assessment is on the last school day of its domain
   if (await p.locator('[data-mt-dialog="stop"]').count()) { await p.click('[data-mt-keep]'); await p.waitForTimeout(300); }
   if (await p.locator('[data-mt-dialog="next"]').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(300); }   // a new domain starts too: Ask me later
   ok(await p.locator(card + ' [data-mt-due]').count() === 1, 'assessment day: the Upcoming assessment strip says it is due');

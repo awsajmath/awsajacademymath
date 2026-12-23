@@ -35,8 +35,10 @@
     var dGiven = A.all.some(function (x) { return x.kind === "domain" && !x.prev && x.state === "g"; });
     var ckey = g.id + "|" + (v.cal ? v.cal.id : "") + "|" + (v.C ? v.C.id : "");
     var ended = !!v.C && (v.C.z < td || dGiven || !!v.next) && !((s.chk || {})[ckey]);
-    var up = A.up, due = !!(up && up.date <= td && up.kind !== "quiz");
-    var step = ended ? 0 : (due && /unit|domain|strand2/.test(up.kind)) || (!left && v.C) ? 5 : 4;
+    // S02: the step goes by the next one by date (A.first, a suggested unit assessment due today too); the Next line names the
+    // next REQUIRED one (A.up, required on top)
+    var up = A.up, f1 = A.first || up, due = !!(f1 && f1.date <= td && f1.kind !== "quiz");
+    var step = ended ? 0 : (due && /unit|domain|strand2/.test(f1.kind)) || (!left && v.C) ? 5 : 4;
     var next = step === 0 ? "Next: where we are in the year, then the strand assessment"
       : step === 5 ? "Next: a new domain. Back to step 2."
       : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : "Next: the unit and domain assessments";

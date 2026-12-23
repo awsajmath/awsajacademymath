@@ -2953,7 +2953,39 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    if (!guideWhole && mode !== 'sheet') introOnce();
     g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
+  }
+  /* Re-audit 23 Dec (S09, option A "Show it once per lesson"): the lesson's "For the class" line ("In this lesson we will ...",
+     L.studentIntro) came back on the title slide twice (the lesson box and This problem), on the Learn slide, and in the notes
+     of other slides. It shows on the first slide where it appears, once (the first copy, the lesson box on the title slide);
+     every other copy of the same words is left out of the Guide (a This problem block left with nothing in it goes too).
+     The whole guide and the sheet view keep everything. */
+  const normT = t => String(t || '').replace(/<[^>]+>/g, ' ').replace(/^\s*(?:students|for the class)\s*:?\s*/i, '').replace(/[^a-z0-9]+/gi, ' ').trim().toLowerCase();
+  let introAt = null;
+  function introFirst(si) {
+    if (introAt != null) return introAt;
+    const has = i => ['Title', 'Learn'].includes(secOf(i)) || normT(GI[i]).includes(si) || normT(GS[i]).includes(si) || normT((L.notes || [])[i]).includes(si);
+    introAt = slides.findIndex((_, i) => has(i));
+    return introAt;
+  }
+  function introOnce() {
+    const si = normT(L.studentIntro || L.student_intro); if (!si) return;
+    const body = $('guideBody'), keep = cur === introFirst(si);
+    const same = e => { const c = e.cloneNode(true); c.querySelectorAll('.tws-stuh, .gbh, .gsub').forEach(x => x.remove()); return normT(c.textContent) === si; };
+    const hits = [...body.querySelectorAll('.gblk.k-stu, .tws-stu, .gbl > p, .gblk > p')].filter(e => !hitIn(e) && same(e));
+    function hitIn(e) { const a = e.parentElement && e.parentElement.closest('.gblk.k-stu, .tws-stu'); return !!(a && body.contains(a) && same(a)); }
+    hits.forEach((e, k) => {
+      if (keep && k === 0) return;
+      // a lone line inside a "For the class" block: the whole block goes
+      const blk = e.closest('.gblk.k-stu') || e.closest('.gblk');
+      const gone = blk && blk !== e && blk.contains(e) && same(blk) ? blk : e;
+      const th = gone.closest('.gthis'); gone.remove();
+      // an "Introduce" heading left with nothing under it goes too
+      if (th) { th.querySelectorAll('h4').forEach(h => { if (/^\s*introduce\s*$/i.test(h.textContent) && (!h.nextElementSibling || /^H4$/.test(h.nextElementSibling.tagName))) h.remove(); });
+        const rest = th.cloneNode(true); rest.querySelectorAll('.gph').forEach(x => x.remove());
+        if (!normT(rest.textContent)) th.remove(); }
+    });
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;

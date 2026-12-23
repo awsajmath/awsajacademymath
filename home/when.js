@@ -151,7 +151,8 @@
     t = t || today(); since = since || t;   // a late one counts from the day the group was set up (My Teaching's rule)
     var open = all.filter(function (x) { return !x.state && !x.wkSkip; });
     var late = open.filter(function (x) { return x.req && x.date < t && x.date >= since; }), soon = open.filter(function (x) { return x.date >= t; });
-    return late[0] || soon[0] || null;
+    // S02 A (Tim, 23 Dec): the next REQUIRED assessment is the upcoming one; a suggested one only when no required one is coming
+    return late[0] || soon.filter(function (x) { return x.req; })[0] || soon[0] || null;
   }
 
   // the day a strand is first taught in a block of home/calendar.js (B: a grades["G3|Standard"] block): the first day of its
@@ -176,6 +177,8 @@
     (L.s || []).forEach(function (sl) { add({ key: 'strand:' + sl + ':' + L.id, kind: 'strand', name: 'Strand assessment · ' + (sn[sl] || sl), cal: strandDay(grade, L, sl), where: W({ unit: firstUnit(L, sl) }) }); });
     (L.up || []).forEach(function (ui) { var last = ''; (L.l || []).forEach(function (q) { if (q[2] === ui && S[q[1]]) last = S[q[1]]; });
       var own = L.t && un[ui] && S[L.t['upost:' + un[ui][0]]]; if (own) last = own;
+      // S01 B (Tim, 23 Dec): the domain assessment on the domain's last day takes the place of a unit assessment that week
+      if (!own && last && L.t && S[L.t.exam] && weekOf(S[L.t.exam]) === weekOf(last)) return;
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
     var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
