@@ -3599,5 +3599,104 @@
     2
    ]
   }
+ },
+ "warm-2": {
+  "goal": "We find how many eighths are the same as 3/4.",
+  "steps": [
+   "Fourths to eighths: cut each part into 2.",
+   "The 3 shaded parts are now 6 parts.",
+   "So 3/4 = 6/8."
+  ],
+  "why": "The same amount is shaded. The parts are smaller, so there are more of them.",
+  "say": [
+   "Cut each part into 2.",
+   "3 parts are now 6.",
+   "3 fourths is 6 eighths."
+  ],
+  "answer": "3/4 = 6/8",
+  "pic": {
+   "fp": "1xkmniw",
+   "first": true,
+   "see": [
+    [
+     "Look at 3/4. The bar has 4 equal parts. 3 are shaded.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        4,
+        "3/4"
+       ]
+      ]
+     }
+    ],
+    [
+     "So cut each part into 2. Now there are 8 parts. How many are shaded?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        4,
+        "3/4"
+       ],
+       [
+        6,
+        8,
+        "?/8"
+       ]
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "frac",
+     "items": [
+      [
+       3,
+       4,
+       "3/4"
+      ],
+      [
+       6,
+       8,
+       "?/8"
+      ]
+     ]
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       3,
+       4,
+       "3/4"
+      ],
+      [
+       6,
+       8,
+       "?/8"
+      ]
+     ]
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       3,
+       4,
+       "3/4"
+      ],
+      [
+       6,
+       8,
+       "6/8"
+      ]
+     ]
+    }
+   ]
+  }
  }
 }
