@@ -319,13 +319,18 @@
         "2.NBT.A.1"
        ],
        "prompt": "Khadija says each interval is 10. Is Khadija correct?",
-       "form_prompt": "Khadija says each interval is 10. Is Khadija correct? Yes No 200 ÷ 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "The number line goes from 0 to 200 in 10 equal intervals. Khadija says each interval is 10. Is Khadija correct? Type Yes or No: (a) ___ 200 ÷ 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "No; 20",
        "accept": [
-        "20"
+        "No; 20",
+        "No;20",
+        "No, 20",
+        "no; 20",
+        "no;20",
+        "no, 20"
        ],
        "paper_answer": "No",
        "answer_full": "No. 200 ÷ 10 = 20, so each interval is 20.",
@@ -368,14 +373,15 @@
         "2.NBT.A.1"
        ],
        "prompt": "Write the numbers the arrows point to.",
-       "form_prompt": "Write the numbers the arrows point to. (a) ___ ÷ (b) ___ = (c) ___ each Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the numbers the 3 arrows point to, from left to right. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 10; 10",
+       "answer": "420; 450; 480",
        "accept": [
-        "100; 10; 10",
-        "100, 10, 10"
+        "420; 450; 480",
+        "420;450;480",
+        "420, 450, 480"
        ],
        "paper_answer": "420",
        "answer_full": "420 · 450 · 480 (100 ÷ 10 = 10 each)",
@@ -384,7 +390,7 @@
        "read_aloud": "Write the numbers the arrows point to.",
        "model_boxes": true,
        "answer_line": "___ ÷ ___ = ___ each",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {

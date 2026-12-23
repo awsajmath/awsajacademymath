@@ -478,13 +478,16 @@
        "review": false,
        "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
        "prompt": "Circle True or False. Round to the nearest 1,000.",
-       "form_prompt": "Circle True or False. Round to the nearest 1,000. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "True or False? Round to the nearest 1,000. 4,821 + 3,109 is about 8,000. Type True or False.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "True",
        "accept": [
-        "1"
+        "True",
+        "true",
+        "T",
+        "t"
        ],
        "paper_answer": "True",
        "answer_full": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",

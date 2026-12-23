@@ -1201,27 +1201,22 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the cubes. Write how many in numerals and in words.",
-       "form_prompt": "Count the cubes. Write how many in numerals: (a) ___ and in words: (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "53; fifty-three",
+       "answer": "26",
        "accept": [
-        "53; fifty-three",
-        "53, fifty-three",
-        "53; fifty three",
-        "53, fifty three",
-        "53; fiftythree",
-        "53, fiftythree"
+        "26"
        ],
-       "paper_answer": "53; fifty-three",
-       "answer_full": "53; fifty-three",
+       "paper_answer": "26 cubes",
+       "answer_full": "26 cubes",
        "points": 1,
-       "help": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
-       "read_aloud": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
+       "help": "Count the cubes. Write how many.",
+       "read_aloud": "Count the cubes. Write how many.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1235,12 +1230,14 @@
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "slug": "g1-write-numbers-to-100-in-words",
         "week": "Week 4",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "36": "26"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1254,22 +1251,22 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Write 70 in words.",
-       "form_prompt": "Write 70 in words.",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "seventy",
+       "answer": "16",
        "accept": [
-        "seventy"
+        "16"
        ],
-       "paper_answer": "seventy",
-       "answer_full": "seventy",
+       "paper_answer": "16 cubes",
+       "answer_full": "16 cubes",
        "points": 1,
-       "help": "Write 70 in words.",
-       "read_aloud": "Write 70 in words.",
+       "help": "Count the cubes. Write how many.",
+       "read_aloud": "Count the cubes. Write how many.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1283,12 +1280,14 @@
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "slug": "g1-write-numbers-to-100-in-words",
         "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "TO"
+        "problem": "You Do 5",
+        "helper": "cubes"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "36": "16"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

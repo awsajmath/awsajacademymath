@@ -103,8 +103,9 @@
         "A (green)",
         "B (red)"
        ],
-       "answer": "B",
+       "answer": "B (red)",
        "accept": [
+        "B (red)",
         "B",
         "b"
        ],
@@ -490,21 +491,21 @@
         "2.MD.A.1"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 9 m = ___ cm",
-       "form": "as on paper",
+       "form_prompt": "Complete. 1 m = ___ cm",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "100",
        "accept": [
-        "900"
+        "100"
        ],
-       "paper_answer": "900 cm",
-       "answer_full": "900 cm",
+       "paper_answer": "100 cm",
+       "answer_full": "100 cm",
        "points": 1,
        "help": "Complete.",
        "read_aloud": "Complete.",
        "model_boxes": false,
-       "answer_line": "9 m = ___ cm",
+       "answer_line": "1 m = ___ cm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -534,23 +535,22 @@
        "ccss": [
         "2.MD.A.1"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 265 cm = (a) ___ m (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "One rope is 65 cm. One rope is 20 cm. Find the total length.",
+       "form_prompt": "One rope is 65 cm. One rope is 20 cm. Find the total length. ___ cm",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 65",
+       "answer": "85",
        "accept": [
-        "2; 65",
-        "2, 65"
+        "85"
        ],
-       "paper_answer": "2 m 65 cm",
-       "answer_full": "2 m 65 cm",
+       "paper_answer": "85 cm",
+       "answer_full": "85 cm",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "One rope is 65 cm. One rope is 20 cm. Find the total length.",
+       "read_aloud": "One rope is 65 cm. One rope is 20 cm. Find the total length.",
        "model_boxes": false,
-       "answer_line": "265 cm = ___ m ___ cm",
+       "answer_line": "___ cm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -792,25 +792,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "93",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "93"
        ],
-       "paper_answer": "9 cm",
-       "answer_full": "4 cm. 9 cm.",
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
        "points": 1,
-       "help": "Find the total. Convert first.",
-       "read_aloud": "Find the total. Convert first.",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -819,12 +818,16 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "Week 3",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -838,31 +841,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total of 60 cm and 50 cm. Circle it.",
-       "form_prompt": "Find the total of 60 cm and 50 cm. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1 m 10 cm",
-        "b) 110 m",
-        "c) 1 m 1 cm",
-        "d) 11 cm"
-       ],
-       "answer": "a) 1 m 10 cm",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 24 = ___ Type the total.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "92",
        "accept": [
-        "a) 1 m 10 cm",
-        "a",
-        "1 m 10 cm"
+        "92"
        ],
-       "paper_answer": "a) 1 m 10 cm",
-       "answer_full": "a) 1 m 10 cm (60 + 50 = 110 cm)",
+       "paper_answer": "92 cm",
+       "answer_full": "92 cm",
        "points": 1,
-       "help": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
-       "read_aloud": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "a) 1 m 10 cm b) 110 m c) 1 m 1 cm d) 11 cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -871,12 +867,11 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1040,13 +1035,21 @@
         "2.MD.B.5"
        ],
        "prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
-       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is. 54 + / − 19 = ? ? = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. How much longer is the black ribbon? Which sign do you need, + or −? (a) ___ The difference is (b) ___ cm. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "35",
+       "answer": "−; 35",
        "accept": [
-        "35"
+        "−; 35",
+        "−;35",
+        "−, 35",
+        "-; 35",
+        "-;35",
+        "-, 35",
+        "–; 35",
+        "–;35",
+        "–, 35"
        ],
        "paper_answer": "54 − 19 = ?",
        "answer_full": "54 − 19 = ? · ? = 35 cm",
@@ -2490,13 +2493,18 @@
         "2.MD.C.7"
        ],
        "prompt": "Circle past or to. Write the hour.",
-       "form_prompt": "Circle past or to. Write the hour. quarter past quarter to ___",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "What time is it? Type past or to: quarter (a) ___ Type the hour: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "to; 2",
        "accept": [
-        "2"
+        "to; 2",
+        "to;2",
+        "to, 2",
+        "quarter to; 2",
+        "quarter to;2",
+        "quarter to, 2"
        ],
        "paper_answer": "quarter to 2",
        "answer_full": "quarter to 2",
@@ -2949,14 +2957,17 @@
         "2.MD.C.7"
        ],
        "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the time on the digital clock.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 30",
+       "answer": "10:30",
        "accept": [
+        "10:30",
         "10; 30",
-        "10, 30"
+        "10, 30",
+        "10.30",
+        "10 30"
        ],
        "paper_answer": "10:30",
        "answer_full": "10:30",
@@ -3060,9 +3071,13 @@
         "a.m.",
         "p.m."
        ],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am",
+        "AM",
+        "A.M."
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",

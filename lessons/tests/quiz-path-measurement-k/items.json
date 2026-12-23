@@ -948,22 +948,27 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "prompt": "Circle the container with the greatest capacity.",
+       "form_prompt": "Circle the container with the greatest capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
-       "read_aloud": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
+       "help": "Circle the container with the greatest capacity. Is it A, B or C?",
+       "read_aloud": "Circle the container with the greatest capacity. Is it A, B or C?",
        "model_boxes": false,
-       "answer_line": "3 ___ 3",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -977,14 +982,12 @@
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
         "week": "Week 3",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "3"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

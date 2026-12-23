@@ -190,14 +190,18 @@
         "2.OA.C.4"
        ],
        "prompt": "Draw an array to show 4 × 10. Write both facts.",
-       "form_prompt": "Draw an array to show 4 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "On paper, draw an array to show 4 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 rows of 10. 4; 10; 4; 0 and 10; 4; 40",
+       "answer": "4; 10; 40; 10; 4; 40",
        "accept": [
-        "4 rows of 10. 4; 10; 4; 0 and 10; 4; 40",
-        "4 rows of 10. 4, 10, 4, 0 and 10, 4, 40"
+        "4; 10; 40; 10; 4; 40",
+        "4;10;40;10;4;40",
+        "4, 10, 40, 10, 4, 40",
+        "10; 4; 40; 4; 10; 40",
+        "10;4;40;4;10;40",
+        "10, 4, 40, 4, 10, 40"
        ],
        "paper_answer": "4 rows of 10",
        "answer_full": "4 rows of 10. 4 × 10 = 40 and 10 × 4 = 40",
@@ -206,7 +210,7 @@
        "read_aloud": "Draw an array to show 4 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -242,14 +246,18 @@
         "2.OA.C.4"
        ],
        "prompt": "Draw an array to show 5 × 10. Write both facts.",
-       "form_prompt": "Draw an array to show 5 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "On paper, draw an array to show 5 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 rows of 10. 5; 10; 5; 0 and 10; 5; 50",
+       "answer": "5; 10; 50; 10; 5; 50",
        "accept": [
-        "5 rows of 10. 5; 10; 5; 0 and 10; 5; 50",
-        "5 rows of 10. 5, 10, 5, 0 and 10, 5, 50"
+        "5; 10; 50; 10; 5; 50",
+        "5;10;50;10;5;50",
+        "5, 10, 50, 10, 5, 50",
+        "10; 5; 50; 5; 10; 50",
+        "10;5;50;5;10;50",
+        "10, 5, 50, 5, 10, 50"
        ],
        "paper_answer": "5 rows of 10",
        "answer_full": "5 rows of 10. 5 × 10 = 50 and 10 × 5 = 50",
@@ -258,7 +266,7 @@
        "read_aloud": "Draw an array to show 5 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1353,13 +1361,15 @@
         "3.OA.C.7"
        ],
        "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
-       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Count in 3s: 0, 3, 6, (a) ___ , (b) ___ , (c) ___ , (d) ___ . 6 × 3 = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
+       "answer": "9; 12; 15; 18; 18",
        "accept": [
-        "18"
+        "9; 12; 15; 18; 18",
+        "9;12;15;18;18",
+        "9, 12, 15, 18, 18"
        ],
        "paper_answer": "9, 12, 15, 18",
        "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
@@ -1577,10 +1587,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 2; 0, 5; 4; 20",
+       "answer": "4; 5; 20; 5; 4; 20",
        "accept": [
-        "4; 5; 2; 0, 5; 4; 20",
-        "4, 5, 2, 0, 5, 4, 20"
+        "4; 5; 20; 5; 4; 20",
+        "4;5;20;5;4;20",
+        "4, 5, 20, 5, 4, 20",
+        "5; 4; 20; 4; 5; 20",
+        "5;4;20;4;5;20",
+        "5, 4, 20, 4, 5, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -1623,13 +1637,15 @@
         "3.OA.C.7"
        ],
        "prompt": "Double it twice to find 6 × 4.",
-       "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Double it twice to find 6 × 4. Double 6 = (a) ___ Double again = (b) ___ 6 × 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "12; 24; 24",
        "accept": [
-        "24"
+        "12; 24; 24",
+        "12;24;24",
+        "12, 24, 24"
        ],
        "paper_answer": "6 → 12 → 24",
        "answer_full": "6 → 12 → 24. 6 × 4 = 24",
@@ -1775,16 +1791,18 @@
         "3.OA.B.5"
        ],
        "prompt": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
-       "answer": "2",
+       "form_prompt": "Share 10 slices into 5 bowls, or onto 2 plates. 10 ÷ 5 = (a) ___ 10 ÷ 2 = (b) ___ Which has more, a bowl or a plate? (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; plate",
        "accept": [
-        "2"
+        "2; 5; plate",
+        "2;5;plate",
+        "2, 5, plate",
+        "2; 5; a plate",
+        "2;5;a plate",
+        "2, 5, a plate"
        ],
        "paper_answer": "2",
        "answer_full": "2 · 5 · a plate (5 > 2)",
@@ -1830,16 +1848,18 @@
         "3.OA.B.5"
        ],
        "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
-       "answer": "4",
+       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. 20 ÷ 5 = (a) ___ 20 ÷ 4 = (b) ___ Which has more, a bowl or a plate? (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 5; plate",
        "accept": [
-        "4"
+        "4; 5; plate",
+        "4;5;plate",
+        "4, 5, plate",
+        "4; 5; a plate",
+        "4;5;a plate",
+        "4, 5, a plate"
        ],
        "paper_answer": "4",
        "answer_full": "4 · 5 · a plate (5 > 4)",
@@ -2928,13 +2948,15 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Complete. 31 × 1 = (a) ___ 31 × 0 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "31; 0",
        "accept": [
-        "1"
+        "31; 0",
+        "31;0",
+        "31, 0"
        ],
        "paper_answer": "31 and 0",
        "answer_full": "31 and 0",
@@ -3082,13 +3104,15 @@
         "3.OA.B.6"
        ],
        "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Find the missing numbers. (a) ___ ÷ 1 = 48 45 ÷ (b) ___ = 1 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "48; 45",
        "accept": [
-        "1"
+        "48; 45",
+        "48;45",
+        "48, 45"
        ],
        "paper_answer": "45",
        "answer_full": "48 · 45",
@@ -3548,43 +3572,41 @@
        "ccss": [
         "3.NBT.A.3"
        ],
-       "prompt": "Use the place value chart. Work out 41 × 10.",
-       "form_prompt": "Use the place value chart. Work out 41 × 10. 41 × 10 = ___",
+       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "410",
+       "answer": "480",
        "accept": [
-        "410"
+        "480"
        ],
-       "paper_answer": "410",
-       "answer_full": "410",
+       "paper_answer": "480 pages",
+       "answer_full": "480 pages",
        "points": 1,
-       "help": "Use the place value chart. Work out 41 × 10. What is 41 times 10?",
-       "read_aloud": "Use the place value chart. Work out 41 × 10. What is 41 times 10?",
+       "help": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
        "model_boxes": false,
-       "answer_line": "41 × 10 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w10.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "slug": "g3-multiply-by-10",
         "week": "Week 10",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {
-        "31": "41",
-        "310": "410"
+        "7": "8",
+        "40": "60",
+        "280": "480"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3697,21 +3719,24 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "True or False? 24 ÷ 8 = 4. Type True or False.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "False",
        "accept": [
-        "1"
+        "False",
+        "false",
+        "F",
+        "f"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 240 ÷ 80 = 3.",
+       "paper_answer": "False. 24 ÷ 8 = 3.",
+       "answer_full": "False. 24 ÷ 8 = 3.",
        "points": 1,
        "help": "Circle True or False.",
        "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "240 ÷ 80 = 30 True False",
+       "answer_line": "24 ÷ 8 = 4 True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3743,23 +3768,23 @@
         "3.OA.B.6"
        ],
        "prompt": "I know 8 × 6 = 48. Complete.",
-       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 60 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "480; 4,800",
+       "answer": "480; 480",
        "accept": [
-        "480; 4,800",
-        "480; 4800",
-        "480, 4,800"
+        "480; 480",
+        "480;480",
+        "480, 480"
        ],
-       "paper_answer": "4,800",
-       "answer_full": "480. 4,800.",
+       "paper_answer": "480; 480",
+       "answer_full": "480; 480",
        "points": 1,
        "help": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
        "read_aloud": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
        "model_boxes": false,
-       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "answer_line": "80 × 6 = ___ 8 × 60 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3791,23 +3816,23 @@
         "3.OA.B.6"
        ],
        "prompt": "I know 8 × 7 = 56. Complete.",
-       "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 800 × 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 8 × 70 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "560; 5,600",
+       "answer": "560; 560",
        "accept": [
-        "560; 5,600",
-        "560; 5600",
-        "560, 5,600"
+        "560; 560",
+        "560;560",
+        "560, 560"
        ],
-       "paper_answer": "5,600",
-       "answer_full": "560. 5,600.",
+       "paper_answer": "560; 560",
+       "answer_full": "560; 560",
        "points": 1,
        "help": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
        "read_aloud": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
        "model_boxes": false,
-       "answer_line": "80 × 7 = ___ 800 × 7 = ___",
+       "answer_line": "80 × 7 = ___ 8 × 70 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,

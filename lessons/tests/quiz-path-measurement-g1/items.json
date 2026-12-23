@@ -484,13 +484,16 @@
         "1.MD.B.3"
        ],
        "prompt": "Circle the time.",
-       "form_prompt": "Circle the time. How many do you circle? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
+       "form_prompt": "Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "11 o’clock",
+        "12 o’clock"
+       ],
+       "answer": "11 o’clock",
        "accept": [
-        "11"
+        "11 o’clock"
        ],
        "paper_answer": "11 o’clock",
        "answer_full": "11 o’clock",

@@ -250,15 +250,15 @@
         "5.OA.A.1"
        ],
        "prompt": "Three layers. Work from the inside out.",
-       "form_prompt": "Three layers. Work from the inside out.",
-       "form": "as on paper",
+       "form_prompt": "Find {50 − [4 × (2 + 3)]} ÷ 3. Work from the inside out. ( ) = (a) ___ [ ] = (b) ___ { } = (c) ___ Answer = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
+       "answer": "5; 20; 30; 10",
        "accept": [
-        "( ) = 5; [ ] = 20; { } = 30; Answer 10",
-        "( ) = 5, [ ] = 20, { } = 30, Answer 10",
-        "( ) = 5; [ ] = 20; { } = 30; answer 10"
+        "5; 20; 30; 10",
+        "5;20;30;10",
+        "5, 20, 30, 10"
        ],
        "paper_answer": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
        "answer_full": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
@@ -632,14 +632,13 @@
         "5.OA.B.3"
        ],
        "prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
-       "form_prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals) on paper. Each y is ___ times x.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "answer": "5",
        "accept": [
-        "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
-        "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)"
+        "5"
        ],
        "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
@@ -955,13 +954,15 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the output.",
-       "form_prompt": "Find the output.",
-       "form": "as on paper",
+       "form_prompt": "The input is 2. × 5 = (a) ___ , then + 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10, then 12",
+       "answer": "10; 12",
        "accept": [
-        "10, then 12"
+        "10; 12",
+        "10;12",
+        "10, 12"
        ],
        "paper_answer": "10, then 12",
        "answer_full": "10, then 12",
@@ -1206,14 +1207,13 @@
         "4.OA.A.3"
        ],
        "prompt": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
-       "form_prompt": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed? ___ miles",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "13 × 4 = 52 miles in 1 hour; 52 × 3 = 156 miles",
+       "answer": "156",
        "accept": [
-        "13 × 4 = 52 miles in 1 hour; 52 × 3 = 156 miles",
-        "13 × 4 = 52 miles in 1 hour, 52 × 3 = 156 miles"
+        "156"
        ],
        "paper_answer": "13 × 4 = 52 miles in 1 hour; 52 × 3 = 156 miles",
        "answer_full": "13 × 4 = 52 miles in 1 hour; 52 × 3 = 156 miles",
@@ -1255,17 +1255,18 @@
         "4.OA.A.3"
        ],
        "prompt": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. Is that enough money?",
-       "form_prompt": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. Is that enough money?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "No",
-        "Yes"
-       ],
-       "answer": "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = QR 27",
+       "form_prompt": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. The total is QR (a) ___ . Is that enough money? Type Yes or No: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "27; No",
        "accept": [
-        "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = QR 27",
-        "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = qr 27"
+        "27; No",
+        "27;No",
+        "27, No",
+        "27; no",
+        "27;no",
+        "27, no"
        ],
        "paper_answer": "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = QR 27",
        "answer_full": "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
@@ -1307,13 +1308,13 @@
         "4.OA.A.3"
        ],
        "prompt": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
-       "form_prompt": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
-       "form": "as on paper",
-       "kind": "money",
+       "form_prompt": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks? QR ___",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "3 + 4 = QR 7 a week; 7 × 13 = QR 91",
+       "answer": "91",
        "accept": [
-        "3 + 4 = QR 7 a week; 7 × 13 = QR 91"
+        "91"
        ],
        "paper_answer": "3 + 4 = QR 7 a week; 7 × 13 = QR 91",
        "answer_full": "3 + 4 = QR 7 a week; 7 × 13 = QR 91",

@@ -298,14 +298,18 @@
         "2.NBT.B.7"
        ],
        "prompt": "Saad says 85 − 32 = 63. Check it. Fix it.",
-       "form_prompt": "Saad says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Correct? Yes / No 85 − 32 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "95; 53",
+       "answer": "95; No; 53",
        "accept": [
-        "95; 53",
-        "95, 53"
+        "95; No; 53",
+        "95;No;53",
+        "95, No, 53",
+        "95; no; 53",
+        "95;no;53",
+        "95, no, 53"
        ],
        "paper_answer": "53",
        "answer_full": "63 + 32 = 95, so No. 85 − 32 = 53",
@@ -725,9 +729,9 @@
         "2.OA.A.1"
        ],
        "prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether?",
-       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
        "answer": "45",
        "accept": [

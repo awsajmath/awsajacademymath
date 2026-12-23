@@ -1403,13 +1403,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle the picture that shows 0.",
-       "form_prompt": "Circle the picture that shows 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Which picture shows 0? A: an empty five frame. B: a hand. C: a dot card. Type A, B or C.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "A",
        "accept": [
-        "1"
+        "A",
+        "a"
        ],
        "paper_answer": "the empty five frame",
        "answer_full": "the empty five frame",

@@ -334,10 +334,10 @@
         "equal",
         "not equal"
        ],
-       "answer": "Yes",
+       "answer": "Yes; equal",
        "accept": [
         "Yes",
-        "yes"
+        "equal"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. The 2 parts are equal.",
@@ -368,7 +368,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-fractions-decimals-percentages-g1-w01-6",
@@ -379,13 +380,14 @@
         "1.G.A.3"
        ],
        "prompt": "Circle the cake that is cut in half.",
-       "form_prompt": "Circle the cake that is cut in half. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Which cake is cut in half? Type A or B.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "A",
        "accept": [
-        "1"
+        "A",
+        "a"
        ],
        "paper_answer": "A",
        "answer_full": "A",
@@ -669,13 +671,14 @@
         "1.G.A.3"
        ],
        "prompt": "Circle the bar split into quarters.",
-       "form_prompt": "Circle the bar split into quarters. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Which bar is split into quarters? Type A or B.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "B",
        "accept": [
-        "1"
+        "B",
+        "b"
        ],
        "paper_answer": "B",
        "answer_full": "B",
@@ -887,8 +890,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
-       "form": "as on paper",
+       "form_prompt": "Find half of 16. Half of 16 is ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -901,7 +904,7 @@
        "help": "Find half of 16. Draw or share if it helps.",
        "read_aloud": "Find half of 16. Draw or share if it helps.",
        "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
+       "answer_line": "Half of 16 is ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -935,8 +938,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find half of 6.",
-       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
-       "form": "as on paper",
+       "form_prompt": "Find half of 6. Half of 6 is ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "3",
@@ -949,7 +952,7 @@
        "help": "Find half of 6.",
        "read_aloud": "Find half of 6.",
        "model_boxes": false,
-       "answer_line": "1/2 of 6 = ___",
+       "answer_line": "Half of 6 is ___",
        "scoring": "auto",
        "picture": true,
        "image": null,

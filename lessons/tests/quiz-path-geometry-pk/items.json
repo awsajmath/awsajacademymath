@@ -330,13 +330,14 @@
         "K.G.A.2"
        ],
        "prompt": "Circle the rectangle.",
-       "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Which shape is the rectangle? Type A, B or C.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "C",
        "accept": [
-        "1"
+        "C",
+        "c"
        ],
        "paper_answer": "the tall rectangle",
        "answer_full": "the tall rectangle (on the right)",

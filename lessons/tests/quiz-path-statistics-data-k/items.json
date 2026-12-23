@@ -189,13 +189,15 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
-       "form": "as on paper",
+       "form_prompt": "Count each group. Apples: (a) ___ Balls: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "apples 3, balls 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "apples 3, balls 2, total 5"
+        "3; 2; 5",
+        "3;2;5",
+        "3, 2, 5"
        ],
        "paper_answer": "apples 3, balls 2, total 5",
        "answer_full": "apples 3, balls 2, total 5",

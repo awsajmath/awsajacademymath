@@ -149,13 +149,15 @@
         "2.MD.D.10"
        ],
        "prompt": "Make a tally chart for the shapes.",
-       "form_prompt": "Make a tally chart for the shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Make a tally chart for the shapes on paper. How many circles? (a) ___ How many stars? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "7; 6",
        "accept": [
-        "1"
+        "7; 6",
+        "7;6",
+        "7, 6"
        ],
        "paper_answer": "circle 7, star 6",
        "answer_full": "circle 7, star 6",
@@ -199,21 +201,21 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more books Sara read than Mona.",
-       "form_prompt": "Find how many more books Sara read than Mona. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 4; 6",
+       "answer": "5; 3; 2",
        "accept": [
-        "10; 4; 6",
-        "10, 4, 6"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "10 − 4 = 6 more",
-       "answer_full": "10 − 4 = 6 more",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
+       "help": "Find how many more children have a cat than a fish.",
+       "read_aloud": "Find how many more children have a cat than a fish.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -229,11 +231,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "C5"
+        "problem": "You Do 3",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -248,29 +250,28 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Use the chart. Circle True or False for each one.",
-       "form_prompt": "Use the chart. Type True or False for each one. Ali read 6 books. (a) ___ Mona read the most books. (b) ___ Sara read 2 more than Omar. (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "True; False; False",
-       "accept": [
-        "True; False; False",
-        "true; false; false",
-        "T; F; F",
-        "t; f; f",
-        "True, False, False",
-        "true, false, false",
-        "T, F, F",
-        "t, f, f"
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (Sara read the most). False (10 − 9 = 1 more).",
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
        "points": 1,
-       "help": "Use the chart. Circle True or False for each one.",
-       "read_aloud": "Use the chart. Circle True or False for each one.",
+       "help": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
+       "read_aloud": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
        "model_boxes": false,
-       "answer_line": "Ali read 6 books. True False Mona read the most books. True False Sara read 2 more than Omar. True False",
+       "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -284,11 +285,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "C5"
+        "problem": "You Do 2",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

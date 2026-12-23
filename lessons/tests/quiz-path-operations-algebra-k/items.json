@@ -354,13 +354,18 @@
         "K.OA.A.2"
        ],
        "prompt": "How many candies in total?",
-       "form_prompt": "How many candies in total? (a) ___ + (b) ___ = (c) ___ sweets Type the answers in order, with a ; between them.",
+       "form_prompt": "How many candies in total? Majid has 8. Joud has 2. (a) ___ + (b) ___ = (c) ___ candies Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10 candies",
+       "answer": "8; 2; 10",
        "accept": [
-        "10 candies"
+        "8; 2; 10",
+        "8;2;10",
+        "8, 2, 10",
+        "2; 8; 10",
+        "2;8;10",
+        "2, 8, 10"
        ],
        "paper_answer": "10 candies",
        "answer_full": "8 + 2 = 10. 10 candies",
@@ -368,7 +373,7 @@
        "help": "How many candies in total?",
        "read_aloud": "How many candies in total?",
        "model_boxes": false,
-       "answer_line": "___ + ___ = ___ sweets",
+       "answer_line": "___ + ___ = ___ candies",
        "scoring": "auto",
        "picture": true,
        "image": null,

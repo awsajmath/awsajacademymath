@@ -622,16 +622,15 @@
         "K.G.B.5"
        ],
        "prompt": "1. Count the sides. 2. Circle the shape.",
-       "form_prompt": "1. Count the sides. 2. Circle the shape.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "4 sticks",
+       "form_prompt": "Count the sides: (a) ___ sides Is the shape a square or a triangle? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; square",
        "accept": [
-        "4 sticks"
+        "4; square",
+        "4;square",
+        "4, square"
        ],
        "paper_answer": "4 sticks",
        "answer_full": "4 sticks · square",
@@ -1322,22 +1321,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Complete the sentence. Circle the turn.",
-       "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "The heart moves to the dot. How many squares does it move to the right?",
+       "form_prompt": "The heart moves to the dot. How many squares does it move to the right? ___ squares",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "quarter turn",
-       "answer_full": "quarter turn",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Complete the sentence. Circle the turn.",
-       "read_aloud": "Complete the sentence. Circle the turn.",
+       "help": "The heart moves to the dot. How many squares does it move to the right?",
+       "read_aloud": "The heart moves to the dot. How many squares does it move to the right?",
        "model_boxes": false,
-       "answer_line": "This is a quarter turn half turn .",
+       "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1346,16 +1345,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "slug": "k-describe-turns",
-        "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": "T_"
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "slug": "k-describe-position-left-and-right",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": "track"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1370,22 +1369,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "above",
        "accept": [
-        "1"
+        "above"
        ],
-       "paper_answer": "half turn",
-       "answer_full": "half turn",
+       "paper_answer": "above",
+       "answer_full": "above",
        "points": 1,
-       "help": "Circle the turn.",
-       "read_aloud": "Circle the turn.",
+       "help": "The yellow cube is blank the green cube. Circle the word.",
+       "read_aloud": "The yellow cube is blank the green cube. Circle the word.",
        "model_boxes": false,
-       "answer_line": "quarter turn half turn",
+       "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1394,16 +1393,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "slug": "k-describe-turns",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "T_"
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "tower"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1418,28 +1417,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The arrow turns. What turn is it?",
-       "form_prompt": "The arrow turns. What turn is it?",
+       "prompt": "The car moves forwards to the dot. How many squares?",
+       "form_prompt": "The car moves forwards to the dot. How many squares? ___ squares",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn",
-        "b) half turn",
-        "c) full turn"
-       ],
-       "answer": "b) half turn",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
        "accept": [
-        "b) half turn",
-        "b",
-        "half turn"
+        "3"
        ],
-       "paper_answer": "b) half turn",
-       "answer_full": "b) half turn",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "The arrow turns. What turn is it? Is it a) quarter turn, b) half turn or c) full turn?",
-       "read_aloud": "The arrow turns. What turn is it? Is it a) quarter turn, b) half turn or c) full turn?",
+       "help": "The car moves forwards to the dot. How many squares?",
+       "read_aloud": "The car moves forwards to the dot. How many squares?",
        "model_boxes": false,
-       "answer_line": "a) quarter turn b) half turn c) full turn",
+       "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1448,16 +1441,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "slug": "k-describe-turns",
-        "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "before_after"
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "track"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

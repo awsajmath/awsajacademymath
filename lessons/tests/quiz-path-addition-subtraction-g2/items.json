@@ -199,10 +199,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "463 · 463; 423",
+       "answer": "463; 423",
        "accept": [
-        "463 · 463; 423",
-        "463 · 463, 423"
+        "463; 423",
+        "463;423",
+        "463, 423"
        ],
        "paper_answer": "423",
        "answer_full": "463 · 463 − 40 = 423",
@@ -567,10 +568,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3, then; 43",
+       "answer": "3; 43",
        "accept": [
-        "3, then; 43",
-        "3, then, 43"
+        "3; 43",
+        "3;43",
+        "3, 43"
        ],
        "paper_answer": "If 10 − 7 = 3, then 50 − 7 = 43",
        "answer_full": "If 10 − 7 = 3, then 50 − 7 = 43.",
@@ -675,10 +677,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 2; 6; 3; 0 · 30; 2; 28",
+       "answer": "6; 2; 6; 30; 30; 2; 28",
        "accept": [
-        "6; 2; 6; 3; 0 · 30; 2; 28",
-        "6, 2, 6, 3, 0 · 30, 2, 28"
+        "6; 2; 6; 30; 30; 2; 28",
+        "6;2;6;30;30;2;28",
+        "6, 2, 6, 30, 30, 2, 28"
        ],
        "paper_answer": "28",
        "answer_full": "8 = 6 and 2 · 36 − 6 = 30 · 30 − 2 = 28",
@@ -2063,13 +2066,18 @@
         "2.NBT.B.7"
        ],
        "prompt": "Dana says 325 − 231 is more than 100. Is Dana right? Circle Yes or No.",
-       "form_prompt": "Dana says 325 − 231 is more than 100. Is Dana right? Circle Yes or No. Yes / No 325 − 231 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Dana says 325 − 231 is more than 100. Is Dana right? Type Yes or No: (a) ___ 325 − 231 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "94",
+       "answer": "No; 94",
        "accept": [
-        "94"
+        "No; 94",
+        "No;94",
+        "No, 94",
+        "no; 94",
+        "no;94",
+        "no, 94"
        ],
        "paper_answer": "No",
        "answer_full": "No. 325 − 231 = 94 (0 hundreds)",
@@ -2260,14 +2268,18 @@
         "2.NBT.B.7"
        ],
        "prompt": "Saad says 85 − 32 = 63. Check it. Fix it.",
-       "form_prompt": "Saad says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Correct? Yes / No 85 − 32 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "95; 53",
+       "answer": "95; No; 53",
        "accept": [
-        "95; 53",
-        "95, 53"
+        "95; No; 53",
+        "95;No;53",
+        "95, No, 53",
+        "95; no; 53",
+        "95;no;53",
+        "95, no, 53"
        ],
        "paper_answer": "53",
        "answer_full": "63 + 32 = 95, so No. 85 − 32 = 53",
@@ -2537,14 +2549,15 @@
         "2.NBT.B.7"
        ],
        "prompt": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence.",
-       "form_prompt": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence. I need to add / subtract (a) ___ (b) ___ (c) ___ = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "A machine packs 66 boxes, then 27 more. Do you need to add or subtract? Type add or subtract: (a) ___ How many boxes in all? (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "27; 66; 27; 93",
+       "answer": "add; 93",
        "accept": [
-        "27; 66; 27; 93",
-        "27, 66, 27, 93"
+        "add; 93",
+        "add;93",
+        "add, 93"
        ],
        "paper_answer": "93",
        "answer_full": "Bar: whole ?, parts 66 and 27. Add: 66 + 27 = 93",

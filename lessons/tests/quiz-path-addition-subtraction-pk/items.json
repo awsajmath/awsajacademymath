@@ -876,16 +876,16 @@
         "K.OA.A.2"
        ],
        "prompt": "Draw an X on 2 buns. Circle how many are left.",
-       "form_prompt": "Draw an X on 2 buns. Circle how many are left. Which one? Type left, middle or right.",
+       "form_prompt": "9 buns. Draw an X on 2 buns. How many are left? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "7",
        "accept": [
-        "left"
+        "7"
        ],
-       "paper_answer": "X on 2 buns; 7 are left",
-       "answer_full": "X on 2 buns; 7 are left (on the left)",
+       "paper_answer": "X on 2 buns. 7 are left.",
+       "answer_full": "X on 2 buns. 7 are left.",
        "points": 1,
        "help": "Draw an X on 2 buns. Circle how many are left.",
        "read_aloud": "Draw an X on 2 buns. Circle how many are left.",

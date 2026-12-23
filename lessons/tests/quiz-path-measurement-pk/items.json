@@ -865,14 +865,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Count the cups. Circle the one that holds the most.",
-       "form_prompt": "Count the cups. Circle the one that holds the most.",
-       "form": "as on paper",
+       "form_prompt": "Count the cups. Glass: 2 cups. Jug: 4 cups. Bottle: 3 cups. Which one holds the most? Type glass, jug or bottle.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "The jug holds the most",
+       "answer": "jug",
        "accept": [
-        "The jug holds the most",
-        "the jug holds the most"
+        "jug",
+        "the jug",
+        "Jug",
+        "The jug"
        ],
        "paper_answer": "The jug holds the most",
        "answer_full": "The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.",
@@ -914,13 +916,15 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the one that holds more.",
-       "form_prompt": "Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Which one holds more? Type jug or bucket.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "bucket",
        "accept": [
-        "1"
+        "bucket",
+        "the bucket",
+        "Bucket"
        ],
        "paper_answer": "the bucket",
        "answer_full": "the bucket",

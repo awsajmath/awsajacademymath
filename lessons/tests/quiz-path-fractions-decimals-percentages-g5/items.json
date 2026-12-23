@@ -2516,21 +2516,22 @@
        "ccss": [
         "5.NBT.A.3"
        ],
-       "prompt": "Order in ascending order: 0.369, 0.309, 0.593, 0.152",
-       "form_prompt": "Order in ascending order: 0.369, 0.309, 0.593, 0.152 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152",
+       "form_prompt": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.152; 0.309; 0.369; 0",
+       "answer": "0.152; 0.309; 0.369; 0.593",
        "accept": [
-        "0.152; 0.309; 0.369; 0",
-        "0.152, 0.309, 0.369, 0"
+        "0.152; 0.309; 0.369; 0.593",
+        "0.152;0.309;0.369;0.593",
+        "0.152, 0.309, 0.369, 0.593"
        ],
        "paper_answer": "0.152, 0.309, 0.369, 0.593",
        "answer_full": "0.152, 0.309, 0.369, 0.593",
        "points": 1,
-       "help": "Order in ascending order: 0.369, 0.309, 0.593, 0.152 What numbers are missing in the number sentence?",
-       "read_aloud": "Order in ascending order: 0.369, 0.309, 0.593, 0.152 What numbers are missing in the number sentence?",
+       "help": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152 What numbers are missing in the number sentence?",
+       "read_aloud": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152 What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2568,14 +2569,18 @@
         "5.NBT.A.3"
        ],
        "prompt": "Order the distances. Start with the shortest.",
-       "form_prompt": "Order the distances. Start with the shortest.",
-       "form": "as on paper",
-       "kind": "measure",
+       "form_prompt": "Order the distances. Start with the shortest. 2.002 km, 1.685 km, 2.214 km, 2.212 km. Type the 4 numbers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1.685 km, 2.002 km, 2.212 km, 2.214 km",
+       "answer": "1.685; 2.002; 2.212; 2.214",
        "accept": [
-        "1.685 km, 2.002 km, 2.212 km, 2.214 km",
-        "1.685"
+        "1.685; 2.002; 2.212; 2.214",
+        "1.685;2.002;2.212;2.214",
+        "1.685, 2.002, 2.212, 2.214",
+        "1.685 km; 2.002 km; 2.212 km; 2.214 km",
+        "1.685 km;2.002 km;2.212 km;2.214 km",
+        "1.685 km, 2.002 km, 2.212 km, 2.214 km"
        ],
        "paper_answer": "1.685 km, 2.002 km, 2.212 km, 2.214 km",
        "answer_full": "1.685 km, 2.002 km, 2.212 km, 2.214 km",

@@ -456,13 +456,13 @@
        "review": false,
        "ccss_label": "2.MD.D.10",
        "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children?",
-       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children? ___ circles",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -721,13 +721,13 @@
        "review": false,
        "ccss_label": "2.MD.D.10",
        "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children?",
-       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children? ___ circles",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
        "paper_answer": "6",
        "answer_full": "6",

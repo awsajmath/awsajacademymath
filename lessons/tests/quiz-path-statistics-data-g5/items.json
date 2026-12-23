@@ -211,9 +211,9 @@
        "ccss": [
         "5.G.A.2"
        ],
-       "prompt": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
-       "form_prompt": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
-       "form": "as on paper",
+       "prompt": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Circle. Explain why.",
+       "form_prompt": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Type Yes or No.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "No",
@@ -224,8 +224,8 @@
        "paper_answer": "No",
        "answer_full": "No. There is no reading there, only an estimate.",
        "points": 1,
-       "help": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
-       "read_aloud": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
+       "help": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Circle. Explain why.",
+       "read_aloud": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Circle. Explain why.",
        "model_boxes": false,
        "answer_line": "Yes No",
        "scoring": "auto",
