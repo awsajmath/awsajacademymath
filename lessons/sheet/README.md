@@ -32,3 +32,6 @@
 - Page 1 shows as a picture (`#mwCover`) as soon as it is drawn. It goes when the player is ready, or after 20 s.
 - The player's page is written only when the files are here: writing it sooner stops them half way.
 - `LESSON.mwSheet` tells the player to skip `cpa_types.js` (5 MB) and `regen_matches.json`, which only lessons use.
+
+## The hand on a problem (23 Dec)
+- With the Pointer on, a click anywhere in a problem's box (or on its number) opens that problem: in the tool that is open when it is one of the problem's own tools, else in Steps (`tap`, `load` in `steps.js`). A tool tab opened again later also gets the problem picked now (`fresh`). A pen, the magic pens and a drag do not pick.
