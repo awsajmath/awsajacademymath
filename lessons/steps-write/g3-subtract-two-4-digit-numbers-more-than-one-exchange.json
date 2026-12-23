@@ -371,5 +371,72 @@
    "242 + 358 = 600. True."
   ],
   "answer": "True. False (401 − 276 = 125). True."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim right that 413 − 234 = 221?",
+  "steps": [
+   "Ones: 3 is not enough. Exchange 1 ten. 13 − 4 = 9.",
+   "Tens: 0 is not enough. Exchange 1 hundred. 10 − 3 = 7.",
+   "Hundreds: 3 − 2 = 1.",
+   "So 413 − 234 = 179. Tamim is not right. Circle No."
+  ],
+  "why": "Always take the bottom digit from the top digit. Exchange when there are not enough.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Not enough tens: exchange.",
+   "The answer is 179, not 221."
+  ],
+  "answer": "No. Tamim took the smaller digit from the bigger digit. 413 − 234 = 179.",
+  "pic": {
+   "fp": "s49p5e",
+   "make": [
+    ["Make 413 with counters: 4 hundreds, 1 ten, 3 ones. Can you take 4 ones away?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 3}], "hl": ["O"]}],
+    ["No. There are only 3 ones. Take 1 ten away. Put 10 ones in its place.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 13}], "add": {"O": 10}}],
+    ["Now you have 13 ones. Take 4 ones away. 13 − 4 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 13}], "gone": {"O": 4}}],
+    ["13 − 4 = 9. Now take 3 tens. The tens are empty. What do you exchange?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 9}], "hl": ["H", "T"]}],
+    ["Exchange 1 hundred for 10 tens. Take 3 tens and 2 hundreds. What is left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 10, "O": 9}], "add": {"T": 10}}]
+   ],
+   "see": [
+    ["Look at Tamim's work. Tamim writes 413 − 234 = 221.", {"k": "own"}],
+    ["Look at the ones. We have 3 and take 4. Are there enough ones?", {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"]]}],
+    ["No. Tamim did 4 − 3 = 1. Exchange 1 ten for 10 ones. 13 − 4 = ?", [{"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "  ?", "ex": {"1": "0", "0": "13"}, "hi": [0]}]],
+    ["13 − 4 = 9. Now there are 0 tens. Exchange 1 hundred. 10 − 3 = ?", [{"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": " ?9", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [1]}]],
+    ["10 − 3 = 7. Write 7 tens.", [{"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [1]}]],
+    ["So subtract the hundreds. Write the answer. Is it 221? Circle Yes or No.", [{"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [2]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing digit in the hundreds.",
+  "steps": [
+   "Ones: exchange 1 ten. 12 − 7 = 5.",
+   "Tens: 2 tens are left. 2 − 1 = 1.",
+   "Hundreds: ? − 4 = 4. Put the 4 and the 4 together.",
+   "So 4 + 4 = 8. The missing digit is 8. 832 − 417 = 415."
+  ],
+  "why": "The part we take away and the part that is left make the whole.",
+  "say": [
+   "The ones and tens match.",
+   "4 hundreds and 4 hundreds.",
+   "The missing digit is 8."
+  ],
+  "answer": "The missing digit is 8. 832 − 417 = 415.",
+  "pic": {
+   "fp": "pxfk7b",
+   "make": [
+    ["Make 417 with counters. This is the part we take away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}]}],
+    ["Make 415 under it. This is the part that is left. The 2 parts make the top number.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}, {"H": 4, "T": 1, "O": 5}]}],
+    ["Put the ones together. 7 + 5 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}, {"H": 4, "T": 1, "O": 5}], "hl": ["O"]}],
+    ["7 + 5 = 12. Exchange 10 ones for 1 ten. 2 ones stay. The tens make 3.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1}, {"H": 4, "T": 2, "O": 2}], "hl": ["T", "O"]}],
+    ["That fits: the top number ends in 32. Now look at the hundreds. How many are there?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1}, {"H": 4, "T": 2, "O": 2}], "hl": ["H"]}]
+   ],
+   "see": [
+    ["Look at the subtraction. One digit in the hundreds is missing.", {"k": "own"}],
+    ["Check the ones. 2 is not enough. Exchange 1 ten for 10 ones. 12 − 7 = ?", {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["12 − 7 = 5. This matches. Now 2 tens are left on top. 2 − 1 = ?", {"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["2 − 1 = 1. This matches too. Now look only at the hundreds.", {"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["So put the 2 parts together: 4 hundreds and 4 hundreds. Write the missing digit.", [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "bar", "rows": [{"top": "? hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]]
+   ]
+  }
  }
 }

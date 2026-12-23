@@ -237,5 +237,256 @@
    "Rashid is correct."
   ],
   "answer": "8 and 16. Yes, Rashid is correct: both answers are even."
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "1 plate has 2 dots. It is 1 group of 2.",
+   "Count the plates, not the dots.",
+   "So we count 1, 2, 3, 4. There are 4 groups of 2."
+  ],
+  "why": "Each plate is one group. We count the groups.",
+  "say": [
+   "Count the plates.",
+   "1, 2, 3, 4.",
+   "There are 4 groups of 2."
+  ],
+  "answer": "There are 4 groups of 2.",
+  "pic": {
+   "fp": "1fta5h5",
+   "see": [
+    ["Look at 1 plate. It has 2 dots. 1 plate is 1 group of 2.", {"k": "own", "marks": [["ring", 2.4, 2, 52, 53]], "crop": [-3, -3, 251, 63]}],
+    ["Touch each plate one time. Count the groups: 1, 2 ...", {"k": "own", "marks": [["t", 28.4, 74, "1", "b", 32], ["t", 91.2, 74, "2", "b", 32]], "crop": [-3, -3, 251, 90]}],
+    ["So count to the last plate. Write how many groups of 2.", {"k": "own", "marks": [["t", 28.4, 74, "1", "b", 32], ["t", 91.2, 74, "2", "b", 32], ["t", 216.8, 74, "?", "b", 32], ["ring", 190.8, 2, 52, 53]], "crop": [-3, -3, 251, 90]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: is 194 a multiple of 2?",
+  "steps": [
+   "194 = 100 + 90 + 4.",
+   "Hundreds and tens always make pairs. Look at the ones.",
+   "The ones digit is 4. 4 ones make 2 pairs. 0 are left over.",
+   "So yes, 194 is a multiple of 2."
+  ],
+  "why": "Hundreds and tens always split into 2s. Only the ones digit can leave 1 over.",
+  "say": [
+   "Look at the ones digit: 4.",
+   "4 is even.",
+   "194 is a multiple of 2."
+  ],
+  "answer": "The ones digit is 4. Yes, 194 is a multiple of 2.",
+  "pic": {
+   "fp": "6vg9qf",
+   "make": [
+    ["Build 194: 1 flat, 9 rods and 4 cubes.", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}]]}],
+    ["1 rod is 10. Take 10 counters. Make pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["cu", [[10, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}],
+    ["0 are left over. A rod always makes pairs. A flat is 10 rods. It makes pairs too.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["grp", 5, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}],
+    ["We only need to check the 4 ones. Put the 4 cubes in pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}], ["t", "4 ones: pairs?", "n", 24]]}]
+   ],
+   "see": [
+    ["Read the number: 194. Point to the ones digit.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}],
+    ["Hundreds and tens always make pairs. Cover them. Look only at the ones.", {"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]]}],
+    ["Draw 1 dot for each one. Make pairs. How many dots are left over?", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}]],
+    ["2 pairs. 0 dots are left over.", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}]],
+    ["So write the ones digit. Then circle Yes or No.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the multiples of 2 to 30 and their ones digits.",
+  "steps": [
+   "Count in 2s and shade: 2, 4, 6, 8, 10.",
+   "Next row: 12, 14, 16, 18, 20.",
+   "Last row: 22, 24, 26, 28, 30.",
+   "Look down each shaded column. The ones digit stays the same.",
+   "So they end in 0, 2, 4, 6 or 8."
+  ],
+  "why": "Every 10 is five 2s, and the pattern starts again in each row.",
+  "say": [
+   "Count in 2s.",
+   "The ones digits repeat.",
+   "0, 2, 4, 6 or 8."
+  ],
+  "answer": "Shade 2, 4, 6 and so on to 30. They end in 0, 2, 4, 6 or 8.",
+  "pic": {
+   "fp": "sm0qr2",
+   "make": [
+    ["Take a 1 to 30 square and see-through counters. Put a counter on 2.", {"k": "own", "marks": [["path", "M39,19 A14,14 0 1 1 67,19 A14,14 0 1 1 39,19", "r"]]}],
+    ["Count on 2 more. 2 + 2 = ?", {"k": "own", "marks": [["path", "M39,19 A14,14 0 1 1 67,19 A14,14 0 1 1 39,19", "r"], ["path", "M53,1 Q87.0,-25 121,1", "g"], ["path", "M110.0,-8 L121,1 L123.0,-12", "g"], ["t", 87.0, -25, "?", "g", 20]], "crop": [-3, -34, 350, 143]}],
+    ["2 + 2 = 4. Put a counter on 4.", {"k": "own", "marks": [["path", "M39,19 A14,14 0 1 1 67,19 A14,14 0 1 1 39,19", "r"], ["path", "M107,19 A14,14 0 1 1 135,19 A14,14 0 1 1 107,19", "r"], ["path", "M53,1 Q87.0,-25 121,1", "g"], ["path", "M110.0,-8 L121,1 L123.0,-12", "g"], ["t", 87.0, -25, "+2", "g", 20]], "crop": [-3, -34, 350, 143]}],
+    ["Keep going to 30: count on 2, put a counter. Look down the columns. What do you see?", {"k": "own", "marks": [["path", "M39,19 A14,14 0 1 1 67,19 A14,14 0 1 1 39,19", "r"], ["path", "M107,19 A14,14 0 1 1 135,19 A14,14 0 1 1 107,19", "r"], ["path", "M175,19 A14,14 0 1 1 203,19 A14,14 0 1 1 175,19", "r"], ["path", "M243,19 A14,14 0 1 1 271,19 A14,14 0 1 1 243,19", "r"], ["path", "M311,19 A14,14 0 1 1 339,19 A14,14 0 1 1 311,19", "r"]], "crop": [-3, -34, 350, 143]}]
+   ],
+   "see": [
+    ["Look at the numbers 1 to 30. There are 10 numbers in each row.", {"k": "own"}],
+    ["Shade 2 and 4. Count on 2 more. 4 + 2 = ?", {"k": "own", "marks": [["fill", 36, 2, 34, 34, "g"], ["fill", 104, 2, 34, 34, "g"], ["path", "M53,1 Q87.0,-25 121,1", "g"], ["path", "M110.0,-8 L121,1 L123.0,-12", "g"], ["t", 87.0, -25, "+2", "g", 20], ["path", "M121,1 Q155.0,-25 189,1", "g"], ["path", "M178.0,-8 L189,1 L191.0,-12", "g"], ["t", 155.0, -25, "?", "g", 20]], "crop": [-3, -34, 350, 143]}],
+    ["4 + 2 = 6. Shade 6.", {"k": "own", "marks": [["fill", 36, 2, 34, 34, "g"], ["fill", 104, 2, 34, 34, "g"], ["fill", 172, 2, 34, 34, "g"], ["path", "M53,1 Q87.0,-25 121,1", "g"], ["path", "M110.0,-8 L121,1 L123.0,-12", "g"], ["t", 87.0, -25, "+2", "g", 20], ["path", "M121,1 Q155.0,-25 189,1", "g"], ["path", "M178.0,-8 L189,1 L191.0,-12", "g"], ["t", 155.0, -25, "+2", "g", 20]], "crop": [-3, -34, 350, 143]}],
+    ["Count on in 2s to the end of the first row. Shade 8 and 10.", {"k": "own", "marks": [["fill", 36, 2, 34, 34, "g"], ["fill", 104, 2, 34, 34, "g"], ["fill", 172, 2, 34, 34, "g"], ["fill", 240, 2, 34, 34, "g"], ["fill", 308, 2, 34, 34, "g"]], "crop": [-3, -34, 350, 143]}],
+    ["Next row: 12. It is under 2. Shade 12 and count on.", {"k": "own", "marks": [["fill", 36, 2, 34, 34, "g"], ["fill", 104, 2, 34, 34, "g"], ["fill", 172, 2, 34, 34, "g"], ["fill", 240, 2, 34, 34, "g"], ["fill", 308, 2, 34, 34, "g"], ["fill", 36, 36, 34, 34, "g"], ["ring", 36, 1, 34, 70]], "crop": [-3, -34, 350, 143]}],
+    ["So shade all the multiples of 2 to 30. Look down each column. Write the ones digits.", {"k": "own", "marks": [["fill", 36, 2, 34, 34, "g"], ["fill", 104, 2, 34, 34, "g"], ["fill", 172, 2, 34, 34, "g"], ["fill", 240, 2, 34, 34, "g"], ["fill", 308, 2, 34, 34, "g"], ["fill", 36, 36, 34, 34, "g"]], "crop": [-3, -34, 350, 143]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the multiples of 2 next to 198.",
+  "steps": [
+   "198 ends in 8. It is a multiple of 2.",
+   "The next one is 2 more. The one before is 2 less.",
+   "Next: 8 ones and 2 ones make a new ten.",
+   "So 198 + 2 = 200 and 198 − 2 = 196."
+  ],
+  "why": "When we count in 2s, each number is 2 more than the one before.",
+  "say": [
+   "2 more than 198 is 200.",
+   "2 less than 198 is 196."
+  ],
+  "answer": "Next: 200. Before: 196.",
+  "pic": {
+   "fp": "1kljrik",
+   "make": [
+    ["Build 198: 1 flat, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 1, 9, 8, {"lab": "198"}]]}],
+    ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 1, 9, 8, {"lab": "198"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}],
+    ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 1, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}],
+    ["Start again with 198. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 1, 9, 8, {"x": [0, 0, 2], "lab": "198 − 2 = ?"}]]}]
+   ],
+   "see": [
+    ["Read the number: 198. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}],
+    ["Find 198 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 192, "hi": 204, "step": 1, "lab": [192, 194, 198, 202, 204], "pts": [[198, "198", "b"]]}]],
+    ["Next: jump 2 on. 198 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 192, "hi": 204, "step": 1, "lab": [192, 194, 198, 202, 204], "pts": [[198, "198", "b"]], "jumps": [[198, 200, "+2"]], "ask": [200]}]],
+    ["Before: jump 2 back. 198 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 192, "hi": 204, "step": 1, "lab": [192, 194, 198, 202, 204], "pts": [[198, "198", "b"]], "jumps": [[198, 196, "−2"]], "ask": [196]}]],
+    ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 192, "hi": 204, "step": 1, "lab": [192, 194, 198, 202, 204], "pts": [[198, "198", "b"]], "jumps": [[198, 200, "+2"], [198, 196, "−2"]], "ask": [196, 200]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which numbers are even and which are odd?",
+  "steps": [
+   "Even numbers end in 0, 2, 4, 6 or 8.",
+   "52 ends in 2. 772 ends in 2. 200 ends in 0.",
+   "Odd numbers end in 1, 3, 5, 7 or 9.",
+   "9 ends in 9. 39 ends in 9. 261 ends in 1.",
+   "So even: 52, 772, 200. Odd: 9, 39, 261."
+  ],
+  "why": "An odd number has 1 left over when we make pairs. The ones digit shows it.",
+  "say": [
+   "Look at the ones digit.",
+   "52, 772 and 200 are even.",
+   "9, 39 and 261 are odd."
+  ],
+  "answer": "Even: 52, 772, 200. Odd: 9, 39, 261.",
+  "pic": {
+   "fp": "rhh76r",
+   "make": [
+    ["Write each number on a card. Point to the ones digit of each card.", {"k": "cards", "items": ["52", "9", "772", "200", "39", "261"], "w": 6}],
+    ["Take 52. The ones digit is 2. Take 2 counters. Then take 9 counters for 9.", {"k": "gk", "p": [["col", ["row", ["t", "52:", "n", 28], ["cu", [[2, "r"]], {"per": 11}]], ["row", ["t", "  9:", "n", 28], ["cu", [[9, "r"]], {"per": 11}]]]]}],
+    ["Put the counters in pairs. Which number has 1 left over?", {"k": "gk", "p": [["col", ["row", ["t", "52:", "n", 28], ["cu", [[2, "r"]], {"per": 11}]], ["row", ["t", "  9:", "n", 28], ["cu", [[9, "r"]], {"per": 11}]]], ["t", "1 left over: ?", "n", 24]]}],
+    ["9 has 1 left over. It is odd. 52 has 0 left over. It is even.", {"k": "gk", "p": [["col", ["row", ["t", "52:", "n", 28], ["grp", 1, 2, {"k": "ring"}]], ["row", ["t", "  9:", "n", 28], ["grp", 4, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]]]]}],
+    ["Do the same for the ones digits of 772, 200, 39 and 261.", {"k": "cards", "items": ["52", "9", "772", "200", "39", "261"], "w": 6, "dim": [0, 1]}]
+   ],
+   "see": [
+    ["Look at the table. It has a row for even and a row for odd.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["52", "9", "772", "200", "39", "261"], "w": 6}]],
+    ["Learn the ones digits. Even numbers make pairs. Odd numbers have 1 left over.", {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}],
+    ["Write the numbers in a chart. Look at the ones column.", {"k": "pv", "cols": "H T O", "rows": ["52", "9", "772", "200", "39", "261"], "hl": ["O"]}],
+    ["Look at 39. The 3 is in the tens. Which digit do we check?", [{"k": "pv", "cols": "H T O", "rows": ["39"], "hl": ["O"]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]],
+    ["We check the ones digit, 9. Find 9 in the list.", [{"k": "pv", "cols": "H T O", "rows": ["39"], "hl": ["O"], "ring": [[0, "O"]]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]],
+    ["So check each number. Write it in the even row or the odd row.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["52", "9", "772", "200", "39", "261"], "w": 6}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: which numbers are multiples of 2?",
+  "steps": [
+   "Multiples of 2 end in 0, 2, 4, 6 or 8.",
+   "38 ends in 8. 102 ends in 2. 636 ends in 6.",
+   "23 ends in 3. 249 ends in 9. 47 ends in 7.",
+   "So circle 38, 102 and 636."
+  ],
+  "why": "Hundreds and tens always make pairs. Only the ones can leave 1 over.",
+  "say": [
+   "Look at the ones digit.",
+   "38, 102 and 636 are even.",
+   "They are multiples of 2."
+  ],
+  "answer": "The multiples of 2 are 38, 102 and 636.",
+  "pic": {
+   "fp": "k2c2ya",
+   "make": [
+    ["Take 38 and 23. Take counters for the ones: 8 and 3.", {"k": "gk", "p": [["col", ["row", ["t", "38:", "n", 28], ["cu", [[8, "r"]], {"per": 11}]], ["row", ["t", "23:", "n", 28], ["cu", [[3, "r"]], {"per": 11}]]]]}],
+    ["Put the counters in pairs. Which number has 1 left over?", {"k": "gk", "p": [["col", ["row", ["t", "38:", "n", 28], ["cu", [[8, "r"]], {"per": 11}]], ["row", ["t", "23:", "n", 28], ["cu", [[3, "r"]], {"per": 11}]]], ["t", "1 left over: ?", "n", 24]]}],
+    ["23 has 1 left over. 38 has 0 left over. It is a multiple of 2.", {"k": "gk", "p": [["col", ["row", ["t", "38:", "n", 28], ["grp", 4, 2, {"k": "ring"}]], ["row", ["t", "23:", "n", 28], ["grp", 1, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]]]]}],
+    ["Do the same for the ones digits of 102, 249, 636 and 47.", {"k": "cards", "items": ["102", "249", "636", "47"]}]
+   ],
+   "see": [
+    ["Read the 6 numbers. We look for multiples of 2.", {"k": "own"}],
+    ["Top row: point to each ones digit.", {"k": "own", "marks": [["line", 36.0, 42.6, 47.7, 42.6, "r"], ["line", 114.0, 42.6, 125.7, 42.6, "r"], ["line", 197.9, 42.6, 209.6, 42.6, "r"]]}],
+    ["Bottom row: point to each ones digit.", {"k": "own", "marks": [["line", 41.9, 102.6, 53.6, 102.6, "r"], ["line", 119.9, 102.6, 131.6, 102.6, "r"], ["line", 192.0, 102.6, 203.7, 102.6, "r"]]}],
+    ["Look at 249. Check only the ones digit: 9. Make pairs. How many are left over?", [{"k": "own", "marks": [["ring", 1, 61, 70, 52]], "h": 170}, {"k": "gk", "p": [["cu", [[9, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}]],
+    ["4 pairs. 1 is left over. 249 is not a multiple of 2.", [{"k": "own", "marks": [["ring", 1, 61, 70, 52]], "h": 170}, {"k": "gk", "p": [["row", ["grp", 4, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]], ["t", "left over: 1", "n", 24]]}]],
+    ["So check each ones digit. Circle the numbers that end in 0, 2, 4, 6 or 8.", {"k": "own", "marks": [["line", 36.0, 42.6, 47.7, 42.6, "r"], ["line", 114.0, 42.6, 125.7, 42.6, "r"], ["line", 197.9, 42.6, 209.6, 42.6, "r"], ["line", 41.9, 102.6, 53.6, 102.6, "r"], ["line", 119.9, 102.6, 131.6, 102.6, "r"], ["line", 192.0, 102.6, 203.7, 102.6, "r"]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 2, and how many altogether.",
+  "steps": [
+   "Count the plates. Each plate is 1 group.",
+   "There are 3 plates in each row, and 2 rows.",
+   "Count in 2s, one number for each plate: 2, 4, 6, 8, 10 ...",
+   "So there are 6 groups of 2. 6 × 2 = 12."
+  ],
+  "why": "6 × 2 means 6 groups of 2.",
+  "say": [
+   "6 groups of 2.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "There are 6 groups of 2. 6 × 2 = 12.",
+  "pic": {
+   "fp": "53lpfn",
+   "make": [
+    ["Put out plates like the picture. Put 2 counters on each plate.", {"k": "own", "h": 250}],
+    ["Count the plates: 1, 2 ... This tells how many groups. Keep going.", {"k": "own", "marks": [["t", 35.3, -22, "1", "b", 30], ["t", 111.9, -22, "2", "b", 30], ["t", 188.5, 169, "?", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["Now count the counters in 2s. 2 plates: 2 + 2 = ?", {"k": "own", "marks": [["ring", 1.2999999999999972, 1.2999999999999972, 68, 68], ["ring", 77.9, 1.2999999999999972, 68, 68], ["t", 35.3, -22, "2", "b", 30], ["t", 111.9, -22, "?", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["2 + 2 = 4. Count on 2 for each plate. How many counters are there?", {"k": "own", "marks": [["t", 35.3, -22, "2", "b", 30], ["t", 111.9, -22, "4", "b", 30], ["t", 188.5, 169, "?", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}]
+   ],
+   "see": [
+    ["Look at 1 plate. It has 2 counters. It is 1 group of 2.", {"k": "own", "marks": [["ring", 1.2999999999999972, 1.2999999999999972, 68, 68]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["Count the groups in the top row. How many groups?", {"k": "own", "marks": [["ring", 1.2999999999999972, 1.2999999999999972, 68, 68], ["ring", 77.9, 1.2999999999999972, 68, 68], ["ring", 154.5, 1.2999999999999972, 68, 68], ["t", 35.3, -22, "1", "b", 30], ["t", 111.9, -22, "2", "b", 30], ["t", 188.5, -22, "?", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["3 groups in the top row. 3 groups of 2: 2 + 2 + 2 = ?", {"k": "own", "marks": [["ring", 1.2999999999999972, 1.2999999999999972, 68, 68], ["ring", 77.9, 1.2999999999999972, 68, 68], ["ring", 154.5, 1.2999999999999972, 68, 68], ["t", 35.3, -22, "2", "b", 30], ["t", 111.9, -22, "2", "b", 30], ["t", 188.5, -22, "2", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["2 + 2 + 2 = 6. There are 6 counters in the top row.", {"k": "own", "marks": [["ring", 1.2999999999999972, 1.2999999999999972, 68, 68], ["ring", 77.9, 1.2999999999999972, 68, 68], ["ring", 154.5, 1.2999999999999972, 68, 68], ["t", 35.3, -22, "2", "b", 30], ["t", 111.9, -22, "4", "b", 30], ["t", 188.5, -22, "6", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}],
+    ["So count all the groups. Count on in 2s from 6. Write the numbers.", [{"k": "own", "marks": [["t", 35.3, -22, "2", "b", 30], ["t", 111.9, -22, "4", "b", 30], ["t", 188.5, -22, "6", "b", 30], ["t", 188.5, 169, "?", "b", 30]], "crop": [-3, -46, 230, 240], "h": 300}, {"k": "eq", "rows": ["? × 2 = ?"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 354 a multiple of 2?",
+  "steps": [
+   "Hundreds and tens always make pairs. Look at the ones.",
+   "The ones digit is 4.",
+   "4 ones make 2 pairs. 0 are left over. 4 is even.",
+   "So yes, 354 is a multiple of 2."
+  ],
+  "why": "Only the ones digit can leave 1 over. 4 leaves 0 over.",
+  "say": [
+   "The ones digit is 4.",
+   "4 is even.",
+   "354 is a multiple of 2."
+  ],
+  "answer": "The ones digit is 4. Yes, 354 is a multiple of 2 because 4 is even.",
+  "pic": {
+   "fp": "p77198",
+   "make": [
+    ["Build 354: 3 flats, 5 rods and 4 cubes.", {"k": "gk", "p": [["b10", 3, 5, 4, {"lab": "354"}]]}],
+    ["1 rod is 10. Take 10 counters. Make pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["cu", [[10, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}],
+    ["0 are left over. Rods and flats always make pairs.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["grp", 5, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}],
+    ["Now put the 4 loose cubes in pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 3, 5, 4, {"lab": "354"}], ["t", "4 ones: pairs?", "n", 24]]}]
+   ],
+   "see": [
+    ["Read the number: 354. Point to the ones digit.", {"k": "own", "marks": [["line", 68.9, 53.6, 80.6, 53.6, "r"]], "h": 200}],
+    ["Hundreds and tens always make pairs. Draw a dot for each one. How many dots are left over?", [{"k": "own", "marks": [["line", 68.9, 53.6, 80.6, 53.6, "r"]], "h": 140}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}]],
+    ["2 pairs. 0 dots are left over.", [{"k": "own", "marks": [["line", 68.9, 53.6, 80.6, 53.6, "r"]], "h": 140}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}]],
+    ["So write the ones digit. Circle Yes or No. Say how you know.", [{"k": "own", "h": 140}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

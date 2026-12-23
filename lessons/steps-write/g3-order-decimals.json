@@ -221,24 +221,59 @@
    "Smallest first."
   ],
   "answer": "From smallest to greatest: 0.3, 0.8, 1.1, 1.4.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "1yt18wy",
+   "make": [
+    ["Make a floor number line from 0 to 2. Each small step is 1 tenth. Put card A on its mark.", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"]]}],
+    ["Start at 0. Walk to A. How many tenths do you count?", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"]], "jumps": [[0, 0.3, "? tenths"]]}],
+    ["You count 3 tenths. A is 0.3.", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 0.3, 1, 2], "pts": [[0.3, "A", "r"]], "jumps": [[0, 0.3, "3 tenths"]]}],
+    ["Put cards B, C and D on their marks. Walk to each one. Which card is first on the left?", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"], [1.4, "B", "r"], [0.8, "C", "r"], [1.1, "D", "r"]]}]
+   ],
+   "see": [
+    ["Look at A, B, C and D on the line. Ascending order means smallest first.", {"k": "own"}],
+    ["Look at C. It is 2 tenths before 1. What number is C?", {"k": "own", "marks": [["ring", 271, 20, 34, 72], ["t", 288, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["C is 0.8.", {"k": "own", "marks": [["ring", 271, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["Look at D. It is 1 tenth after 1. What number is D?", {"k": "own", "marks": [["ring", 364, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["D is 1.1.", {"k": "own", "marks": [["ring", 364, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["Read A and B the same way. Count the tenths after 0 and after 1.", {"k": "own", "marks": [["ring", 116, 20, 34, 72], ["ring", 457, 20, 34, 72], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["So start at the left. Write the 4 numbers in order, smallest first.", {"k": "own", "marks": [["arrow", 60, 128, 640, 128, "b"], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 164]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We decide: is Nouf's ascending order right?",
   "steps": [
    "Compare the ones first: only 1.56 has 1 one.",
-   "1.56 is the greatest, so it goes last.",
-   "Tenths of the rest: 0, 3 and 9.",
-   "So No. The order is 0.07, 0.36, 0.98, 1.56."
+   "1.56 is the greatest number. It goes last.",
+   "Look at the tenths of the other numbers: 0, 3 and 9.",
+   "So circle No. The order is 0.07, 0.36, 0.98, 1.56."
   ],
-  "why": "Nouf forgot the ones. 1.56 has 1 one, so it is the greatest.",
+  "why": "Nouf did not compare the ones. 1.56 has 1 one, so it is the greatest.",
   "say": [
    "Compare the ones first.",
    "1.56 goes last.",
    "Nouf is not right."
   ],
   "answer": "No. The correct order is 0.07, 0.36, 0.98, 1.56.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "pic": {
+   "fp": "vqae5a",
+   "make": [
+    ["Build Nouf's 4 numbers with counters. Keep Nouf's order: 0.07, 0.36, 1.56, 0.98.", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}]}],
+    ["Look at the ones counters. Which number has a one?", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}], "hl": ["O"]}],
+    ["Only 1.56 has 1 one. It is the greatest number.", [{"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}], "hl": ["O"]}, {"k": "cards", "items": ["0.07", "0.36", "1.56", "0.98"], "now": [2]}]],
+    ["Is the greatest number at the end? Put the 4 cards in ascending order.", {"k": "cards", "items": ["0.07", "0.36", "1.56", "0.98"], "now": [2]}]
+   ],
+   "see": [
+    ["Read Nouf's numbers. Ascending order means smallest first.", {"k": "own"}],
+    ["Write the numbers in a chart. Look at the ones. Which number is the greatest?", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"]}],
+    ["1.56 has 1 one. The others have 0 ones. 1.56 is the greatest.", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]}],
+    ["Look at the other 3 numbers. Compare the tenths. Which number is the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"]}],
+    ["0 tenths is less than 3 tenths and 9 tenths. 0.07 is the smallest.", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"], "ring": [[0, "t"]]}],
+    ["Look at Nouf's order again. Where is 1.56? Where should the greatest number go?", {"k": "own", "marks": [["ring", 11, 48, 42, 20]]}],
+    ["So circle Yes or No. Then write the 4 numbers, smallest first.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: < or > between 3.2, 3.8 and 3.9, and the order.",

@@ -367,5 +367,31 @@
    "8 is even."
   ],
   "answer": "3 + 5 = 8, and 8 is even."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "Start with the greatest coin: 10.",
+   "10 + 10 = 20.",
+   "20 + 5 = 25.",
+   "So 25 + 1 = 26. There are 26 dirhams."
+  ],
+  "why": "We start with the greatest coin and count on.",
+  "say": [
+   "10, 20, 25.",
+   "One more is 26.",
+   "26 dirhams."
+  ],
+  "answer": "There are 26 dirhams.",
+  "pic": {
+   "fp": "10dtd6a",
+   "see": [
+    ["Look at the 4 coins. Read each number.", {"k": "own"}],
+    ["Start with 10. Count on 10 more. 10 + 10 = ?", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}],
+    ["10 + 10 = 20. Now 5 more. 20 + 5 = ?", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}],
+    ["20 + 5 = 25. Now look at the last coin.", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "25", "n", 26]], "crop": [-4, -4, 278, 112]}],
+    ["So count on 1 more. Write how many dirhams.", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "25", "n", 26], ["t", 239, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}]
+   ]
+  }
  }
 }

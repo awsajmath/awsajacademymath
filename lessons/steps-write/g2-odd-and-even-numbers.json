@@ -330,5 +330,93 @@
    "14 = 7 + 7."
   ],
   "answer": "The number is 14. 14 = 7 + 7."
+ },
+ "pre-2": {
+  "goal": "We decide: are the 2 groups equal?",
+  "steps": [
+   "Count the first group. There are 3 counters.",
+   "Count the second group. There are 3 counters.",
+   "Match the counters in pairs. No counter is left over.",
+   "So 3 = 3. Yes, the groups are equal."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "3 and 3.",
+   "The same number.",
+   "The groups are equal."
+  ],
+  "answer": "Yes, the 2 groups are equal. 3 and 3 are the same.",
+  "pic": {
+   "fp": "675sji",
+   "see": [
+    ["Look at the 2 groups. There are 3 counters in each box.", {"k": "own", "marks": [["t", 73, 20, "3", "r", 30], ["t", 237, 20, "3", "r", 30]]}],
+    ["Put the second group under the first group. Look for partners.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[3, "b"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]}]],
+    ["So look at the 2 rows. Does every counter have a partner? Write Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[3, "b"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the even numbers from 0 to 20.",
+  "steps": [
+   "Count in 2s. Each number is 2 more.",
+   "Start at 0: 0, 2, 4.",
+   "Keep adding 2 to fill the empty boxes.",
+   "Look at the last digit of each number.",
+   "So write 6, 10, 14, 16, 20. Even numbers end in 0, 2, 4, 6, 8."
+  ],
+  "why": "We start at 0 and count in 2s, and every number is even.",
+  "say": [
+   "Count in 2s.",
+   "0, 2, 4, 6, 8.",
+   "Even numbers end like this."
+  ],
+  "answer": "The missing numbers are 6, 10, 14, 16, 20. Even numbers end in 0, 2, 4, 6, 8.",
+  "pic": {
+   "fp": "12hgqkr",
+   "make": [
+    ["Stand on 0 on a floor number line. Jump 2. Jump 2 again.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 2, 4], "jumps": [[0, 2, "+2"], [2, 4, "+2"]]}],
+    ["Jump 2 more from 4. Say the number you land on.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 2, 4], "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]], "ask": [6]}],
+    ["Keep jumping in 2s to 20. Say each number.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 2, 4, 8, 12, 18], "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]], "ask": [6, 10, 14, 16, 20]}]
+   ],
+   "see": [
+    ["Read the numbers: 0, 2, 4, ... Some boxes are empty.", {"k": "own", "marks": [["t", 212, 28, "?", "r", 34], ["t", 332, 28, "?", "r", 34], ["t", 92, 90, "?", "r", 34], ["t", 152, 90, "?", "r", 34], ["t", 272, 90, "?", "r", 34]]}],
+    ["Look at 0, 2 and 4. How many more is each number?", [{"k": "own", "marks": [["path", "M4,4 h56 v48 h-56 Z", "r"], ["path", "M64,4 h56 v48 h-56 Z", "r"], ["path", "M124,4 h56 v48 h-56 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["0 + ? = 2", "2 + ? = 4"]}]],
+    ["Each number is 2 more. We count in 2s.", [{"k": "own", "marks": [["path", "M4,4 h56 v48 h-56 Z", "r"], ["path", "M64,4 h56 v48 h-56 Z", "r"], ["path", "M124,4 h56 v48 h-56 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["0 + 2 = 2", "2 + 2 = 4"]}]],
+    ["For each empty box, add 2 to the number before it. Start here.", [{"k": "own", "marks": [["path", "M124,4 h56 v48 h-56 Z", "g"], ["path", "M184,4 h56 v48 h-56 Z", "r"], ["t", 212, 28, "?", "r", 34], ["t", 332, 28, "?", "r", 34], ["t", 92, 90, "?", "r", 34], ["t", 152, 90, "?", "r", 34], ["t", 272, 90, "?", "r", 34]], "h": 200}, {"k": "eq", "rows": ["4 + 2 = ?"]}]],
+    ["Look at the last digit of each number: 0, 2, 4, 8, 2, 8.", {"k": "own", "marks": [["line", 25, 44, 39, 44, "g"], ["line", 85, 44, 99, 44, "g"], ["line", 145, 44, 159, 44, "g"], ["line", 265, 44, 279, 44, "g"], ["line", 30.5, 106, 44.5, 106, "g"], ["line", 210.5, 106, 224.5, 106, "g"], ["t", 212, 28, "?", "r", 34], ["t", 332, 28, "?", "r", 34], ["t", 92, 90, "?", "r", 34], ["t", 152, 90, "?", "r", 34], ["t", 272, 90, "?", "r", 34]]}],
+    ["So fill in the empty boxes. Then write all the last digits you see.", {"k": "own", "marks": [["t", 212, 28, "?", "r", 34], ["t", 332, 28, "?", "r", 34], ["t", 92, 90, "?", "r", 34], ["t", 152, 90, "?", "r", 34], ["t", 272, 90, "?", "r", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: Saad says 13 is even. Is Saad correct?",
+  "steps": [
+   "Saad says 13 = 6 + 7.",
+   "6 and 7 are not equal parts.",
+   "Make pairs with 13. There are 6 pairs and 1 left over.",
+   "So circle No. 13 is odd."
+  ],
+  "why": "An even number makes 2 equal parts. Nothing is left over.",
+  "say": [
+   "6 and 7 are not equal.",
+   "1 is left over.",
+   "13 is odd."
+  ],
+  "answer": "No, Saad is not correct. 13 is odd: 6 pairs and 1 left over.",
+  "pic": {
+   "fp": "10gumsc",
+   "make": [
+    ["Take 13 cubes.", {"k": "arr", "r": 1, "c": 13, "as": "cube"}],
+    ["Make 2 towers, as Saad says: 6 cubes and 7 cubes. Are they the same length?", {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "6"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "7"}]}],
+    ["Now take 13 counters. Put them in pairs. Does every counter have a partner?", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}], ["cu", [[6, "r"], [1, "e"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Read what Saad says. Point to 6 + 7.", {"k": "own", "marks": [["path", "M74,81 H146 V113 H74 Z", "r"]]}],
+    ["Draw 6 dots. Draw 7 dots under them. Are the 2 parts equal?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11}], ["cu", [[7, "r"]], {"per": 11}]]]}]],
+    ["Now make pairs with all 13 dots. Count the pairs.", [{"k": "own", "h": 130}, {"k": "grp", "n": 6, "each": 2, "left": 1, "names": ["?", "?", "?", "?", "?", "?"]}]],
+    ["There are 6 pairs. Look at the dot at the end.", [{"k": "own", "h": 130}, {"k": "grp", "n": 6, "each": 2, "left": 1, "names": ["1", "2", "3", "4", "5", "6"]}]],
+    ["So does every dot have a partner? Circle Yes or No. Circle odd or even.", [{"k": "grp", "n": 6, "each": 2, "left": 1, "names": ["1", "2", "3", "4", "5", "6"]}, {"k": "cards", "items": ["Yes", "No", "odd", "even"]}]]
+   ]
+  }
  }
 }

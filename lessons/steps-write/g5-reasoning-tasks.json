@@ -65,157 +65,17 @@
   "pic": {
    "fp": "1wo54b0",
    "make": [
-    [
-     "Make 3.4 with counters: 3 ones and 4 tenths.",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "cnt": [
-       {
-        "O": 3,
-        "t": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Now make Khadija's 3.40. It has 0 hundredths. Did the counters change?",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "cnt": [
-       {
-        "O": 3,
-        "t": 4
-       },
-       {
-        "O": 3,
-        "t": 4
-       }
-      ]
-     }
-    ],
-    [
-     "× 10 means 10 of each counter. 10 tenths make 1 one.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O . t h",
-       "cnt": [
-        {
-         "t": 10
-        }
-       ],
-       "gone": {
-        "t": 10
-       }
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 tenths = 1 one"
-       ]
-      }
-     ]
-    ],
-    [
-     "10 ones make 1 ten. Each counter becomes worth 10 times as much.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O . t h",
-       "cnt": [
-        {
-         "O": 10
-        }
-       ],
-       "gone": {
-        "O": 10
-       }
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 ones = 1 ten"
-       ]
-      }
-     ]
-    ]
+    ["Make 3.4 with counters: 3 ones and 4 tenths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 3, "t": 4}]}],
+    ["Now make Khadija's 3.40. It has 0 hundredths. Did the counters change?", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 3, "t": 4}, {"O": 3, "t": 4}]}],
+    ["× 10 means 10 of each counter. 10 tenths make 1 one.", [{"k": "pv", "cols": "T O . t h", "cnt": [{"t": 10}], "gone": {"t": 10}}, {"k": "eq", "rows": ["10 tenths = 1 one"]}]],
+    ["10 ones make 1 ten. Each counter becomes worth 10 times as much.", [{"k": "pv", "cols": "T O . t h", "cnt": [{"O": 10}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]]
    ],
    "see": [
-    [
-     "Write 3.4 in the chart.",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "rows": [
-       "3.4",
-       ""
-      ]
-     }
-    ],
-    [
-     "Write Khadija's 3.40 under it. The 3 and the 4 did not move.",
-     {
-      "+": 1,
-      "rows": [
-       "3.4",
-       "3.40"
-      ],
-      "ring": [
-       [
-        1,
-        "O"
-       ],
-       [
-        1,
-        "t"
-       ]
-      ]
-     }
-    ],
-    [
-     "× 10: each digit moves 1 place left. 3 ones become 3 tens.",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "rows": [
-       "3.4",
-       "??"
-      ],
-      "hl": [
-       "T"
-      ]
-     }
-    ],
-    [
-     "4 tenths become 4 ones.",
-     {
-      "+": 1,
-      "hl": [
-       "O"
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Then write 3.4 × 10.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O . t h",
-       "rows": [
-        "3.4",
-        "??"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3.4 × 10 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Write 3.4 in the chart.", {"k": "pv", "cols": "T O . t h", "rows": ["3.4", ""]}],
+    ["Write Khadija's 3.40 under it. The 3 and the 4 did not move.", {"+": 1, "rows": ["3.4", "3.40"], "ring": [[1, "O"], [1, "t"]]}],
+    ["× 10: each digit moves 1 place left. 3 ones become 3 tens.", {"k": "pv", "cols": "T O . t h", "rows": ["3.4", "??"], "hl": ["T"]}],
+    ["4 tenths become 4 ones.", {"+": 1, "hl": ["O"]}],
+    ["So circle True or False. Then write 3.4 × 10.", [{"k": "pv", "cols": "T O . t h", "rows": ["3.4", "??"]}, {"k": "eq", "rows": ["3.4 × 10 = ?"]}]]
    ]
   }
  },
@@ -253,124 +113,16 @@
   "pic": {
    "fp": "1wwj011",
    "make": [
-    [
-     "Shade 0.25 on a hundred square. That is 25 hundredths: 25 squares.",
-     {
-      "k": "sq100",
-      "n": [
-       25,
-       0
-      ],
-      "names": [
-       "0.25",
-       "0.3"
-      ]
-     }
-    ],
-    [
-     "Shade 0.3 on another one. That is 3 tenths: 3 full columns.",
-     {
-      "+": 1,
-      "n": [
-       25,
-       30
-      ]
-     }
-    ],
-    [
-     "Count the squares: 25 and 30. Which amount covers more?",
-     {
-      "+": 1,
-      "n": [
-       25,
-       30
-      ],
-      "names": [
-       "25 squares",
-       "30 squares"
-      ]
-     }
-    ]
+    ["Shade 0.25 on a hundred square. That is 25 hundredths: 25 squares.", {"k": "sq100", "n": [25, 0], "names": ["0.25", "0.3"]}],
+    ["Shade 0.3 on another one. That is 3 tenths: 3 full columns.", {"+": 1, "n": [25, 30]}],
+    ["Count the squares: 25 and 30. Which amount covers more?", {"+": 1, "n": [25, 30], "names": ["25 squares", "30 squares"]}]
    ],
    "see": [
-    [
-     "Write 0.25 and 0.3 in the chart. Line up the decimal points.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.25",
-       "0.3"
-      ]
-     }
-    ],
-    [
-     "3 tenths are 30 hundredths. Write 0.3 as 0.30.",
-     {
-      "+": 1,
-      "rows": [
-       "0.25",
-       "0.30"
-      ],
-      "ring": [
-       [
-        1,
-        "h"
-       ]
-      ]
-     }
-    ],
-    [
-     "Compare the tenths first: 2 tenths and 3 tenths.",
-     {
-      "+": 1,
-      "rows": [
-       "0.25",
-       "0.30"
-      ],
-      "hl": [
-       "t"
-      ],
-      "ring": []
-     }
-    ],
-    [
-     "Put both numbers on a line. Which one is further to the right?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 0.5,
-      "step": 0.05,
-      "lab": 0.1,
-      "fmt": "d1",
-      "pts": [
-       [
-        0.25,
-        "0.25",
-        "r"
-       ],
-       [
-        0.3,
-        "0.30",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So is Eman right? Circle True or False. Write why.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.25",
-       "0.30"
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ]
+    ["Write 0.25 and 0.3 in the chart. Line up the decimal points.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.3"]}],
+    ["3 tenths are 30 hundredths. Write 0.3 as 0.30.", {"+": 1, "rows": ["0.25", "0.30"], "ring": [[1, "h"]]}],
+    ["Compare the tenths first: 2 tenths and 3 tenths.", {"+": 1, "rows": ["0.25", "0.30"], "hl": ["t"], "ring": []}],
+    ["Put both numbers on a line. Which one is further to the right?", {"k": "line", "lo": 0, "hi": 0.5, "step": 0.05, "lab": 0.1, "fmt": "d1", "pts": [[0.25, "0.25", "r"], [0.3, "0.30", "g"]]}],
+    ["So is Eman right? Circle True or False. Write why.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.30"], "hl": ["t"]}]
    ]
   }
  },
@@ -440,11 +192,10 @@
  "ido-0": {
   "goal": "We decide: is the sum of 2 odd numbers always, sometimes or never even?",
   "steps": [
-   "An odd number is pairs and 1 left over.",
-   "3 + 5 = 8. 8 is even.",
-   "7 + 9 = 16. 16 is even.",
+   "Each odd number is pairs and 1 left over.",
    "The 2 left over ones make a new pair. Nothing is left over.",
-   "So circle always."
+   "Test: 3 + 5 = 8 and 7 + 9 = 16. 8 and 16 are even.",
+   "So circle always. The sum of 2 odd numbers is always even."
   ],
   "why": "2 left over ones always make 1 more pair.",
   "say": [
@@ -456,197 +207,23 @@
   "pic": {
    "fp": "a4hxwb",
    "make": [
-    [
-     "Put 3 counters in pairs. 1 counter is left over.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 2,
-      "on": 3
-     }
-    ],
-    [
-     "Put 5 counters in pairs. 1 counter is left over too.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 2,
-       "on": 3
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 3,
-       "on": 5,
-       "c1": "b"
-      }
-     ]
-    ],
-    [
-     "Push them together. The 2 left over counters make a new pair.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 4,
-      "hc": [
-       1
-      ]
-     }
-    ],
-    [
-     "Do the same with 7 and 9. Is any counter left over?",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 8,
-      "hc": [
-       3
-      ]
-     }
-    ]
+    ["Put 3 counters in pairs. 1 counter is left over.", {"k": "arr", "r": 2, "c": 2, "on": 3}],
+    ["Put 5 counters in pairs. 1 counter is left over too.", [{"k": "arr", "r": 2, "c": 2, "on": 3}, {"k": "arr", "r": 2, "c": 3, "on": 5, "c1": "b"}]],
+    ["Push them together. The 2 left over counters make a new pair.", {"k": "arr", "r": 2, "c": 4, "hc": [1]}],
+    ["Do the same with 7 and 9. Is any counter left over?", {"k": "arr", "r": 2, "c": 8, "hc": [3]}]
    ],
    "see": [
-    [
-     "Draw any odd number as a bar. It is pairs and 1 left over.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "odd",
-        "parts": [
-         [
-          8,
-          "pairs",
-          "o"
-         ],
-         [
-          1,
-          "1",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw another odd number. It has 1 left over too.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "odd",
-        "parts": [
-         [
-          8,
-          "pairs",
-          "o"
-         ],
-         [
-          1,
-          "1",
-          "y"
-         ]
-        ]
-       },
-       {
-        "lab": "odd",
-        "parts": [
-         [
-          1,
-          "1",
-          "y"
-         ],
-         [
-          6,
-          "pairs",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Join them. 1 and 1 make a new pair. Is anything left over?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "sum",
-        "parts": [
-         [
-          8,
-          "pairs",
-          "o"
-         ],
-         [
-          1,
-          "1",
-          "y"
-         ],
-         [
-          1,
-          "1",
-          "y"
-         ],
-         [
-          6,
-          "pairs",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          2,
-          "new pair"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Test some sums. Are the sums even or odd?",
-     {
-      "k": "tab",
-      "head": [
-       "odd",
-       "odd",
-       "sum"
-      ],
-      "rows": [
-       [
-        "3",
-        "5",
-        "8"
-       ],
-       [
-        "7",
-        "9",
-        "16"
-       ],
-       [
-        "1",
-        "11",
-        "12"
-       ]
-      ]
-     }
-    ],
-    [
-     "So is the sum of 2 odd numbers always, sometimes or never even? Circle a word.",
-     {
-      "k": "cards",
-      "items": [
-       "always",
-       "sometimes",
-       "never"
-      ]
-     }
-    ]
+    ["Draw any odd number as a bar. It is pairs and 1 left over.", {"k": "bar", "rows": [{"lab": "odd", "parts": [[8, "pairs", "o"], [1, "1", "y"]]}]}],
+    ["Draw another odd number. It has 1 left over too.", {"k": "bar", "rows": [{"lab": "odd", "parts": [[8, "pairs", "o"], [1, "1", "y"]]}, {"lab": "odd", "parts": [[1, "1", "y"], [6, "pairs", "g"]]}]}],
+    ["Join them. 1 and 1 make a new pair. Is anything left over?", {"k": "bar", "rows": [{"lab": "sum", "parts": [[8, "pairs", "o"], [1, "1", "y"], [1, "1", "y"], [6, "pairs", "g"]], "under": [[1, 2, "new pair"]]}]}],
+    ["Test some sums. Are the sums even or odd?", {"k": "tab", "head": ["odd", "odd", "sum"], "rows": [["3", "5", "8"], ["7", "9", "16"], ["1", "11", "12"]]}],
+    ["So is the sum of 2 odd numbers always, sometimes or never even? Circle a word.", {"k": "cards", "items": ["always", "sometimes", "never"]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -668,126 +245,17 @@
   "pic": {
    "fp": "dv8k0i",
    "make": [
-    [
-     "Make a row of 6 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 6,
-      "as": "cube"
-     }
-    ],
-    [
-     "6 × 2 is 2 rows of 6. That is 12 cubes. It is bigger.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 6,
-      "as": "cube"
-     }
-    ],
-    [
-     "6 × 1 is 1 row of 6. How many cubes now? Is it bigger?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 6,
-      "as": "cube"
-     }
-    ],
-    [
-     "6 × 0.5 is half of the row. That is 3 cubes. Is it bigger?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 6,
-      "as": "cube",
-      "on": 3
-     }
-    ]
+    ["Make a row of 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
+    ["6 × 2 is 2 rows of 6. That is 12 cubes. It is bigger.", {"k": "arr", "r": 2, "c": 6, "as": "cube"}],
+    ["6 × 1 is 1 row of 6. How many cubes now? Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
+    ["6 × 0.5 is half of the row. That is 3 cubes. Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube", "on": 3}]
    ],
    "see": [
-    [
-     "Mark 6 on a number line. We multiply 6 by different numbers.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 12,
-      "step": 1,
-      "pts": [
-       [
-        6,
-        "start",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "6 × 2 = 12. The product is to the right of 6. It is bigger.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        6,
-        12,
-        "× 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "6 × 1 = 6. The product stays at 6. It is the same.",
-     {
-      "+": 1,
-      "jumps": [],
-      "pts": [
-       [
-        6,
-        "6 × 1 = 6",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "6 × 0.5 = 3. Half of 6 is to the left of 6. Is it bigger?",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        6,
-        3,
-        "× 0.5"
-       ]
-      ],
-      "pts": [
-       [
-        6,
-        "start",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So does multiplying always make a number bigger? Circle True or False. Write 1 example.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        6,
-        12,
-        "× 2"
-       ],
-       [
-        6,
-        3,
-        "× 0.5"
-       ]
-      ]
-     }
-    ]
+    ["Mark 6 on a number line. We multiply 6 by different numbers.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[6, "start", "b"]]}],
+    ["6 × 2 = 12. The product is to the right of 6. It is bigger.", {"+": 1, "jumps": [[6, 12, "× 2"]]}],
+    ["6 × 1 = 6. The product stays at 6. It is the same.", {"+": 1, "jumps": [], "pts": [[6, "6 × 1 = 6", "b"]]}],
+    ["6 × 0.5 = 3. Half of 6 is to the left of 6. Is it bigger?", {"+": 1, "jumps": [[6, 3, "× 0.5"]], "pts": [[6, "start", "b"]]}],
+    ["So does multiplying always make a number bigger? Circle True or False. Write 1 example.", {"+": 1, "jumps": [[6, 12, "× 2"], [6, 3, "× 0.5"]]}]
    ]
   }
  },
@@ -809,153 +277,17 @@
   "pic": {
    "fp": "tqt8lh",
    "make": [
-    [
-     "a) 1/2: take a hundred square. Shade half of it: 50 squares.",
-     {
-      "k": "sq100",
-      "n": [
-       50,
-       0,
-       0,
-       0
-      ],
-      "names": [
-       "1/2",
-       "0.5",
-       "5/10",
-       "0.05"
-      ]
-     }
-    ],
-    [
-     "b) 0.5 is 5 tenths. A column is 1 tenth. Shade 5 columns.",
-     {
-      "+": 1,
-      "n": [
-       50,
-       50,
-       0,
-       0
-      ]
-     }
-    ],
-    [
-     "c) 5/10 is 5 tenths too. Shade 5 columns.",
-     {
-      "+": 1,
-      "n": [
-       50,
-       50,
-       50,
-       0
-      ]
-     }
-    ],
-    [
-     "d) 0.05 is 5 hundredths. Shade 5 small squares. Which one looks different?",
-     {
-      "+": 1,
-      "n": [
-       50,
-       50,
-       50,
-       5
-      ]
-     }
-    ]
+    ["a) 1/2: take a hundred square. Shade half of it: 50 squares.", {"k": "sq100", "n": [50, 0, 0, 0], "names": ["1/2", "0.5", "5/10", "0.05"]}],
+    ["b) 0.5 is 5 tenths. A column is 1 tenth. Shade 5 columns.", {"+": 1, "n": [50, 50, 0, 0]}],
+    ["c) 5/10 is 5 tenths too. Shade 5 columns.", {"+": 1, "n": [50, 50, 50, 0]}],
+    ["d) 0.05 is 5 hundredths. Shade 5 small squares. Which one looks different?", {"+": 1, "n": [50, 50, 50, 5]}]
    ],
    "see": [
-    [
-     "Draw a bar for 1/2. Cut the same bar into tenths. Shade 5/10.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        5,
-        10,
-        "5/10",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Write 0.5 in the chart. The 5 is in the tenths: 0.5 = 5/10.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.5",
-       ""
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "Write 0.05 under it. In which column is the 5?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.5",
-       "0.05"
-      ],
-      "hl": [
-       "t"
-      ],
-      "ring": [
-       [
-        0,
-        "t"
-       ],
-       [
-        1,
-        "h"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put the numbers on a line from 0 to 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1,
-      "step": 0.1,
-      "fmt": "d1",
-      "pts": [
-       [
-        0.5,
-        "a, b, c",
-        "g"
-       ],
-       [
-        0.05,
-        "d",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the one that is not the same as the others. Say why.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 1/2",
-       "b) 0.5",
-       "c) 5/10",
-       "d) 0.05"
-      ]
-     }
-    ]
+    ["Draw a bar for 1/2. Cut the same bar into tenths. Shade 5/10.", {"k": "frac", "items": [[1, 2, "1/2"], [5, 10, "5/10", "g"]]}],
+    ["Write 0.5 in the chart. The 5 is in the tenths: 0.5 = 5/10.", {"k": "pv", "cols": "O . t h", "rows": ["0.5", ""], "hl": ["t"]}],
+    ["Write 0.05 under it. In which column is the 5?", {"k": "pv", "cols": "O . t h", "rows": ["0.5", "0.05"], "hl": ["t"], "ring": [[0, "t"], [1, "h"]]}],
+    ["Put the numbers on a line from 0 to 1.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "fmt": "d1", "pts": [[0.5, "a, b, c", "g"], [0.05, "d", "p"]]}],
+    ["So circle the one that is not the same as the others. Say why.", {"k": "cards", "items": ["a) 1/2", "b) 0.5", "c) 5/10", "d) 0.05"]}]
    ]
   }
  },
@@ -976,140 +308,9 @@
   "pic": {
    "fp": "de6740",
    "see": [
-    [
-     "Draw a number line. Put 18, 24 and 30 on it.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 32,
-      "step": 1,
-      "lab": [
-       0,
-       18,
-       24,
-       30
-      ],
-      "ring": [
-       18,
-       24,
-       30
-      ]
-     }
-    ],
-    [
-     "Count in 4s from 0. Draw a jump for each 4.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 32,
-      "step": 1,
-      "lab": [
-       0,
-       18,
-       24,
-       30
-      ],
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        "4"
-       ],
-       [
-        20,
-        24,
-        "4"
-       ],
-       [
-        24,
-        28,
-        "4"
-       ],
-       [
-        28,
-        32,
-        "4"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the number where a jump lands.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 32,
-      "step": 1,
-      "lab": [
-       0,
-       18,
-       24,
-       30
-      ],
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        "4"
-       ],
-       [
-        20,
-        24,
-        "4"
-       ],
-       [
-        24,
-        28,
-        "4"
-       ],
-       [
-        28,
-        32,
-        "4"
-       ]
-      ]
-     }
-    ]
+    ["Draw a number line. Put 18, 24 and 30 on it.", {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 18, 24, 30], "ring": [18, 24, 30]}],
+    ["Count in 4s from 0. Draw a jump for each 4.", {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 18, 24, 30], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"]]}],
+    ["So circle the number where a jump lands.", {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 18, 24, 30], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"]]}]
    ]
   }
  },
@@ -1130,169 +331,16 @@
   "pic": {
    "fp": "7agak4",
    "make": [
-    [
-     "Make a row of 6 cubes. Split it: 3 and 3. 6 is 2 groups of 3.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 6,
-      "as": "cube",
-      "cuts": [
-       3
-      ]
-     }
-    ],
-    [
-     "Make 12: 2 rows of 6. Every row splits into 3 and 3.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 6,
-      "as": "cube",
-      "cuts": [
-       3
-      ]
-     }
-    ],
-    [
-     "Add more rows of 6. Can you find a row that does not split into 3s?",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 6,
-      "as": "cube",
-      "cuts": [
-       3
-      ]
-     }
-    ]
+    ["Make a row of 6 cubes. Split it: 3 and 3. 6 is 2 groups of 3.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "cuts": [3]}],
+    ["Make 12: 2 rows of 6. Every row splits into 3 and 3.", {"k": "arr", "r": 2, "c": 6, "as": "cube", "cuts": [3]}],
+    ["Add more rows of 6. Can you find a row that does not split into 3s?", {"k": "arr", "r": 5, "c": 6, "as": "cube", "cuts": [3]}]
    ],
    "see": [
-    [
-     "Shade the multiples of 3 on a hundred square.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "shade": [
-       3,
-       6,
-       9,
-       12,
-       15,
-       18,
-       21,
-       24,
-       27,
-       30,
-       33,
-       36,
-       39,
-       42,
-       45,
-       48,
-       51,
-       54,
-       57,
-       60,
-       63,
-       66,
-       69,
-       72,
-       75,
-       78,
-       81,
-       84,
-       87,
-       90,
-       93,
-       96,
-       99
-      ]
-     }
-    ],
-    [
-     "Ring the multiples of 6: 6, 12, 18, 24 and on.",
-     {
-      "+": 1,
-      "ring": [
-       6,
-       12,
-       18,
-       24,
-       30,
-       36,
-       42,
-       48,
-       54,
-       60,
-       66,
-       72,
-       78,
-       84,
-       90,
-       96
-      ]
-     }
-    ],
-    [
-     "Look at the rings. Is every ring on a shaded square?",
-     {
-      "+": 1,
-      "ring": [
-       6,
-       12,
-       18,
-       24,
-       30,
-       36,
-       42,
-       48,
-       54,
-       60,
-       66,
-       72,
-       78,
-       84,
-       90,
-       96
-      ]
-     }
-    ],
-    [
-     "See why. Each 6 is 2 parts of 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         6,
-         "6",
-         "o"
-        ]
-       },
-       {
-        "n": [
-         6,
-         3,
-         "3",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So is a multiple of 6 always, sometimes or never a multiple of 3? Circle a word.",
-     {
-      "k": "cards",
-      "items": [
-       "always",
-       "sometimes",
-       "never"
-      ]
-     }
-    ]
+    ["Shade the multiples of 3 on a hundred square.", {"k": "sq100", "nums": true, "shade": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72, 75, 78, 81, 84, 87, 90, 93, 96, 99]}],
+    ["Ring the multiples of 6: 6, 12, 18, 24 and on.", {"+": 1, "ring": [6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]}],
+    ["Look at the rings. Is every ring on a shaded square?", {"+": 1, "ring": [6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]}],
+    ["See why. Each 6 is 2 parts of 3.", {"k": "bar", "rows": [{"n": [3, 6, "6", "o"]}, {"n": [6, 3, "3", "g"]}]}],
+    ["So is a multiple of 6 always, sometimes or never a multiple of 3? Circle a word.", {"k": "cards", "items": ["always", "sometimes", "never"]}]
    ]
   }
  },
@@ -1313,174 +361,17 @@
   "pic": {
    "fp": "429a17",
    "make": [
-    [
-     "Take the digit cards 1, 2 and 3. Use all 3 cards each time.",
-     {
-      "k": "cards",
-      "items": [
-       "1",
-       "2",
-       "3"
-      ]
-     }
-    ],
-    [
-     "Put 1 first. The others can go 2, 3 or 3, 2. Write both numbers.",
-     {
-      "k": "cards",
-      "items": [
-       "123",
-       "132"
-      ]
-     }
-    ],
-    [
-     "Put 2 first. The others can go 1, 3 or 3, 1.",
-     {
-      "k": "cards",
-      "items": [
-       "123",
-       "132",
-       "213",
-       "231"
-      ],
-      "w": 2
-     }
-    ],
-    [
-     "Put 3 first. Make the numbers. Count all your numbers.",
-     {
-      "k": "cards",
-      "items": [
-       "123",
-       "132",
-       "213",
-       "231",
-       "3 _ _",
-       "3 _ _"
-      ],
-      "w": 2
-     }
-    ]
+    ["Take the digit cards 1, 2 and 3. Use all 3 cards each time.", {"k": "cards", "items": ["1", "2", "3"]}],
+    ["Put 1 first. The others can go 2, 3 or 3, 2. Write both numbers.", {"k": "cards", "items": ["123", "132"]}],
+    ["Put 2 first. The others can go 1, 3 or 3, 1.", {"k": "cards", "items": ["123", "132", "213", "231"], "w": 2}],
+    ["Put 3 first. Make the numbers. Count all your numbers.", {"k": "cards", "items": ["123", "132", "213", "231", "3 _ _", "3 _ _"], "w": 2}]
    ],
    "see": [
-    [
-     "A number has 3 places. Work in order: choose the first digit.",
-     {
-      "k": "tab",
-      "head": [
-       "first digit",
-       "numbers"
-      ],
-      "rows": [
-       [
-        "1",
-        ""
-       ],
-       [
-        "2",
-        ""
-       ],
-       [
-        "3",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "1 first: 123 and 132. That is 2 numbers.",
-     {
-      "k": "tab",
-      "head": [
-       "first digit",
-       "numbers"
-      ],
-      "rows": [
-       [
-        "1",
-        "123, 132"
-       ],
-       [
-        "2",
-        ""
-       ],
-       [
-        "3",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "2 first: 213 and 231. That is 2 more.",
-     {
-      "k": "tab",
-      "head": [
-       "first digit",
-       "numbers"
-      ],
-      "rows": [
-       [
-        "1",
-        "123, 132"
-       ],
-       [
-        "2",
-        "213, 231"
-       ],
-       [
-        "3",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "3 first: find the 2 numbers.",
-     {
-      "k": "tab",
-      "head": [
-       "first digit",
-       "numbers"
-      ],
-      "rows": [
-       [
-        "1",
-        "123, 132"
-       ],
-       [
-        "2",
-        "213, 231"
-       ],
-       [
-        "3",
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the ways: 2 for each first digit. Circle how many.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "n": [
-         3,
-         2,
-         [
-          "1 first: 2",
-          "2 first: 2",
-          "3 first: 2"
-         ],
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["A number has 3 places. Work in order: choose the first digit.", {"k": "tab", "head": ["first digit", "numbers"], "rows": [["1", ""], ["2", ""], ["3", ""]]}],
+    ["1 first: 123 and 132. That is 2 numbers.", {"k": "tab", "head": ["first digit", "numbers"], "rows": [["1", "123, 132"], ["2", ""], ["3", ""]]}],
+    ["2 first: 213 and 231. That is 2 more.", {"k": "tab", "head": ["first digit", "numbers"], "rows": [["1", "123, 132"], ["2", "213, 231"], ["3", ""]]}],
+    ["3 first: find the 2 numbers.", {"k": "tab", "head": ["first digit", "numbers"], "rows": [["1", "123, 132"], ["2", "213, 231"], ["3", "?"]]}],
+    ["So add the ways: 2 for each first digit. Circle how many.", {"k": "bar", "rows": [{"top": "?", "n": [3, 2, ["1 first: 2", "2 first: 2", "3 first: 2"], "o"]}]}]
    ]
   }
  },
@@ -1501,157 +392,16 @@
   "pic": {
    "fp": "1y0fxb4",
    "make": [
-    [
-     "Put 14 counters in pairs. No counter is left over. 14 is even.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 7
-     }
-    ],
-    [
-     "Put 17 counters in pairs. 1 is left over. 17 is not even.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 9,
-      "on": 17
-     }
-    ],
-    [
-     "Try 20, 12, 26 and 18. Each one makes pairs. Look at the ones digits.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "20",
-        "10 pairs"
-       ],
-       [
-        "12",
-        "6 pairs"
-       ],
-       [
-        "26",
-        "13 pairs"
-       ],
-       [
-        "18",
-        "9 pairs"
-       ]
-      ]
-     }
-    ]
+    ["Put 14 counters in pairs. No counter is left over. 14 is even.", {"k": "arr", "r": 2, "c": 7}],
+    ["Put 17 counters in pairs. 1 is left over. 17 is not even.", {"k": "arr", "r": 2, "c": 9, "on": 17}],
+    ["Try 20, 12, 26 and 18. Each one makes pairs. Look at the ones digits.", {"k": "cards", "items": [["20", "10 pairs"], ["12", "6 pairs"], ["26", "13 pairs"], ["18", "9 pairs"]]}]
    ],
    "see": [
-    [
-     "Count in 2s on a hundred square: 2, 4, 6, 8, 10. These numbers are even.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "shade": [
-       2,
-       4,
-       6,
-       8,
-       10
-      ]
-     }
-    ],
-    [
-     "Keep counting in 2s. Shade all the even numbers.",
-     {
-      "+": 1,
-      "shade": [
-       2,
-       4,
-       6,
-       8,
-       10,
-       12,
-       14,
-       16,
-       18,
-       20,
-       22,
-       24,
-       26,
-       28,
-       30,
-       32,
-       34,
-       36,
-       38,
-       40,
-       42,
-       44,
-       46,
-       48,
-       50,
-       52,
-       54,
-       56,
-       58,
-       60,
-       62,
-       64,
-       66,
-       68,
-       70,
-       72,
-       74,
-       76,
-       78,
-       80,
-       82,
-       84,
-       86,
-       88,
-       90,
-       92,
-       94,
-       96,
-       98,
-       100
-      ]
-     }
-    ],
-    [
-     "Look down 1 column: 2, 12, 22, 32. The ones digit stays the same.",
-     {
-      "+": 1,
-      "ring": [
-       2,
-       12,
-       22,
-       32,
-       42,
-       52,
-       62,
-       72,
-       82,
-       92
-      ]
-     }
-    ],
-    [
-     "Look at every shaded column. Is there an even number with another ones digit?",
-     {
-      "+": 1,
-      "ring": []
-     }
-    ],
-    [
-     "So circle always, sometimes or never.",
-     {
-      "k": "cards",
-      "items": [
-       "always",
-       "sometimes",
-       "never"
-      ]
-     }
-    ]
+    ["Count in 2s on a hundred square: 2, 4, 6, 8, 10. These numbers are even.", {"k": "sq100", "nums": true, "shade": [2, 4, 6, 8, 10]}],
+    ["Keep counting in 2s. Shade all the even numbers.", {"+": 1, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100]}],
+    ["Look down 1 column: 2, 12, 22, 32. The ones digit stays the same.", {"+": 1, "ring": [2, 12, 22, 32, 42, 52, 62, 72, 82, 92]}],
+    ["Look at every shaded column. Is there an even number with another ones digit?", {"+": 1, "ring": []}],
+    ["So circle always, sometimes or never.", {"k": "cards", "items": ["always", "sometimes", "never"]}]
    ]
   }
  },
@@ -1672,158 +422,15 @@
   "pic": {
    "fp": "134it0n",
    "make": [
-    [
-     "Take a 1 whole strip. Put 3 of the 1/4 strips under it.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "y"
-       ],
-       [
-        3,
-        4,
-        "3/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put 2 of the 1/3 strips under them. The ends are close.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "y"
-       ],
-       [
-        3,
-        4,
-        "3/4"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Exchange both for 1/12 strips. Count the twelfths in each row.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "y"
-       ],
-       [
-        9,
-        12,
-        "3/4"
-       ],
-       [
-        8,
-        12,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Take a 1 whole strip. Put 3 of the 1/4 strips under it.", {"k": "frac", "items": [[1, 1, "1", "y"], [3, 4, "3/4"]]}],
+    ["Put 2 of the 1/3 strips under them. The ends are close.", {"+": 1, "items": [[1, 1, "1", "y"], [3, 4, "3/4"], [2, 3, "2/3", "g"]]}],
+    ["Exchange both for 1/12 strips. Count the twelfths in each row.", {"+": 1, "items": [[1, 1, "1", "y"], [9, 12, "3/4"], [8, 12, "2/3", "g"]]}]
    ],
    "see": [
-    [
-     "Draw 2 bars of the same length. Shade 3/4 and 2/3.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        4,
-        "3/4"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fourths and thirds are different sizes. Cut each fourth into 3. 3/4 = 9/12.",
-     {
-      "+": 1,
-      "items": [
-       [
-        3,
-        4,
-        "3/4",
-        "o",
-        3
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut each third into 4. 2/3 = 8/12. Now all the parts are twelfths.",
-     {
-      "+": 1,
-      "items": [
-       [
-        3,
-        4,
-        "3/4",
-        "o",
-        3
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g",
-        4
-       ]
-      ]
-     }
-    ],
-    [
-     "So compare 9/12 and 8/12. Circle True or False.",
-     {
-      "+": 1,
-      "items": [
-       [
-        9,
-        12,
-        "9/12"
-       ],
-       [
-        8,
-        12,
-        "8/12",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Draw 2 bars of the same length. Shade 3/4 and 2/3.", {"k": "frac", "items": [[3, 4, "3/4"], [2, 3, "2/3", "g"]]}],
+    ["Fourths and thirds are different sizes. Cut each fourth into 3. 3/4 = 9/12.", {"+": 1, "items": [[3, 4, "3/4", "o", 3], [2, 3, "2/3", "g"]]}],
+    ["Cut each third into 4. 2/3 = 8/12. Now all the parts are twelfths.", {"+": 1, "items": [[3, 4, "3/4", "o", 3], [2, 3, "2/3", "g", 4]]}],
+    ["So compare 9/12 and 8/12. Circle True or False.", {"+": 1, "items": [[9, 12, "9/12"], [8, 12, "8/12", "g"]]}]
    ]
   }
  },
@@ -1846,187 +453,15 @@
   "pic": {
    "fp": "fpr74g",
    "make": [
-    [
-     "Put 12 cubes in rows of 6. Then put 18 cubes in rows of 6. All the rows are full.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 6,
-       "as": "cube",
-       "on": 12,
-       "top": "12"
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 6,
-       "as": "cube",
-       "on": 18,
-       "top": "18"
-      }
-     ]
-    ],
-    [
-     "Put 24 cubes in rows of 6. Are all the rows full?",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 6,
-      "as": "cube",
-      "on": 24,
-      "top": "24"
-     }
-    ],
-    [
-     "Put 32 cubes in rows of 6. Look at the last row.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 6,
-      "as": "cube",
-      "on": 32,
-      "top": "32"
-     }
-    ]
+    ["Put 12 cubes in rows of 6. Then put 18 cubes in rows of 6. All the rows are full.", [{"k": "arr", "r": 2, "c": 6, "as": "cube", "on": 12, "top": "12"}, {"k": "arr", "r": 3, "c": 6, "as": "cube", "on": 18, "top": "18"}]],
+    ["Put 24 cubes in rows of 6. Are all the rows full?", {"k": "arr", "r": 4, "c": 6, "as": "cube", "on": 24, "top": "24"}],
+    ["Put 32 cubes in rows of 6. Look at the last row.", {"k": "arr", "r": 6, "c": 6, "as": "cube", "on": 32, "top": "32"}]
    ],
    "see": [
-    [
-     "Draw a number line. Put 12, 18, 24 and 32 on it.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 36,
-      "step": 1,
-      "lab": [
-       0,
-       12,
-       18,
-       24,
-       32
-      ],
-      "ring": [
-       12,
-       18,
-       24,
-       32
-      ]
-     }
-    ],
-    [
-     "Count in 6s from 0. Draw a jump for each 6.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 36,
-      "step": 1,
-      "lab": [
-       0,
-       12,
-       18,
-       24,
-       32
-      ],
-      "jumps": [
-       [
-        0,
-        6,
-        "6"
-       ],
-       [
-        6,
-        12,
-        "6"
-       ],
-       [
-        12,
-        18,
-        "6"
-       ],
-       [
-        18,
-        24,
-        "6"
-       ],
-       [
-        24,
-        30,
-        "6"
-       ],
-       [
-        30,
-        36,
-        "6"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at each number. Does a jump land on it?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 36,
-      "step": 1,
-      "lab": [
-       0,
-       12,
-       18,
-       24,
-       32
-      ],
-      "jumps": [
-       [
-        0,
-        6,
-        "6"
-       ],
-       [
-        6,
-        12,
-        "6"
-       ],
-       [
-        12,
-        18,
-        "6"
-       ],
-       [
-        18,
-        24,
-        "6"
-       ],
-       [
-        24,
-        30,
-        "6"
-       ],
-       [
-        30,
-        36,
-        "6"
-       ]
-      ],
-      "ring": [
-       12,
-       18,
-       24,
-       32
-      ]
-     }
-    ],
-    [
-     "So circle the number that is not in the count of 6s. Say why.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 12",
-       "b) 18",
-       "c) 24",
-       "d) 32"
-      ]
-     }
-    ]
+    ["Draw a number line. Put 12, 18, 24 and 32 on it.", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 12, 18, 24, 32], "ring": [12, 18, 24, 32]}],
+    ["Count in 6s from 0. Draw a jump for each 6.", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 12, 18, 24, 32], "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"], [24, 30, "6"], [30, 36, "6"]]}],
+    ["Look at each number. Does a jump land on it?", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 12, 18, 24, 32], "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"], [24, 30, "6"], [30, 36, "6"]], "ring": [12, 18, 24, 32]}],
+    ["So circle the number that is not in the count of 6s. Say why.", {"k": "cards", "items": ["a) 12", "b) 18", "c) 24", "d) 32"]}]
    ]
   },
   "note": "Another good reason can be right too: 18 is the only number that is not a multiple of 4. Accept it when the student explains it."
@@ -2050,145 +485,16 @@
   "pic": {
    "fp": "v64sgx",
    "make": [
-    [
-     "Take 2 even numbers: 2 and 6. Make 2 rows of 6.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 6,
-      "as": "cube",
-      "top": "6",
-      "side": "2"
-     }
-    ],
-    [
-     "Split the array into blocks of 2 by 2. Each block has 4 cubes.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 6,
-      "as": "cube",
-      "cuts": [
-       2,
-       4
-      ],
-      "top": "6",
-      "side": "2"
-     }
-    ],
-    [
-     "Try 4 and 10. Make 4 rows of 10 and split it. Is any cube left over?",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 10,
-      "as": "cube",
-      "cuts": [
-       2,
-       4,
-       6,
-       8
-      ],
-      "rcuts": [
-       2
-      ],
-      "top": "10",
-      "side": "4"
-     }
-    ]
+    ["Take 2 even numbers: 2 and 6. Make 2 rows of 6.", {"k": "arr", "r": 2, "c": 6, "as": "cube", "top": "6", "side": "2"}],
+    ["Split the array into blocks of 2 by 2. Each block has 4 cubes.", {"k": "arr", "r": 2, "c": 6, "as": "cube", "cuts": [2, 4], "top": "6", "side": "2"}],
+    ["Try 4 and 10. Make 4 rows of 10 and split it. Is any cube left over?", {"k": "arr", "r": 4, "c": 10, "as": "cube", "cuts": [2, 4, 6, 8], "rcuts": [2], "top": "10", "side": "4"}]
    ],
    "see": [
-    [
-     "An even number is made of 2s. Draw 6 and 4 as groups of 2.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "6",
-        "n": [
-         3,
-         2,
-         "2",
-         "o"
-        ]
-       },
-       {
-        "lab": "4",
-        "n": [
-         2,
-         2,
-         "2",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 4 × 6. Cut each side into 2s.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 6,
-      "as": "sq",
-      "cuts": [
-       2,
-       4
-      ],
-      "rcuts": [
-       2
-      ],
-      "top": "2 + 2 + 2",
-      "side": "2+2"
-     }
-    ],
-    [
-     "Each block is 2 × 2 = 4. The whole array is made of 4s.",
-     {
-      "+": 1,
-      "top": "6",
-      "side": "4"
-     }
-    ],
-    [
-     "Test other even numbers. Count the groups of 4.",
-     {
-      "k": "tab",
-      "head": [
-       "even × even",
-       "product",
-       "groups of 4"
-      ],
-      "rows": [
-       [
-        "2 × 6",
-        "12",
-        "3"
-       ],
-       [
-        "4 × 10",
-        "40",
-        "10"
-       ],
-       [
-        "6 × 6",
-        "36",
-        "9"
-       ]
-      ]
-     }
-    ],
-    [
-     "So is the product always, sometimes or never a multiple of 4? Circle a word.",
-     {
-      "k": "cards",
-      "items": [
-       "always",
-       "sometimes",
-       "never"
-      ]
-     }
-    ]
+    ["An even number is made of 2s. Draw 6 and 4 as groups of 2.", {"k": "bar", "rows": [{"lab": "6", "n": [3, 2, "2", "o"]}, {"lab": "4", "n": [2, 2, "2", "g"]}]}],
+    ["Draw 4 × 6. Cut each side into 2s.", {"k": "arr", "r": 4, "c": 6, "as": "sq", "cuts": [2, 4], "rcuts": [2], "top": "2 + 2 + 2", "side": "2+2"}],
+    ["Each block is 2 × 2 = 4. The whole array is made of 4s.", {"+": 1, "top": "6", "side": "4"}],
+    ["Test other even numbers. Count the groups of 4.", {"k": "tab", "head": ["even × even", "product", "groups of 4"], "rows": [["2 × 6", "12", "3"], ["4 × 10", "40", "10"], ["6 × 6", "36", "9"]]}],
+    ["So is the product always, sometimes or never a multiple of 4? Circle a word.", {"k": "cards", "items": ["always", "sometimes", "never"]}]
    ]
   }
  },
@@ -2211,155 +517,17 @@
   "pic": {
    "fp": "1xvlv91",
    "make": [
-    [
-     "Take a hundred square. Shade 1/4 of it. 100 ÷ 4 = 25 squares.",
-     {
-      "k": "sq100",
-      "n": [
-       25,
-       0,
-       0
-      ],
-      "names": [
-       "1/4",
-       "25/100",
-       "0.4"
-      ]
-     }
-    ],
-    [
-     "25/100 is 25 squares out of 100. 0.25 is 25 hundredths. Shade them.",
-     {
-      "+": 1,
-      "n": [
-       25,
-       25,
-       0
-      ]
-     }
-    ],
-    [
-     "0.4 is 4 tenths: 4 full columns. Does it cover the same as 1/4?",
-     {
-      "+": 1,
-      "n": [
-       25,
-       25,
-       40
-      ]
-     }
-    ],
-    [
-     "Fold a strip into fourths. Fold it again into eighths. Hold 2/8 next to 1/4.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "1/4"
-       ],
-       [
-        2,
-        8,
-        "2/8",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Take a hundred square. Shade 1/4 of it. 100 ÷ 4 = 25 squares.", {"k": "sq100", "n": [25, 0, 0], "names": ["1/4", "25/100", "0.4"]}],
+    ["25/100 is 25 squares out of 100. 0.25 is 25 hundredths. Shade them.", {"+": 1, "n": [25, 25, 0]}],
+    ["0.4 is 4 tenths: 4 full columns. Does it cover the same as 1/4?", {"+": 1, "n": [25, 25, 40]}],
+    ["Fold a strip into fourths. Fold it again into eighths. Hold 2/8 next to 1/4.", {"k": "frac", "items": [[1, 4, "1/4"], [2, 8, "2/8", "g"]]}]
    ],
    "see": [
-    [
-     "1/4 is 1 of 4 equal parts. 100 ÷ 4 = 25, and 1/4 = 25/100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100",
-        "n": [
-         4,
-         25,
-         "25",
-         "o"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "1/4"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Write 0.25 and 0.4 in the chart. 0.4 = 0.40. How many hundredths is each one?",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.25",
-       "0.40"
-      ]
-     }
-    ],
-    [
-     "Look at 2/8. Draw 1/4 and 2/8 on bars of the same length.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "1/4"
-       ],
-       [
-        2,
-        8,
-        "2/8",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put 0.25 and 0.4 on a line. 1/4 is halfway from 0 to 0.5.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 0.5,
-      "step": 0.05,
-      "lab": 0.1,
-      "fmt": "d1",
-      "pts": [
-       [
-        0.25,
-        "1/4",
-        "o"
-       ],
-       [
-        0.4,
-        "0.4",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle all the numbers that show the same amount as 1/4.",
-     {
-      "k": "cards",
-      "items": [
-       "0.25",
-       "25/100",
-       "2/8",
-       "0.4"
-      ]
-     }
-    ]
+    ["1/4 is 1 of 4 equal parts. 100 ÷ 4 = 25, and 1/4 = 25/100.", {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 1, "under": [[0, 0, "1/4"]]}]}],
+    ["Write 0.25 and 0.4 in the chart. 0.4 = 0.40. How many hundredths is each one?", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.40"]}],
+    ["Look at 2/8. Draw 1/4 and 2/8 on bars of the same length.", {"k": "frac", "items": [[1, 4, "1/4"], [2, 8, "2/8", "g"]]}],
+    ["Put 0.25 and 0.4 on a line. 1/4 is halfway from 0 to 0.5.", {"k": "line", "lo": 0, "hi": 0.5, "step": 0.05, "lab": 0.1, "fmt": "d1", "pts": [[0.25, "1/4", "o"], [0.4, "0.4", "p"]]}],
+    ["So circle all the numbers that show the same amount as 1/4.", {"k": "cards", "items": ["0.25", "25/100", "2/8", "0.4"]}]
    ]
   }
  },
@@ -2380,178 +548,17 @@
   "pic": {
    "fp": "s7gags",
    "make": [
-    [
-     "Take 20 counters. Make 2 groups: 10 and 10. The sum is 20.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": [
-       10,
-       10
-      ],
-      "names": [
-       "10",
-       "10"
-      ]
-     }
-    ],
-    [
-     "Find the product with an array: 10 × 10 = 100. It is too big.",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10,
-      "as": "sq",
-      "top": "10",
-      "side": "10"
-     }
-    ],
-    [
-     "Move 1 counter: 9 and 11. The product is 9 × 11 = 99. Still too big.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": [
-       9,
-       11
-      ],
-      "names": [
-       "9",
-       "11"
-      ]
-     }
-    ],
-    [
-     "Move 1 more counter to the big group. Multiply again. Is the product 96?",
-     [
-      {
-       "k": "grp",
-       "n": 2,
-       "each": 1,
-       "as": "txt",
-       "t": "?"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? × ? = 96"
-       ]
-      }
-     ]
-    ]
+    ["Take 20 counters. Make 2 groups: 10 and 10. The sum is 20.", {"k": "grp", "n": 2, "each": [10, 10], "names": ["10", "10"]}],
+    ["Find the product with an array: 10 × 10 = 100. It is too big.", {"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10"}],
+    ["Move 1 counter: 9 and 11. The product is 9 × 11 = 99. Still too big.", {"k": "grp", "n": 2, "each": [9, 11], "names": ["9", "11"]}],
+    ["Move 1 more counter to the big group. Multiply again. Is the product 96?", [{"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?"}, {"k": "eq", "rows": ["? × ? = 96"]}]]
    ],
    "see": [
-    [
-     "We have 2 clues. The 2 numbers make 20. Their product is 96.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "20",
-        "parts": [
-         [
-          8,
-          "?",
-          "o"
-         ],
-         [
-          12,
-          "?",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Start with a pair that makes 20: 10 and 10. The product is 100.",
-     {
-      "k": "tab",
-      "head": [
-       "1st number",
-       "2nd number",
-       "sum",
-       "product"
-      ],
-      "rows": [
-       [
-        "10",
-        "10",
-        "20",
-        "100"
-       ]
-      ]
-     }
-    ],
-    [
-     "Move 1 across: 9 and 11. The product is 99. It gets smaller.",
-     {
-      "k": "tab",
-      "head": [
-       "1st number",
-       "2nd number",
-       "sum",
-       "product"
-      ],
-      "rows": [
-       [
-        "10",
-        "10",
-        "20",
-        "100"
-       ],
-       [
-        "9",
-        "11",
-        "20",
-        "99"
-       ]
-      ]
-     }
-    ],
-    [
-     "Move 1 across again. The sum stays 20.",
-     {
-      "k": "tab",
-      "head": [
-       "1st number",
-       "2nd number",
-       "sum",
-       "product"
-      ],
-      "rows": [
-       [
-        "10",
-        "10",
-        "20",
-        "100"
-       ],
-       [
-        "9",
-        "11",
-        "20",
-        "99"
-       ],
-       [
-        "?",
-        "?",
-        "20",
-        "96"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the pair with sum 20 and product 96.",
-     {
-      "k": "eq",
-      "rows": [
-       "? + ? = 20",
-       "? × ? = 96"
-      ]
-     }
-    ]
+    ["We have 2 clues. The 2 numbers make 20. Their product is 96.", {"k": "bar", "rows": [{"top": "20", "parts": [[8, "?", "o"], [12, "?", "g"]]}]}],
+    ["Start with a pair that makes 20: 10 and 10. The product is 100.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"]]}],
+    ["Move 1 across: 9 and 11. The product is 99. It gets smaller.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"], ["9", "11", "20", "99"]]}],
+    ["Move 1 across again. The sum stays 20.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"], ["9", "11", "20", "99"], ["?", "?", "20", "96"]]}],
+    ["So write the pair with sum 20 and product 96.", {"k": "eq", "rows": ["? + ? = 20", "? × ? = 96"]}]
    ]
   }
  },
@@ -2573,153 +580,17 @@
   "pic": {
    "fp": "1xf913y",
    "make": [
-    [
-     "Fold a strip into 2 equal parts. Color 1 part: 1/2.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add 1 to the top and 1 to the bottom of 1/2. The new fraction is 2/3.",
-     {
-      "k": "eq",
-      "rows": [
-       "1 + 1 = 2",
-       "2 + 1 = 3"
-      ]
-     }
-    ],
-    [
-     "Fold a strip of the same length into 3 equal parts. Color 2 parts.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put the strips together. Do the colored parts match?",
-     {
-      "+": 1,
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["Fold a strip into 2 equal parts. Color 1 part: 1/2.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Add 1 to the top and 1 to the bottom of 1/2. The new fraction is 2/3.", {"k": "eq", "rows": ["1 + 1 = 2", "2 + 1 = 3"]}],
+    ["Fold a strip of the same length into 3 equal parts. Color 2 parts.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 3, "2/3", "g"]]}],
+    ["Put the strips together. Do the colored parts match?", {"+": 1, "ring": [0, 1]}]
    ],
    "see": [
-    [
-     "Test it with 1/2. Draw a bar and shade 1/2.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add 1 to the numerator and 1 to the denominator: 1/2 becomes 2/3.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut both bars into sixths to compare: 3/6 and 4/6.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        2,
-        "1/2",
-        "o",
-        3
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g",
-        2
-       ]
-      ]
-     }
-    ],
-    [
-     "Test 1 more: 3/4 becomes 4/5. Is the shaded part the same length?",
-     {
-      "+": 1,
-      "items": [
-       [
-        3,
-        4,
-        "3/4",
-        "o"
-       ],
-       [
-        4,
-        5,
-        "4/5",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So does the fraction stay equal? Circle True or False. Write 1 example.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Test it with 1/2. Draw a bar and shade 1/2.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Add 1 to the numerator and 1 to the denominator: 1/2 becomes 2/3.", {"+": 1, "items": [[1, 2, "1/2"], [2, 3, "2/3", "g"]]}],
+    ["Cut both bars into sixths to compare: 3/6 and 4/6.", {"+": 1, "items": [[1, 2, "1/2", "o", 3], [2, 3, "2/3", "g", 2]]}],
+    ["Test 1 more: 3/4 becomes 4/5. Is the shaded part the same length?", {"+": 1, "items": [[3, 4, "3/4", "o"], [4, 5, "4/5", "g"]]}],
+    ["So does the fraction stay equal? Circle True or False. Write 1 example.", {"+": 1, "items": [[1, 2, "1/2"], [2, 3, "2/3", "g"]]}]
    ]
   }
  }

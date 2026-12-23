@@ -31,89 +31,164 @@
   "answer": "The time is 4 o’clock. Circle 4 o’clock."
  },
  "ido-0": {
-  "goal": "We find: the number of squares.",
+  "goal": "We find: how many rows, how many squares in each row, and how many squares in all.",
   "steps": [
-   "Count the squares in the top row: 4.",
-   "Count the rows: 2. Every row has 4 squares.",
-   "4 + 4 = 8.",
-   "So the area is 8 squares."
+   "Count the rows. There are 2 rows.",
+   "Count the squares in one row. There are 4.",
+   "Every row has 4 squares. Add the rows.",
+   "So 4 + 4 = 8. There are 2 rows, 4 in each row, 8 squares."
   ],
-  "why": "Every row has the same number of squares, so add the rows.",
+  "why": "Every row has the same number of squares, so we add the rows.",
   "say": [
-   "Count one row.",
    "Count the rows.",
+   "Count one row.",
    "Add the rows."
   ],
-  "answer": "The area is 8 squares.",
-  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+  "answer": "There are 2 rows of 4. There are 8 squares.",
+  "pic": {
+   "fp": "183weec",
+   "make": [
+    ["Take square tiles. Cover the top row of the rectangle.", [{"k": "own", "crop": [-53.8, 0, 295.7, 100], "h": 130}, {"k": "arr", "r": 2, "c": 4, "as": "sq", "on": 4}]],
+    ["Count the tiles in the top row.", {"k": "arr", "r": 2, "c": 4, "as": "sq", "on": 4, "top": "?"}],
+    ["There are 4 tiles in the top row. Cover the next row. It has 4 tiles too.", {"k": "arr", "r": 2, "c": 4, "as": "sq", "on": 8, "top": "4"}],
+    ["Now both rows have 4 tiles. How many tiles did you use?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "on": 8, "top": "4"}]
+   ],
+   "see": [
+    ["Look at the rectangle. Rows go across. Count the rows.", {"k": "own", "marks": [["path", "M6,6 h176 v44 h-176 Z", "r"], ["t", 198.1, 28.0, "?", "r", 30], ["t", 198.1, 72.0, "?", "r", 30]], "crop": [-23.5, 0, 235.0, 100], "h": 330}],
+    ["There are 2 rows. Now count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 176, 44, "b"], ["path", "M6,6 h176 v44 h-176 Z", "r"], ["t", 198.1, 28.0, "?", "r", 30]], "crop": [-23.5, 0, 235.0, 100], "h": 330}],
+    ["There are 4 squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 176, 44, "b"], ["path", "M6,6 h176 v44 h-176 Z", "r"], ["t", 198.1, 28.0, "4", "b", 30]], "crop": [-23.5, 0, 235.0, 100], "h": 330}],
+    ["Look at the other row. It has 4 squares too.", {"k": "own", "marks": [["t", 198.1, 28.0, "4", "b", 30], ["t", 198.1, 72.0, "4", "b", 30]], "crop": [-23.5, 0, 235.0, 100], "h": 330}],
+    ["So add the rows. Write how many squares in all.", [{"k": "own", "marks": [["t", 202.3, 28.0, "4", "b", 30], ["t", 202.3, 72.0, "4", "b", 30]], "crop": [-33.3, 0, 254.7, 100], "h": 210}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]
+   ]
+  }
  },
  "wedo-0": {
-  "goal": "We find: the number of squares.",
+  "goal": "We find: how many rows, how many squares in each row, and how many squares in all.",
   "steps": [
-   "Count the squares in the top row: 5.",
-   "Count the rows: 3. Every row has 5 squares.",
-   "5 + 5 + 5 = 15.",
-   "So the area is 15 squares."
+   "Count the rows. There are 3 rows.",
+   "Count the squares in one row. There are 5.",
+   "Every row has 5 squares. Add the rows.",
+   "So 5 + 5 + 5 = 15. There are 3 rows, 5 in each row, 15 squares."
   ],
-  "why": "Every row has the same number of squares, so add the rows.",
+  "why": "Every row has the same number of squares, so we add the rows.",
   "say": [
-   "Count one row.",
    "Count the rows.",
+   "Count one row.",
    "Add the rows."
   ],
-  "answer": "The area is 15 squares.",
-  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+  "answer": "There are 3 rows of 5. There are 15 squares.",
+  "pic": {
+   "fp": "183weec",
+   "make": [
+    ["Take square tiles. Cover the top row of the rectangle.", [{"k": "own", "crop": [-71.1, 0, 354.2, 132], "h": 130}, {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 5}]],
+    ["Count the tiles in the top row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 5, "top": "?"}],
+    ["There are 5 tiles in the top row. Cover the next row. It has 5 tiles too.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10, "top": "5"}],
+    ["Cover all the rows. Every row has 5 tiles. How many tiles do you need?", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10, "top": "5"}]
+   ],
+   "see": [
+    ["Look at the rectangle. Rows go across. Count the rows.", {"k": "own", "marks": [["path", "M6,6 h200 v40 h-200 Z", "r"], ["t", 224.0, 26.0, "?", "r", 30], ["t", 224.0, 66.0, "?", "r", 30], ["t", 224.0, 106.0, "?", "r", 30]], "crop": [-28.0, 0, 268.0, 132], "h": 330}],
+    ["There are 3 rows. Now count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 200, 40, "b"], ["path", "M6,6 h200 v40 h-200 Z", "r"], ["t", 224.0, 26.0, "?", "r", 30]], "crop": [-28.0, 0, 268.0, 132], "h": 330}],
+    ["There are 5 squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 200, 40, "b"], ["path", "M6,6 h200 v40 h-200 Z", "r"], ["t", 224.0, 26.0, "5", "b", 30]], "crop": [-28.0, 0, 268.0, 132], "h": 330}],
+    ["Look at the other rows. Every row has 5 squares.", {"k": "own", "marks": [["t", 224.0, 26.0, "5", "b", 30], ["t", 224.0, 66.0, "5", "b", 30], ["t", 224.0, 106.0, "5", "b", 30]], "crop": [-28.0, 0, 268.0, 132], "h": 330}],
+    ["So add the rows. Write how many squares in all.", [{"k": "own", "marks": [["t", 230.9, 26.0, "5", "b", 30], ["t", 230.9, 66.0, "5", "b", 30], ["t", 230.9, 106.0, "5", "b", 30]], "crop": [-44.0, 0, 300.0, 132], "h": 210}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: the number of squares.",
+  "goal": "We find: how many rows, how many squares in each row, and how many squares in all.",
   "steps": [
-   "Count the squares in the top row: 5.",
-   "Count the rows: 2. Every row has 5 squares.",
-   "5 + 5 = 10.",
-   "So the area is 10 squares."
+   "Count the rows. There are 2 rows.",
+   "Count the squares in one row. There are 5.",
+   "Every row has 5 squares. Add the rows.",
+   "So 5 + 5 = 10. There are 2 rows, 5 in each row, 10 squares."
   ],
-  "why": "Every row has the same number of squares, so add the rows.",
+  "why": "Every row has the same number of squares, so we add the rows.",
   "say": [
-   "Count one row.",
    "Count the rows.",
+   "Count one row.",
    "Add the rows."
   ],
-  "answer": "The area is 10 squares.",
-  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+  "answer": "There are 2 rows of 5. There are 10 squares.",
+  "pic": {
+   "fp": "183weec",
+   "make": [
+    ["Take square tiles. Cover the top row of the rectangle.", [{"k": "own", "crop": [-53.8, 0, 339.7, 100], "h": 130}, {"k": "arr", "r": 2, "c": 5, "as": "sq", "on": 5}]],
+    ["Count the tiles in the top row.", {"k": "arr", "r": 2, "c": 5, "as": "sq", "on": 5, "top": "?"}],
+    ["There are 5 tiles in the top row. Cover the next row. It has 5 tiles too.", {"k": "arr", "r": 2, "c": 5, "as": "sq", "on": 10, "top": "5"}],
+    ["Now both rows have 5 tiles. How many tiles did you use?", {"k": "arr", "r": 2, "c": 5, "as": "sq", "on": 10, "top": "5"}]
+   ],
+   "see": [
+    ["Look at the rectangle. Rows go across. Count the rows.", {"k": "own", "marks": [["path", "M6,6 h220 v44 h-220 Z", "r"], ["t", 244.4, 28.0, "?", "r", 30], ["t", 244.4, 72.0, "?", "r", 30]], "crop": [-29.0, 0, 290.0, 100], "h": 330}],
+    ["There are 2 rows. Now count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["path", "M6,6 h220 v44 h-220 Z", "r"], ["t", 244.4, 28.0, "?", "r", 30]], "crop": [-29.0, 0, 290.0, 100], "h": 330}],
+    ["There are 5 squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["path", "M6,6 h220 v44 h-220 Z", "r"], ["t", 244.4, 28.0, "5", "b", 30]], "crop": [-29.0, 0, 290.0, 100], "h": 330}],
+    ["Look at the other row. It has 5 squares too.", {"k": "own", "marks": [["t", 244.4, 28.0, "5", "b", 30], ["t", 244.4, 72.0, "5", "b", 30]], "crop": [-29.0, 0, 290.0, 100], "h": 330}],
+    ["So add the rows. Write how many squares in all.", [{"k": "own", "marks": [["t", 246.3, 28.0, "5", "b", 30], ["t", 246.3, 72.0, "5", "b", 30]], "crop": [-33.3, 0, 298.7, 100], "h": 210}, {"k": "eq", "rows": ["5 + 5 = ?"]}]]
+   ]
+  }
  },
  "youdo-2": {
-  "goal": "We find: the number of squares.",
+  "goal": "We find: how many rows, how many squares in each row, and how many squares in all.",
   "steps": [
-   "Count the squares in the top row: 2.",
-   "Count the rows: 3. Every row has 2 squares.",
-   "2 + 2 + 2 = 6.",
-   "So the area is 6 squares."
+   "Count the rows. There are 3 rows.",
+   "Count the squares in one row. There are 2.",
+   "Every row has 2 squares. Add the rows.",
+   "So 2 + 2 + 2 = 6. There are 3 rows, 2 in each row, 6 squares."
   ],
-  "why": "Every row has the same number of squares, so add the rows.",
+  "why": "Every row has the same number of squares, so we add the rows.",
   "say": [
-   "Count one row.",
    "Count the rows.",
+   "Count one row.",
    "Add the rows."
   ],
-  "answer": "The area is 6 squares.",
-  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+  "answer": "There are 3 rows of 2. There are 6 squares.",
+  "pic": {
+   "fp": "183weec",
+   "make": [
+    ["Take square tiles. Cover the top row of the rectangle.", [{"k": "own", "crop": [-84.0, 0, 276.0, 156], "h": 130}, {"k": "arr", "r": 3, "c": 2, "as": "sq", "on": 2}]],
+    ["Count the tiles in the top row.", {"k": "arr", "r": 3, "c": 2, "as": "sq", "on": 2, "top": "?"}],
+    ["There are 2 tiles in the top row. Cover the next row. It has 2 tiles too.", {"k": "arr", "r": 3, "c": 2, "as": "sq", "on": 4, "top": "2"}],
+    ["Cover all the rows. Every row has 2 tiles. How many tiles do you need?", {"k": "arr", "r": 3, "c": 2, "as": "sq", "on": 4, "top": "2"}]
+   ],
+   "see": [
+    ["Look at the rectangle. Rows go across. Count the rows.", {"k": "own", "marks": [["path", "M6,6 h96 v48 h-96 Z", "r"], ["t", 122.2, 30.0, "?", "r", 30], ["t", 122.2, 78.0, "?", "r", 30], ["t", 122.2, 126.0, "?", "r", 30]], "crop": [-33.1, 0, 174.2, 156], "h": 330}],
+    ["There are 3 rows. Now count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 96, 48, "b"], ["path", "M6,6 h96 v48 h-96 Z", "r"], ["t", 122.2, 30.0, "?", "r", 30]], "crop": [-33.1, 0, 174.2, 156], "h": 330}],
+    ["There are 2 squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 96, 48, "b"], ["path", "M6,6 h96 v48 h-96 Z", "r"], ["t", 122.2, 30.0, "2", "b", 30]], "crop": [-33.1, 0, 174.2, 156], "h": 330}],
+    ["Look at the other rows. Every row has 2 squares.", {"k": "own", "marks": [["t", 122.2, 30.0, "2", "b", 30], ["t", 122.2, 78.0, "2", "b", 30], ["t", 122.2, 126.0, "2", "b", 30]], "crop": [-33.1, 0, 174.2, 156], "h": 330}],
+    ["So add the rows. Write how many squares in all.", [{"k": "own", "marks": [["t", 130.3, 30.0, "2", "b", 30], ["t", 130.3, 78.0, "2", "b", 30], ["t", 130.3, 126.0, "2", "b", 30]], "crop": [-52.0, 0, 212.0, 156], "h": 210}, {"k": "eq", "rows": ["2 + 2 + 2 = ?"]}]]
+   ]
+  }
  },
  "exit-1": {
-  "goal": "We find: the number of squares.",
+  "goal": "We find: how many rows, how many squares in each row, and how many squares in all.",
   "steps": [
-   "Count the squares in the top row: 3.",
-   "Count the rows: 4. Every row has 3 squares.",
-   "3 + 3 + 3 + 3 = 12.",
-   "So the area is 12 squares."
+   "Count the rows. There are 4 rows.",
+   "Count the squares in one row. There are 3.",
+   "Every row has 3 squares. Add the rows.",
+   "So 3 + 3 + 3 + 3 = 12. There are 4 rows, 3 in each row, 12 squares."
   ],
-  "why": "Every row has the same number of squares, so add the rows.",
+  "why": "Every row has the same number of squares, so we add the rows.",
   "say": [
-   "Count one row.",
    "Count the rows.",
+   "Count one row.",
    "Add the rows."
   ],
-  "answer": "The area is 12 squares.",
-  "note": "The squares are only in the card's picture; the counts are taken from the guide and key."
+  "answer": "There are 4 rows of 3. There are 12 squares.",
+  "pic": {
+   "fp": "183weec",
+   "make": [
+    ["Take square tiles. Cover the top row of the rectangle.", [{"k": "own", "crop": [-92.6, 0, 317.2, 172], "h": 130}, {"k": "arr", "r": 4, "c": 3, "as": "sq", "on": 3}]],
+    ["Count the tiles in the top row.", {"k": "arr", "r": 4, "c": 3, "as": "sq", "on": 3, "top": "?"}],
+    ["There are 3 tiles in the top row. Cover the next row. It has 3 tiles too.", {"k": "arr", "r": 4, "c": 3, "as": "sq", "on": 6, "top": "3"}],
+    ["Cover all the rows. Every row has 3 tiles. How many tiles do you need?", {"k": "arr", "r": 4, "c": 3, "as": "sq", "on": 6, "top": "3"}]
+   ],
+   "see": [
+    ["Look at the rectangle. Rows go across. Count the rows.", {"k": "own", "marks": [["path", "M6,6 h120 v40 h-120 Z", "r"], ["t", 147.6, 26.0, "?", "r", 30], ["t", 147.6, 66.0, "?", "r", 30], ["t", 147.6, 106.0, "?", "r", 30], ["t", 147.6, 146.0, "?", "r", 30]], "crop": [-36.5, 0, 205.0, 172], "h": 330}],
+    ["There are 4 rows. Now count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 120, 40, "b"], ["path", "M6,6 h120 v40 h-120 Z", "r"], ["t", 147.6, 26.0, "?", "r", 30]], "crop": [-36.5, 0, 205.0, 172], "h": 330}],
+    ["There are 3 squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 120, 40, "b"], ["path", "M6,6 h120 v40 h-120 Z", "r"], ["t", 147.6, 26.0, "3", "b", 30]], "crop": [-36.5, 0, 205.0, 172], "h": 330}],
+    ["Look at the other rows. Every row has 3 squares.", {"k": "own", "marks": [["t", 147.6, 26.0, "3", "b", 30], ["t", 147.6, 66.0, "3", "b", 30], ["t", 147.6, 106.0, "3", "b", 30], ["t", 147.6, 146.0, "3", "b", 30]], "crop": [-36.5, 0, 205.0, 172], "h": 330}],
+    ["So add the rows. Write how many squares in all.", [{"k": "own", "marks": [["t", 156.6, 26.0, "3", "b", 30], ["t", 156.6, 66.0, "3", "b", 30], ["t", 156.6, 106.0, "3", "b", 30], ["t", 156.6, 146.0, "3", "b", 30]], "crop": [-57.3, 0, 246.7, 172], "h": 210}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = ?"]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 10 dh + 10 dh + 5 dh + 1 dh = ?",
@@ -160,5 +235,381 @@
    "45 + 30 = 75."
   ],
   "answer": "45 + 30 = 75."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "The top row has 3 squares.",
+   "The bottom row has 3 squares.",
+   "Add the 2 rows.",
+   "So 3 + 3 = 6. There are 6 squares."
+  ],
+  "why": "Each row has the same number of squares, so we add the rows.",
+  "say": [
+   "3 in the top row.",
+   "3 in the bottom row.",
+   "3 + 3 = 6."
+  ],
+  "answer": "There are 6 squares.",
+  "pic": {
+   "fp": "1oww4nm",
+   "see": [
+    ["Look at the rectangle. Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 108, 36, "b"], ["path", "M6,6 h108 v36 h-108 Z", "r"], ["t", 127.6, 24.0, "?", "r", 30]], "crop": [-17.8, 0, 155.6, 84], "h": 330}],
+    ["There are 3 squares in the top row. Count the bottom row.", {"k": "own", "marks": [["fill", 6, 42, 108, 36, "b"], ["path", "M6,42 h108 v36 h-108 Z", "r"], ["t", 127.6, 24.0, "3", "b", 30], ["t", 127.6, 60.0, "?", "r", 30]], "crop": [-17.8, 0, 155.6, 84], "h": 330}],
+    ["The bottom row has 3 squares too.", {"k": "own", "marks": [["t", 127.6, 24.0, "3", "b", 30], ["t", 127.6, 60.0, "3", "b", 30]], "crop": [-17.8, 0, 155.6, 84], "h": 330}],
+    ["So add the 2 rows. Write how many squares.", [{"k": "own", "marks": [["t", 132.0, 24.0, "3", "b", 30], ["t", 132.0, 60.0, "3", "b", 30]], "crop": [-28.0, 0, 176.0, 84], "h": 210}, {"k": "eq", "rows": ["3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts the same size?",
+  "steps": [
+   "Part 1 is thin.",
+   "Part 2 is wide.",
+   "Part 3 is wider than part 1.",
+   "So the answer is No. The parts are not the same size."
+  ],
+  "why": "Parts of the same size cover each other exactly.",
+  "say": [
+   "Compare the parts.",
+   "One is thin. One is wide.",
+   "Not the same size."
+  ],
+  "answer": "No, the parts are not the same size.",
+  "pic": {
+   "fp": "yidvxi",
+   "see": [
+    ["Look at the rectangle. It has 3 parts.", {"k": "own", "marks": [["t", 19.2, 28, "1", "n", 30], ["t", 65.4, 28, "2", "n", 30], ["t", 118, 28, "3", "n", 30]]}],
+    ["Cut a green paper the same size as part 1.", {"k": "own", "marks": [["fill", 6, 6, 26.4, 44, "g"], ["path", "M6,6 h26.4 v44 h-26.4 Z", "g"], ["t", 19.2, 28, "1", "n", 26], ["t", 65.4, 28, "2", "n", 26], ["t", 118, 28, "3", "n", 26]]}],
+    ["Put the green paper on part 2. Does it cover all of part 2?", {"k": "own", "marks": [["fill", 32.4, 6, 26.4, 44, "g"], ["path", "M32.4,6 h26.4 v44 h-26.4 Z", "g"], ["t", 19.2, 28, "1", "n", 26], ["t", 78, 28, "2", "n", 26], ["t", 118, 28, "3", "n", 26]]}],
+    ["Put the green paper on part 3. Does it cover all of part 3?", {"k": "own", "marks": [["fill", 98.4, 6, 26.4, 44, "g"], ["path", "M98.4,6 h26.4 v44 h-26.4 Z", "g"], ["t", 19.2, 28, "1", "n", 26], ["t", 65.4, 28, "2", "n", 26], ["t", 111.6, 28, "3", "n", 26]]}],
+    ["So think: are all the parts the same size? Write Yes or No.", [{"k": "own", "h": 150, "marks": [["t", 19.2, 28, "1", "n", 26], ["t", 65.4, 28, "2", "n", 26], ["t", 118, 28, "3", "n", 26]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many squares in 3 rows of 3.",
+  "steps": [
+   "Join the marks across. This makes 3 rows.",
+   "Join the marks down. This makes 3 columns.",
+   "Each row has 3 squares. Add the rows.",
+   "So 3 + 3 + 3 = 9. There are 9 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw the rows.",
+   "Draw the columns.",
+   "Add the rows."
+  ],
+  "answer": "There are 9 squares: 3 rows of 3.",
+  "pic": {
+   "fp": "1wj65lf",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-84.0, 0, 348.0, 180], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 8.4], [0, 8.4]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 3 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 8.4], [0, 8.4]], "cut": [[0, 5.6000000000000005, 8.4, 5.6000000000000005], [0, 2.8000000000000007, 8.4, 2.8000000000000007]], "c": "y", "t": "3 rows"}]}],
+    ["Fold it the other way to make 3 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 8.4], [0, 8.4]], "cut": [[0, 5.6000000000000005, 8.4, 5.6000000000000005], [0, 2.8000000000000007, 8.4, 2.8000000000000007], [2.8, 0, 2.8, 8.4], [5.6, 0, 5.6, 8.4]], "c": "y", "t": "3 rows and 3 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 8.4], [0, 8.4]], "cut": [[0, 5.6000000000000005, 8.4, 5.6000000000000005], [0, 2.8000000000000007, 8.4, 2.8000000000000007], [2.8, 0, 2.8, 8.4], [5.6, 0, 5.6, 8.4]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The small marks show where the lines go.", {"k": "own", "crop": [-38.2, 0, 256.4, 180], "h": 330}],
+    ["Use a ruler. Join the marks across. Draw 2 lines. This makes 3 rows.", {"k": "own", "marks": [["fill", 6, 118, 168, 13, "o"], ["path", "M6,118 H174 v13 H6 Z M14,118 v5 M22,118 v5 M30,118 v5 M38,118 v5 M46,118 v5 M54,118 v5 M62,118 v5 M70,118 v5 M78,118 v5 M86,118 v5 M94,118 v5 M102,118 v5 M110,118 v5 M118,118 v5 M126,118 v5 M134,118 v5 M142,118 v5 M150,118 v5 M158,118 v5 M166,118 v5", "o"], ["line", 6, 62, 174, 62, "r"], ["line", 6, 118, 174, 118, "r"]], "crop": [-38.2, 0, 256.4, 180], "h": 330}],
+    ["Now join the marks down. Start in the top row. This makes 3 columns.", {"k": "own", "marks": [["line", 6, 62, 174, 62, "r"], ["line", 6, 118, 174, 118, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"]], "crop": [-38.2, 0, 256.4, 180], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 168, 56, "b"], ["line", 6, 62, 174, 62, "r"], ["line", 6, 118, 174, 118, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 196.4, 34.0, "?", "r", 30]], "crop": [-38.2, 0, 256.4, 180], "h": 330}],
+    ["There are 3 squares in the top row. Every row has 3 too.", {"k": "own", "marks": [["fill", 6, 6, 168, 56, "b"], ["line", 6, 62, 174, 62, "r"], ["line", 6, 118, 174, 118, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 196.4, 34.0, "3", "b", 30], ["t", 196.4, 90.0, "3", "b", 30], ["t", 196.4, 146.0, "3", "b", 30]], "crop": [-38.2, 0, 256.4, 180], "h": 330}],
+    ["So draw the lines down to the bottom. Add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 62, 174, 62, "r"], ["line", 6, 118, 174, 118, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 205.7, 34.0, "3", "b", 30], ["t", 205.7, 90.0, "3", "b", 30], ["t", 205.7, 146.0, "3", "b", 30]], "crop": [-60.0, 0, 300.0, 180], "h": 210}, {"k": "eq", "rows": ["3 + 3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many squares in 2 rows of 3.",
+  "steps": [
+   "Join the marks across. This makes 2 rows.",
+   "Join the marks down. This makes 3 columns.",
+   "Each row has 3 squares. Add the rows.",
+   "So 3 + 3 = 6. There are 6 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw the rows.",
+   "Draw the columns.",
+   "Add the rows."
+  ],
+  "answer": "There are 6 squares: 2 rows of 3.",
+  "pic": {
+   "fp": "wo94w6",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-57.9, 0, 295.7, 124], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 5.6], [0, 5.6]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 2 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 5.6], [0, 5.6]], "cut": [[0, 2.8, 8.4, 2.8]], "c": "y", "t": "2 rows"}]}],
+    ["Fold it the other way to make 3 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 5.6], [0, 5.6]], "cut": [[0, 2.8, 8.4, 2.8], [2.8, 0, 2.8, 5.6], [5.6, 0, 5.6, 5.6]], "c": "y", "t": "2 rows and 3 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [8.4, 0], [8.4, 5.6], [0, 5.6]], "cut": [[0, 2.8, 8.4, 2.8], [2.8, 0, 2.8, 5.6], [5.6, 0, 5.6, 5.6]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The small marks show where the lines go.", {"k": "own", "crop": [-26.3, 0, 232.6, 124], "h": 330}],
+    ["Use a ruler. Join the marks across. Draw 1 line. This makes 2 rows.", {"k": "own", "marks": [["fill", 6, 62, 168, 13, "o"], ["path", "M6,62 H174 v13 H6 Z M14,62 v5 M22,62 v5 M30,62 v5 M38,62 v5 M46,62 v5 M54,62 v5 M62,62 v5 M70,62 v5 M78,62 v5 M86,62 v5 M94,62 v5 M102,62 v5 M110,62 v5 M118,62 v5 M126,62 v5 M134,62 v5 M142,62 v5 M150,62 v5 M158,62 v5 M166,62 v5", "o"], ["line", 6, 62, 174, 62, "r"]], "crop": [-26.3, 0, 232.6, 124], "h": 330}],
+    ["Now join the marks down. Start in the top row. This makes 3 columns.", {"k": "own", "marks": [["line", 6, 62, 174, 62, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"]], "crop": [-26.3, 0, 232.6, 124], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 168, 56, "b"], ["line", 6, 62, 174, 62, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 191.3, 34.0, "?", "r", 30]], "crop": [-26.3, 0, 232.6, 124], "h": 330}],
+    ["There are 3 squares in the top row. Every row has 3 too.", {"k": "own", "marks": [["fill", 6, 6, 168, 56, "b"], ["line", 6, 62, 174, 62, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 191.3, 34.0, "3", "b", 30], ["t", 191.3, 90.0, "3", "b", 30]], "crop": [-26.3, 0, 232.6, 124], "h": 330}],
+    ["So draw the lines down to the bottom. Add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 62, 174, 62, "r"], ["line", 62, 6, 62, 62, "r"], ["line", 118, 6, 118, 62, "r"], ["t", 197.7, 34.0, "3", "b", 30], ["t", 197.7, 90.0, "3", "b", 30]], "crop": [-41.3, 0, 262.7, 124], "h": 210}, {"k": "eq", "rows": ["3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many squares in 2 rows of 2.",
+  "steps": [
+   "Join the marks across. This makes 2 rows.",
+   "Join the marks down. This makes 2 columns.",
+   "Each row has 2 squares. Add the rows.",
+   "So 2 + 2 = 4. There are 4 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw the rows.",
+   "Draw the columns.",
+   "Add the rows."
+  ],
+  "answer": "There are 4 squares: 2 rows of 2.",
+  "pic": {
+   "fp": "1me3w0s",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-65.3, 0, 270.7, 140], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 6.4], [0, 6.4]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 2 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 6.4], [0, 6.4]], "cut": [[0, 3.2, 6.4, 3.2]], "c": "y", "t": "2 rows"}]}],
+    ["Fold it the other way to make 2 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 6.4], [0, 6.4]], "cut": [[0, 3.2, 6.4, 3.2], [3.2, 0, 3.2, 6.4]], "c": "y", "t": "2 rows and 2 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 6.4], [0, 6.4]], "cut": [[0, 3.2, 6.4, 3.2], [3.2, 0, 3.2, 6.4]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The small marks show where the lines go.", {"k": "own", "crop": [-29.7, 0, 199.4, 140], "h": 330}],
+    ["Use a ruler. Join the marks across. Draw 1 line. This makes 2 rows.", {"k": "own", "marks": [["fill", 6, 70, 128, 13, "o"], ["path", "M6,70 H134 v13 H6 Z M14,70 v5 M22,70 v5 M30,70 v5 M38,70 v5 M46,70 v5 M54,70 v5 M62,70 v5 M70,70 v5 M78,70 v5 M86,70 v5 M94,70 v5 M102,70 v5 M110,70 v5 M118,70 v5 M126,70 v5", "o"], ["line", 6, 70, 134, 70, "r"]], "crop": [-29.7, 0, 199.4, 140], "h": 330}],
+    ["Now join the marks down. Start in the top row. This makes 2 columns.", {"k": "own", "marks": [["line", 6, 70, 134, 70, "r"], ["line", 70, 6, 70, 70, "r"]], "crop": [-29.7, 0, 199.4, 140], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 128, 64, "b"], ["line", 6, 70, 134, 70, "r"], ["line", 70, 6, 70, 70, "r"], ["t", 152.7, 38.0, "?", "r", 30]], "crop": [-29.7, 0, 199.4, 140], "h": 330}],
+    ["There are 2 squares in the top row. Every row has 2 too.", {"k": "own", "marks": [["fill", 6, 6, 128, 64, "b"], ["line", 6, 70, 134, 70, "r"], ["line", 70, 6, 70, 70, "r"], ["t", 152.7, 38.0, "2", "b", 30], ["t", 152.7, 102.0, "2", "b", 30]], "crop": [-29.7, 0, 199.4, 140], "h": 330}],
+    ["So draw the lines down to the bottom. Add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 70, 134, 70, "r"], ["line", 70, 6, 70, 70, "r"], ["t", 160.0, 38.0, "2", "b", 30], ["t", 160.0, 102.0, "2", "b", 30]], "crop": [-46.7, 0, 233.3, 140], "h": 210}, {"k": "eq", "rows": ["2 + 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many squares in 3 rows of 4.",
+  "steps": [
+   "Join the marks across. This makes 3 rows.",
+   "Join the marks down. This makes 4 columns.",
+   "Each row has 4 squares. Add the rows.",
+   "So 4 + 4 + 4 = 12. There are 12 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw the rows.",
+   "Draw the columns.",
+   "Add the rows."
+  ],
+  "answer": "There are 12 squares: 3 rows of 4.",
+  "pic": {
+   "fp": "16tbegt",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-75.6, 0, 363.2, 162], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [10.0, 0], [10.0, 7.5], [0, 7.5]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 3 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [10.0, 0], [10.0, 7.5], [0, 7.5]], "cut": [[0, 5.0, 10.0, 5.0], [0, 2.5, 10.0, 2.5]], "c": "y", "t": "3 rows"}]}],
+    ["Fold it the other way to make 4 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [10.0, 0], [10.0, 7.5], [0, 7.5]], "cut": [[0, 5.0, 10.0, 5.0], [0, 2.5, 10.0, 2.5], [2.5, 0, 2.5, 7.5], [5.0, 0, 5.0, 7.5], [7.5, 0, 7.5, 7.5]], "c": "y", "t": "3 rows and 4 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [10.0, 0], [10.0, 7.5], [0, 7.5]], "cut": [[0, 5.0, 10.0, 5.0], [0, 2.5, 10.0, 2.5], [2.5, 0, 2.5, 7.5], [5.0, 0, 5.0, 7.5], [7.5, 0, 7.5, 7.5]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The small marks show where the lines go.", {"k": "own", "crop": [-34.4, 0, 280.7, 162], "h": 330}],
+    ["Use a ruler. Join the marks across. Draw 2 lines. This makes 3 rows.", {"k": "own", "marks": [["fill", 6, 106, 200, 13, "o"], ["path", "M6,106 H206 v13 H6 Z M14,106 v5 M22,106 v5 M30,106 v5 M38,106 v5 M46,106 v5 M54,106 v5 M62,106 v5 M70,106 v5 M78,106 v5 M86,106 v5 M94,106 v5 M102,106 v5 M110,106 v5 M118,106 v5 M126,106 v5 M134,106 v5 M142,106 v5 M150,106 v5 M158,106 v5 M166,106 v5 M174,106 v5 M182,106 v5 M190,106 v5 M198,106 v5", "o"], ["line", 6, 56, 206, 56, "r"], ["line", 6, 106, 206, 106, "r"]], "crop": [-34.4, 0, 280.7, 162], "h": 330}],
+    ["Now join the marks down. Start in the top row. This makes 4 columns.", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 6, 106, 206, 106, "r"], ["line", 56, 6, 56, 56, "r"], ["line", 106, 6, 106, 56, "r"], ["line", 156, 6, 156, 56, "r"]], "crop": [-34.4, 0, 280.7, 162], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 200, 50, "b"], ["line", 6, 56, 206, 56, "r"], ["line", 6, 106, 206, 106, "r"], ["line", 56, 6, 56, 56, "r"], ["line", 106, 6, 106, 56, "r"], ["line", 156, 6, 156, 56, "r"], ["t", 226.7, 31.0, "?", "r", 30]], "crop": [-34.4, 0, 280.7, 162], "h": 330}],
+    ["There are 4 squares in the top row. Every row has 4 too.", {"k": "own", "marks": [["fill", 6, 6, 200, 50, "b"], ["line", 6, 56, 206, 56, "r"], ["line", 6, 106, 206, 106, "r"], ["line", 56, 6, 56, 56, "r"], ["line", 106, 6, 106, 56, "r"], ["line", 156, 6, 156, 56, "r"], ["t", 226.7, 31.0, "4", "b", 30], ["t", 226.7, 81.0, "4", "b", 30], ["t", 226.7, 131.0, "4", "b", 30]], "crop": [-34.4, 0, 280.7, 162], "h": 330}],
+    ["So draw the lines down to the bottom. Add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 6, 106, 206, 106, "r"], ["line", 56, 6, 56, 56, "r"], ["line", 106, 6, 106, 56, "r"], ["line", 156, 6, 156, 56, "r"], ["t", 235.1, 31.0, "4", "b", 30], ["t", 235.1, 81.0, "4", "b", 30], ["t", 235.1, 131.0, "4", "b", 30]], "crop": [-54.0, 0, 320.0, 162], "h": 210}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many tiles in 3 rows of 5.",
+  "steps": [
+   "Join the marks across. This makes 3 rows.",
+   "Join the marks down. This makes 5 columns.",
+   "Each row has 5 tiles. Add the rows.",
+   "So 5 + 5 + 5 = 15. There are 15 tiles."
+  ],
+  "why": "Every row has the same number of tiles, so we add the rows.",
+  "say": [
+   "Draw the rows.",
+   "Draw the columns.",
+   "Add the rows."
+  ],
+  "answer": "There are 15 tiles: 3 rows of 5.",
+  "pic": {
+   "fp": "1vazgrd",
+   "make": [
+    ["Take square tiles. This is the tray. Look at the small marks.", {"k": "own", "crop": [-50.4, 0, 332.8, 144], "h": 200}],
+    ["Put 5 tiles in the top row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 5}],
+    ["Put 5 tiles in the next row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10}],
+    ["Put 5 tiles in the last row too. Count your tiles row by row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10, "side": "3 rows", "top": "5"}]
+   ],
+   "see": [
+    ["Read it two times. Look at the tray. We want 3 rows of 5 tiles.", {"k": "own", "crop": [-30.5, 0, 293.1, 144], "h": 330}],
+    ["Use a ruler. Join the marks across. Draw 2 lines. This makes 3 rows.", {"k": "own", "marks": [["fill", 6, 94, 220, 13, "o"], ["path", "M6,94 H226 v13 H6 Z M14,94 v5 M22,94 v5 M30,94 v5 M38,94 v5 M46,94 v5 M54,94 v5 M62,94 v5 M70,94 v5 M78,94 v5 M86,94 v5 M94,94 v5 M102,94 v5 M110,94 v5 M118,94 v5 M126,94 v5 M134,94 v5 M142,94 v5 M150,94 v5 M158,94 v5 M166,94 v5 M174,94 v5 M182,94 v5 M190,94 v5 M198,94 v5 M206,94 v5 M214,94 v5 M222,94 v5", "o"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
+    ["Now join the marks down. Start in the top row. This makes 5 columns.", {"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
+    ["Count the tiles in the top row.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 245.1, 28.0, "?", "r", 30]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
+    ["There are 5 tiles in the top row. Every row has 5 too.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 245.1, 28.0, "5", "b", 30], ["t", 245.1, 72.0, "5", "b", 30], ["t", 245.1, 116.0, "5", "b", 30]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
+    ["So draw the lines down to the bottom. Add the rows. Write how many tiles.", [{"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 252.6, 28.0, "5", "b", 30], ["t", 252.6, 72.0, "5", "b", 30], ["t", 252.6, 116.0, "5", "b", 30]], "crop": [-48.0, 0, 328.0, 144], "h": 210}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many squares in 4 rows of 2.",
+  "steps": [
+   "Join the marks across. Draw 3 lines.",
+   "This makes 4 rows. Each row has 2 squares.",
+   "Add the rows.",
+   "So 2 + 2 + 2 + 2 = 8. There are 8 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw 3 lines across.",
+   "4 rows of 2.",
+   "There are 8 squares."
+  ],
+  "answer": "There are 8 squares: 4 rows of 2.",
+  "pic": {
+   "fp": "odfu41",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-95.2, 0, 298.4, 204], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [4.8, 0], [4.8, 9.6], [0, 9.6]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 4 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [4.8, 0], [4.8, 9.6], [0, 9.6]], "cut": [[0, 7.199999999999999, 4.8, 7.199999999999999], [0, 4.8, 4.8, 4.8], [0, 2.3999999999999995, 4.8, 2.3999999999999995]], "c": "y", "t": "4 rows"}]}],
+    ["Fold it the other way to make 2 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [4.8, 0], [4.8, 9.6], [0, 9.6]], "cut": [[0, 7.199999999999999, 4.8, 7.199999999999999], [0, 4.8, 4.8, 4.8], [0, 2.3999999999999995, 4.8, 2.3999999999999995], [2.4, 0, 2.4, 9.6]], "c": "y", "t": "2 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [4.8, 0], [4.8, 9.6], [0, 9.6]], "cut": [[0, 7.199999999999999, 4.8, 7.199999999999999], [0, 4.8, 4.8, 4.8], [0, 2.3999999999999995, 4.8, 2.3999999999999995], [2.4, 0, 2.4, 9.6]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. It has 2 columns. The marks show where the rows go.", {"k": "own", "crop": [-43.3, 0, 194.5, 204], "h": 330}],
+    ["Use a ruler. Join the first 2 marks. This line goes across.", {"k": "own", "marks": [["fill", 6, 54, 96, 13, "o"], ["path", "M6,54 H102 v13 H6 Z M14,54 v5 M22,54 v5 M30,54 v5 M38,54 v5 M46,54 v5 M54,54 v5 M62,54 v5 M70,54 v5 M78,54 v5 M86,54 v5 M94,54 v5", "o"], ["line", 6, 54, 102, 54, "r"]], "crop": [-43.3, 0, 194.5, 204], "h": 330}],
+    ["Join the other marks. Draw 3 lines in all. This makes 4 rows.", {"k": "own", "marks": [["line", 6, 54, 102, 54, "r"], ["line", 6, 102, 102, 102, "r"], ["line", 6, 150, 102, 150, "r"]], "crop": [-43.3, 0, 194.5, 204], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 96, 48, "b"], ["line", 6, 54, 102, 54, "r"], ["line", 6, 102, 102, 102, "r"], ["line", 6, 150, 102, 150, "r"], ["t", 126.5, 30.0, "?", "r", 30]], "crop": [-43.3, 0, 194.5, 204], "h": 330}],
+    ["There are 2 squares in the top row. Every row has 2 too.", {"k": "own", "marks": [["fill", 6, 6, 96, 48, "b"], ["line", 6, 54, 102, 54, "r"], ["line", 6, 102, 102, 102, "r"], ["line", 6, 150, 102, 150, "r"], ["t", 126.5, 30.0, "2", "b", 30], ["t", 126.5, 78.0, "2", "b", 30], ["t", 126.5, 126.0, "2", "b", 30], ["t", 126.5, 174.0, "2", "b", 30]], "crop": [-43.3, 0, 194.5, 204], "h": 330}],
+    ["So add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 54, 102, 54, "r"], ["line", 6, 102, 102, 102, "r"], ["line", 6, 150, 102, 150, "r"], ["t", 134.6, 30.0, "2", "b", 30], ["t", 134.6, 78.0, "2", "b", 30], ["t", 134.6, 126.0, "2", "b", 30], ["t", 134.6, 174.0, "2", "b", 30]], "crop": [-62.1, 0, 232.2, 204], "h": 230}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares in 4 rows of 3.",
+  "steps": [
+   "Join the marks down. Draw 2 lines.",
+   "This makes 3 columns. Each row has 3 squares.",
+   "Add the 4 rows.",
+   "So 3 + 3 + 3 + 3 = 12. There are 12 squares."
+  ],
+  "why": "Every row has the same number of squares, so we add the rows.",
+  "say": [
+   "Draw 2 lines down.",
+   "4 rows of 3.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares: 4 rows of 3.",
+  "pic": {
+   "fp": "j4ncaa",
+   "make": [
+    ["Take a paper rectangle like the one on the card.", [{"k": "own", "crop": [-91.5, 0, 332.9, 196], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [6.9, 0], [6.9, 9.2], [0, 9.2]], "cut": [], "c": "y", "t": ""}]}]],
+    ["Fold it across to make 4 equal rows. Open it. Look at the fold lines.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.9, 0], [6.9, 9.2], [0, 9.2]], "cut": [[0, 6.8999999999999995, 6.9, 6.8999999999999995], [0, 4.6, 6.9, 4.6], [0, 2.299999999999999, 6.9, 2.299999999999999]], "c": "y", "t": "4 rows"}]}],
+    ["Fold it the other way to make 3 equal columns. Open it.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.9, 0], [6.9, 9.2], [0, 9.2]], "cut": [[0, 6.8999999999999995, 6.9, 6.8999999999999995], [0, 4.6, 6.9, 4.6], [0, 2.299999999999999, 6.9, 2.299999999999999], [2.3, 0, 2.3, 9.2], [4.6, 0, 4.6, 9.2]], "c": "y", "t": "4 rows and 3 columns"}]}],
+    ["Point to the top row. Count the squares in it. Do the same for each row.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.9, 0], [6.9, 9.2], [0, 9.2]], "cut": [[0, 6.8999999999999995, 6.9, 6.8999999999999995], [0, 4.6, 6.9, 4.6], [0, 2.299999999999999, 6.9, 2.299999999999999], [2.3, 0, 2.3, 9.2], [4.6, 0, 4.6, 9.2]], "c": "y", "t": "Count each row."}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. It has 4 rows. The marks show where the columns go.", {"k": "own", "crop": [-41.6, 0, 233.2, 196], "h": 330}],
+    ["Use a ruler. Join the first 2 marks. This line goes down.", {"k": "own", "marks": [["fill", 52, 6, 13, 184, "o"], ["path", "M52,6 h13 V190 h-13 Z M52,14 h5 M52,22 h5 M52,30 h5 M52,38 h5 M52,46 h5 M52,54 h5 M52,62 h5 M52,70 h5 M52,78 h5 M52,86 h5 M52,94 h5 M52,102 h5 M52,110 h5 M52,118 h5 M52,126 h5 M52,134 h5 M52,142 h5 M52,150 h5 M52,158 h5 M52,166 h5 M52,174 h5 M52,182 h5", "o"], ["line", 52, 6, 52, 190, "r"]], "crop": [-41.6, 0, 233.2, 196], "h": 330}],
+    ["Join the other marks. Draw 2 lines in all. This makes 3 columns.", {"k": "own", "marks": [["line", 52, 6, 52, 190, "r"], ["line", 98, 6, 98, 190, "r"]], "crop": [-41.6, 0, 233.2, 196], "h": 330}],
+    ["Count the squares in the top row.", {"k": "own", "marks": [["fill", 6, 6, 138, 46, "b"], ["line", 52, 6, 52, 190, "r"], ["line", 98, 6, 98, 190, "r"], ["t", 167.8, 29.0, "?", "r", 30]], "crop": [-41.6, 0, 233.2, 196], "h": 330}],
+    ["There are 3 squares in the top row. Every row has 3 too.", {"k": "own", "marks": [["fill", 6, 6, 138, 46, "b"], ["line", 52, 6, 52, 190, "r"], ["line", 98, 6, 98, 190, "r"], ["t", 167.8, 29.0, "3", "b", 30], ["t", 167.8, 75.0, "3", "b", 30], ["t", 167.8, 121.0, "3", "b", 30], ["t", 167.8, 167.0, "3", "b", 30]], "crop": [-41.6, 0, 233.2, 196], "h": 330}],
+    ["So add the rows. Write how many squares.", [{"k": "own", "marks": [["line", 52, 6, 52, 190, "r"], ["line", 98, 6, 98, 190, "r"], ["t", 175.6, 29.0, "3", "b", 30], ["t", 175.6, 75.0, "3", "b", 30], ["t", 175.6, 121.0, "3", "b", 30], ["t", 175.6, 167.0, "3", "b", 30]], "crop": [-59.7, 0, 269.3, 196], "h": 230}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: are these same-size squares?",
+  "steps": [
+   "Look at the parts in the top row.",
+   "Part 1 is thin. Part 2 is wider.",
+   "Part 3 is the widest.",
+   "So circle No. The parts are not the same size."
+  ],
+  "why": "Squares in a rectangle like this must all be the same size.",
+  "say": [
+   "Compare the parts.",
+   "Thin parts and wide parts.",
+   "Not the same size."
+  ],
+  "answer": "No. The parts are not the same size.",
+  "pic": {
+   "fp": "1gwytgj",
+   "make": [
+    ["Trace the 4 parts of the top row on paper. Cut them out.", [{"k": "own", "marks": [["t", 20.4, 30, "1", "n", 24], ["t", 63.6, 30, "2", "n", 24], ["t", 126, 30, "3", "n", 24], ["t", 178.8, 30, "4", "n", 24]], "h": 180}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.88, 0], [2.88, 4.8], [0, 4.8]], "c": "g", "t": "1"}, {"p": [[0, 0], [5.76, 0], [5.76, 4.8], [0, 4.8]], "c": "o", "t": "2"}, {"p": [[0, 0], [6.72, 0], [6.72, 4.8], [0, 4.8]], "c": "p", "t": "3"}, {"p": [[0, 0], [3.84, 0], [3.84, 4.8], [0, 4.8]], "c": "y", "t": "4"}]}]],
+    ["Put part 1 next to part 2. Are they the same size?", {"k": "shape", "shapes": [{"p": [[0, 0], [2.88, 0], [2.88, 4.8], [0, 4.8]], "c": "g", "t": "1"}, {"p": [[0, 0], [5.76, 0], [5.76, 4.8], [0, 4.8]], "c": "o", "t": "2"}]}],
+    ["Put part 4 next to part 3. Are they the same size?", {"k": "shape", "shapes": [{"p": [[0, 0], [3.84, 0], [3.84, 4.8], [0, 4.8]], "c": "y", "t": "4"}, {"p": [[0, 0], [6.72, 0], [6.72, 4.8], [0, 4.8]], "c": "p", "t": "3"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Look at the 4 parts in the top row.", {"k": "own", "marks": [["t", 20.4, 30, "1", "n", 30], ["t", 63.6, 30, "2", "n", 30], ["t", 126, 30, "3", "n", 30], ["t", 178.8, 30, "4", "n", 30]]}],
+    ["The green paper is the same size as part 1.", {"k": "own", "marks": [["fill", 6, 6, 28.8, 48, "g"], ["path", "M6,6 h28.8 v48 h-28.8 Z", "g"], ["t", 20.4, 30, "1", "n", 26], ["t", 63.6, 30, "2", "n", 26], ["t", 126, 30, "3", "n", 26], ["t", 178.8, 30, "4", "n", 26]]}],
+    ["Put the green paper on part 2. Does it cover all of part 2?", {"k": "own", "marks": [["fill", 34.8, 6, 28.8, 48, "g"], ["path", "M34.8,6 h28.8 v48 h-28.8 Z", "g"], ["t", 20.4, 30, "1", "n", 26], ["t", 78, 30, "2", "n", 26], ["t", 126, 30, "3", "n", 26], ["t", 178.8, 30, "4", "n", 26]]}],
+    ["Put the green paper on part 3. Does it cover all of part 3?", {"k": "own", "marks": [["fill", 92.4, 6, 28.8, 48, "g"], ["path", "M92.4,6 h28.8 v48 h-28.8 Z", "g"], ["t", 20.4, 30, "1", "n", 26], ["t", 63.6, 30, "2", "n", 26], ["t", 140, 30, "3", "n", 26], ["t", 178.8, 30, "4", "n", 26]]}],
+    ["So think: are all the parts the same size? Circle Yes or No.", [{"k": "own", "h": 200, "marks": [["t", 20.4, 30, "1", "n", 26], ["t", 63.6, 30, "2", "n", 26], ["t", 126, 30, "3", "n", 26], ["t", 178.8, 30, "4", "n", 26]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: are these same-size squares?",
+  "steps": [
+   "Each part has 4 equal sides. The parts are squares.",
+   "Put one part on the other parts.",
+   "It fits exactly each time.",
+   "So circle Yes. They are same-size squares."
+  ],
+  "why": "Parts of the same size cover each other exactly.",
+  "say": [
+   "4 equal sides.",
+   "Every part fits.",
+   "Same-size squares."
+  ],
+  "answer": "Yes. These are same-size squares.",
+  "pic": {
+   "fp": "1gwytgj",
+   "make": [
+    ["Trace the first part on paper. Cut it out.", [{"k": "own", "marks": [["fill", 6, 6, 44, 44, "g"], ["path", "M6,6 h44 v44 h-44 Z", "g"]], "h": 200}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "c": "g"}]}]],
+    ["Turn your paper. Put it back on the first part. Do all 4 sides still fit?", [{"k": "own", "marks": [["fill", 6, 6, 44, 44, "g"], ["path", "M6,6 h44 v44 h-44 Z", "g"]], "h": 200}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "c": "g", "ticks": [1, 1, 1, 1]}]}]],
+    ["Now put your paper on the other parts, one by one. Does it fit each time?", {"k": "own", "marks": [["fill", 50, 6, 44, 44, "g"], ["path", "M50,6 h44 v44 h-44 Z", "g"]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The green paper is the same size as the first part.", {"k": "own", "marks": [["fill", 6, 6, 44, 44, "g"], ["path", "M6,6 h44 v44 h-44 Z", "g"]]}],
+    ["Move the green paper to the next part. Does it cover the part exactly?", {"k": "own", "marks": [["fill", 50, 6, 44, 44, "g"], ["path", "M50,6 h44 v44 h-44 Z", "g"]]}],
+    ["Move it to the middle part. Does it cover the part exactly?", {"k": "own", "marks": [["fill", 50, 50, 44, 44, "g"], ["path", "M50,50 h44 v44 h-44 Z", "g"]]}],
+    ["Move it to the last part. Does it cover the part exactly?", {"k": "own", "marks": [["fill", 94, 94, 44, 44, "g"], ["path", "M94,94 h44 v44 h-44 Z", "g"]]}],
+    ["So think: are all the parts same-size squares? Circle Yes or No.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: Hamad says there are 8 squares. Is Hamad right?",
+  "steps": [
+   "There are 4 rows. Each row has 4 squares.",
+   "4 + 4 = 8. This is only 2 rows.",
+   "Hamad did not count the other 2 rows.",
+   "So circle No. 4 + 4 + 4 + 4 = 16. There are 16 squares."
+  ],
+  "why": "We must add every row, not only 2 rows.",
+  "say": [
+   "4 rows of 4.",
+   "Add every row.",
+   "There are 16 squares."
+  ],
+  "answer": "No, Hamad is not right. 4 + 4 + 4 + 4 = 16 squares.",
+  "pic": {
+   "fp": "2w082a",
+   "make": [
+    ["Take square tiles. Put 4 tiles in the first row and 4 tiles in the second row.", [{"k": "own", "crop": [-80.3, 0, 332.5, 172], "h": 150}, {"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 8}]],
+    ["Count the tiles in 2 rows. 4 + 4 = ?", [{"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 8}, {"k": "eq", "rows": ["4 + 4 = ?"]}]],
+    ["4 + 4 = 8. Are all the rows covered?", [{"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 8}, {"k": "eq", "rows": ["4 + 4 = 8"]}]],
+    ["Now fill 1 more row. Is it more than 8 tiles now?", {"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 12}]
+   ],
+   "see": [
+    ["Look at the rectangle. It has 4 rows. Each row has 4 squares.", {"k": "own", "marks": [["t", 187.6, 26.0, "4", "b", 30], ["t", 187.6, 66.0, "4", "b", 30], ["t", 187.6, 106.0, "4", "b", 30], ["t", 187.6, 146.0, "4", "b", 30]], "crop": [-36.5, 0, 245.0, 172], "h": 330}],
+    ["Hamad says 8. Add only the first 2 rows. 4 + 4 = ?", [{"k": "own", "marks": [["fill", 6, 6, 160, 40, "b"], ["fill", 6, 46, 160, 40, "b"], ["t", 194.4, 26.0, "4", "b", 30], ["t", 194.4, 66.0, "4", "b", 30]], "crop": [-52.3, 0, 276.7, 172], "h": 230}, {"k": "eq", "rows": ["4 + 4 = ?"]}]],
+    ["4 + 4 = 8. The first 2 rows have 8 squares.", [{"k": "own", "marks": [["fill", 6, 6, 160, 40, "b"], ["fill", 6, 46, 160, 40, "b"], ["t", 194.4, 26.0, "4", "b", 30], ["t", 194.4, 66.0, "4", "b", 30]], "crop": [-52.3, 0, 276.7, 172], "h": 230}, {"k": "eq", "rows": ["4 + 4 = 8"]}]],
+    ["Look at the other 2 rows. Did Hamad count them?", {"k": "own", "marks": [["fill", 6, 6, 160, 40, "b"], ["fill", 6, 46, 160, 40, "b"], ["t", 187.6, 26.0, "4", "b", 30], ["t", 187.6, 66.0, "4", "b", 30], ["t", 187.6, 106.0, "?", "r", 30], ["t", 187.6, 146.0, "?", "r", 30]], "crop": [-36.5, 0, 245.0, 172], "h": 330}],
+    ["So add all 4 rows. Is the total 8? Circle Yes or No.", [{"k": "own", "marks": [["t", 199.2, 26.0, "4", "b", 30], ["t", 199.2, 66.0, "4", "b", 30], ["t", 199.2, 106.0, "4", "b", 30], ["t", 199.2, 146.0, "4", "b", 30]], "crop": [-63.4, 0, 298.7, 172], "h": 190}, {"k": "gk", "p": [["eq", "4 + 4 + 4 + 4 = [?]", 36], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  }
  }
 }

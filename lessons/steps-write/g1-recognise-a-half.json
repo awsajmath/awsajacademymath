@@ -158,7 +158,25 @@
    "It is flipped on the line.",
    "I draw a matching half."
   ],
-  "answer": "Draw a matching half on the right of the red line."
+  "answer": "Draw a matching half on the right of the red line.",
+  "pic": {
+   "fp": "ioea39",
+   "make": [
+    ["Copy the half house on squared paper.", {"k": "own"}],
+    ["Fold the paper on the red line.", {"k": "own", "marks": [["path", "M100 236Q148 262 196 236", "b"], ["arrow", 186, 240, 200, 232, "b"]]}],
+    ["Keep it folded. Cut on the black lines.", {"k": "own", "marks": [["fill", 151, 0, 150, 262, "w"], ["path", "M148 46L46 114V216H148", "g"]]}],
+    ["Open the paper. What do you see on this side?", {"k": "own", "marks": [["path", "M152 14H282V248H152Z", "y"], ["t", 216, 131, "?", "n", 34]]}]
+   ],
+   "see": [
+    ["Look at half of the house. Find the red line.", {"k": "own"}],
+    ["Start at the red line. Count the squares to this corner.", {"k": "own", "marks": [["dot", 46, 114, "r"], ["line", 46, 114, 148, 114, "r"]]}],
+    ["It is 3 squares from the line.", {"k": "own", "marks": [["dot", 46, 114, "r"], ["line", 46, 114, 148, 114, "r"], ["t", 131, 131, "1", "r", 26], ["t", 97, 131, "2", "r", 26], ["t", 63, 131, "3", "r", 26]]}],
+    ["Count 3 squares on the other side. Where is the new corner?", {"k": "own", "marks": [["dot", 46, 114, "r"], ["line", 46, 114, 148, 114, "r"], ["t", 131, 131, "1", "r", 26], ["t", 97, 131, "2", "r", 26], ["t", 63, 131, "3", "r", 26], ["arrow", 148, 114, 184, 114, "b"]]}],
+    ["Put a dot there.", {"k": "own", "marks": [["dot", 46, 114, "r"], ["dot", 250, 114, "b"]]}],
+    ["Now count the squares to the next corner.", {"k": "own", "marks": [["dot", 250, 114, "b"], ["dot", 46, 216, "r"], ["line", 46, 216, 148, 216, "r"]]}],
+    ["So put a dot for it too. Then join the corners.", {"k": "own", "marks": [["dot", 250, 114, "b"], ["dot", 148, 46, "r"], ["dot", 148, 216, "r"], ["t", 250, 216, "?", "n", 26]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Nouf's idea, “I shaded the bigger half,” true or false?",
@@ -226,19 +244,34 @@
  "youdo-3": {
   "goal": "We find: how much is shaded.",
   "steps": [
-   "Count the equal parts: 2.",
-   "Count the shaded parts: 1.",
-   "1 of 2 equal parts is one half.",
-   "Read every choice. Find one half.",
+   "Count the equal parts. There are 2.",
+   "Count the shaded parts. There is 1.",
+   "1 of 2 equal parts is shaded.",
    "So circle one half."
   ],
-  "why": "1 of the 2 equal parts is shaded, so it is one half, not one whole.",
+  "why": "1 of 2 equal parts is one half. It is not the whole circle.",
   "say": [
    "2 equal parts.",
    "1 part is shaded.",
    "It is one half."
   ],
-  "answer": "One half is shaded."
+  "answer": "One half is shaded.",
+  "pic": {
+   "fp": "msirlt",
+   "make": [
+    ["Fold a paper circle in half.", {"k": "shape", "shapes": [{"p": [[5.0, 10.0], [5.65, 9.96], [6.29, 9.83], [6.91, 9.62], [7.5, 9.33], [8.04, 8.97], [8.54, 8.54], [8.97, 8.04], [9.33, 7.5], [9.62, 6.91], [9.83, 6.29], [9.96, 5.65], [10.0, 5.0], [9.96, 4.35], [9.83, 3.71], [9.62, 3.09], [9.33, 2.5], [8.97, 1.96], [8.54, 1.46], [8.04, 1.03], [7.5, 0.67], [6.91, 0.38], [6.29, 0.17], [5.65, 0.04], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96]], "t": "circle", "c": "o"}, {"p": [[5.0, 5.0], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96], [5.0, 10.0]], "t": "fold 1", "c": "o"}]}],
+    ["Open the circle. Count the equal parts.", {"k": "frac", "as": "circle", "items": [[0, 2]]}],
+    ["There are 2 equal parts. Color 1 part.", {"k": "frac", "as": "circle", "items": [[1, 2]]}],
+    ["How many parts did you color?", {"k": "frac", "as": "circle", "items": [[1, 2, "? of 2 parts"]]}]
+   ],
+   "see": [
+    ["Look at the circle. Count the equal parts.", {"k": "own"}],
+    ["There are 2 equal parts.", {"k": "own", "marks": [["t", 36.0, 74.0, "1", "n", 44], ["t", 112.0, 74.0, "2", "n", 44]]}],
+    ["Now count the shaded parts.", {"k": "own", "marks": [["path", "M74 74L74.0 144.0A70 70 0 0 1 74.0 4.0Z", "y"]]}],
+    ["1 of the 2 equal parts is shaded.", {"k": "own", "marks": [["path", "M74 74L74.0 144.0A70 70 0 0 1 74.0 4.0Z", "y"], ["t", 36, 74, "1", "n", 44]]}],
+    ["So read the choices. Circle the words for 1 of 2 equal parts.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["one fourth", "two fourths", "one half", "one whole"], "w": 2}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is one half shaded?",
@@ -288,7 +321,24 @@
    "It is flipped on the line.",
    "I draw a matching half."
   ],
-  "answer": "Draw a matching half on the right of the red line."
+  "answer": "Draw a matching half on the right of the red line.",
+  "pic": {
+   "fp": "1368ei4",
+   "make": [
+    ["Copy the half triangle on squared paper.", {"k": "own"}],
+    ["Fold the paper on the red line.", {"k": "own", "marks": [["path", "M100 236Q148 262 196 236", "b"], ["arrow", 186, 240, 200, 232, "b"]]}],
+    ["Keep it folded. Cut on the black lines.", {"k": "own", "marks": [["fill", 151, 0, 150, 262, "w"], ["path", "M148 46L80 216H148", "g"]]}],
+    ["Open the paper. What do you see on this side?", {"k": "own", "marks": [["path", "M152 14H282V248H152Z", "y"], ["t", 216, 131, "?", "n", 34]]}]
+   ],
+   "see": [
+    ["Look at half of the triangle. Find the red line.", {"k": "own"}],
+    ["Start at the red line. Count the squares to this corner.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"]]}],
+    ["It is 2 squares from the line.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"], ["t", 131, 199, "1", "r", 26], ["t", 97, 199, "2", "r", 26]]}],
+    ["Count 2 squares on the other side. Where is the new corner?", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"], ["t", 131, 199, "1", "r", 26], ["t", 97, 199, "2", "r", 26], ["arrow", 148, 216, 184, 216, "b"]]}],
+    ["Put a dot there.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["dot", 216, 216, "b"]]}],
+    ["So use a ruler. Join the dots to draw the other half.", {"k": "own", "marks": [["dot", 216, 216, "b"], ["dot", 148, 46, "b"], ["dot", 148, 216, "b"]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: how many is one half of 8 cubes.",
@@ -352,5 +402,52 @@
    "5 on each plate."
   ],
   "answer": "5 on each plate."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "The line counts in 10s: 0, 10, 20.",
+   "Follow the arrow down to a mark.",
+   "So read the number under the mark. It is 70."
+  ],
+  "why": "The arrow points to a mark. The number is under the mark.",
+  "say": [
+   "The line counts in 10s.",
+   "The arrow is on 70."
+  ],
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Read the line: 0, 10, 20. It counts in 10s.", {"k": "own", "marks": [["ring", 12, 78, 106, 26]]}],
+    ["Put your finger on the arrow.", {"k": "own", "marks": [["ring", 273, 3, 34, 46]]}],
+    ["Move your finger down to the mark.", {"k": "own", "marks": [["ring", 280, 48, 20, 26]]}],
+    ["So write the number under this mark.", {"k": "own", "marks": [["ring", 280, 48, 20, 26]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "The line cuts the circle into parts.",
+   "The parts are the same size.",
+   "So count the parts: 1, 2. There are 2 equal parts."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "The parts are equal.",
+   "1, 2.",
+   "There are 2 equal parts."
+  ],
+  "answer": "There are 2 equal parts.",
+  "pic": {
+   "fp": "522epi",
+   "see": [
+    ["Look at the circle. Find the line.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]}],
+    ["Fold on the line. Are the parts the same size?", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]}],
+    ["Yes, the parts are equal. Touch 1 part.", {"k": "own", "marks": [["path", "M59 59L59.0 113.0A54 54 0 0 1 59.0 5.0Z", "y"], ["t", 31.0, 59.0, "1", "n", 44]]}],
+    ["So touch every part. Count the parts.", {"k": "own", "marks": [["t", 31.0, 59.0, "1", "n", 44], ["t", 87.0, 59.0, "?", "n", 44]]}]
+   ]
+  }
  }
 }

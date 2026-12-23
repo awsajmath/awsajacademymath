@@ -254,5 +254,266 @@
    "12 weeks."
   ],
   "answer": "Omar needs 12 weeks: 10 × 12 = 120."
+ },
+ "ido-0": {
+  "goal": "We find: how many eggs are in 1, 2 and 3 boxes.",
+  "steps": [
+   "1 box has 10 eggs.",
+   "2 boxes: 10 + 10 = 20.",
+   "3 boxes: add 1 more ten.",
+   "So 20 + 10 = 30. The numbers are 10, 20 and 30."
+  ],
+  "why": "Each box is 1 ten. 10, 20 and 30 are made of tens only, and we call them multiples of 10.",
+  "say": [
+   "1 ten, 2 tens, 3 tens.",
+   "10, 20, 30.",
+   "These are multiples of 10."
+  ],
+  "answer": "1 box: 10 eggs. 2 boxes: 20 eggs. 3 boxes: 30 eggs.",
+  "pic": {
+   "fp": "1wtf5ls",
+   "make": [
+    ["Take 3 boxes. Put 10 counters in each box.", {"k": "gk", "p": [["grp", 3, 10, {"lab": ["10", "10", "10"], "k": "box"}]]}],
+    ["Point to 2 boxes. How many counters are in 2 boxes? 10 + 10 = ?", {"k": "gk", "p": [["grp", 3, 10, {"lab": ["1 box: 10", "2 boxes: ?", ""], "k": "box"}]]}],
+    ["10 + 10 = 20. There are 20 counters in 2 boxes.", {"k": "gk", "p": [["grp", 3, 10, {"lab": ["1 box: 10", "2 boxes: 20", ""], "k": "box"}]]}],
+    ["Now count 1 more ten. How many counters are in 3 boxes?", {"k": "gk", "p": [["grp", 3, 10, {"lab": ["1 box: 10", "2 boxes: 20", "3 boxes: ?"], "k": "box"}]]}]
+   ],
+   "see": [
+    ["Look at the 3 boxes. Each box has 10 eggs. 1 box is 1 ten.", {"k": "own", "marks": [["ring", 0, 0, 139, 70]], "crop": [-4, -4, 437, 78]}],
+    ["Now look at 2 boxes. 10 + 10 = ?", {"k": "own", "marks": [["t", 69.5, 88, "1 box: 10", "b", 28], ["t", 214.5, 88, "2 boxes: ?", "b", 28], ["ring", 0, 0, 284, 70]], "crop": [-4, -4, 437, 112]}],
+    ["10 + 10 = 20. There are 20 eggs in 2 boxes.", {"k": "own", "marks": [["t", 69.5, 88, "1 box: 10", "b", 28], ["t", 214.5, 88, "2 boxes: 20", "b", 28], ["ring", 0, 0, 284, 70]], "crop": [-4, -4, 437, 112]}],
+    ["So add 1 more ten for 3 boxes. Write the 3 numbers.", {"k": "own", "marks": [["t", 69.5, 88, "1 box: 10", "b", 28], ["t", 214.5, 88, "2 boxes: 20", "b", 28], ["t", 359.5, 88, "3 boxes: ?", "b", 28], ["ring", 0, 0, 429, 70]], "crop": [-4, -4, 437, 112]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 16 × 10.",
+  "steps": [
+   "16 tens is 10 tens and 6 tens.",
+   "10 × 10 = 100.",
+   "6 × 10 = 60.",
+   "Put the two parts together.",
+   "So 100 + 60 = 160. 16 × 10 = 160."
+  ],
+  "why": "16 × 10 means 16 tens. 10 tens make 1 hundred.",
+  "say": [
+   "10 tens make 100.",
+   "6 tens make 60.",
+   "16 tens make 160."
+  ],
+  "answer": "10 × 10 = 100, 6 × 10 = 60, 16 × 10 = 160.",
+  "pic": {
+   "fp": "1neqmw7",
+   "make": [
+    ["Take 16 rods. 1 rod is 1 ten. Put 10 rods together, then 6 rods.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 6, 0, {"lab": "6 rods"}]]]}],
+    ["Look at the 10 rods. 10 tens = ?", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "?"}], ["b10", 0, 6, 0, {"lab": "6 rods"}]]]}],
+    ["10 tens = 100. You can exchange them for 1 flat.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 6, 0, {"lab": "6 rods"}]]]}],
+    ["Now count the 6 rods in tens: 10, 20, 30 ... Put the two parts together.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 6, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["16 × 10 is 16 tens. Look at the 2 ten frames. Each counter is 10.", {"k": "own"}],
+    ["The first frame is full. It has 10 tens. 10 × 10 = ?", {"k": "own", "marks": [["t", 89.0, 96, "?", "b", 30], ["ring", 1, 1, 176, 74]], "crop": [-4, -6, 370, 120]}],
+    ["10 × 10 = 100. 10 tens make 1 hundred.", {"k": "own", "marks": [["t", 89.0, 96, "100", "b", 30], ["ring", 1, 1, 176, 74]], "crop": [-4, -6, 370, 120]}],
+    ["Now the other frame. It has 6 tens. 6 × 10 = ?", {"k": "own", "marks": [["t", 89.0, 96, "100", "b", 30], ["t", 273.0, 96, "?", "b", 30], ["ring", 185, 1, 176, 74]], "crop": [-4, -6, 370, 120]}],
+    ["6 × 10 = 60.", {"k": "own", "marks": [["t", 89.0, 96, "100", "b", 30], ["t", 273.0, 96, "60", "b", 30], ["ring", 185, 1, 176, 74]], "crop": [-4, -6, 370, 120]}],
+    ["So put the two parts together. Write how much 16 × 10 is.", [{"k": "own", "marks": [["t", 89.0, 96, "100", "b", 30], ["t", 273.0, 96, "60", "b", 30]], "crop": [-4, -6, 370, 120], "h": 150}, {"k": "eq", "rows": ["100 + 60 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 18 × 10.",
+  "steps": [
+   "18 tens is 10 tens and 8 tens.",
+   "10 × 10 = 100.",
+   "8 × 10 = 80.",
+   "Put the two parts together.",
+   "So 100 + 80 = 180. 18 × 10 = 180."
+  ],
+  "why": "18 × 10 means 18 tens. 10 tens make 1 hundred.",
+  "say": [
+   "10 tens make 100.",
+   "8 tens make 80.",
+   "18 tens make 180."
+  ],
+  "answer": "10 × 10 = 100, 8 × 10 = 80, 18 × 10 = 180.",
+  "pic": {
+   "fp": "3itx1e",
+   "make": [
+    ["Take 18 rods. 1 rod is 1 ten. Put 10 rods together, then 8 rods.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 8, 0, {"lab": "8 rods"}]]]}],
+    ["Exchange the 10 rods for 1 flat. How much is 1 flat?", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "?"}], ["b10", 0, 8, 0, {"lab": "8 rods"}]]]}],
+    ["1 flat is 100. Now count the 8 rods in tens. Put the two parts together.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 8, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["18 × 10 is 18 tens. Look at the 2 ten frames. Each counter is 10.", {"k": "own"}],
+    ["The first frame is full. It has 10 tens. 10 × 10 = ?", {"k": "own", "marks": [["t", 84.0, 92, "?", "b", 30], ["ring", 1, 1, 166, 70]], "crop": [-4, -6, 350, 116]}],
+    ["10 × 10 = 100. 10 tens make 1 hundred.", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["ring", 1, 1, 166, 70]], "crop": [-4, -6, 350, 116]}],
+    ["Now the other frame. It has 8 tens. 8 × 10 = ?", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "?", "b", 30], ["ring", 175, 1, 166, 70]], "crop": [-4, -6, 350, 116]}],
+    ["8 × 10 = 80.", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "80", "b", 30], ["ring", 175, 1, 166, 70]], "crop": [-4, -6, 350, 116]}],
+    ["So put the two parts together. Write how much 18 × 10 is.", [{"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "80", "b", 30]], "crop": [-4, -6, 350, 116], "h": 150}, {"k": "eq", "rows": ["100 + 80 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 27 × 10.",
+  "steps": [
+   "27 tens is 10 tens, 10 tens and 7 tens.",
+   "10 × 10 = 100. We have two of these.",
+   "100 + 100 = 200.",
+   "7 × 10 = 70.",
+   "So 200 + 70 = 270. 27 × 10 = 270."
+  ],
+  "why": "27 × 10 means 27 tens. Each 10 tens make 1 hundred.",
+  "say": [
+   "10 tens make 100.",
+   "20 tens make 200.",
+   "7 tens make 70.",
+   "27 tens make 270."
+  ],
+  "answer": "10 × 10 = 100, 10 × 10 = 100, 7 × 10 = 70, 27 × 10 = 270.",
+  "pic": {
+   "fp": "1ev1x8",
+   "make": [
+    ["Take 27 rods. Make 2 groups of 10 rods. 7 rods are left.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 7, 0, {"lab": "7 rods"}]]]}],
+    ["Exchange each group of 10 rods for 1 flat. How much are 2 flats?", {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "?"}], ["b10", 0, 7, 0, {"lab": "7 rods"}]]]}],
+    ["2 flats are 200. Now count the 7 rods in tens. Put the parts together.", {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "200"}], ["b10", 0, 7, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["27 × 10 is 27 tens. Look at the 3 ten frames. 2 frames are full.", {"k": "own"}],
+    ["Each full frame has 10 tens. 10 × 10 = ?", {"k": "own", "marks": [["t", 79.0, 88, "?", "b", 30], ["t", 243.0, 88, "?", "b", 30], ["ring", 1, 1, 156, 66], ["ring", 165, 1, 156, 66]], "crop": [-4, -6, 494, 112]}],
+    ["10 × 10 = 100. Each full frame is 100.", {"k": "own", "marks": [["t", 79.0, 88, "100", "b", 30], ["t", 243.0, 88, "100", "b", 30], ["ring", 1, 1, 156, 66], ["ring", 165, 1, 156, 66]], "crop": [-4, -6, 494, 112]}],
+    ["The last frame has 7 tens. 7 × 10 = ?", {"k": "own", "marks": [["t", 79.0, 88, "100", "b", 30], ["t", 243.0, 88, "100", "b", 30], ["t", 407.0, 88, "?", "b", 30], ["ring", 329, 1, 156, 66]], "crop": [-4, -6, 494, 112]}],
+    ["7 × 10 = 70.", {"k": "own", "marks": [["t", 79.0, 88, "100", "b", 30], ["t", 243.0, 88, "100", "b", 30], ["t", 407.0, 88, "70", "b", 30], ["ring", 329, 1, 156, 66]], "crop": [-4, -6, 494, 112]}],
+    ["So put the 3 parts together. Write how much 27 × 10 is.", [{"k": "own", "marks": [["t", 79.0, 88, "100", "b", 30], ["t", 243.0, 88, "100", "b", 30], ["t", 407.0, 88, "70", "b", 30]], "crop": [-4, -6, 494, 112], "h": 130}, {"k": "eq", "rows": ["100 + 100 + 70 = ?"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: which numbers are multiples of 10?",
+  "steps": [
+   "A multiple of 10 has 0 in the ones place.",
+   "30, 200 and 90 have 0 ones.",
+   "1 and 501 have 1 one. 89 has 9 ones.",
+   "So the multiples of 10 are 30, 200 and 90. Not multiples of 10: 1, 501 and 89."
+  ],
+  "why": "A number with 0 ones is made of tens only.",
+  "say": [
+   "Look at the ones digit.",
+   "0 ones: a multiple of 10.",
+   "30, 200 and 90."
+  ],
+  "answer": "Multiples of 10: 30, 200, 90. Not multiples of 10: 1, 501, 89.",
+  "pic": {
+   "fp": "cngfrg",
+   "make": [
+    ["Build 30 and 89 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 8, 9, {"lab": "89"}]]}],
+    ["Look for loose cubes. Which number has loose cubes?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30: loose cubes?"}], ["b10", 0, 8, 9, {"lab": "89: loose cubes?"}]]}],
+    ["89 has 9 loose cubes. 30 has only rods. It is made of tens.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30: 0 loose cubes"}], ["b10", 0, 8, 9, {"lab": "89: 9 loose cubes"}]]}],
+    ["Build 1, 90, 501 and 200 too. Look for loose cubes each time.", {"k": "gk", "p": [["row", ["b10", 0, 0, 1, {"lab": "1"}], ["b10", 0, 9, 0, {"lab": "90"}]], ["row", ["b10", 5, 0, 1, {"lab": "501"}]], ["row", ["b10", 2, 0, 0, {"lab": "200"}]]]}]
+   ],
+   "see": [
+    ["Read the 6 numbers. A multiple of 10 is made of tens only. It has 0 ones.", {"k": "own"}],
+    ["Look at 1, 30 and 501. Point to each ones digit.", {"k": "own", "marks": [["line", 33.1, 45.6, 44.9, 45.6, "r"], ["line", 123.0, 45.6, 134.7, 45.6, "r"], ["line", 212.9, 45.6, 224.6, 45.6, "r"]]}],
+    ["Look at 200, 89 and 90. Point to each ones digit.", {"k": "own", "marks": [["line", 296.9, 45.6, 308.6, 45.6, "r"], ["line", 375.0, 45.6, 386.7, 45.6, "r"], ["line", 459.0, 45.6, 470.7, 45.6, "r"]]}],
+    ["Put the numbers in a chart. Look down the ones column. Where do you see 0 ones?", {"k": "pv", "cols": "H T O", "rows": ["1", "30", "501", "200", "89", "90"], "hl": ["O"]}],
+    ["So sort the numbers. 0 ones: multiple of 10. Other ones digit: not a multiple of 10.", [{"k": "own", "h": 80}, {"k": "tab", "head": ["Multiples of 10", "Not multiples of 10"], "rows": [["?", "?"]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many packs of 10 make 40 pencils.",
+  "steps": [
+   "1 pack is 10 pencils.",
+   "Count in tens to 40: 10, 20, 30, 40.",
+   "Count how many tens you said.",
+   "So 10 × 4 = 40. There are 4 packs."
+  ],
+  "why": "40 is made of tens only. Each ten is 1 pack.",
+  "say": [
+   "10, 20, 30, 40.",
+   "40 is 4 tens.",
+   "There are 4 packs."
+  ],
+  "answer": "10 × 4 = 40. There are 4 packs.",
+  "pic": {
+   "fp": "1x0rhhr",
+   "make": [
+    ["Take 40 cubes for the 40 pencils.", {"k": "gk", "p": [["b10", 0, 0, 40, {"lab": "40 pencils"}]]}],
+    ["Join 10 cubes to make 1 pack. How many are left? 40 − 10 = ?", {"k": "gk", "p": [["b10", 0, 1, 30, {"lab": "1 pack, ? left"}]]}],
+    ["40 − 10 = 30. There are 30 left.", {"k": "gk", "p": [["b10", 0, 1, 30, {"lab": "1 pack, 30 left"}]]}],
+    ["Make 1 more pack of 10. Do it again and again until 0 are left. Count your packs.", {"k": "gk", "p": [["b10", 0, 2, 20, {"lab": "2 packs, 20 left"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the packs. There are 10 pencils in each pack.", {"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20]], "crop": [-3, -4, 488, 96]}],
+    ["Start at 0. 1 pack is a jump of 10. 2 packs: 10 + 10 = ?", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ask": [20]}]],
+    ["10 + 10 = 20. 2 packs have 20 pencils.", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [20]}]],
+    ["So keep jumping in tens. Stop at 40. Write how many packs.", [{"k": "own", "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [40]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers are multiples of 10?",
+  "steps": [
+   "A multiple of 10 has 0 in the ones place.",
+   "50, 700, 120 and 510 have 0 ones.",
+   "65, 243, 91 and 302 have other ones digits.",
+   "So circle 50, 700, 120 and 510. I know 50 is a multiple of 10 because it ends in 0."
+  ],
+  "why": "A number with 0 ones is made of tens only.",
+  "say": [
+   "Look at the ones digit.",
+   "0 ones: a multiple of 10.",
+   "50, 700, 120, 510."
+  ],
+  "answer": "The multiples of 10 are 50, 700, 120 and 510. They end in 0.",
+  "pic": {
+   "fp": "4qa67d",
+   "make": [
+    ["Build 50 and 65 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 6, 5, {"lab": "65"}]]}],
+    ["Look for loose cubes. Which number has loose cubes?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50: loose cubes?"}], ["b10", 0, 6, 5, {"lab": "65: loose cubes?"}]]}],
+    ["65 has 5 loose cubes. 50 has only rods. It is made of tens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50: 0 loose cubes"}], ["b10", 0, 6, 5, {"lab": "65: 5 loose cubes"}]]}],
+    ["Now build 120 and 302. Look for loose cubes.", {"k": "gk", "p": [["b10", 1, 2, 0, {"lab": "120"}], ["b10", 3, 0, 2, {"lab": "302"}]]}]
+   ],
+   "see": [
+    ["Read the 8 numbers. A multiple of 10 is made of tens only. It has 0 ones.", {"k": "own"}],
+    ["Top row: point to each ones digit.", {"k": "own", "marks": [["line", 38.0, 42.6, 49.7, 42.6, "r"], ["line", 120.0, 42.6, 131.7, 42.6, "r"], ["line", 207.9, 42.6, 219.6, 42.6, "r"], ["line", 289.9, 42.6, 301.6, 42.6, "r"]]}],
+    ["Bottom row: point to each ones digit.", {"k": "own", "marks": [["line", 43.9, 102.6, 55.6, 102.6, "r"], ["line", 125.9, 102.6, 137.6, 102.6, "r"], ["line", 202.0, 102.6, 213.7, 102.6, "r"], ["line", 289.9, 102.6, 301.6, 102.6, "r"]]}],
+    ["Look at 302. It has a 0 in it. Is the 0 in the ones place?", [{"k": "own", "marks": [["ring", 249, 60, 70, 54]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["302"], "hl": ["O"]}]],
+    ["No. The 0 is in the tens place. 302 has 2 ones.", [{"k": "own", "marks": [["ring", 249, 60, 70, 54]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["302"], "hl": ["O"], "ring": [[0, "O"]]}]],
+    ["So circle the numbers with 0 ones. Then write your sentence.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["t", "I know ___ is a multiple of 10", "n", 26], ["t", "because ___.", "n", 26]]}]]
+   ]
+  },
+  "note": "The sentence can use any one of the 4 circled numbers."
+ },
+ "exit-1": {
+  "goal": "We decide: which numbers are multiples of 10?",
+  "steps": [
+   "A multiple of 10 has 0 in the ones place.",
+   "70 and 300 have 0 ones.",
+   "55 has 5 ones. 806 has 6 ones.",
+   "So circle 70 and 300. I know 70 is a multiple of 10 because it ends in 0."
+  ],
+  "why": "70 is 7 tens and 300 is 30 tens. They are made of tens only.",
+  "say": [
+   "Look at the ones digit.",
+   "70 and 300 end in 0.",
+   "They are multiples of 10."
+  ],
+  "answer": "70 and 300 are multiples of 10. They end in 0.",
+  "pic": {
+   "fp": "1c47mey",
+   "make": [
+    ["Build 70 and 55 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 5, 5, {"lab": "55"}]]}],
+    ["Look for loose cubes. Which number has loose cubes?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70: loose cubes?"}], ["b10", 0, 5, 5, {"lab": "55: loose cubes?"}]]}],
+    ["55 has 5 loose cubes. 70 has only rods. It is made of tens.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70: 0 loose cubes"}], ["b10", 0, 5, 5, {"lab": "55: 5 loose cubes"}]]}],
+    ["Now build 300 and 806. Look for loose cubes.", {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "300"}], ["b10", 8, 0, 6, {"lab": "806"}]]}]
+   ],
+   "see": [
+    ["Read the 4 numbers. A multiple of 10 is made of tens only. It has 0 ones.", {"k": "own"}],
+    ["Point to the ones digit of each number.", {"k": "own", "marks": [["line", 43.0, 42.6, 54.7, 42.6, "r"], ["line", 135.0, 42.6, 146.7, 42.6, "r"], ["line", 232.9, 42.6, 244.6, 42.6, "r"], ["line", 324.9, 42.6, 336.6, 42.6, "r"]]}],
+    ["Look at 806. It has a 0 in it. Is the 0 in the ones place?", [{"k": "own", "marks": [["ring", 276, 0, 86, 54]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["806"], "hl": ["O"]}]],
+    ["No. The 0 is in the tens place. 806 has 6 ones.", [{"k": "own", "marks": [["ring", 276, 0, 86, 54]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["806"], "hl": ["O"], "ring": [[0, "O"]]}]],
+    ["So circle the numbers with 0 ones. Then write how you know.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["t", "I know ___ is a multiple of 10", "n", 26], ["t", "because ___.", "n", 26]]}]]
+   ]
+  }
  }
 }

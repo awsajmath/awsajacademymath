@@ -343,5 +343,59 @@
    "Line A is 10 mm longer."
   ],
   "answer": "Line A is longer by 10 mm (1 cm)."
+ },
+ "warm-1": {
+  "goal": "We find: how many the 4 circles show.",
+  "steps": [
+   "Each circle is 2.",
+   "There are 4 circles. Count in 2s: 2, 4, 6, ...",
+   "So 4 × 2 = 8. The 4 circles show 8."
+  ],
+  "why": "One circle does not mean 1 here. The key says it means 2.",
+  "say": [
+   "1 circle is 2.",
+   "2, 4, 6, 8.",
+   "4 circles are 8."
+  ],
+  "answer": "4 circles = 8.",
+  "pic": {
+   "fp": "1pxzkmk",
+   "see": [
+    ["Look at the picture graph. Count the circles.", [{"k": "own"}, {"k": "eq", "rows": ["? circles"]}]],
+    ["There are 4 circles.", [{"k": "own"}, {"k": "eq", "rows": ["4 circles"]}]],
+    ["1 circle = 2. Write 2 in each circle.", {"k": "own", "marks": [["t", 40, 40, "2", "n", 30], ["t", 112, 40, "2", "n", 30], ["t", 184, 40, "2", "n", 30], ["t", 256, 40, "2", "n", 30]]}],
+    ["So count in 2s, one circle at a time. Write the last number.", {"k": "own", "marks": [["t", 40, 40, "2", "n", 30], ["t", 112, 40, "4", "n", 30], ["t", 184, 40, "?", "r", 30], ["t", 256, 40, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is the line 8 cm long?",
+  "steps": [
+   "The line starts at 2. It ends at 8.",
+   "Badr read only the end number.",
+   "Count the spaces from 2 to 8.",
+   "So 8 − 2 = 6. Circle No. The line is 6 cm long."
+  ],
+  "why": "The length is the number of spaces from the start to the end. The end number is right only when the start is 0.",
+  "say": [
+   "The start is 2, not 0.",
+   "Count the spaces.",
+   "The line is 6 cm long."
+  ],
+  "answer": "No. The line starts at 2, not 0. It is 6 cm long.",
+  "pic": {
+   "fp": "1dyq80a",
+   "make": [
+    ["Cut a paper strip as long as the line. Lay it over the ruler, from 2 to 8.", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"]]}],
+    ["Put a finger on 2. Jump 1 cm at a time to 8. Count the jumps, not the numbers.", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"], ["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}],
+    ["Check: slide the strip so it starts at 0. Which number is at the end now?", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"], ["arrow", 118, 0, 30, 0, "r"], ["t", 74, -20, "slide", "r", 20]], "crop": [0, -40, 512, 150]}]
+   ],
+   "see": [
+    ["Look at the line. Find where it starts and where it ends.", {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["ring", 380, 72, 28, 32]]}],
+    ["The start is 2, not 0. The number at the end does not tell the length.", {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["dot", 118, 22, "r"]]}],
+    ["Jump 1 cm at a time from 2. Count the jumps.", {"k": "own", "marks": [["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}],
+    ["So keep jumping to 8. Write how many jumps. Circle Yes or No.", [{"k": "own", "marks": [["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

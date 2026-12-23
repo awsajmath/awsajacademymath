@@ -79,21 +79,34 @@
   "answer": "7,000 ÷ 100 = 70."
  },
  "wedo-2": {
-  "goal": "We find: 5,000 ÷ 100.",
+  "goal": "We decide: is Rashid right that 5,000 ÷ 100 = 500?",
   "steps": [
-   "Write 5,000 in a place value chart: 5 thousands.",
    "÷ 100: every digit moves 2 places to the right.",
-   "5 thousands become 5 tens.",
-   "Write 0 in the empty ones place.",
-   "So 5,000 ÷ 100 = 50."
+   "In 500, the 5 moved only 1 place. That is ÷ 10.",
+   "Move the 5 from thousands, 2 places to the right, to tens.",
+   "So 5,000 ÷ 100 = 50. The answer is No. Rashid is not right."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 50 × 100 = 5,000.",
+  "why": "÷ 100 is ÷ 10 two times, so the digits move 2 places, not 1. Check: 50 × 100 = 5,000.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
+   "500 is only ÷ 10.",
    "5,000 ÷ 100 = 50."
   ],
-  "answer": "5,000 ÷ 100 = 50."
+  "answer": "No. Rashid moved the 5 only 1 place. 5,000 ÷ 100 = 50.",
+  "pic": {
+   "fp": "pd0vxl",
+   "make": [
+    ["Put 5 thousands counters on the chart. This is 5,000.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}]}],
+    ["÷ 10: move all the counters 1 place to the right. Now you have 5 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5}]}],
+    ["÷ 100 is ÷ 10 and ÷ 10 again. Move the counters 1 more place. Which column is it?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5}], "hl": ["T"]}]
+   ],
+   "see": [
+    ["Read what Rashid says. Is 5,000 ÷ 100 the same as 500?", {"k": "own", "marks": []}],
+    ["Write 5,000 and Rashid's 500. The 5 moves 1 place to the right. That is ÷ 10.", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [["Start", "5,000"], ["Rashid", "500"]], "move": [0, 1]}]],
+    ["÷ 100 is ÷ 10 two times. How many places must the 5 move?", {"k": "pv", "cols": "Th H T O", "rows": [["Start", "5,000"], ["÷ 10", "500"], ["÷ 100", "????"]]}],
+    ["So circle Yes or No for Rashid. Then write 5,000 ÷ 100.", [{"k": "pv", "cols": "Th H T O", "rows": [["Start", "5,000"], ["÷ 10", "500"], ["÷ 100", "????"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 260 ÷ 10.",
@@ -164,121 +177,16 @@
   "pic": {
    "fp": "uwgqvd",
    "make": [
-    [
-     "Make 320. ÷ 10: move every counter 1 place right. Start with the 3 hundreds.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "H": 3,
-        "T": 2
-       },
-       {
-        "T": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Make 3,200. ÷ 100: move every counter 2 places right. Start with the 3 thousands.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 2
-       },
-       {
-        "T": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Make 32,000. ÷ 1,000: move every counter 3 places right. Start with the 3 ten thousands.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 3,
-        "Th": 2
-       },
-       {
-        "T": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Now move the other 2 counters the same way each time. Read the new numbers.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 3,
-        "Th": 2
-       },
-       {
-        "T": 3
-       }
-      ],
-      "hl": [
-       "O"
-      ]
-     }
-    ]
+    ["Make 320. ÷ 10: move every counter 1 place right. Start with the 3 hundreds.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 3, "T": 2}, {"T": 3}]}],
+    ["Make 3,200. ÷ 100: move every counter 2 places right. Start with the 3 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3, "H": 2}, {"T": 3}]}],
+    ["Make 32,000. ÷ 1,000: move every counter 3 places right. Start with the 3 ten thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 2}, {"T": 3}]}],
+    ["Now move the other 2 counters the same way each time. Read the new numbers.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 2}, {"T": 3}], "hl": ["O"]}]
    ],
    "see": [
-    [
-     "320 ÷ 10: every digit moves 1 place right.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       "320",
-       "3?"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "3,200 ÷ 100: every digit moves 2 places right.",
-     {
-      "+": 1,
-      "rows": [
-       "3,200",
-       "3?"
-      ]
-     }
-    ],
-    [
-     "32,000 ÷ 1,000: every digit moves 3 places right.",
-     {
-      "+": 1,
-      "rows": [
-       "32,000",
-       "3?"
-      ]
-     }
-    ],
-    [
-     "So write the 3 answers. Look: what is the same about them?",
-     {
-      "k": "eq",
-      "rows": [
-       "320 ÷ 10 = ?",
-       "3,200 ÷ 100 = ?",
-       "32,000 ÷ 1,000 = ?"
-      ]
-     }
-    ]
+    ["320 ÷ 10: every digit moves 1 place right.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["320", "3?"], "move": [0, 1]}],
+    ["3,200 ÷ 100: every digit moves 2 places right.", {"+": 1, "rows": ["3,200", "3?"]}],
+    ["32,000 ÷ 1,000: every digit moves 3 places right.", {"+": 1, "rows": ["32,000", "3?"]}],
+    ["So write the 3 answers. Look: what is the same about them?", {"k": "eq", "rows": ["320 ÷ 10 = ?", "3,200 ÷ 100 = ?", "32,000 ÷ 1,000 = ?"]}]
    ]
   }
  },
@@ -300,119 +208,15 @@
   "pic": {
    "fp": "g0iltp",
    "make": [
-    [
-     "Make 4,000 with 4 thousands counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Move the counters 1 place right. This is only ÷ 10. It makes 4 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4
-       },
-       {
-        "H": 4
-       }
-      ]
-     }
-    ],
-    [
-     "÷ 100 is 2 places. Move the counters 1 more place right. Read the number.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4
-       },
-       {
-        "H": 4
-       },
-       {
-        "T": 4
-       }
-      ]
-     }
-    ]
+    ["Make 4,000 with 4 thousands counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4}]}],
+    ["Move the counters 1 place right. This is only ÷ 10. It makes 4 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4}, {"H": 4}]}],
+    ["÷ 100 is 2 places. Move the counters 1 more place right. Read the number.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4}, {"H": 4}, {"T": 4}]}]
    ],
    "see": [
-    [
-     "Write 4,000 in the chart.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "4,000"
-      ]
-     }
-    ],
-    [
-     "÷ 100: every digit moves 2 places right. The 4 goes to the tens.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "4,000",
-       "4?"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Write 400 from the card under it. Look at the place of each 4.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       [
-        "4,000",
-        "4,000"
-       ],
-       [
-        "÷ 100",
-        "4?"
-       ],
-       [
-        "card",
-        "400"
-       ]
-      ],
-      "move": [
-       0,
-       1
-      ],
-      "ring": [
-       [
-        1,
-        "T"
-       ],
-       [
-        2,
-        "H"
-       ]
-      ]
-     }
-    ],
-    [
-     "So decide: is the 4 in the same place? Circle True or False.",
-     {
-      "+": 1
-     }
-    ]
+    ["Write 4,000 in the chart.", {"k": "pv", "cols": "Th H T O", "rows": ["4,000"]}],
+    ["÷ 100: every digit moves 2 places right. The 4 goes to the tens.", {"k": "pv", "cols": "Th H T O", "rows": ["4,000", "4?"], "move": [0, 1]}],
+    ["Write 400 from the card under it. Look at the place of each 4.", {"k": "pv", "cols": "Th H T O", "rows": [["4,000", "4,000"], ["÷ 100", "4?"], ["card", "400"]], "move": [0, 1], "ring": [[1, "T"], [2, "H"]]}],
+    ["So decide: is the 4 in the same place? Circle True or False.", {"+": 1}]
    ]
   }
  },
@@ -467,103 +271,15 @@
   "pic": {
    "fp": "16vek3e",
    "make": [
-    [
-     "Make 4,500 with counters: 4 thousands and 5 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 5
-       }
-      ]
-     }
-    ],
-    [
-     "÷ 10: move every counter 1 place right. 4 thousands become 4 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 5
-       },
-       {
-        "H": 4
-       }
-      ]
-     }
-    ],
-    [
-     "5 hundreds become 5 tens. Look at the ones: there are no counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 5
-       },
-       {
-        "H": 4,
-        "T": 5
-       }
-      ],
-      "hl": [
-       "O"
-      ]
-     }
-    ]
+    ["Make 4,500 with counters: 4 thousands and 5 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 5}]}],
+    ["÷ 10: move every counter 1 place right. 4 thousands become 4 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 5}, {"H": 4}]}],
+    ["5 hundreds become 5 tens. Look at the ones: there are no counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 5}, {"H": 4, "T": 5}], "hl": ["O"]}]
    ],
    "see": [
-    [
-     "Write 4,500 in the chart.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "4,500"
-      ]
-     }
-    ],
-    [
-     "÷ 10: every digit moves 1 place right. The 4 goes to H. The 5 goes to T.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "4,500",
-       "45?"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Look at the ones. Which digit moves there from the tens?",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "T"
-       ]
-      ],
-      "hl": [
-       "O"
-      ]
-     }
-    ],
-    [
-     "So write the new number. Tell what the digit in the ones does.",
-     {
-      "+": 1
-     }
-    ]
+    ["Write 4,500 in the chart.", {"k": "pv", "cols": "Th H T O", "rows": ["4,500"]}],
+    ["÷ 10: every digit moves 1 place right. The 4 goes to H. The 5 goes to T.", {"k": "pv", "cols": "Th H T O", "rows": ["4,500", "45?"], "move": [0, 1]}],
+    ["Look at the ones. Which digit moves there from the tens?", {"+": 1, "ring": [[0, "T"]], "hl": ["O"]}],
+    ["So write the new number. Tell what the digit in the ones does.", {"+": 1}]
    ]
   }
  },
@@ -602,129 +318,17 @@
   "pic": {
    "fp": "1n40kyi",
    "make": [
-    [
-     "600 ÷ 10: move 6 hundreds counters 1 place right. Are they tens now?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "H": 6
-       },
-       {
-        "T": 6
-       }
-      ]
-     }
-    ],
-    [
-     "6,000 ÷ 100: move 6 thousands counters 2 places right. Are they tens now?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 6
-       },
-       {
-        "T": 6
-       }
-      ]
-     }
-    ],
-    [
-     "6,000 ÷ 10: move 6 thousands counters 1 place right. Are they tens now?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 6
-       },
-       {
-        "H": 6
-       }
-      ]
-     }
-    ],
-    [
-     "60,000 ÷ 1,000: move 6 ten thousands counters 3 places right. Are they tens now?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 6
-       },
-       {
-        "T": 6
-       }
-      ]
-     }
-    ]
+    ["600 ÷ 10: move 6 hundreds counters 1 place right. Are they tens now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 6}, {"T": 6}]}],
+    ["6,000 ÷ 100: move 6 thousands counters 2 places right. Are they tens now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6}, {"T": 6}]}],
+    ["6,000 ÷ 10: move 6 thousands counters 1 place right. Are they tens now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6}, {"H": 6}]}],
+    ["60,000 ÷ 1,000: move 6 ten thousands counters 3 places right. Are they tens now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6}, {"T": 6}]}]
    ],
    "see": [
-    [
-     "600 ÷ 10: the 6 moves 1 place right. 60 has 6 in the tens. Look at the 6.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       "600",
-       "60"
-      ],
-      "move": [
-       0,
-       1
-      ],
-      "hl": [
-       "T"
-      ]
-     }
-    ],
-    [
-     "6,000 ÷ 100: the 6 moves 2 places right.",
-     {
-      "+": 1,
-      "rows": [
-       "6,000",
-       "60"
-      ]
-     }
-    ],
-    [
-     "6,000 ÷ 10: the 6 moves 1 place right.",
-     {
-      "+": 1,
-      "rows": [
-       "6,000",
-       "600"
-      ]
-     }
-    ],
-    [
-     "60,000 ÷ 1,000: the 6 moves 3 places right.",
-     {
-      "+": 1,
-      "rows": [
-       "60,000",
-       "60"
-      ]
-     }
-    ],
-    [
-     "So circle every card where the 6 lands in the tens and makes 60.",
-     {
-      "k": "cards",
-      "items": [
-       "600 ÷ 10",
-       "6,000 ÷ 100",
-       "6,000 ÷ 10",
-       "60,000 ÷ 1,000"
-      ],
-      "w": 2
-     }
-    ]
+    ["600 ÷ 10: the 6 moves 1 place right. 60 has 6 in the tens. Look at the 6.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["600", "60"], "move": [0, 1], "hl": ["T"]}],
+    ["6,000 ÷ 100: the 6 moves 2 places right.", {"+": 1, "rows": ["6,000", "60"]}],
+    ["6,000 ÷ 10: the 6 moves 1 place right.", {"+": 1, "rows": ["6,000", "600"]}],
+    ["60,000 ÷ 1,000: the 6 moves 3 places right.", {"+": 1, "rows": ["60,000", "60"]}],
+    ["So circle every card where the 6 lands in the tens and makes 60.", {"k": "cards", "items": ["600 ÷ 10", "6,000 ÷ 100", "6,000 ÷ 10", "60,000 ÷ 1,000"], "w": 2}]
    ]
   }
  },
@@ -838,73 +442,15 @@
   "pic": {
    "fp": "i9of75",
    "see": [
-    [
-     "Write both numbers in a chart. Look at Th and H. They are the same.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       "7,050",
-       "7,005"
-      ],
-      "hl": [
-       "Th",
-       "H"
-      ]
-     }
-    ],
-    [
-     "Look at the tens. The digits are not the same: 5 tens and 0 tens.",
-     {
-      "+": 1,
-      "hl": [
-       "T"
-      ],
-      "ring": [
-       [
-        0,
-        "T"
-       ],
-       [
-        1,
-        "T"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the smaller number. On the line, the smaller number is on the left.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "rows": [
-        "7,050",
-        "7,005"
-       ],
-       "hl": [
-        "T"
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 7000,
-       "hi": 7060,
-       "step": 5,
-       "lab": 10,
-       "pts": [
-        [
-         7050,
-         "7,050"
-        ],
-        [
-         7005,
-         "7,005"
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Write both numbers in a chart. Look at Th and H. They are the same.", {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": ["Th", "H"]}],
+    ["Look at the tens. The digits are not the same: 5 tens and 0 tens.", {"+": 1, "hl": ["T"], "ring": [[0, "T"], [1, "T"]]}],
+    ["So circle the smaller number. On the line, the smaller number is on the left.", [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": ["T"]}, {"k": "line", "lo": 7000, "hi": 7060, "step": 5, "lab": 10, "pts": [[7050, "7,050"], [7005, "7,005"]]}]]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  }

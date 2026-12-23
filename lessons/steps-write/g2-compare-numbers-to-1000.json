@@ -303,7 +303,21 @@
    "324 > 267."
   ],
   "answer": "A. 324 is greater than 267.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ihfwrn",
+   "make": [
+    ["Build A: 3 flats, 2 rods and 4 cubes.", {"k": "gk", "p": [["b10", 3, 2, 4, {"lab": "A: 324"}]]}],
+    ["Build B: 2 flats, 6 rods and 7 cubes.", {"k": "gk", "p": [["col", ["b10", 3, 2, 4, {"lab": "A: 324"}], ["b10", 2, 6, 7, {"lab": "B: 267"}]]]}],
+    ["Look only at the flats. A flat is 100. Which number has more flats?", {"k": "gk", "p": [["col", ["b10", 3, 0, 0, {"lab": "A"}], ["b10", 2, 0, 0, {"lab": "B"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 charts. Read A: 324. Read B: 267.", {"k": "own"}],
+    ["A hundred is worth the most. Compare the hundreds first: 3 and 2.", {"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]]}],
+    ["B has more tens and more ones. But 6 tens and 7 ones are less than 1 hundred.", {"k": "own", "marks": [["path", "M226,37 h172 v42 h-172 Z", "r"], ["path", "M226,127 h172 v72 h-172 Z", "r"], ["path", "M398,37 h172 v42 h-172 Z", "r"], ["path", "M398,127 h172 v72 h-172 Z", "r"]]}],
+    ["So use the hundreds. Circle A or B.", [{"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the greater number, A or B.",
@@ -319,7 +333,21 @@
    "203 > 198."
   ],
   "answer": "A. 203 > 198.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ihfwrn",
+   "make": [
+    ["Build A: 2 flats and 3 cubes. There are no rods.", {"k": "gk", "p": [["b10", 2, 0, 3, {"lab": "A: 203"}]]}],
+    ["Build B: 1 flat, 9 rods and 8 cubes.", {"k": "gk", "p": [["col", ["b10", 2, 0, 3, {"lab": "A: 203"}], ["b10", 1, 9, 8, {"lab": "B: 198"}]]]}],
+    ["Look at the 9 rods in B. Do they make a full flat? You need 10 rods.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "9 rods"}], ["b10", 1, 0, 0, {"lab": "1 flat"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 charts. Count A: 203. Count B: 198.", {"k": "own"}],
+    ["Start with the hundreds. A has 2 hundreds. B has 1 hundred.", {"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]]}],
+    ["B has 9 tens and A has none. But 9 tens and 8 ones are less than 1 hundred.", {"k": "own", "marks": [["path", "M226,37 h172 v42 h-172 Z", "r"], ["path", "M226,127 h172 v72 h-172 Z", "r"], ["path", "M398,37 h172 v42 h-172 Z", "r"], ["path", "M398,127 h172 v72 h-172 Z", "r"]]}],
+    ["So use the hundreds. Circle A or B.", [{"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: <, > or = for 392 and 300 + 90 + 2.",

@@ -347,194 +347,50 @@
   "pic": {
    "fp": "1g8y4z4",
    "make": [
-    [
-     "Cut a paper strip 1.12 m long. This is plank B. Cut one more the same.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "B",
-        "parts": [
-         [
-          1.12,
-          "1.12 m",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "C",
-        "parts": [
-         [
-          1.12,
-          "1.12 m",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Plank C is shorter. Measure 0.145 m at the end and cut it off.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "B",
-        "parts": [
-         [
-          1.12,
-          "1.12 m",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "C",
-        "parts": [
-         [
-          0.975,
-          "?",
-          "g"
-         ],
-         [
-          0.145,
-          "0.145",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut plank A, 0.56 m. Put the 3 planks end to end. Measure them all.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "total: ?",
-        "parts": [
-         [
-          0.56,
-          "A 0.56 m",
-          "p"
-         ],
-         [
-          1.12,
-          "B 1.12 m",
-          "o"
-         ],
-         [
-          0.975,
-          "C",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip 1.12 m long. This is plank B. Cut one more the same.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[1.12, "1.12 m", "w"]]}]}],
+    ["Plank C is shorter. Measure 0.145 m at the end and cut it off.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[0.975, "?", "g"], [0.145, "0.145", "w", "d"]]}]}],
+    ["Cut plank A, 0.56 m. Put the 3 planks end to end. Measure them all.", {"k": "bar", "rows": [{"top": "total: ?", "parts": [[0.56, "A 0.56 m", "p"], [1.12, "B 1.12 m", "o"], [0.975, "C", "g"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 0.56 m, 1.12 m and 0.145 m shorter.",
-     {
-      "k": "story",
-      "nums": [
-       "A 0.56 m",
-       "B 1.12 m",
-       "C 0.145 m shorter"
-      ],
-      "q": "What is the total length of all three planks?"
-     }
-    ],
-    [
-     "Draw B and C. C is shorter than B by 0.145 m.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "B",
-        "parts": [
-         [
-          1.12,
-          "1.12 m",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "C",
-        "parts": [
-         [
-          0.975,
-          "?",
-          "g"
-         ],
-         [
-          0.145,
-          "0.145",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Find C: take 0.145 from 1.12. Write 1.12 as 1.120 and line up the points.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "1.120",
-       "0.145"
-      ],
-      "ans": "?"
-     }
-    ],
-    [
-     "Put the 3 planks end to end. The total is A + B + C.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "total: ?",
-        "parts": [
-         [
-          0.56,
-          "A 0.56 m",
-          "p"
-         ],
-         [
-          1.12,
-          "B 1.12 m",
-          "o"
-         ],
-         [
-          0.975,
-          "C ?",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the length of C. Then add the 3 lengths and write the total.",
-     {
-      "k": "eq",
-      "rows": [
-       "C = 1.12 − 0.145 = ?",
-       "0.56 + 1.12 + C = ?"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 0.56 m, 1.12 m and 0.145 m shorter.", {"k": "story", "nums": ["A 0.56 m", "B 1.12 m", "C 0.145 m shorter"], "q": "What is the total length of all three planks?"}],
+    ["Draw B and C. C is shorter than B by 0.145 m.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[0.975, "?", "g"], [0.145, "0.145", "w", "d"]]}]}],
+    ["Find C: take 0.145 from 1.12. Write 1.12 as 1.120 and line up the points.", {"k": "col", "op": "−", "rows": ["1.120", "0.145"], "ans": "?"}],
+    ["Put the 3 planks end to end. The total is A + B + C.", {"k": "bar", "rows": [{"top": "total: ?", "parts": [[0.56, "A 0.56 m", "p"], [1.12, "B 1.12 m", "o"], [0.975, "C ?", "g"]]}]}],
+    ["So write the length of C. Then add the 3 lengths and write the total.", {"k": "eq", "rows": ["C = 1.12 − 0.145 = ?", "0.56 + 1.12 + C = ?"]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is 11.84 − 5.3 = 11.31 correct?",
+  "steps": [
+   "Nouf lined up the last digits, not the decimal points.",
+   "Line up the points. Write 5.3 as 5.30.",
+   "Hundredths: 4 − 0 = 4. Tenths: 8 − 3 = 5. Ones: 11 − 5 = 6.",
+   "So 11.84 − 5.30 = 6.54, not 11.31. Circle No."
+  ],
+  "why": "Tenths go under tenths and ones go under ones. Then each column has the same value.",
+  "say": [
+   "Line up the decimal points.",
+   "5.3 is the same as 5.30.",
+   "Nouf is not correct."
+  ],
+  "answer": "No, Nouf is not correct. Nouf lined up the last digits, not the decimal points. 11.84 − 5.3 = 6.54.",
+  "pic": {
+   "fp": "16dx46o",
+   "make": [
+    ["Build 11.84 with counters: 1 ten, 1 one, 8 tenths, 4 hundredths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 1, "t": 8, "h": 4}]}],
+    ["5.3 is 5 ones and 3 tenths. Take 3 tenths away.", {"+": 1, "gone": {"t": 3}}],
+    ["We need 5 ones. Exchange 1 ten for 10 ones. How many ones now?", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 11, "t": 5, "h": 4}], "add": {"O": 10}}],
+    ["Now there are 11 ones. Which 5 ones will you take away?", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 11, "t": 5, "h": 4}], "add": {"O": 10}}],
+    ["Take away 5 ones. Count the counters that stay.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 11, "t": 5, "h": 4}]}]
+   ],
+   "see": [
+    ["Read what Nouf says. Nouf lined up the last digits: the 3 is under the 4 hundredths.", [{"k": "own", "h": 110}, {"k": "pv", "cols": "T O . t h", "rows": ["11.84", ["Nouf", "  .53"]], "ring": [[1, "h"]]}]],
+    ["Line up the points. 5.3 is 5 ones and 3 tenths.", {"k": "pv", "cols": "T O . t h", "rows": ["11.84", "5.3"], "hl": ["O", "t"]}],
+    ["Write a 0 in the hundredths. 5.3 is the same as 5.30.", {"k": "pv", "cols": "T O . t h", "rows": ["11.84", "5.30"], "hl": ["h"]}],
+    ["Estimate: 12 − 5 = ?", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[7, "?", "g"], [11.31, "11.31", "o"]], "hide": [7]}],
+    ["12 − 5 = 7. Is Nouf's 11.31 near 7?", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[7, "7", "g"], [11.31, "11.31", "o"]]}],
+    ["So subtract each column. Write the answer. Circle Yes or No.", [{"k": "col", "op": "−", "rows": ["11.84", "5.30"], "ans": "?"}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
  }

@@ -357,70 +357,9 @@
   "pic": {
    "fp": "375znf",
    "see": [
-    [
-     "Draw 4 rows of 20. Each row is 2 tens.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 20,
-      "as": "cube",
-      "cuts": [
-       10
-      ],
-      "top": "20",
-      "side": "4"
-     }
-    ],
-    [
-     "Show it with tens counters. 4 rows of 2 tens make 8 tens.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 2
-       },
-       {
-        "T": 2
-       },
-       {
-        "T": 2
-       },
-       {
-        "T": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much 8 tens are worth.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O",
-       "cnt": [
-        {
-         "T": 2
-        },
-        {
-         "T": 2
-        },
-        {
-         "T": 2
-        },
-        {
-         "T": 2
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "8 tens = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw 4 rows of 20. Each row is 2 tens.", {"k": "arr", "r": 4, "c": 20, "as": "cube", "cuts": [10], "top": "20", "side": "4"}],
+    ["Show it with tens counters. 4 rows of 2 tens make 8 tens.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}],
+    ["So write how much 8 tens are worth.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}, {"k": "eq", "rows": ["8 tens = ?"]}]]
    ]
   }
  },
@@ -440,52 +379,9 @@
   "pic": {
    "fp": "yjhkqp",
    "see": [
-    [
-     "Make 96: 9 tens and 6 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 9,
-        "O": 6
-       }
-      ]
-     }
-    ],
-    [
-     "80 is 8 tens. Cross out 8 tens.",
-     {
-      "+": 1,
-      "gone": {
-       "T": 8
-      }
-     }
-    ],
-    [
-     "So write how much is not crossed out.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O",
-       "cnt": [
-        {
-         "T": 9,
-         "O": 6
-        }
-       ],
-       "gone": {
-        "T": 8
-       }
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "96 − 80 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Make 96: 9 tens and 6 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 6}]}],
+    ["80 is 8 tens. Cross out 8 tens.", {"+": 1, "gone": {"T": 8}}],
+    ["So write how much is not crossed out.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 6}], "gone": {"T": 8}}, {"k": "eq", "rows": ["96 − 80 = ?"]}]]
    ]
   }
  },
@@ -506,86 +402,31 @@
   "pic": {
    "fp": "1152orz",
    "see": [
-    [
-     "Mark 96 on a number line. The part must stop in the green, at 96 or before.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 130,
-      "step": 10,
-      "lab": 20,
-      "shade": [
-       [
-        0,
-        96,
-        "g"
-       ]
-      ],
-      "pts": [
-       [
-        96,
-        "96",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 4 jumps of 20 over the line. Draw 4 jumps of 30 under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        20,
-        "20"
-       ],
-       [
-        20,
-        40,
-        "20"
-       ],
-       [
-        40,
-        60,
-        "20"
-       ],
-       [
-        60,
-        80,
-        "20"
-       ],
-       [
-        0,
-        30,
-        "30",
-        "b"
-       ],
-       [
-        30,
-        60,
-        "30",
-        "b"
-       ],
-       [
-        60,
-        90,
-        "30",
-        "b"
-       ],
-       [
-        90,
-        120,
-        "30",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the fact whose jumps stop in the green.",
-     "="
-    ]
+    ["Mark 96 on a number line. The part must stop in the green, at 96 or before.", {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "shade": [[0, 96, "g"]], "pts": [[96, "96", "g"]]}],
+    ["Draw 4 jumps of 20 over the line. Draw 4 jumps of 30 under the line.", {"+": 1, "jumps": [[0, 20, "20"], [20, 40, "20"], [40, 60, "20"], [60, 80, "20"], [0, 30, "30", "b"], [30, 60, "30", "b"], [60, 90, "30", "b"], [90, 120, "30", "b"]]}],
+    ["So circle the fact whose jumps stop in the green.", "="]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 4 × 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "4 × 3 tens = 12 tens.",
+   "So 12 tens is 120. 4 × 30 = 120."
+  ],
+  "why": "Multiply the tens like small numbers: 4 × 3. The answer is in tens.",
+  "say": [
+   "30 is 3 tens.",
+   "4 times 3 tens is 12 tens."
+  ],
+  "answer": "4 × 30 = 120.",
+  "pic": {
+   "fp": "9iqt4d",
+   "see": [
+    ["Look at the money. There are 4 rows. Each row is 3 notes of QR 10. That is QR 30.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]]]}],
+    ["4 × 30 is 4 rows of 3 tens. Count the notes. Each note is 1 ten.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["t", "? tens", "n", 28]]}],
+    ["So find 4 × 3 tens. Write how much money it is.", [{"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]]]}, {"k": "eq", "rows": ["4 × 30 = ? tens = ?"]}]]
    ]
   }
  }

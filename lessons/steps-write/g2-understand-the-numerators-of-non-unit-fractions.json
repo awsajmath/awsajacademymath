@@ -83,7 +83,23 @@
    "I circle 4/6 and 5/8."
   ],
   "answer": "4/6 and 5/8 are the non-unit fractions.",
-  "note": "The card text does not list the fractions; only the two answers (4/6 and 5/8) are known from the key, so the steps treat the rest as numerator 1."
+  "note": "The card text does not list the fractions; only the two answers (4/6 and 5/8) are known from the key, so the steps treat the rest as numerator 1.",
+  "pic": {
+   "fp": "1ionor1",
+   "make": [
+    ["Read the first card: 1/6. Put down 1 piece of 1/6.", {"k": "frac", "items": [[1, 6, "1/6"]]}],
+    ["Now read 4/6. Put down 4 pieces of 1/6.", {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"]]}],
+    ["Make 1/3 and 5/8 with fraction strips too.", {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"], [1, 3, "1/3"], [5, 8, "5/8"]]}],
+    ["Look at the colored pieces. Which strips have more than 1 piece?", {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"], [1, 3, "1/3"], [5, 8, "5/8"]]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. The top number is the numerator. It says how many parts we have.", {"k": "own", "marks": [["ring", 26.5, 17, 44, 49], ["ring", 133.5, 17, 44, 49], ["ring", 240.5, 17, 44, 49], ["ring", 347.5, 17, 44, 49]]}],
+    ["First card: 1/6. The numerator is 1. Shade 1 part. This is a unit fraction.", [{"k": "own", "marks": [["ring", 5.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[1, 6, "1/6"]]}]],
+    ["Next card: 4/6. Shade 4 parts. Is it only 1 part, or more than 1?", [{"k": "own", "marks": [["ring", 112.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[4, 6, "4/6"]]}]],
+    ["Now 1/3 and 5/8. Shade the parts. Look for more than 1 part.", [{"k": "own", "marks": [["ring", 219.5, 6, 86, 126], ["ring", 326.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[1, 3, "1/3"], [5, 8, "5/8"]]}]],
+    ["So circle every fraction with a numerator more than 1.", {"k": "own", "marks": [["ring", 26.5, 17, 44, 49], ["ring", 133.5, 17, 44, 49], ["ring", 240.5, 17, 44, 49], ["ring", 347.5, 17, 44, 49]]}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -169,34 +185,65 @@
  "wedo-2": {
   "goal": "We find: how many groups of 1/4 make 3/4.",
   "steps": [
-   "Each shaded part is 1/4.",
-   "Touch each shaded part and count: 1/4, 2/4, 3/4.",
-   "So 3/4 is 3 groups of 1/4."
+   "The bar has 4 equal parts. Each part is 1/4.",
+   "Look at the shaded parts. Each one is 1 group of 1/4.",
+   "So count the shaded parts: 1, 2, 3. 3/4 is 3 groups of 1/4."
   ],
-  "why": "3 shaded parts are each 1/4, so 3/4 is 3 groups of 1/4.",
+  "why": "The top number says how many groups of 1/4 there are.",
   "say": [
    "Each part is 1/4.",
    "3 of them make 3/4.",
    "3/4 is 3 groups of 1/4."
   ],
-  "answer": "3/4 is 3 groups of 1/4."
+  "answer": "3/4 is 3 groups of 1/4.",
+  "pic": {
+   "fp": "969ktq",
+   "make": [
+    ["Take a paper strip. Fold it into 4 equal parts.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 3 parts. The colored paper is 3/4 of the strip.", {"k": "frac", "items": [[3, 4]]}],
+    ["Point to 1 colored part. What fraction of the strip is it?", {"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]]}]}],
+    ["It is 1/4. Write 1/4 on each colored part. How many groups of 1/4 do you see?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "", "w"]], "under": [[0, 2, "? groups of 1/4"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The shaded parts show 3/4.", {"k": "own"}],
+    ["Look at 1 shaded part. What fraction of the bar is it?", {"k": "own", "marks": [["ring", 12, 12, 61, 108], ["t", 42.5, 66, "?", "r", 34]]}],
+    ["It is 1 of 4 equal parts. It is 1/4. This is 1 group.", {"k": "own", "marks": [["ring", 12, 12, 61, 108], ["t", 42.5, 66, "1/4", "n", 30]]}],
+    ["Every shaded part is 1/4. Write 1/4 in each one.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 30], ["t", 107.5, 66, "1/4", "n", 30], ["t", 172.5, 66, "1/4", "n", 30]]}],
+    ["So count the groups of 1/4. Write the number in the sentence.", [{"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 30], ["t", 107.5, 66, "1/4", "n", 30], ["t", 172.5, 66, "1/4", "n", 30]], "h": 170}, {"k": "eq", "rows": ["3/4 is ? groups of 1/4"]}]]
+   ]
+  }
  },
  "wedo-3": {
-  "goal": "We decide: True or False: a fraction can only have 1 part shaded.",
+  "goal": "We decide: can a fraction only have 1 part shaded?",
   "steps": [
    "Look at the bar. Count the equal parts: 3.",
    "Count the shaded parts: 2.",
-   "The bar shows 2/3. The numerator (top number) is 2.",
-   "A fraction can have more than 1 part shaded.",
-   "So circle False."
+   "The bar shows 2/3. The numerator (top number) is 2, not 1.",
+   "So circle False. A fraction can have more than 1 part shaded."
   ],
-  "why": "The bar shows 2/3 with 2 parts shaded, so a fraction can have more than 1 part shaded.",
+  "why": "The bar shows 2/3 with 2 parts shaded. The numerator can be more than 1.",
   "say": [
-   "A numerator can be more than 1.",
-   "2/3 has 2 parts shaded.",
+   "The bar shows 2/3.",
+   "2 parts are shaded.",
    "It is false."
   ],
-  "answer": "False: 2/3 has 2 parts shaded."
+  "answer": "False: 2/3 has 2 parts shaded.",
+  "pic": {
+   "fp": "j1yp84",
+   "make": [
+    ["Fold a paper strip into 3 equal parts.", {"k": "frac", "items": [[0, 3]]}],
+    ["Color 1 part. This shows 1/3.", {"k": "frac", "items": [[1, 3, "1/3"]]}],
+    ["Color 1 part more. What fraction is colored now?", {"k": "frac", "items": [[2, 3, "?"]]}],
+    ["2/3 is colored. Look at the strip. Can we color more than 1 part?", {"k": "frac", "items": [[2, 3, "2/3"]]}]
+   ],
+   "see": [
+    ["Look at the bar. Touch each equal part and count.", {"k": "own"}],
+    ["There are 3 equal parts. Now count only the shaded parts.", {"k": "own", "marks": [["t", 53.3, 66, "1", "n", 34], ["t", 140, 66, "2", "n", 34], ["t", 226.7, 66, "3", "n", 34]]}],
+    ["2 parts are shaded. What fraction does the bar show?", [{"k": "own", "marks": [["path", "M12,12 H181 V120 H12 Z", "y"], ["t", 53.3, 66, "1", "n", 34], ["t", 140, 66, "2", "n", 34]]}, {"k": "eq", "rows": ["shaded: ?"]}]],
+    ["The bar shows 2/3. The top number is 2.", [{"k": "own", "marks": [["path", "M12,12 H181 V120 H12 Z", "y"], ["t", 53.3, 66, "1", "n", 34], ["t", 140, 66, "2", "n", 34]]}, {"k": "eq", "rows": ["shaded: 2/3"]}]],
+    ["So read the sentence again: “only 1 part shaded”. Circle True or False.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many parts are shaded out of all the parts.",
@@ -284,7 +331,24 @@
    "I circle 4/7, 3/10 and 6/9."
   ],
   "answer": "4/7, 3/10 and 6/9 are the non-unit fractions.",
-  "note": "The card text does not list the 6 fractions; only the three answers are known from the key (the guide names 1/9 as one of the others), so the steps treat the rest as numerator 1."
+  "note": "The card text does not list the 6 fractions; only the three answers are known from the key (the guide names 1/9 as one of the others), so the steps treat the rest as numerator 1.",
+  "pic": {
+   "fp": "dbgj2",
+   "make": [
+    ["Make 1/7: 1 piece. Make 4/7: 4 pieces of 1/7.", {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"]]}],
+    ["Make 1/2 and 3/10. Read the top number, then count out the pieces.", {"k": "frac", "items": [[1, 2, "1/2"], [3, 10, "3/10"]]}],
+    ["Make 1/9 and 6/9.", {"k": "frac", "items": [[1, 9, "1/9"], [6, 9, "6/9"]]}],
+    ["Look at all 6 strips. Find the ones with more than 1 piece.", {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"], [1, 2, "1/2"], [3, 10, "3/10"], [1, 9, "1/9"], [6, 9, "6/9"]]}]
+   ],
+   "see": [
+    ["Look at the 6 cards. We need the top numbers.", {"k": "own"}],
+    ["Cover the bottom numbers with a strip of paper. Now you see only the numerators.", {"k": "own", "marks": [["fill", 8, 64, 575, 48, "w"], ["path", "M10,72 H581 V110 H10 Z", "n"], ["t", 295, 91, "paper strip", "n", 20]]}],
+    ["Read the first 2 top numbers: 1 and 4. How many parts does each one have?", [{"k": "own", "marks": [["fill", 8, 64, 575, 48, "w"], ["path", "M10,72 H581 V110 H10 Z", "n"], ["t", 295, 91, "paper strip", "n", 20], ["ring", 22.799999999999997, 12, 44, 48], ["ring", 122.19999999999999, 12, 44, 48]]}, {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"]]}]],
+    ["Read the next 2 top numbers: 1 and 3. Look at the parts.", [{"k": "own", "marks": [["fill", 8, 64, 575, 48, "w"], ["path", "M10,72 H581 V110 H10 Z", "n"], ["t", 295, 91, "paper strip", "n", 20], ["ring", 221.8, 12, 44, 48], ["ring", 323.3, 12, 44, 48]]}, {"k": "frac", "items": [[1, 2, "1/2"], [3, 10, "3/10"]]}]],
+    ["Read the last 2 top numbers: 1 and 6. Look at the parts.", [{"k": "own", "marks": [["fill", 8, 64, 575, 48, "w"], ["path", "M10,72 H581 V110 H10 Z", "n"], ["t", 295, 91, "paper strip", "n", 20], ["ring", 424.9, 12, 44, 48], ["ring", 524.4, 12, 44, 48]]}, {"k": "frac", "items": [[1, 9, "1/9"], [6, 9, "6/9"]]}]],
+    ["So circle all the cards with a numerator more than 1.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how many groups of the unit fraction make each fraction.",
@@ -301,7 +365,24 @@
    "3/8 is 3 groups of 1/8."
   ],
   "answer": "4/5 is 4 groups of 1/5, and 3/8 is 3 groups of 1/8.",
-  "note": "The card text shows only \"Complete.\"; the fractions 4/5 and 3/8 come from the guide, and the key gives 4 and 3."
+  "note": "The card text shows only \"Complete.\"; the fractions 4/5 and 3/8 come from the guide, and the key gives 4 and 3.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Read 4/5. Take 1 piece of 1/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [4, "", "w"]]}]}],
+    ["Put down more pieces of 1/5. Stop when you have 4/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "4/5: ? pieces"]]}]}],
+    ["Now make 3/8 with pieces of 1/8.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [5, "", "w"]], "under": [[0, 2, "3/8: ? pieces"]]}]}],
+    ["Touch and count the pieces in each strip.", {"k": "bar", "rows": [{"parts": [[8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "", "w"]], "under": [[0, 3, "?"]]}, {"parts": [[5, "1/8", "g"], [5, "1/8", "g"], [5, "1/8", "g"], [25, "", "w"]], "under": [[0, 2, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 sentences. Each box needs a number of groups.", {"k": "own"}],
+    ["First 4/5. Draw a bar with 5 equal parts. Shade 4/5.", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[4, 5]]}]],
+    ["1 shaded part is 1/5. How many groups of 1/5 are shaded?", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "? groups of 1/5"]]}]}]],
+    ["Now 3/8. Draw a bar with 8 equal parts. Shade 3/8.", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[3, 8, "", "g"]]}]],
+    ["1 shaded part is 1/8. How many groups of 1/8 are shaded?", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "? groups of 1/8"]]}]}]],
+    ["So write how many groups in each box.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the fraction that is shaded.",
@@ -324,19 +405,36 @@
  "youdo-7": {
   "goal": "We find: Reem's mistake when Reem says 3/5 is shaded.",
   "steps": [
-   "Count all the parts: 8.",
    "Count the shaded parts: 3. Count the white parts: 5.",
-   "Reem wrote 5, the white parts, as the denominator.",
-   "The denominator is all 8 parts. It is 3/8. Reem is not right.",
-   "So Reem counted the parts not shaded. Circle that sentence."
+   "3 + 5 = 8. There are 8 equal parts in all.",
+   "The denominator (bottom number) must count all the parts: 8.",
+   "Reem wrote 5 as the denominator, not 8.",
+   "So Reem counted the parts not shaded. Circle that sentence. The fraction is 3/8."
   ],
-  "why": "The bar has 8 parts, but Reem used the 5 white parts as the denominator instead of all 8.",
+  "why": "The denominator is all 8 parts, not the 5 white parts.",
   "say": [
    "The denominator counts all the parts.",
    "Reem counted the parts not shaded.",
    "It is 3/8."
   ],
-  "answer": "Reem counted the parts not shaded; the denominator is all 8 parts, so it is 3/8."
+  "answer": "Reem counted the parts not shaded. The denominator is all 8 parts.",
+  "pic": {
+   "fp": "s2ckq7",
+   "make": [
+    ["Fold a paper strip into 8 equal parts. Color 3 parts.", {"k": "frac", "items": [[3, 8]]}],
+    ["Reem says 3/5 is colored. Count the white parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "3 colored"], [3, 7, "? white"]]}]}],
+    ["There are 5 white parts. Now count all the parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "? parts in all", "under": [[0, 2, "3 colored"], [3, 7, "5 white"]]}]}],
+    ["There are 8 parts in all. Find the 5 from Reem's 3/5 on your strip.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "8 parts in all", "under": [[0, 2, "3 colored"], [3, 7, "5 white"]]}]}, {"k": "eq", "rows": ["Reem: 3/5"]}]]
+   ],
+   "see": [
+    ["Look at the bar. Reem says 3/5 is shaded.", {"k": "own", "crop": [0, -4, 320, 200]}],
+    ["Count the shaded parts. Then count the white parts.", {"k": "own", "marks": [["path", "M12.0,146 V153 H120.5 V146", "r"], ["t", 66.25, 174, "?", "r", 26], ["path", "M124.5,146 V153 H308.0 V146", "r"], ["t", 216.25, 174, "?", "r", 26]], "crop": [0, -4, 320, 200]}],
+    ["3 parts are shaded and 5 are white. How many parts are there in all?", [{"k": "own", "marks": [["path", "M12.0,146 V153 H120.5 V146", "r"], ["t", 66.25, 174, "3", "r", 26], ["path", "M124.5,146 V153 H308.0 V146", "r"], ["t", 216.25, 174, "5", "r", 26]], "crop": [0, -4, 320, 200]}, {"k": "eq", "rows": ["3 + 5 = ?"]}]],
+    ["3 + 5 = 8. There are 8 equal parts in all.", [{"k": "own", "marks": [["path", "M12.0,146 V153 H120.5 V146", "r"], ["t", 66.25, 174, "3", "r", 26], ["path", "M124.5,146 V153 H308.0 V146", "r"], ["t", 216.25, 174, "5", "r", 26]], "crop": [0, -4, 320, 200]}, {"k": "eq", "rows": ["3 + 5 = 8"]}]],
+    ["The bottom number must count all the equal parts. Look at Reem's bottom number.", [{"k": "own", "marks": [["path", "M12.0,146 V153 H120.5 V146", "r"], ["t", 66.25, 174, "3", "r", 26], ["path", "M124.5,146 V153 H308.0 V146", "r"], ["t", 216.25, 174, "5", "r", 26]], "crop": [0, -4, 320, 200]}, {"k": "eq", "rows": ["Reem: 3/5"]}]],
+    ["So what did Reem count for the 5? Circle that sentence.", [{"k": "own", "crop": [0, -4, 320, 200], "h": 170}, {"k": "cards", "items": ["Reem counted the parts not shaded.", "Reem counted all the parts."], "w": 1}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the total of 25 dh, 10 dh, 10 dh and 5 dh.",

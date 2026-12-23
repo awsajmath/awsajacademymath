@@ -290,5 +290,63 @@
    "Both are the same."
   ],
   "answer": "Yes. 10 + 6 and 12 + 4 are both 16."
+ },
+ "pre-0": {
+  "goal": "We find: the other part of 7.",
+  "steps": [
+   "7 is the whole.",
+   "3 is one part.",
+   "Start at 3. Count on: 4, 5, 6, 7.",
+   "So 3 + 4 = 7. The other part is 4."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "7 is the whole.",
+   "3 and 4 make 7.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4.",
+  "pic": {
+   "fp": "5q8qfe",
+   "see": [
+    ["Look at the picture. 7 is the whole. 3 is a part.", {"k": "own", "marks": [["ring", 41, 2, 64, 64], ["ring", 2, 80, 64, 64]], "crop": [-4, -4, 154, 154]}],
+    ["Start at 3. We want to stop at 7.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "", "r"], [7, "", "b"]]}]],
+    ["Jump 1 to 4. Keep jumping to 7. Count the jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "", "r"], [7, "", "b"]], "jumps": [[3, 4, "1"]]}]],
+    ["So write the other part.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 26]], "h": 170}, {"k": "eq", "rows": ["3 + ? = 7"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: is Amna right that the missing number is 20?",
+  "steps": [
+   "Both sides must make the same number.",
+   "35 is 3 more than 32.",
+   "The other part must be 3 less than 17.",
+   "So 17 − 3 = 14. Circle No. The missing number is 14."
+  ],
+  "why": "One part is 3 more, so the other part is 3 less.",
+  "say": [
+   "35 is 3 more than 32.",
+   "I take 3 from 17.",
+   "The missing number is 14."
+  ],
+  "answer": "No. The missing number is 14: 32 + 17 = 35 + 14.",
+  "pic": {
+   "fp": "1bj1tbx",
+   "make": [
+    ["Build the left side: 32 and 17.", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["b10", 0, 1, 7, {"lab": "17"}], {"gap": 60}]]}],
+    ["Build 35 for the right side. How many more is 35 than 32?", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["b10", 0, 3, 5, {"lab": "35"}], {"gap": 60}]]}],
+    ["35 is 3 more than 32.", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["b10", 0, 3, 2, {"lab": "32 + 3 = 35", "a": [0, 0, 3]}], {"gap": 60}]]}],
+    ["The other part must be 3 less. Take 3 cubes from 17. What is left?", {"k": "gk", "p": [["row", ["b10", 0, 1, 7, {"lab": "17"}], ["cu", [[3, "e"]], {"lab": "take 3 away"}], {"gap": 60}], ["eq", "17 − 3 = [?]", 34]]}]
+   ],
+   "see": [
+    ["Read what Amna says. Then look at the 2 sides.", [{"k": "own"}, {"k": "eq", "rows": ["32 + 17 = 35 + ?"]}]],
+    ["Try Amna's 20. Are the 2 bars the same length?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "32 + 17", "parts": [[32, "32", "b"], [17, "17", "o"]]}, {"lab": "35 + 20", "parts": [[35, "35", "b"], [20, "20", "p"]]}]}]],
+    ["The 2 sides must be the same. How many more is 35 than 32?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "32 + 17", "parts": [[32, "32", "b"], [17, "17", "o"]]}, {"lab": "35 + ?", "parts": [[32, "32", "b"], [3, "?", "r"]], "top": "35"}]}]],
+    ["35 is 3 more than 32.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "32 + 17", "parts": [[32, "32", "b"], [17, "17", "o"]]}, {"lab": "35 + ?", "parts": [[32, "32", "b"], [3, "3", "r"]], "top": "35"}]}]],
+    ["The other part must be 3 less than 17. 17 − 3 = ?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "32 + 17", "parts": [[32, "32", "b"], [17, "17", "o"]]}, {"lab": "35 + ?", "parts": [[32, "32", "b"], [3, "3", "r"], [14, "?", "o"]]}]}]],
+    ["So circle Yes or No. Then write the missing number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "32 + 17 = 35 + [?]", 34]]}]]
+   ]
+  }
  }
 }

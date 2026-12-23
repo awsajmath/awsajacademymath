@@ -122,68 +122,9 @@
   "pic": {
    "fp": "a991j6",
    "see": [
-    [
-     "Share 6 ones into 3 equal rows. Each row has 2 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "O": 2
-       },
-       {
-        "O": 2
-       },
-       {
-        "O": 2
-       }
-      ]
-     }
-    ],
-    [
-     "60 is 6 tens. Share 6 tens into 3 equal rows. Each row has 2 tens.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 2
-       },
-       {
-        "T": 2
-       },
-       {
-        "T": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much 1 row of 2 tens is worth.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O",
-       "cnt": [
-        {
-         "T": 2
-        },
-        {
-         "T": 2
-        },
-        {
-         "T": 2
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "60 ÷ 3 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Share 6 ones into 3 equal rows. Each row has 2 ones.", {"k": "pv", "cols": "T O", "cnt": [{"O": 2}, {"O": 2}, {"O": 2}]}],
+    ["60 is 6 tens. Share 6 tens into 3 equal rows. Each row has 2 tens.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}]}],
+    ["So write how much 1 row of 2 tens is worth.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}]}, {"k": "eq", "rows": ["60 ÷ 3 = ?"]}]]
    ]
   }
  },
@@ -203,34 +144,9 @@
   "pic": {
    "fp": "3hmzz",
    "see": [
-    [
-     "Draw 8 dots.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "top": "8"
-     }
-    ],
-    [
-     "Put the 8 dots in 2 equal rows.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 4,
-      "side": "2",
-      "top": "?"
-     }
-    ],
-    [
-     "So count the dots in 1 row. Write the number.",
-     {
-      "+": 1,
-      "hr": [
-       0
-      ]
-     }
-    ]
+    ["Draw 8 dots.", {"k": "arr", "r": 1, "c": 8, "top": "8"}],
+    ["Put the 8 dots in 2 equal rows.", {"k": "arr", "r": 2, "c": 4, "side": "2", "top": "?"}],
+    ["So count the dots in 1 row. Write the number.", {"+": 1, "hr": [0]}]
    ]
   }
  },
@@ -253,192 +169,17 @@
   "pic": {
    "fp": "1p18s7",
    "make": [
-    [
-     "Take 15 ones. Share them into 5 rows. Each row gets 3 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "O": 3
-       },
-       {
-        "O": 3
-       },
-       {
-        "O": 3
-       },
-       {
-        "O": 3
-       },
-       {
-        "O": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Take 15 tens. Share them into 5 rows. Each row gets 3 tens.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 3
-       },
-       {
-        "T": 3
-       },
-       {
-        "T": 3
-       },
-       {
-        "T": 3
-       },
-       {
-        "T": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Take 15 hundreds. Share them into 5 rows. Each row gets 3 hundreds.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 3
-       },
-       {
-        "H": 3
-       },
-       {
-        "H": 3
-       },
-       {
-        "H": 3
-       },
-       {
-        "H": 3
-       }
-      ]
-     }
-    ],
-    [
-     "1,515 is 15 hundreds and 15 ones. Share both. Look at 1 row.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 3,
-        "O": 3
-       },
-       {
-        "H": 3,
-        "O": 3
-       },
-       {
-        "H": 3,
-        "O": 3
-       },
-       {
-        "H": 3,
-        "O": 3
-       },
-       {
-        "H": 3,
-        "O": 3
-       }
-      ]
-     }
-    ]
+    ["Take 15 ones. Share them into 5 rows. Each row gets 3 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 3}, {"O": 3}, {"O": 3}, {"O": 3}, {"O": 3}]}],
+    ["Take 15 tens. Share them into 5 rows. Each row gets 3 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3}, {"T": 3}, {"T": 3}, {"T": 3}, {"T": 3}]}],
+    ["Take 15 hundreds. Share them into 5 rows. Each row gets 3 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}, {"H": 3}, {"H": 3}, {"H": 3}, {"H": 3}]}],
+    ["1,515 is 15 hundreds and 15 ones. Share both. Look at 1 row.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "O": 3}, {"H": 3, "O": 3}, {"H": 3, "O": 3}, {"H": 3, "O": 3}, {"H": 3, "O": 3}]}]
    ],
    "see": [
-    [
-     "We know 15 ÷ 5 = 3. Draw 15 ones in 5 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "15 ones",
-        "n": [
-         5,
-         3,
-         "3 ones",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "150 is 15 tens. The parts are the same, but we count tens.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "15 tens",
-        "n": [
-         5,
-         3,
-         "3 tens",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "1,500 is 15 hundreds. Now we count hundreds.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "15 hundreds",
-        "n": [
-         5,
-         3,
-         "3 hundreds",
-         "p"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Split 1,515 into 1,500 and 15. Divide each one by 5.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       [
-        "1,515",
-        "1,515"
-       ],
-       [
-        "1,500",
-        "1,500"
-       ],
-       [
-        "15",
-        "15"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write each answer. For the last one, put the 2 parts together.",
-     {
-      "k": "eq",
-      "rows": [
-       "150 ÷ 5 = ?",
-       "1,500 ÷ 5 = ?",
-       "1,515 ÷ 5 = ?"
-      ]
-     }
-    ]
+    ["We know 15 ÷ 5 = 3. Draw 15 ones in 5 parts.", {"k": "bar", "rows": [{"top": "15 ones", "n": [5, 3, "3 ones", "o"]}]}],
+    ["150 is 15 tens. The parts are the same, but we count tens.", {"k": "bar", "rows": [{"top": "15 tens", "n": [5, 3, "3 tens", "g"]}]}],
+    ["1,500 is 15 hundreds. Now we count hundreds.", {"k": "bar", "rows": [{"top": "15 hundreds", "n": [5, 3, "3 hundreds", "p"]}]}],
+    ["Split 1,515 into 1,500 and 15. Divide each one by 5.", {"k": "pv", "cols": "Th H T O", "rows": [["1,515", "1,515"], ["1,500", "1,500"], ["15", "15"]]}],
+    ["So write each answer. For the last one, put the 2 parts together.", {"k": "eq", "rows": ["150 ÷ 5 = ?", "1,500 ÷ 5 = ?", "1,515 ÷ 5 = ?"]}]
    ]
   }
  },
@@ -460,166 +201,17 @@
   "pic": {
    "fp": "1q39hf3",
    "make": [
-    [
-     "Take a paper strip. Mark 8 equal parts. This is ÷ 8.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        8,
-        null,
-        "o",
-        1
-       ]
-      ]
-     }
-    ],
-    [
-     "Take a new strip. Mark 4 parts. Then cut each part into 4. Count the parts.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        4,
-        null,
-        "o",
-        4
-       ]
-      ]
-     }
-    ],
-    [
-     "Take a new strip. Mark 2 parts. Then cut each part into 4. Count the parts.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        2,
-        null,
-        "o",
-        4
-       ]
-      ]
-     }
-    ],
-    [
-     "Take a new strip. Mark 6 parts. Then cut each part into 2. Count the parts.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        0,
-        6,
-        null,
-        "o",
-        2
-       ]
-      ]
-     }
-    ]
+    ["Take a paper strip. Mark 8 equal parts. This is ÷ 8.", {"k": "frac", "items": [[0, 8, null, "o", 1]]}],
+    ["Take a new strip. Mark 4 parts. Then cut each part into 4. Count the parts.", {"k": "frac", "items": [[0, 4, null, "o", 4]]}],
+    ["Take a new strip. Mark 2 parts. Then cut each part into 4. Count the parts.", {"k": "frac", "items": [[0, 2, null, "o", 4]]}],
+    ["Take a new strip. Mark 6 parts. Then cut each part into 2. Count the parts.", {"k": "frac", "items": [[0, 6, null, "o", 2]]}]
    ],
    "see": [
-    [
-     "Test with one number: 48. 48 ÷ 8 = 6. The right way must also give 6.",
-     {
-      "k": "mach",
-      "in": "48",
-      "ops": [
-       "÷ 8"
-      ],
-      "out": "6"
-     }
-    ],
-    [
-     "÷ 4, then ÷ 4: 48, 12, 3. Is it 6?",
-     [
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 8"
-       ],
-       "out": "6"
-      },
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 4",
-        "÷ 4"
-       ],
-       "mid": [
-        "12"
-       ],
-       "out": "3"
-      }
-     ]
-    ],
-    [
-     "÷ 2, then ÷ 4: 48, 24, 6. Is it 6?",
-     [
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 8"
-       ],
-       "out": "6"
-      },
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 2",
-        "÷ 4"
-       ],
-       "mid": [
-        "24"
-       ],
-       "out": "6"
-      }
-     ]
-    ],
-    [
-     "÷ 6, then ÷ 2: 48, 8, 4. Is it 6?",
-     [
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 8"
-       ],
-       "out": "6"
-      },
-      {
-       "k": "mach",
-       "in": "48",
-       "ops": [
-        "÷ 6",
-        "÷ 2"
-       ],
-       "mid": [
-        "8"
-       ],
-       "out": "4"
-      }
-     ]
-    ],
-    [
-     "So circle the way that gives the same number as ÷ 8.",
-     {
-      "k": "cards",
-      "items": [
-       "÷ 4, then ÷ 4",
-       "÷ 2, then ÷ 4",
-       "÷ 6, then ÷ 2"
-      ],
-      "w": 1
-     }
-    ]
+    ["Test with one number: 48. 48 ÷ 8 = 6. The right way must also give 6.", {"k": "mach", "in": "48", "ops": ["÷ 8"], "out": "6"}],
+    ["÷ 4, then ÷ 4: 48, 12, 3. Is it 6?", [{"k": "mach", "in": "48", "ops": ["÷ 8"], "out": "6"}, {"k": "mach", "in": "48", "ops": ["÷ 4", "÷ 4"], "mid": ["12"], "out": "3"}]],
+    ["÷ 2, then ÷ 4: 48, 24, 6. Is it 6?", [{"k": "mach", "in": "48", "ops": ["÷ 8"], "out": "6"}, {"k": "mach", "in": "48", "ops": ["÷ 2", "÷ 4"], "mid": ["24"], "out": "6"}]],
+    ["÷ 6, then ÷ 2: 48, 8, 4. Is it 6?", [{"k": "mach", "in": "48", "ops": ["÷ 8"], "out": "6"}, {"k": "mach", "in": "48", "ops": ["÷ 6", "÷ 2"], "mid": ["8"], "out": "4"}]],
+    ["So circle the way that gives the same number as ÷ 8.", {"k": "cards", "items": ["÷ 4, then ÷ 4", "÷ 2, then ÷ 4", "÷ 6, then ÷ 2"], "w": 1}]
    ]
   }
  },
@@ -642,166 +234,17 @@
   "pic": {
    "fp": "1g0uagk",
    "make": [
-    [
-     "Take 18 ones. Share them into 3 rows. Each row gets 6 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "O": 6
-       },
-       {
-        "O": 6
-       },
-       {
-        "O": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Take 18 tens. Share them into 3 rows. Each row gets 6 tens.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 6
-       },
-       {
-        "T": 6
-       },
-       {
-        "T": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Take 18 hundreds. Share them into 3 rows. Each row gets 6 hundreds.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 6
-       },
-       {
-        "H": 6
-       },
-       {
-        "H": 6
-       }
-      ]
-     }
-    ],
-    [
-     "1,818 is 18 hundreds and 18 ones. Share both. Look at 1 row.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 6,
-        "O": 6
-       },
-       {
-        "H": 6,
-        "O": 6
-       },
-       {
-        "H": 6,
-        "O": 6
-       }
-      ]
-     }
-    ]
+    ["Take 18 ones. Share them into 3 rows. Each row gets 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 6}, {"O": 6}, {"O": 6}]}],
+    ["Take 18 tens. Share them into 3 rows. Each row gets 6 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 6}, {"T": 6}, {"T": 6}]}],
+    ["Take 18 hundreds. Share them into 3 rows. Each row gets 6 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {"H": 6}, {"H": 6}]}],
+    ["1,818 is 18 hundreds and 18 ones. Share both. Look at 1 row.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "O": 6}, {"H": 6, "O": 6}, {"H": 6, "O": 6}]}]
    ],
    "see": [
-    [
-     "We know 18 ÷ 3 = 6. Draw 18 ones in 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "18 ones",
-        "n": [
-         3,
-         6,
-         "6 ones",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "180 is 18 tens. The parts are the same, but we count tens.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "18 tens",
-        "n": [
-         3,
-         6,
-         "6 tens",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "1,800 is 18 hundreds. Now we count hundreds.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "18 hundreds",
-        "n": [
-         3,
-         6,
-         "6 hundreds",
-         "p"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Split 1,818 into 1,800 and 18. Divide each one by 3.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       [
-        "1,818",
-        "1,818"
-       ],
-       [
-        "1,800",
-        "1,800"
-       ],
-       [
-        "18",
-        "18"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write each answer. For the last one, put the 2 parts together.",
-     {
-      "k": "eq",
-      "rows": [
-       "180 ÷ 3 = ?",
-       "1,800 ÷ 3 = ?",
-       "1,818 ÷ 3 = ?"
-      ]
-     }
-    ]
+    ["We know 18 ÷ 3 = 6. Draw 18 ones in 3 parts.", {"k": "bar", "rows": [{"top": "18 ones", "n": [3, 6, "6 ones", "o"]}]}],
+    ["180 is 18 tens. The parts are the same, but we count tens.", {"k": "bar", "rows": [{"top": "18 tens", "n": [3, 6, "6 tens", "g"]}]}],
+    ["1,800 is 18 hundreds. Now we count hundreds.", {"k": "bar", "rows": [{"top": "18 hundreds", "n": [3, 6, "6 hundreds", "p"]}]}],
+    ["Split 1,818 into 1,800 and 18. Divide each one by 3.", {"k": "pv", "cols": "Th H T O", "rows": [["1,818", "1,818"], ["1,800", "1,800"], ["18", "18"]]}],
+    ["So write each answer. For the last one, put the 2 parts together.", {"k": "eq", "rows": ["180 ÷ 3 = ?", "1,800 ÷ 3 = ?", "1,818 ÷ 3 = ?"]}]
    ]
   }
  },
@@ -822,283 +265,17 @@
   "pic": {
    "fp": "1cabyjj",
    "make": [
-    [
-     "Make 3,224: 3 thousands, 2 hundreds, 2 tens, 4 ones.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 2,
-        "T": 2,
-        "O": 4
-       }
-      ]
-     }
-    ],
-    [
-     "4 = 2 × 2. Share into 2 rows. Exchange 1 thousand for 10 hundreds. Each row is 1,612.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 6,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "Th": 1,
-        "H": 6,
-        "T": 1,
-        "O": 2
-       }
-      ]
-     }
-    ],
-    [
-     "9 = 3 × 3. Make 567. Share it into 3 rows. Exchange when you need to. Each row is 189.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 1,
-        "T": 8,
-        "O": 9
-       },
-       {
-        "H": 1,
-        "T": 8,
-        "O": 9
-       },
-       {
-        "H": 1,
-        "T": 8,
-        "O": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Take 1 row of each. Share 1,612 into 2 again. Share 189 into 3 again.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 1,
-         "H": 6,
-         "T": 1,
-         "O": 2
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "H": 1,
-         "T": 8,
-         "O": 9
-        }
-       ]
-      }
-     ]
-    ]
+    ["Make 3,224: 3 thousands, 2 hundreds, 2 tens, 4 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 2, "O": 4}]}],
+    ["4 = 2 × 2. Share into 2 rows. Exchange 1 thousand for 10 hundreds. Each row is 1,612.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 6, "T": 1, "O": 2}, {"Th": 1, "H": 6, "T": 1, "O": 2}]}],
+    ["9 = 3 × 3. Make 567. Share it into 3 rows. Exchange when you need to. Each row is 189.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 8, "O": 9}, {"H": 1, "T": 8, "O": 9}, {"H": 1, "T": 8, "O": 9}]}],
+    ["Take 1 row of each. Share 1,612 into 2 again. Share 189 into 3 again.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 6, "T": 1, "O": 2}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 8, "O": 9}]}]]
    ],
    "see": [
-    [
-     "3,224 ÷ 4: cut the bar in half. Each half is 1,612.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "3,224",
-        "n": [
-         2,
-         1612,
-         "1,612",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "4 = 2 × 2. Cut each half in half again. That is 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "3,224",
-        "n": [
-         4,
-         806,
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         "o"
-        ],
-        "shade": 4,
-        "under": [
-         [
-          0,
-          1,
-          "1,612"
-         ],
-         [
-          2,
-          3,
-          "1,612"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "567 ÷ 9: cut the bar into 3 parts. Each part is 189.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "567",
-        "n": [
-         3,
-         189,
-         "189",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "9 = 3 × 3. Cut each part into 3 again. That is 9 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "567",
-        "n": [
-         9,
-         63,
-         [
-          "",
-          "",
-          "",
-          "",
-          "",
-          "",
-          "",
-          "",
-          ""
-         ],
-         "g"
-        ],
-        "shade": 9,
-        "under": [
-         [
-          0,
-          2,
-          "189"
-         ],
-         [
-          3,
-          5,
-          "189"
-         ],
-         [
-          6,
-          8,
-          "189"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much 1 small part is in each bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "3,224",
-        "n": [
-         4,
-         806,
-         [
-          "?",
-          "",
-          "",
-          ""
-         ],
-         "o"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          1,
-          "1,612"
-         ],
-         [
-          2,
-          3,
-          "1,612"
-         ]
-        ]
-       },
-       {
-        "top": "567",
-        "n": [
-         9,
-         63,
-         [
-          "?",
-          "",
-          "",
-          "",
-          "",
-          "",
-          "",
-          "",
-          ""
-         ],
-         "g"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          2,
-          "189"
-         ],
-         [
-          3,
-          5,
-          "189"
-         ],
-         [
-          6,
-          8,
-          "189"
-         ]
-        ]
-       }
-      ],
-      "fit": true
-     }
-    ]
+    ["3,224 ÷ 4: cut the bar in half. Each half is 1,612.", {"k": "bar", "rows": [{"top": "3,224", "n": [2, 1612, "1,612", "o"]}]}],
+    ["4 = 2 × 2. Cut each half in half again. That is 4 equal parts.", {"k": "bar", "rows": [{"top": "3,224", "n": [4, 806, ["", "", "", ""], "o"], "shade": 4, "under": [[0, 1, "1,612"], [2, 3, "1,612"]]}]}],
+    ["567 ÷ 9: cut the bar into 3 parts. Each part is 189.", {"k": "bar", "rows": [{"top": "567", "n": [3, 189, "189", "g"]}]}],
+    ["9 = 3 × 3. Cut each part into 3 again. That is 9 equal parts.", {"k": "bar", "rows": [{"top": "567", "n": [9, 63, ["", "", "", "", "", "", "", "", ""], "g"], "shade": 9, "under": [[0, 2, "189"], [3, 5, "189"], [6, 8, "189"]]}]}],
+    ["So write how much 1 small part is in each bar.", {"k": "bar", "rows": [{"top": "3,224", "n": [4, 806, ["?", "", "", ""], "o"], "shade": 1, "under": [[0, 1, "1,612"], [2, 3, "1,612"]]}, {"top": "567", "n": [9, 63, ["?", "", "", "", "", "", "", "", ""], "g"], "shade": 1, "under": [[0, 2, "189"], [3, 5, "189"], [6, 8, "189"]]}], "fit": true}]
    ]
   },
   "note": "Other efficient ways are fine, for example 3,200 ÷ 4 and 24 ÷ 4, or 540 ÷ 9 and 27 ÷ 9."
@@ -1122,204 +299,270 @@
   "pic": {
    "fp": "hmp7a6",
    "make": [
-    [
-     "Make 2,436: 2 thousands, 4 hundreds, 3 tens, 6 ones.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 4,
-        "T": 3,
-        "O": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Test 2. Share into 2 rows. Exchange 1 ten for 10 ones. Nothing is left over.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 2,
-        "T": 1,
-        "O": 8
-       },
-       {
-        "Th": 1,
-        "H": 2,
-        "T": 1,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Test 3. Exchange the thousands for hundreds. Share into 3 rows. Is any left over?",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 8,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "H": 8,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "H": 8,
-        "T": 1,
-        "O": 2
-       }
-      ]
-     }
-    ],
-    [
-     "Put out cards 2 to 9. Test each one. Turn a card over if some are left over.",
-     {
-      "k": "cards",
-      "items": [
-       "2",
-       "3",
-       "4",
-       "5",
-       "6",
-       "7",
-       "8",
-       "9"
-      ],
-      "w": 8
-     }
-    ]
+    ["Make 2,436: 2 thousands, 4 hundreds, 3 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4, "T": 3, "O": 6}]}],
+    ["Test 2. Share into 2 rows. Exchange 1 ten for 10 ones. Nothing is left over.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 1, "O": 8}, {"Th": 1, "H": 2, "T": 1, "O": 8}]}],
+    ["Test 3. Exchange the thousands for hundreds. Share into 3 rows. Is any left over?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 1, "O": 2}, {"H": 8, "T": 1, "O": 2}, {"H": 8, "T": 1, "O": 2}]}],
+    ["Put out cards 2 to 9. Test each one. Turn a card over if some are left over.", {"k": "cards", "items": ["2", "3", "4", "5", "6", "7", "8", "9"], "w": 8}]
    ],
    "see": [
-    [
-     "Split 2,436 into 2,400 and 36. Test 2, 3, 4 and 6 on each part.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "2,400",
-       "36",
-       "Left over"
-      ],
-      "rows": [
-       [
-        "÷ 2",
-        "1,200",
-        "18",
-        "0"
-       ],
-       [
-        "÷ 3",
-        "800",
-        "12",
-        "0"
-       ],
-       [
-        "÷ 4",
-        "600",
-        "9",
-        "0"
-       ],
-       [
-        "÷ 6",
-        "400",
-        "6",
-        "0"
-       ]
-      ],
-      "first": true
-     }
-    ],
-    [
-     "Test 5, 8 and 9. Find the last number before 2,436 in the 5s, 8s and 9s. Some are left over.",
-     {
-      "k": "line",
-      "lo": 2428,
-      "hi": 2438,
-      "step": 1,
-      "lab": 2,
-      "pts": [
-       [
-        2430,
-        "in the 9s"
-       ],
-       [
-        2432,
-        "in the 8s"
-       ],
-       [
-        2435,
-        "in the 5s"
-       ],
-       [
-        2436,
-        "2,436",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Test 7. 2,415 is 345 sevens. Jump on in 7s. Do we land on 2,436?",
-     {
-      "k": "line",
-      "lo": 2415,
-      "hi": 2443,
-      "step": 1,
-      "lab": 7,
-      "jumps": [
-       [
-        2415,
-        2422,
-        "7"
-       ],
-       [
-        2422,
-        2429,
-        "7"
-       ],
-       [
-        2429,
-        2436,
-        "7"
-       ]
-      ],
-      "pts": [
-       [
-        2436,
-        "2,436",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every digit that leaves 0 left over.",
-     {
-      "k": "cards",
-      "items": [
-       "2",
-       "3",
-       "4",
-       "5",
-       "6",
-       "7",
-       "8",
-       "9"
-      ],
-      "w": 8
-     }
-    ]
+    ["Split 2,436 into 2,400 and 36. Test 2, 3, 4 and 6 on each part.", {"k": "tab", "head": ["", "2,400", "36", "Left over"], "rows": [["÷ 2", "1,200", "18", "0"], ["÷ 3", "800", "12", "0"], ["÷ 4", "600", "9", "0"], ["÷ 6", "400", "6", "0"]], "first": true}],
+    ["Test 5, 8 and 9. Find the last number before 2,436 in the 5s, 8s and 9s. Some are left over.", {"k": "line", "lo": 2428, "hi": 2438, "step": 1, "lab": 2, "pts": [[2430, "in the 9s"], [2432, "in the 8s"], [2435, "in the 5s"], [2436, "2,436", "b"]]}],
+    ["Test 7. 2,415 is 345 sevens. Jump on in 7s. Do we land on 2,436?", {"k": "line", "lo": 2415, "hi": 2443, "step": 1, "lab": 7, "jumps": [[2415, 2422, "7"], [2422, 2429, "7"], [2429, 2436, "7"]], "pts": [[2436, "2,436", "b"]]}],
+    ["So circle every digit that leaves 0 left over.", {"k": "cards", "items": ["2", "3", "4", "5", "6", "7", "8", "9"], "w": 8}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how much money the 5 coins make.",
+  "steps": [
+   "Make 1 riyal first: 0.50 + 0.25 + 0.25 = 1.",
+   "Add the small coins: 0.10 + 0.10 = 0.20.",
+   "So 1 + 0.20 = 1.20. The total is QR 1.20."
+  ],
+  "why": "Making 1 riyal first makes the adding easy.",
+  "say": [
+   "Make 1 riyal first.",
+   "Then add 20 dirhams."
+  ],
+  "answer": "The total is QR 1.20.",
+  "pic": {
+   "fp": "1p0m394",
+   "see": [
+    ["Read the value of each coin.", {"k": "own", "marks": []}],
+    ["Find coins that make QR 1. Half a riyal and 2 quarter riyals make QR 1.", [{"k": "own", "marks": [["path", "M4,2 L221,2 L221,68 L4,68 Z", "y"]], "h": 120, "crop": [-2, -4, 370, 78]}, {"k": "bar", "rows": [{"parts": [[50, "0.50", "o"], [25, "0.25", "g"], [25, "0.25", "g"]], "under": [[0, 2, "QR 1"]]}]}]],
+    ["So add the last 2 coins to QR 1. Write the total.", [{"k": "own", "marks": [["path", "M230,4 L361,4 L361,66 L230,66 Z", "y"]], "h": 120, "crop": [-2, -4, 370, 78]}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[100, "QR 1", "y"], [10, "", "p"], [10, "", "p"]], "under": [[1, 2, "0.10 + 0.10"]]}]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 138 ÷ 6.",
+  "steps": [
+   "6 = 2 × 3. Divide by 2, then by 3.",
+   "138 ÷ 2 = 69.",
+   "Now divide 69 by 3.",
+   "So 69 ÷ 3 = 23. 138 ÷ 6 = 23."
+  ],
+  "why": "Dividing by 2 and then by 3 is the same as dividing by 6.",
+  "say": [
+   "6 is 2 times 3.",
+   "First divide by 2.",
+   "Then divide by 3."
+  ],
+  "answer": "138 ÷ 6 = 23.",
+  "pic": {
+   "fp": "yjbce4",
+   "make": [
+    ["Build 138 with counters. Exchange the 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 13, "O": 8}], "add": {"T": 10}}],
+    ["13 tens do not share into 2 equal groups. Exchange 1 ten for 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 12, "O": 18}], "add": {"O": 10}}],
+    ["Share into 2 equal groups. Each row is 1 group. What number is in each row?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 6, "O": 9}, {"T": 6, "O": 9}]}, {"k": "eq", "rows": ["138 ÷ 2 = ?"]}]],
+    ["There is 69 in each row.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 6, "O": 9}, {"T": 6, "O": 9}]}, {"k": "eq", "rows": ["138 ÷ 2 = 69"]}]],
+    ["Take 1 group of 69. Share the 6 tens into 3 groups. Row 1 shows the 9 ones still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 2}, {"T": 2}, {"T": 2}]}]
+   ],
+   "see": [
+    ["Look at the arrows. First divide by 2. Then divide by 3. 2 × 3 = ?", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = ?"]}]],
+    ["2 × 3 = 6. Dividing by 2 and then by 3 is the same as dividing by 6.", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = 6"]}]],
+    ["Cut the bar into 2 equal parts. 138 ÷ 2 = ?", [{"k": "own", "marks": [["t", 244, 72, "?"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[138, "138", "y"]]}, {"parts": [[69, "?", "o"], [69, "?", "o"]]}]}]],
+    ["138 ÷ 2 = 69. Each part is 69.", [{"k": "own", "marks": [["t", 244, 72, "69", "b"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[138, "138", "y"]]}, {"parts": [[69, "69", "o"], [69, "69", "o"]]}]}]],
+    ["Now divide by 3. Cut each 69 into 3 equal parts. How many parts in all?", [{"k": "own", "marks": [["t", 244, 72, "69", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[138, "138", "y"]]}, {"parts": [[69, "69", "o"], [69, "69", "o"]]}, {"parts": [[23.0, "?", "o"], [23.0, "", "o"], [23.0, "", "o"], [23.0, "", "g"], [23.0, "", "g"], [23.0, "", "g"]], "under": [[0, 5, "? parts"]]}]}]],
+    ["There are 6 equal parts. We need the size of 1 part.", [{"k": "own", "marks": [["t", 244, 72, "69", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[138, "138", "y"]]}, {"parts": [[69, "69", "o"], [69, "69", "o"]]}, {"parts": [[23.0, "?", "o"], [23.0, "", "o"], [23.0, "", "o"], [23.0, "", "g"], [23.0, "", "g"], [23.0, "", "g"]], "under": [[0, 5, "6 parts"]]}]}]],
+    ["So work out 69 ÷ 3. Write the number in the last box.", {"k": "own", "marks": [["t", 244, 72, "69", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 96 ÷ 6.",
+  "steps": [
+   "6 = 2 × 3. Divide by 2, then by 3.",
+   "96 ÷ 2 = 48.",
+   "Now divide 48 by 3.",
+   "So 48 ÷ 3 = 16. 96 ÷ 6 = 16."
+  ],
+  "why": "Dividing by 2 and then by 3 is the same as dividing by 6.",
+  "say": [
+   "6 is 2 times 3.",
+   "First divide by 2.",
+   "Then divide by 3."
+  ],
+  "answer": "96 ÷ 6 = 16.",
+  "pic": {
+   "fp": "3763yi",
+   "make": [
+    ["Build 96 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 9, "O": 6}]}],
+    ["9 tens do not share into 2 equal groups. Exchange 1 ten for 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 8, "O": 16}], "add": {"O": 10}}],
+    ["Share into 2 equal groups. Each row is 1 group. What number is in each row?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 8}, {"T": 4, "O": 8}]}, {"k": "eq", "rows": ["96 ÷ 2 = ?"]}]],
+    ["There is 48 in each row.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 8}, {"T": 4, "O": 8}]}, {"k": "eq", "rows": ["96 ÷ 2 = 48"]}]],
+    ["Take 1 group of 48. Give 1 ten to each of 3 groups. Row 1 shows what is still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 8}, {"T": 1}, {"T": 1}, {"T": 1}]}]
+   ],
+   "see": [
+    ["Look at the arrows. First divide by 2. Then divide by 3. 2 × 3 = ?", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = ?"]}]],
+    ["2 × 3 = 6. Dividing by 2 and then by 3 is the same as dividing by 6.", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = 6"]}]],
+    ["Cut the bar into 2 equal parts. 96 ÷ 2 = ?", [{"k": "own", "marks": [["t", 244, 72, "?"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[96, "96", "y"]]}, {"parts": [[48, "?", "o"], [48, "?", "o"]]}]}]],
+    ["96 ÷ 2 = 48. Each part is 48.", [{"k": "own", "marks": [["t", 244, 72, "48", "b"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[96, "96", "y"]]}, {"parts": [[48, "48", "o"], [48, "48", "o"]]}]}]],
+    ["Now divide by 3. Cut each 48 into 3 equal parts. How many parts in all?", [{"k": "own", "marks": [["t", 244, 72, "48", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[96, "96", "y"]]}, {"parts": [[48, "48", "o"], [48, "48", "o"]]}, {"parts": [[16.0, "?", "o"], [16.0, "", "o"], [16.0, "", "o"], [16.0, "", "g"], [16.0, "", "g"], [16.0, "", "g"]], "under": [[0, 5, "? parts"]]}]}]],
+    ["There are 6 equal parts. We need the size of 1 part.", [{"k": "own", "marks": [["t", 244, 72, "48", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[96, "96", "y"]]}, {"parts": [[48, "48", "o"], [48, "48", "o"]]}, {"parts": [[16.0, "?", "o"], [16.0, "", "o"], [16.0, "", "o"], [16.0, "", "g"], [16.0, "", "g"], [16.0, "", "g"]], "under": [[0, 5, "6 parts"]]}]}]],
+    ["So work out 48 ÷ 3. Write the number in the last box.", {"k": "own", "marks": [["t", 244, 72, "48", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 342 ÷ 6.",
+  "steps": [
+   "6 = 2 × 3. Divide by 2, then by 3.",
+   "342 ÷ 2 = 171.",
+   "Now divide 171 by 3.",
+   "So 171 ÷ 3 = 57. 342 ÷ 6 = 57."
+  ],
+  "why": "Dividing by 2 and then by 3 is the same as dividing by 6.",
+  "say": [
+   "6 is 2 times 3.",
+   "First divide by 2.",
+   "Then divide by 3."
+  ],
+  "answer": "342 ÷ 6 = 57.",
+  "pic": {
+   "fp": "yjcwjd",
+   "make": [
+    ["Build 342 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 2}]}],
+    ["3 hundreds do not share into 2 equal groups. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 14, "O": 2}], "add": {"T": 10}}],
+    ["Share into 2 equal groups. Each row is 1 group. What number is in each row?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 7, "O": 1}, {"H": 1, "T": 7, "O": 1}]}, {"k": "eq", "rows": ["342 ÷ 2 = ?"]}]],
+    ["There is 171 in each row.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 7, "O": 1}, {"H": 1, "T": 7, "O": 1}]}, {"k": "eq", "rows": ["342 ÷ 2 = 171"]}]],
+    ["Take 1 group of 171. Give 5 tens to each of 3 groups. Row 1 shows what is still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 1}, {"T": 5}, {"T": 5}, {"T": 5}]}]
+   ],
+   "see": [
+    ["Look at the arrows. First divide by 2. Then divide by 3. 2 × 3 = ?", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = ?"]}]],
+    ["2 × 3 = 6. Dividing by 2 and then by 3 is the same as dividing by 6.", [{"k": "own", "marks": [["ring", 116, 8, 64, 36], ["ring", 308, 8, 64, 36]]}, {"k": "eq", "rows": ["2 × 3 = 6"]}]],
+    ["Cut the bar into 2 equal parts. 342 ÷ 2 = ?", [{"k": "own", "marks": [["t", 244, 72, "?"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[342, "342", "y"]]}, {"parts": [[171, "?", "o"], [171, "?", "o"]]}]}]],
+    ["342 ÷ 2 = 171. Each part is 171.", [{"k": "own", "marks": [["t", 244, 72, "171", "b"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[342, "342", "y"]]}, {"parts": [[171, "171", "o"], [171, "171", "o"]]}]}]],
+    ["Now divide by 3. Cut each 171 into 3 equal parts. How many parts in all?", [{"k": "own", "marks": [["t", 244, 72, "171", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[342, "342", "y"]]}, {"parts": [[171, "171", "o"], [171, "171", "o"]]}, {"parts": [[57.0, "?", "o"], [57.0, "", "o"], [57.0, "", "o"], [57.0, "", "g"], [57.0, "", "g"], [57.0, "", "g"]], "under": [[0, 5, "? parts"]]}]}]],
+    ["There are 6 equal parts. We need the size of 1 part.", [{"k": "own", "marks": [["t", 244, 72, "171", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[342, "342", "y"]]}, {"parts": [[171, "171", "o"], [171, "171", "o"]]}, {"parts": [[57.0, "?", "o"], [57.0, "", "o"], [57.0, "", "o"], [57.0, "", "g"], [57.0, "", "g"], [57.0, "", "g"]], "under": [[0, 5, "6 parts"]]}]}]],
+    ["So work out 171 ÷ 3. Write the number in the last box.", {"k": "own", "marks": [["t", 244, 72, "171", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 468 ÷ 4.",
+  "steps": [
+   "4 = 2 × 2. Halve, then halve again.",
+   "468 ÷ 2 = 234.",
+   "Now halve 234. Halve 200, then halve 34.",
+   "So 234 ÷ 2 = 117. 468 ÷ 4 = 117. Short division gives 117 too."
+  ],
+  "why": "Halving 2 times is the same as dividing by 4.",
+  "say": [
+   "4 is 2 times 2.",
+   "Halve, then halve again."
+  ],
+  "answer": "468 ÷ 4 = 117.",
+  "pic": {
+   "fp": "1li19sx",
+   "make": [
+    ["Build 468 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 8}]}],
+    ["Share into 2 equal groups. Each row is 1 group. What number is in each row?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3, "O": 4}, {"H": 2, "T": 3, "O": 4}]}, {"k": "eq", "rows": ["468 ÷ 2 = ?"]}]],
+    ["There is 234 in each row.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3, "O": 4}, {"H": 2, "T": 3, "O": 4}]}, {"k": "eq", "rows": ["468 ÷ 2 = 234"]}]],
+    ["Take 1 group of 234. Halve it. Row 1 shows 1 ten and 4 ones still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 4}, {"H": 1, "T": 1}, {"H": 1, "T": 1}]}]
+   ],
+   "see": [
+    ["Halve means divide by 2. Look at the 2 arrows: ÷ 2, then ÷ 2. 2 × 2 = ?", [{"k": "own", "marks": [["ring", 116, 24, 64, 36], ["ring", 308, 24, 64, 36]], "crop": [0, 0, 750, 142]}, {"k": "eq", "rows": ["2 × 2 = ?"]}]],
+    ["2 × 2 = 4. Halving 2 times is the same as dividing by 4.", [{"k": "own", "marks": [["ring", 116, 24, 64, 36], ["ring", 308, 24, 64, 36]], "crop": [0, 0, 750, 142]}, {"k": "eq", "rows": ["2 × 2 = 4"]}]],
+    ["Cut the bar into 2 equal parts. 468 ÷ 2 = ?", [{"k": "own", "marks": [["t", 244, 88, "?"], ["ring", 194, 54, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[468, "468", "y"]]}, {"parts": [[234, "?", "o"], [234, "?", "o"]]}]}]],
+    ["468 ÷ 2 = 234. Each part is 234.", [{"k": "own", "marks": [["t", 244, 88, "234", "b"], ["ring", 194, 54, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[468, "468", "y"]]}, {"parts": [[234, "234", "o"], [234, "234", "o"]]}]}]],
+    ["Now divide by 2. Cut each 234 into 2 equal parts. How many parts in all?", [{"k": "own", "marks": [["t", 244, 88, "234", "b"], ["ring", 386, 54, 100, 68], ["t", 436, 88, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[468, "468", "y"]]}, {"parts": [[234, "234", "o"], [234, "234", "o"]]}, {"parts": [[117.0, "?", "o"], [117.0, "", "o"], [117.0, "", "g"], [117.0, "", "g"]], "under": [[0, 3, "? parts"]]}]}]],
+    ["There are 4 equal parts. We need the size of 1 part.", [{"k": "own", "marks": [["t", 244, 88, "234", "b"], ["ring", 386, 54, 100, 68], ["t", 436, 88, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[468, "468", "y"]]}, {"parts": [[234, "234", "o"], [234, "234", "o"]]}, {"parts": [[117.0, "?", "o"], [117.0, "", "o"], [117.0, "", "g"], [117.0, "", "g"]], "under": [[0, 3, "4 parts"]]}]}]],
+    ["So work out 234 ÷ 2. Write it in the last box. Then check with short division.", {"k": "own", "marks": [["t", 244, 88, "234", "b"], ["ring", 386, 54, 100, 68], ["t", 436, 88, "?"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 216 ÷ 8.",
+  "steps": [
+   "8 = 2 × 4. Divide by 2, then by 4.",
+   "216 ÷ 2 = 108.",
+   "Now divide 108 by 4.",
+   "So 108 ÷ 4 = 27. 216 ÷ 8 = 27."
+  ],
+  "why": "Dividing by 2 and then by 4 is the same as dividing by 8.",
+  "say": [
+   "8 is 2 times 4.",
+   "First divide by 2.",
+   "Then divide by 4."
+  ],
+  "answer": "216 ÷ 8 = 27.",
+  "pic": {
+   "fp": "437ipc",
+   "make": [
+    ["Build 216 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1, "O": 6}]}],
+    ["1 ten does not share into 2 equal groups. Exchange it for 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "O": 16}], "add": {"O": 10}}],
+    ["Share into 2 equal groups. Each row is 1 group: 108.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "O": 8}, {"H": 1, "O": 8}]}],
+    ["Take 1 group of 108. Exchange 1 hundred for 10 tens. Share into 4 groups. Row 1 is still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 8}, {"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}]
+   ],
+   "see": [
+    ["Choose 2 numbers that multiply to make 8. We choose 2 × 4. Write ÷ 2 and ÷ 4 on the arrows.", {"k": "own", "marks": [["t", 148, 18, "÷ 2", "b"], ["t", 340, 18, "÷ 4", "b"]]}],
+    ["Divide 216 by 2. Cut the bar into 2 equal parts. Each part is 108.", [{"k": "own", "marks": [["t", 148, 18, "÷ 2", "b"], ["t", 340, 18, "÷ 4", "b"], ["t", 244, 72, "108", "b"], ["ring", 194, 38, 100, 68]], "h": 130}, {"k": "bar", "rows": [{"parts": [[216, "216", "y"]]}, {"parts": [[108, "108", "o"], [108, "108", "o"]]}]}]],
+    ["Now divide by 4. Cut each 108 into 4 equal parts. Count all the parts: 8.", [{"k": "own", "marks": [["t", 148, 18, "÷ 2", "b"], ["t", 340, 18, "÷ 4", "b"], ["t", 244, 72, "108", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]], "h": 130}, {"k": "bar", "rows": [{"parts": [[216, "216", "y"]]}, {"parts": [[108, "108", "o"], [108, "108", "o"]]}, {"parts": [[27.0, "?", "o"], [27.0, "", "o"], [27.0, "", "o"], [27.0, "", "o"], [27.0, "", "g"], [27.0, "", "g"], [27.0, "", "g"], [27.0, "", "g"]]}]}]],
+    ["So work out 108 ÷ 4. Write the number in the last box.", {"k": "own", "marks": [["t", 148, 18, "÷ 2", "b"], ["t", 340, 18, "÷ 4", "b"], ["t", 244, 72, "108", "b"], ["ring", 386, 38, 100, 68], ["t", 436, 72, "?"]]}]
+   ]
+  },
+  "note": "÷ 4 then ÷ 2, or halving 3 times, is right too. The answer is the same."
+ },
+ "ido-2": {
+  "goal": "We decide: is Dalal right to divide by 3, then by 3?",
+  "steps": [
+   "3 + 3 = 6, but 3 × 3 = 9. Dalal divides by 9.",
+   "Split 6 with ×: 6 = 2 × 3.",
+   "252 ÷ 2 = 126.",
+   "So the answer is No. 126 ÷ 3 = 42. That means 252 ÷ 6 = 42."
+  ],
+  "why": "Split the divisor with ×, not with +.",
+  "say": [
+   "6 is 2 times 3.",
+   "Divide by 2.",
+   "Then divide by 3."
+  ],
+  "answer": "No, Dalal is not right. 252 ÷ 6 = 42.",
+  "pic": {
+   "fp": "whr3og",
+   "make": [
+    ["Build 252 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 2}]}],
+    ["Exchange first. Then share into 3 equal groups. Each row is 1 group: 84.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 8, "O": 4}, {"T": 8, "O": 4}, {"T": 8, "O": 4}]}],
+    ["Each 84 makes 3 groups of 28. Put down 1 square for each group. Are there 6 squares?", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "÷ 3", "top": "÷ 3"}],
+    ["Try 2 × 3. Here are 2 groups of 126. We can share each one into 3 groups.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 2, "O": 6}, {"H": 1, "T": 2, "O": 6}]}]
+   ],
+   "see": [
+    ["Read what Dalal says. Look at the 2 arrows: ÷ 3, then ÷ 3.", {"k": "own", "marks": []}],
+    ["Draw it. Cut 252 into 3 parts. Cut each part into 3. Count the small parts. Are there 6?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[252, "252", "y"]]}, {"parts": [[84, "84", "o"], [84, "84", "g"], [84, "84", "p"]]}, {"parts": [[28, "28", "o"], [28, "28", "o"], [28, "28", "o"], [28, "28", "g"], [28, "28", "g"], [28, "28", "g"], [28, "28", "p"], [28, "28", "p"], [28, "28", "p"]]}]}]],
+    ["Split 6 with ×: 6 = 2 × 3. Cut 252 into 2 parts. Cut each part into 3.", {"k": "bar", "rows": [{"parts": [[252, "252", "y"]]}, {"parts": [[126, "126", "o"], [126, "126", "o"]]}, {"parts": [[42.0, "?", "o"], [42.0, "", "o"], [42.0, "", "o"], [42.0, "", "g"], [42.0, "", "g"], [42.0, "", "g"]]}]}],
+    ["So was Dalal right? Circle Yes or No. Then work out 126 ÷ 3.", [{"k": "bar", "rows": [{"lab": "Dalal", "parts": [[28, "", "o"], [28, "", "o"], [28, "", "o"], [28, "", "g"], [28, "", "g"], [28, "", "g"], [28, "", "p"], [28, "", "p"], [28, "", "p"]]}, {"lab": "÷ 6", "parts": [[42, "?", "o"], [42, "", "o"], [42, "", "o"], [42, "", "g"], [42, "", "g"], [42, "", "g"]], "under": [[0, 2, "126"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: who is right, Mo, Reem or both?",
+  "steps": [
+   "Mo: 2 × 4 = 8. 168 ÷ 2 = 84. Then 84 ÷ 4.",
+   "Reem: 2 × 2 × 2 = 8. 168 ÷ 2 = 84. 84 ÷ 2 = 42. Then 42 ÷ 2.",
+   "Compare: 84 ÷ 4 and 42 ÷ 2 give the same number.",
+   "So both are right. 168 ÷ 8 = 21."
+  ],
+  "why": "2 × 4 and 2 × 2 × 2 both make 8.",
+  "say": [
+   "2 times 4 is 8.",
+   "2 times 2 times 2 is 8.",
+   "Both ways divide by 8."
+  ],
+  "answer": "Both are right. 168 ÷ 8 = 21.",
+  "pic": {
+   "fp": "xiuj9m",
+   "make": [
+    ["Build 168 with counters. Exchange the 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 16, "O": 8}], "add": {"T": 10}}],
+    ["Mo and Reem both divide by 2 first. Each row is 1 group: 84.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 8, "O": 4}, {"T": 8, "O": 4}]}],
+    ["Mo: share 84 into 4 groups. Give 2 tens to each. Row 1 shows 4 ones still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 4}, {"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}],
+    ["Reem: halve 84 to get 42. Halve 42. Row 1 shows 2 ones still to share.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {"T": 2}, {"T": 2}]}]
+   ],
+   "see": [
+    ["Look at the 2 ways. Mo has 2 arrows. Reem has 3 arrows.", {"k": "own", "marks": []}],
+    ["Mo: cut 168 into 2 parts. Cut each part into 4. Count the small parts: 8.", [{"k": "own", "marks": [["path", "M-3,-3 H758 V112 H-3 Z", "y"]], "h": 150, "crop": [-8, -8, 852, 250]}, {"k": "bar", "rows": [{"parts": [[168, "168", "y"]]}, {"parts": [[84, "84", "o"], [84, "84", "o"]]}, {"parts": [[21, "?", "o"], [21, "", "o"], [21, "", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "g"], [21, "", "g"]]}]}]],
+    ["Reem: cut into 2, then 2, then 2. Count the small parts: 8.", [{"k": "own", "marks": [["path", "M-3,117 H840 V236 H-3 Z", "y"]], "h": 150, "crop": [-8, -8, 852, 250]}, {"k": "bar", "rows": [{"parts": [[168, "168", "y"]]}, {"parts": [[84, "84", "o"], [84, "84", "o"]]}, {"parts": [[42, "42", "o"], [42, "42", "g"], [42, "42", "p"], [42, "42", "b"]]}, {"parts": [[21, "?", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "p"], [21, "", "p"], [21, "", "b"], [21, "", "b"]]}]}]],
+    ["So who divides by 8? Circle Mo, Reem or Both.", [{"k": "bar", "rows": [{"lab": "Mo", "parts": [[21, "?", "o"], [21, "", "o"], [21, "", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "g"], [21, "", "g"]]}, {"lab": "Reem", "parts": [[21, "?", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "p"], [21, "", "p"], [21, "", "b"], [21, "", "b"]]}]}, {"k": "cards", "items": ["Mo", "Reem", "Both"]}]]
    ]
   }
  }

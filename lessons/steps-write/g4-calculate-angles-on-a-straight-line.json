@@ -355,262 +355,78 @@
   "pic": {
    "fp": "zt2cpt",
    "make": [
-    [
-     "Cut a paper half circle. The straight edge is a straight line: 180°.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        180,
-        "180°",
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fold it in half. Fold it in half again. Open it. You have 4 equal angles.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        45,
-        "",
-        "y"
-       ],
-       [
-        45,
-        "",
-        "y"
-       ],
-       [
-        45,
-        "",
-        "y"
-       ],
-       [
-        45,
-        "",
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Color 1 angle orange. Color the other 3 green. The green angle is 3 times the orange one.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        45,
-        "1",
-        "o"
-       ],
-       [
-        45,
-        "1",
-        "g"
-       ],
-       [
-        45,
-        "1",
-        "g"
-       ],
-       [
-        45,
-        "1",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "The 4 equal angles share 180°. Find how big 1 of them is.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        45,
-        "?",
-        "o"
-       ],
-       [
-        45,
-        "",
-        "g"
-       ],
-       [
-        45,
-        "",
-        "g"
-       ],
-       [
-        45,
-        "",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Cut a paper half circle. The straight edge is a straight line: 180°.", {"k": "angle", "parts": [[180, "180°", "y"]]}],
+    ["Fold it in half. Fold it in half again. Open it. You have 4 equal angles.", {"k": "angle", "parts": [[45, "", "y"], [45, "", "y"], [45, "", "y"], [45, "", "y"]]}],
+    ["Color 1 angle orange. Color the other 3 green. The green angle is 3 times the orange one.", {"k": "angle", "parts": [[45, "1", "o"], [45, "1", "g"], [45, "1", "g"], [45, "1", "g"]]}],
+    ["The 4 equal angles share 180°. Find how big 1 of them is.", {"k": "angle", "parts": [[45, "?", "o"], [45, "", "g"], [45, "", "g"], [45, "", "g"]]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle straight line and 3 times.",
-     {
-      "k": "story",
-      "nums": [
-       "straight line",
-       "3 times"
-      ],
-      "q": "Find both angles."
-     }
-    ],
-    [
-     "Draw 1 part for the small angle. The big angle is 3 times as big: 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "small",
-        "parts": [
-         [
-          1,
-          "1 part",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "big",
-        "parts": [
-         [
-          1,
-          "1 part",
-          "g"
-         ],
-         [
-          1,
-          "1 part",
-          "g"
-         ],
-         [
-          1,
-          "1 part",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the parts together on 1 bar. A straight line is 180°. There are 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "180°",
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "small"
-         ],
-         [
-          1,
-          3,
-          "big"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Find 1 part first: 180 ÷ 4. Put that number in every part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "180°",
-        "parts": [
-         [
-          1,
-          "?",
-          "o"
-         ],
-         [
-          1,
-          "?",
-          "g"
-         ],
-         [
-          1,
-          "?",
-          "g"
-         ],
-         [
-          1,
-          "?",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "small"
-         ],
-         [
-          1,
-          3,
-          "big"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the small angle, 1 part, and the big angle, 3 parts.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        45,
-        "?",
-        "o"
-       ],
-       [
-        135,
-        "?",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle straight line and 3 times.", {"k": "story", "nums": ["straight line", "3 times"], "q": "Find both angles."}],
+    ["Draw 1 part for the small angle. The big angle is 3 times as big: 3 parts.", {"k": "bar", "rows": [{"lab": "small", "parts": [[1, "1 part", "o"]]}, {"lab": "big", "parts": [[1, "1 part", "g"], [1, "1 part", "g"], [1, "1 part", "g"]]}]}],
+    ["Put the parts together on 1 bar. A straight line is 180°. There are 4 equal parts.", {"k": "bar", "rows": [{"top": "180°", "parts": [[1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 0, "small"], [1, 3, "big"]]}]}],
+    ["Find 1 part first: 180 ÷ 4. Put that number in every part.", {"k": "bar", "rows": [{"top": "180°", "parts": [[1, "?", "o"], [1, "?", "g"], [1, "?", "g"], [1, "?", "g"]], "under": [[0, 0, "small"], [1, 3, "big"]]}]}],
+    ["So write the small angle, 1 part, and the big angle, 3 parts.", {"k": "angle", "parts": [[45, "?", "o"], [135, "?", "g"]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is it true that a = 260°?",
+  "steps": [
+   "The 2 angles are on a straight line. The sum is 180°.",
+   "Ebtisam used 360°. That is for a full turn.",
+   "Take 100 away from 180.",
+   "So a = 180° − 100° = 80°, not 260°. Circle False."
+  ],
+  "why": "Angles on a straight line make half a turn, 180°.",
+  "say": [
+   "A straight line is 180 degrees.",
+   "Take away 100 degrees.",
+   "a is 80 degrees."
+  ],
+  "answer": "False. Angles on a straight line sum to 180°. a = 80°.",
+  "pic": {
+   "fp": "lxo9u8",
+   "make": [
+    ["Fold a paper circle in half. The fold is a straight line. Half a turn is 180°.", {"k": "angle", "parts": [[180, "180°", "y"]], "turn": 180}],
+    ["Put a 100° paper angle on the line. The part that is left is a.", {"k": "angle", "parts": [[80, "a", "w"], [100, "100°", "o"]], "turn": 180}],
+    ["Ebtisam says 260°. Look at a 260° angle. Can it fit in the part a?", {"k": "angle", "angles": [{"parts": [[80, "a", "w"], [100, "100°", "o"]], "t": "the line"}, {"parts": [[260, "260°", "g"]], "t": "Ebtisam"}]}]
+   ],
+   "see": [
+    ["Look at the picture. 100° and a are on a straight line.", {"k": "own", "marks": [["path", "M20,210 L440,210", "r"]]}],
+    ["Draw a bar for the straight line, 180. The parts are 100 and a.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52], ["ring", 276, 142, 44, 42]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[100, "100", "o"], [80, "a", "w"]]}]}]],
+    ["Ebtisam used 360. That is a full turn, all the way round a point.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52]]}, {"k": "bar", "rows": [{"lab": "Line", "parts": [[180, "180", "y"]]}, {"lab": "Ebtisam", "parts": [[100, "100", "o"], [260, "260", "g"]], "under": [[0, 1, "360"]]}]}]],
+    ["So decide: can a be 260°? Circle True or False. Then find the missing part of 180.", [{"k": "own", "h": 165, "marks": [["ring", 276, 142, 44, 42]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[100, "100", "o"], [80, "?", "w"]]}]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the angle Mo forgot, and angle a.",
+  "steps": [
+   "There are 3 angles on the line, not 2.",
+   "The small square means a right angle, 90°.",
+   "Add the known angles: 90 + 30 = 120.",
+   "So a = 180° − 120° = 60°. Mo forgot the 90° angle."
+  ],
+  "why": "All the angles on a straight line together make 180°.",
+  "say": [
+   "The small square is 90 degrees.",
+   "90 and 30 make 120.",
+   "a is 60 degrees."
+  ],
+  "answer": "Mo forgot the 90° angle. a = 60°.",
+  "pic": {
+   "fp": "1y0iqfi",
+   "make": [
+    ["Fold a paper circle in half. The fold is a straight line. Half a turn is 180°.", {"k": "angle", "parts": [[180, "180°", "y"]], "turn": 180}],
+    ["Put a paper corner on the right. Put a 30° paper angle on the left.", {"k": "angle", "parts": [[90, "corner", "y"], [60, "", "w"], [30, "30°", "o"]], "turn": 180}],
+    ["Look at the part that is left. This is a. How many angles are on the line?", {"k": "angle", "parts": [[90, "corner", "y"], [60, "a", "w"], [30, "30°", "o"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at the picture. There are 3 angles on the line. Find the small square.", {"k": "own", "marks": [["ring", 222, 172, 48, 46]]}],
+    ["Mo did 180 − 30 = ?", {"k": "own", "marks": [["path", "M56.8,110 A200,200 0 0 1 430,210", "r"], ["t", 322, 112, "?°", "r", 30]]}],
+    ["180 − 30 = 150. Look at 150°. It covers a and the square corner too.", {"k": "own", "marks": [["path", "M56.8,110 A200,200 0 0 1 430,210", "r"], ["t", 322, 112, "150°", "r", 30]]}],
+    ["Draw a bar for the line, 180. The parts are 30, a and the square corner.", [{"k": "own", "h": 165, "marks": [["ring", 68, 151, 88, 50], ["ring", 157, 106, 44, 42], ["ring", 222, 172, 48, 46]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o"], [60, "a", "w"], [90, "square corner", "y"]]}]}]],
+    ["So write the angle Mo forgot. Take both known angles away from 180.", [{"k": "own", "h": 165, "marks": [["ring", 222, 172, 48, 46]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o"], [60, "a = ?", "w"], [90, "? degrees", "y"]]}]}]]
    ]
   }
  }

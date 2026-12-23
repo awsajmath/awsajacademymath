@@ -303,5 +303,37 @@
    "40 × 30 = 1,200."
   ],
   "answer": "40 × 3 = 120. 40 × 30 = 1,200, not 120."
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 40 and 120 ÷ 3.",
+  "steps": [
+   "1 row is 4 tens. That is 40.",
+   "3 rows: 40, 80, 120. 3 × 40 = 120.",
+   "Share 12 tens into 3 rows. Each row has 4 tens.",
+   "So 3 × 40 = 120 and 120 ÷ 3 = 40."
+  ],
+  "why": "Division undoes multiplication. The same 12 tens show both facts.",
+  "say": [
+   "3 groups of 40 is 120.",
+   "120 ÷ 3 = 40.",
+   "12 tens in 3 rows."
+  ],
+  "answer": "3 × 40 = 120 and 120 ÷ 3 = 40.",
+  "pic": {
+   "fp": "zg6jsa",
+   "make": [
+    ["Take ten rods. Put down 1 row of 4 rods. 4 tens is 40.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}]]}],
+    ["Make 3 rows of 4 rods. This is 3 × 40. Count on in 40s: 40, 80, and one more row.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "80"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 60}]]}],
+    ["Push all 12 rods together. Now share them into 3 equal groups. Put 1 rod in each group.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 1, 0, {"lab": "group 3"}]]]}],
+    ["Put 1 more rod in each group. Go on until all the rods are gone. How many are in each group?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}]]]}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter is 10. There are 3 rows.", {"k": "own"}],
+    ["Look at 1 row: 10, 20, 30, 40. 1 row is 40.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["t", 384, 57, "40", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["3 × 40 is 3 rows. Count on in 40s: 40, 80, and one more row.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["path", "M40,82 H182 V120 H40 Z", "r"], ["path", "M40,126 H182 V164 H40 Z", "r"], ["t", 384, 57, "40", "n", 24], ["t", 384, 101, "80", "n", 24], ["t", 384, 145, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["120 ÷ 3 shares the same counters into 3 rows. Look at 1 row again.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "g"], ["t", 384, 57, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["So write the two answers. The same picture shows both facts.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 × 40 = ?", "120 ÷ 3 = ?"]}]]
+   ]
+  }
  }
 }

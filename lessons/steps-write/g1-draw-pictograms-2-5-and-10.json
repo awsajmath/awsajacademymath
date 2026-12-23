@@ -232,5 +232,219 @@
    "3 and a half circles."
   ],
   "answer": "3 and a half circles show 35."
+ },
+ "ido-0": {
+  "goal": "We find: how many circles to draw for each sport.",
+  "steps": [
+   "Tennis: 5. That is 1 circle.",
+   "Rugby: count 5, 10, 15. That is 3 circles.",
+   "Football: count 5, 10, 15, 20. That is 4 circles.",
+   "So draw 1 circle for tennis, 3 for rugby and 4 for football."
+  ],
+  "why": "1 circle shows 5 votes, and we draw 1 circle for each 5 we count.",
+  "say": [
+   "1 circle is 5 votes.",
+   "Count in 5s.",
+   "Draw 1 circle for each 5."
+  ],
+  "answer": "Tennis has 1 circle, rugby has 3 and football has 4.",
+  "pic": {
+   "fp": "kss3hm",
+   "make": [
+    ["Snap 5 cubes together. This tower of 5 is 1 circle.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "1 circle"}],
+    ["Rugby is 15. Take 15 cubes.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "top": "15 votes"}],
+    ["Snap off a tower of 5. Go on. How many towers of 5?", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [5], "top": "15 votes"}],
+    ["Put 1 counter in the rugby row for each tower.", {"k": "own", "marks": [["ring", 175, 193, 48, 50], ["path", "M284.0 201.8A16.2 16.2 0 0 0 284.0 234.2A16.2 16.2 0 0 0 284.0 201.8ZM284.0 204.8A13.2 13.2 0 0 0 284.0 231.2A13.2 13.2 0 0 0 284.0 204.8ZM284.0 207.8A10.2 10.2 0 0 0 284.0 228.2A10.2 10.2 0 0 0 284.0 207.8ZM284.0 210.8A7.2 7.2 0 0 0 284.0 225.2A7.2 7.2 0 0 0 284.0 210.8ZM284.0 213.8A4.2 4.2 0 0 0 284.0 222.2A4.2 4.2 0 0 0 284.0 213.8ZM284.0 216.8A1.2 1.2 0 0 0 284.0 219.2A1.2 1.2 0 0 0 284.0 216.8Z", "r"], ["t", 336, 218, "?", "o", 30]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 5 votes.", {"k": "own", "marks": [["ring", 330, 5, 204, 50]], "crop": [0, 0, 548, 329]}],
+    ["Rugby is 15. Start at 0. Jump 5. This is 1 circle.", [{"k": "own", "marks": [["ring", 175, 193, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "1 circle"]], "ring": [15]}]],
+    ["Jump 5 again. Go on until you get to 15.", [{"k": "own", "marks": [["ring", 175, 193, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "1 circle"], [5, 10, "1 circle"], [10, 15, "?"]], "ring": [15]}]],
+    ["Draw 1 circle in the rugby row for each jump.", {"k": "own", "marks": [["ring", 175, 193, 48, 50], ["path", "M284.0 201.8A16.2 16.2 0 0 0 284.0 234.2A16.2 16.2 0 0 0 284.0 201.8ZM284.0 204.8A13.2 13.2 0 0 0 284.0 231.2A13.2 13.2 0 0 0 284.0 204.8ZM284.0 207.8A10.2 10.2 0 0 0 284.0 228.2A10.2 10.2 0 0 0 284.0 207.8ZM284.0 210.8A7.2 7.2 0 0 0 284.0 225.2A7.2 7.2 0 0 0 284.0 210.8ZM284.0 213.8A4.2 4.2 0 0 0 284.0 222.2A4.2 4.2 0 0 0 284.0 213.8ZM284.0 216.8A1.2 1.2 0 0 0 284.0 219.2A1.2 1.2 0 0 0 284.0 216.8Z", "b"], ["t", 336, 218, "?", "o", 30]]}],
+    ["So count in 5s for each sport. Draw 1 circle for each 5.", {"k": "own", "marks": [["path", "M284.0 201.8A16.2 16.2 0 0 0 284.0 234.2A16.2 16.2 0 0 0 284.0 201.8ZM284.0 204.8A13.2 13.2 0 0 0 284.0 231.2A13.2 13.2 0 0 0 284.0 204.8ZM284.0 207.8A10.2 10.2 0 0 0 284.0 228.2A10.2 10.2 0 0 0 284.0 207.8ZM284.0 210.8A7.2 7.2 0 0 0 284.0 225.2A7.2 7.2 0 0 0 284.0 210.8ZM284.0 213.8A4.2 4.2 0 0 0 284.0 222.2A4.2 4.2 0 0 0 284.0 213.8ZM284.0 216.8A1.2 1.2 0 0 0 284.0 219.2A1.2 1.2 0 0 0 284.0 216.8Z", "b"], ["t", 284, 158, "?", "o", 30], ["t", 336, 218, "?", "o", 30], ["t", 284, 278, "?", "o", 30]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many circles to draw for each fruit.",
+  "steps": [
+   "Apple: count 2, 4, 6. That is 3 circles.",
+   "Banana: 1 circle is 2. 1 more is half a circle.",
+   "Pear: count 2, 4. That is 2 circles.",
+   "So apple has 3 circles, banana has 1 and a half, and pear has 2."
+  ],
+  "why": "1 circle shows 2 children, and half a circle shows 1 child.",
+  "say": [
+   "1 circle is 2 children.",
+   "Half a circle is 1 child."
+  ],
+  "answer": "Apple has 3 circles, banana has 1 and a half and pear has 2.",
+  "pic": {
+   "fp": "4k27od",
+   "make": [
+    ["Apple is 6. Take 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "6 children"}],
+    ["Snap off a tower of 2. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "cuts": [2], "top": "6 children"}],
+    ["Banana is 3. Snap off a tower of 2. 1 cube is left.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [2], "top": "3 children"}],
+    ["1 is half of 2. Fold a paper circle in half to show 1.", {"k": "frac", "as": "circle", "items": [[1, 2, "half = 1"]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 2 children.", {"k": "own", "marks": [["ring", 319, 5, 217, 50]], "crop": [0, 0, 578, 329]}],
+    ["Apple is 6. Count in 2s. Each jump is 1 circle.", [{"k": "own", "marks": [["ring", 182, 133, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 2, "1 circle"], [2, 4, "?"]], "ring": [6]}]],
+    ["Banana is 3. Jump in 2s. 1 more is left.", [{"k": "own", "marks": [["ring", 182, 193, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 2, "1 circle"], [2, 3, "?"]], "ring": [3]}]],
+    ["1 circle is 2. Half a circle is 1.", [{"k": "own", "marks": [["ring", 182, 193, 48, 50]], "h": 160}, {"k": "frac", "as": "circle", "items": [[2, 2, "1 circle = 2"], [1, 2, "half = 1"]]}]],
+    ["So count in 2s for each fruit. Draw the circles. Find where you need a half.", {"k": "own", "marks": [["t", 314, 158, "?", "o", 30], ["t", 314, 218, "?", "o", 30], ["t", 314, 278, "?", "o", 30]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many circles to draw for each color.",
+  "steps": [
+   "Red: count 10, 20. That is 2 circles.",
+   "Blue: count 10, 20, 30, 40. That is 4 circles.",
+   "Green: 5 is half of 10. That is half a circle.",
+   "So red has 2 circles, blue has 4, and green has half a circle."
+  ],
+  "why": "1 circle shows 10 votes, and half a circle shows 5 votes.",
+  "say": [
+   "1 circle is 10 votes.",
+   "Half a circle is 5 votes."
+  ],
+  "answer": "Red has 2 circles, blue has 4 and green has half a circle.",
+  "pic": {
+   "fp": "1mk65uh",
+   "make": [
+    ["Red is 20. Take 20 cubes.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "top": "20 votes"}],
+    ["Snap off a tower of 10. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [10], "top": "20 votes"}],
+    ["Green is 5. 5 cubes do not make a tower of 10.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5 votes"}],
+    ["5 is half of 10. Fold a paper circle in half to show 5.", {"k": "frac", "as": "circle", "items": [[1, 2, "half = 5"]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 10 votes.", {"k": "own", "marks": [["ring", 300, 5, 204, 50]], "crop": [0, 0, 532, 329]}],
+    ["Red is 20. Count in 10s. Each jump is 1 circle.", [{"k": "own", "marks": [["ring", 159, 133, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "lab": 1, "jumps": [[0, 10, "1 circle"], [10, 20, "?"]], "ring": [20]}]],
+    ["Green is 5. It is less than 10. It is not a full circle.", [{"k": "own", "marks": [["ring", 159, 253, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 10, "step": 5, "lab": 1, "jumps": [[0, 5, "?"]], "ring": [5]}]],
+    ["1 circle is 10. Half a circle is 5.", [{"k": "own", "marks": [["ring", 159, 253, 48, 50]], "h": 160}, {"k": "frac", "as": "circle", "items": [[2, 2, "1 circle = 10"], [1, 2, "half = 5"]]}]],
+    ["So count in 10s for each color. Draw the circles. Find where you need a half.", {"k": "own", "marks": [["t", 268, 158, "?", "o", 30], ["t", 268, 218, "?", "o", 30], ["t", 268, 278, "?", "o", 30]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many circles to draw for each pet.",
+  "steps": [
+   "Dog: count 2, 4. That is 2 circles.",
+   "Cat: count 2, 4, 6. That is 3 circles. 1 more is half a circle.",
+   "Fish: 2. That is 1 circle.",
+   "So dog has 2 circles, cat has 3 and a half, and fish has 1."
+  ],
+  "why": "1 circle shows 2 pets, and half a circle shows 1 pet.",
+  "say": [
+   "1 circle is 2 pets.",
+   "Half a circle is 1 pet."
+  ],
+  "answer": "Dog has 2 circles, cat has 3 and a half and fish has 1.",
+  "pic": {
+   "fp": "wurehz",
+   "make": [
+    ["Dog is 4. Take 4 cubes.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "4 pets"}],
+    ["Snap off a tower of 2. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "cuts": [2], "top": "4 pets"}],
+    ["Cat is 7. Snap off towers of 2. What is left?", {"k": "arr", "r": 1, "c": 7, "as": "cube", "cuts": [2], "top": "7 pets"}],
+    ["1 is half of 2. Fold a paper circle in half to show 1.", {"k": "frac", "as": "circle", "items": [[1, 2, "half = 1"]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 2 pets.", {"k": "own", "marks": [["ring", 325, 5, 192, 50]], "crop": [0, 0, 530, 329]}],
+    ["Dog is 4. Count in 2s. Each jump is 1 circle.", [{"k": "own", "marks": [["ring", 158, 133, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 2, "1 circle"], [2, 4, "?"]], "ring": [4]}]],
+    ["Cat is 7. Jump in 2s. 1 more is left.", [{"k": "own", "marks": [["ring", 158, 193, 48, 50]], "h": 160}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 2, "1 circle"], [2, 4, "1 circle"], [4, 6, "1 circle"], [6, 7, "?"]], "ring": [7]}]],
+    ["1 circle is 2. Half a circle is 1.", [{"k": "own", "marks": [["ring", 158, 193, 48, 50]], "h": 160}, {"k": "frac", "as": "circle", "items": [[2, 2, "1 circle = 2"], [1, 2, "half = 1"]]}]],
+    ["So count in 2s for each pet. Draw the circles. Find where you need a half.", {"k": "own", "marks": [["t", 266, 158, "?", "o", 30], ["t", 266, 218, "?", "o", 30], ["t", 266, 278, "?", "o", 30]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many circles show 20 votes.",
+  "steps": [
+   "1 circle is 10 votes.",
+   "Count in 10s to 20: 10, 20.",
+   "So 20 is 2 tens. Draw 2 circles."
+  ],
+  "why": "1 circle shows 10 votes, and we draw 1 circle for each 10.",
+  "say": [
+   "1 circle is 10 votes.",
+   "Count in 10s: 10, 20."
+  ],
+  "answer": "Draw 2 circles.",
+  "pic": {
+   "fp": "1p89alq",
+   "make": [
+    ["Snap 10 cubes together. This tower of 10 is 1 circle.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "top": "1 circle"}],
+    ["We need 20 votes. Take 20 cubes.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "top": "20 votes"}],
+    ["Snap off a tower of 10. How many towers of 10?", {"k": "arr", "r": 1, "c": 20, "as": "cube", "top": "20 votes", "cuts": [10]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 10 votes. Red has 20.", {"k": "own", "marks": [["ring", 251, 5, 204, 50], ["ring", 159, 133, 48, 50]], "crop": [0, 0, 483, 209]}],
+    ["Start at 0. Jump 10. This is 1 circle.", [{"k": "own", "marks": [["ring", 159, 133, 48, 50]], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": [0, 10, 20], "jumps": [[0, 10, "1 circle"]], "ring": [20]}]],
+    ["Draw 1 circle for the jump of 10.", [{"k": "own", "marks": [["ring", 159, 133, 48, 50], ["path", "M268.0 141.8A16.2 16.2 0 0 0 268.0 174.2A16.2 16.2 0 0 0 268.0 141.8ZM268.0 144.8A13.2 13.2 0 0 0 268.0 171.2A13.2 13.2 0 0 0 268.0 144.8ZM268.0 147.8A10.2 10.2 0 0 0 268.0 168.2A10.2 10.2 0 0 0 268.0 147.8ZM268.0 150.8A7.2 7.2 0 0 0 268.0 165.2A7.2 7.2 0 0 0 268.0 150.8ZM268.0 153.8A4.2 4.2 0 0 0 268.0 162.2A4.2 4.2 0 0 0 268.0 153.8ZM268.0 156.8A1.2 1.2 0 0 0 268.0 159.2A1.2 1.2 0 0 0 268.0 156.8Z", "b"]], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": [0, 10, 20], "jumps": [[0, 10, "1 circle"]], "ring": [20]}]],
+    ["So jump on to 20. Draw 1 circle for each jump.", [{"k": "own", "marks": [["ring", 159, 133, 48, 50], ["path", "M268.0 141.8A16.2 16.2 0 0 0 268.0 174.2A16.2 16.2 0 0 0 268.0 141.8ZM268.0 144.8A13.2 13.2 0 0 0 268.0 171.2A13.2 13.2 0 0 0 268.0 144.8ZM268.0 147.8A10.2 10.2 0 0 0 268.0 168.2A10.2 10.2 0 0 0 268.0 147.8ZM268.0 150.8A7.2 7.2 0 0 0 268.0 165.2A7.2 7.2 0 0 0 268.0 150.8ZM268.0 153.8A4.2 4.2 0 0 0 268.0 162.2A4.2 4.2 0 0 0 268.0 153.8ZM268.0 156.8A1.2 1.2 0 0 0 268.0 159.2A1.2 1.2 0 0 0 268.0 156.8Z", "b"], ["t", 350, 158, "?", "o", 30]], "h": 190}, {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": [0, 10, 20], "jumps": [[0, 10, "1 circle"], [10, 20, "?"]], "ring": [20]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many circles show 25 books.",
+  "steps": [
+   "Count in 10s: 10, 20. That is 2 circles.",
+   "5 more makes 25.",
+   "5 is half of 10.",
+   "So draw 2 circles and half a circle."
+  ],
+  "why": "1 circle shows 10 books, and half a circle shows 5 books.",
+  "say": [
+   "1 circle is 10 books.",
+   "Half a circle is 5 books."
+  ],
+  "answer": "Draw 2 circles and half a circle.",
+  "pic": {
+   "fp": "1o2wdy4",
+   "make": [
+    ["Snap 10 cubes together. This tower of 10 is 1 circle.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "top": "1 circle"}],
+    ["We need 25 books. Make towers of 10. Is the last tower full?", {"k": "arr", "r": 1, "c": 25, "as": "cube", "cuts": [10, 20], "top": "25 books"}],
+    ["5 is half of 10. Fold a paper circle in half to show 5.", {"k": "frac", "as": "circle", "items": [[1, 2, "half = 5"]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 10 books. We have 25.", {"k": "own", "marks": [["ring", 266, 5, 213, 50], ["ring", 166.5, 133, 48, 50]], "crop": [0, 0, 498, 209]}],
+    ["Start at 0. Jump 10. This is 1 circle.", [{"k": "own", "marks": [["ring", 166.5, 133, 48, 50]], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": 1, "jumps": [[0, 10, "1 circle"]], "ring": [25]}]],
+    ["Jump 10 again. How many more to get to 25?", [{"k": "own", "marks": [["ring", 166.5, 133, 48, 50]], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": 1, "jumps": [[0, 10, "1 circle"], [10, 20, "1 circle"], [20, 25, "?"]], "ring": [25]}]],
+    ["1 circle is 10. Half a circle is 5.", [{"k": "own", "marks": [["ring", 166.5, 133, 48, 50]], "h": 130}, {"k": "frac", "as": "circle", "items": [[2, 2, "1 circle = 10"], [1, 2, "half = 5"]]}]],
+    ["So draw a circle for each 10. Then draw what 5 needs.", {"k": "own", "marks": [["ring", 166.5, 133, 48, 50], ["path", "M283.0 141.8A16.2 16.2 0 0 0 283.0 174.2A16.2 16.2 0 0 0 283.0 141.8ZM283.0 144.8A13.2 13.2 0 0 0 283.0 171.2A13.2 13.2 0 0 0 283.0 144.8ZM283.0 147.8A10.2 10.2 0 0 0 283.0 168.2A10.2 10.2 0 0 0 283.0 147.8ZM283.0 150.8A7.2 7.2 0 0 0 283.0 165.2A7.2 7.2 0 0 0 283.0 150.8ZM283.0 153.8A4.2 4.2 0 0 0 283.0 162.2A4.2 4.2 0 0 0 283.0 153.8ZM283.0 156.8A1.2 1.2 0 0 0 283.0 159.2A1.2 1.2 0 0 0 283.0 156.8Z", "b"], ["t", 335, 158, "?", "o", 30]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many circles to draw for each kind of weather.",
+  "steps": [
+   "Sun: 5, 10, 15. 3 gates are 3 circles.",
+   "Cloud: 5, 10. 2 gates are 2 circles.",
+   "Rain: 5. 1 gate is 1 circle.",
+   "So draw 3 circles for sun, 2 for cloud and 1 for rain."
+  ],
+  "why": "1 gate is 5 days and 1 circle is 5 days.",
+  "say": [
+   "1 gate is 5 days.",
+   "1 circle is 5 days.",
+   "1 gate, 1 circle."
+  ],
+  "answer": "Sun has 3 circles, cloud has 2 and rain has 1.",
+  "pic": {
+   "fp": "wwmbpb",
+   "make": [
+    ["Look at 1 gate. Take 5 cubes. Snap them into 1 tower.", [{"k": "own", "marks": [["path", "M199 254H253V302H199Z", "r"]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "1 gate = 5 days"}]],
+    ["Make 1 tower of 5 for each gate in the cloud row.", [{"k": "own", "marks": [["path", "M168.5 194H222.5V242H168.5Z", "r"]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "first gate"}]],
+    ["Put 1 counter in the cloud row for each tower.", {"k": "own", "marks": [["path", "M168.5 194H222.5V242H168.5Z", "r"], ["path", "M363.0 201.8A16.2 16.2 0 0 0 363.0 234.2A16.2 16.2 0 0 0 363.0 201.8ZM363.0 204.8A13.2 13.2 0 0 0 363.0 231.2A13.2 13.2 0 0 0 363.0 204.8ZM363.0 207.8A10.2 10.2 0 0 0 363.0 228.2A10.2 10.2 0 0 0 363.0 207.8ZM363.0 210.8A7.2 7.2 0 0 0 363.0 225.2A7.2 7.2 0 0 0 363.0 210.8ZM363.0 213.8A4.2 4.2 0 0 0 363.0 222.2A4.2 4.2 0 0 0 363.0 213.8ZM363.0 216.8A1.2 1.2 0 0 0 363.0 219.2A1.2 1.2 0 0 0 363.0 216.8Z", "r"], ["t", 415, 218, "?", "o", 30]]}]
+   ],
+   "see": [
+    ["Look at the key: 1 circle = 5 days.", {"k": "own", "marks": [["ring", 422, 5, 204, 50]], "crop": [0, 0, 627, 329]}],
+    ["Look at the sun tally. 1 gate is 5 days.", {"k": "own", "marks": [["path", "M138 134H192V182H138Z", "r"], ["t", 420, 158, "1 gate = 5", "r", 26]]}],
+    ["1 gate is 5. 1 circle is 5. Draw 1 circle for this gate.", {"k": "own", "marks": [["path", "M138 134H192V182H138Z", "r"], ["path", "M363.0 141.8A16.2 16.2 0 0 0 363.0 174.2A16.2 16.2 0 0 0 363.0 141.8ZM363.0 144.8A13.2 13.2 0 0 0 363.0 171.2A13.2 13.2 0 0 0 363.0 144.8ZM363.0 147.8A10.2 10.2 0 0 0 363.0 168.2A10.2 10.2 0 0 0 363.0 147.8ZM363.0 150.8A7.2 7.2 0 0 0 363.0 165.2A7.2 7.2 0 0 0 363.0 150.8ZM363.0 153.8A4.2 4.2 0 0 0 363.0 162.2A4.2 4.2 0 0 0 363.0 153.8ZM363.0 156.8A1.2 1.2 0 0 0 363.0 159.2A1.2 1.2 0 0 0 363.0 156.8Z", "b"]]}],
+    ["Move to the next gate. Draw the next circle.", {"k": "own", "marks": [["path", "M138 134H192V182H138Z", "r"], ["path", "M199 134H253V182H199Z", "g"], ["path", "M363.0 141.8A16.2 16.2 0 0 0 363.0 174.2A16.2 16.2 0 0 0 363.0 141.8ZM363.0 144.8A13.2 13.2 0 0 0 363.0 171.2A13.2 13.2 0 0 0 363.0 144.8ZM363.0 147.8A10.2 10.2 0 0 0 363.0 168.2A10.2 10.2 0 0 0 363.0 147.8ZM363.0 150.8A7.2 7.2 0 0 0 363.0 165.2A7.2 7.2 0 0 0 363.0 150.8ZM363.0 153.8A4.2 4.2 0 0 0 363.0 162.2A4.2 4.2 0 0 0 363.0 153.8ZM363.0 156.8A1.2 1.2 0 0 0 363.0 159.2A1.2 1.2 0 0 0 363.0 156.8ZM411.8 141.8A16.2 16.2 0 0 0 411.8 174.2A16.2 16.2 0 0 0 411.8 141.8ZM411.8 144.8A13.2 13.2 0 0 0 411.8 171.2A13.2 13.2 0 0 0 411.8 144.8ZM411.8 147.8A10.2 10.2 0 0 0 411.8 168.2A10.2 10.2 0 0 0 411.8 147.8ZM411.8 150.8A7.2 7.2 0 0 0 411.8 165.2A7.2 7.2 0 0 0 411.8 150.8ZM411.8 153.8A4.2 4.2 0 0 0 411.8 162.2A4.2 4.2 0 0 0 411.8 153.8ZM411.8 156.8A1.2 1.2 0 0 0 411.8 159.2A1.2 1.2 0 0 0 411.8 156.8Z", "b"], ["t", 464, 158, "?", "o", 30]]}],
+    ["So draw 1 circle for every gate in every row.", {"k": "own", "marks": [["path", "M138 134H192V182H138Z", "r"], ["path", "M199 134H253V182H199Z", "g"], ["path", "M363.0 141.8A16.2 16.2 0 0 0 363.0 174.2A16.2 16.2 0 0 0 363.0 141.8ZM363.0 144.8A13.2 13.2 0 0 0 363.0 171.2A13.2 13.2 0 0 0 363.0 144.8ZM363.0 147.8A10.2 10.2 0 0 0 363.0 168.2A10.2 10.2 0 0 0 363.0 147.8ZM363.0 150.8A7.2 7.2 0 0 0 363.0 165.2A7.2 7.2 0 0 0 363.0 150.8ZM363.0 153.8A4.2 4.2 0 0 0 363.0 162.2A4.2 4.2 0 0 0 363.0 153.8ZM363.0 156.8A1.2 1.2 0 0 0 363.0 159.2A1.2 1.2 0 0 0 363.0 156.8ZM411.8 141.8A16.2 16.2 0 0 0 411.8 174.2A16.2 16.2 0 0 0 411.8 141.8ZM411.8 144.8A13.2 13.2 0 0 0 411.8 171.2A13.2 13.2 0 0 0 411.8 144.8ZM411.8 147.8A10.2 10.2 0 0 0 411.8 168.2A10.2 10.2 0 0 0 411.8 147.8ZM411.8 150.8A7.2 7.2 0 0 0 411.8 165.2A7.2 7.2 0 0 0 411.8 150.8ZM411.8 153.8A4.2 4.2 0 0 0 411.8 162.2A4.2 4.2 0 0 0 411.8 153.8ZM411.8 156.8A1.2 1.2 0 0 0 411.8 159.2A1.2 1.2 0 0 0 411.8 156.8Z", "b"], ["t", 464, 158, "?", "o", 30], ["t", 363, 218, "?", "o", 30], ["t", 363, 278, "?", "o", 30]]}]
+   ]
+  }
  }
 }

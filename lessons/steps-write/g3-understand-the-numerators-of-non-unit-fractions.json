@@ -62,7 +62,21 @@
    "It is 2 fifths.",
    "That is 2 groups of 1 fifth."
   ],
-  "answer": "2/5 is shaded, and 2/5 is 2 groups of 1/5."
+  "answer": "2/5 is shaded, and 2/5 is 2 groups of 1/5.",
+  "pic": {
+   "fp": "1pjtos1",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. What fraction is 1 part?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["1 of 5 equal parts is 1/5.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "1/5", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 part. Go on until it looks like the card. Say 1 group of 1/5 for each part.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar. How many equal parts are there in all?", {"k": "own", "marks": [["t", 140, 144, "? equal parts", "b", 30]], "crop": [0, 0, 280, 164]}],
+    ["There are 5 equal parts. Each part is 1/5.", {"k": "own", "marks": [["t", 140, 144, "5 equal parts", "b", 30], ["t", 36, 66, "1/5", "n", 34]], "crop": [0, 0, 280, 164]}],
+    ["Look at the blue part. Each blue part is 1 group of 1/5. How many are blue?", {"k": "own", "marks": [["t", 140, 144, "5 equal parts", "b", 30], ["t", 36, 66, "1/5", "n", 34], ["t", 88, 66, "?", "n", 34]], "crop": [0, 0, 280, 164]}],
+    ["So write the blue parts over all the parts. Write how many groups of 1/5.", {"k": "own", "marks": [["t", 140, 144, "5 equal parts", "b", 30], ["t", 36, 66, "1/5", "n", 34], ["t", 88, 66, "?", "n", 34]], "crop": [0, 0, 280, 164]}]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the non-unit fractions.",
@@ -79,7 +93,23 @@
    "has numerator 1.",
    "Non-unit is more than 1."
   ],
-  "answer": "The non-unit fractions are 4/6 and 5/8."
+  "answer": "The non-unit fractions are 4/6 and 5/8.",
+  "pic": {
+   "fp": "1ionor1",
+   "make": [
+    ["Make 1/6 and 4/6 with sixth pieces.", {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"]]}],
+    ["Make 1/3 with third pieces. Make 5/8 with eighth pieces.", {"k": "frac", "items": [[1, 6, "1/6"], [4, 6, "4/6"], [1, 3, "1/3"], [5, 8, "5/8"]]}],
+    ["Look at each strip. Which fractions need more than 1 piece?", "="]
+   ],
+   "see": [
+    ["A unit fraction has 1 on top. A non-unit fraction has more than 1 on top.", {"k": "own", "crop": [-6, -6, 430, 150]}],
+    ["Look at 1/6. 1 of 6 parts is colored. Is it 1 part, or more?", [{"k": "own", "marks": [["ring", 1, 1, 95, 136]], "crop": [-6, -6, 430, 150], "h": 150}, {"k": "frac", "items": [[1, 6]]}]],
+    ["Look at 4/6. 4 of 6 parts are colored. Is it 1 part, or more?", [{"k": "own", "marks": [["ring", 108, 1, 95, 136]], "crop": [-6, -6, 430, 150], "h": 150}, {"k": "frac", "items": [[4, 6]]}]],
+    ["Look at 1/3. 1 of 3 parts is colored. Is it 1 part, or more?", [{"k": "own", "marks": [["ring", 215, 1, 95, 136]], "crop": [-6, -6, 430, 150], "h": 150}, {"k": "frac", "items": [[1, 3]]}]],
+    ["Look at 5/8. 5 of 8 parts are colored. Is it 1 part, or more?", [{"k": "own", "marks": [["ring", 322, 1, 95, 136]], "crop": [-6, -6, 430, 150], "h": 150}, {"k": "frac", "items": [[5, 8]]}]],
+    ["So circle each fraction with more than 1 on top.", {"k": "own", "crop": [-6, -6, 430, 150]}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -162,17 +192,29 @@
  "wedo-2": {
   "goal": "We find: how many groups of 1/4 make 3/4.",
   "steps": [
-   "Each shaded part is 1/4.",
-   "Touch and count the shaded fourths: 1, 2, 3.",
-   "So 3/4 is 3 groups of 1/4."
+   "The bar has 4 equal parts. Each part is 1/4.",
+   "Touch each blue part. Say 1 fourth each time.",
+   "So 1/4 + 1/4 + 1/4 = 3/4. 3/4 is 3 groups of 1/4."
   ],
-  "why": "3 parts are shaded and each part is 1/4, so 3/4 is 3 groups of 1/4.",
+  "why": "The top number tells how many fourths we have.",
   "say": [
-   "Each shaded part is 1 fourth.",
-   "1, 2, 3 fourths.",
+   "Each blue part is 1 fourth.",
    "3 fourths is 3 groups."
   ],
-  "answer": "3/4 is 3 groups of 1/4."
+  "answer": "3/4 is 3 groups of 1/4.",
+  "pic": {
+   "fp": "969ktq",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. What fraction is 1 part?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["1 of 4 equal parts is 1/4.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color parts until it looks like the card. Say 1 group of 1/4 for each part.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar. It has 4 equal parts. What fraction is each part?", {"k": "own", "marks": [["t", 42.5, 66, "?", "n", 40]]}],
+    ["Each part is 1 fourth.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 40]]}],
+    ["So count the groups of 1/4 in the blue part. Write the number.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 40], ["t", 107.5, 66, "?", "n", 40], ["t", 172.5, 66, "?", "n", 40]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the non-unit fraction in each pair.",
@@ -272,7 +314,22 @@
    "the numerator is more than 1.",
    "4 sevenths, 3 tenths, 6 ninths."
   ],
-  "answer": "The non-unit fractions are 4/7, 3/10 and 6/9."
+  "answer": "The non-unit fractions are 4/7, 3/10 and 6/9.",
+  "pic": {
+   "fp": "dbgj2",
+   "make": [
+    ["Make 1/7 and 4/7 with seventh pieces.", {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"]]}],
+    ["Make 1/2 and 3/10.", {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"], [1, 2, "1/2"], [3, 10, "3/10"]]}],
+    ["Make 1/9 and 6/9. Which fractions need more than 1 piece?", {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"], [1, 2, "1/2"], [3, 10, "3/10"], [1, 9, "1/9"], [6, 9, "6/9"]]}]
+   ],
+   "see": [
+    ["A unit fraction has 1 on top. A non-unit fraction has more than 1 on top.", {"k": "own", "crop": [-6, -6, 603, 136]}],
+    ["Look at 1/7 and 4/7. Color the top number of parts. Which has more than 1 part colored?", [{"k": "own", "marks": [["ring", 1, 1, 87.5, 122], ["ring", 100.5, 1, 87.5, 122]], "crop": [-6, -6, 603, 136], "h": 140}, {"k": "frac", "items": [[1, 7, "1/7"], [4, 7, "4/7"]]}]],
+    ["Look at 1/2 and 3/10. Color the top number of parts. Which has more than 1 part colored?", [{"k": "own", "marks": [["ring", 200, 1, 87.5, 122], ["ring", 299.5, 1, 91.6, 122]], "crop": [-6, -6, 603, 136], "h": 140}, {"k": "frac", "items": [[1, 2, "1/2"], [3, 10, "3/10"]]}]],
+    ["Look at 1/9 and 6/9. Color the top number of parts. Which has more than 1 part colored?", [{"k": "own", "marks": [["ring", 403.1, 1, 87.5, 122], ["ring", 502.6, 1, 87.5, 122]], "crop": [-6, -6, 603, 136], "h": 140}, {"k": "frac", "items": [[1, 9, "1/9"], [6, 9, "6/9"]]}]],
+    ["So circle every fraction with more than 1 on top.", {"k": "own", "crop": [-6, -6, 603, 136]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: a unit fraction and a non-unit fraction with denominator 6.",
@@ -295,37 +352,62 @@
   "goal": "We decide: who is right, Reem, Wafa or Dhiyab?",
   "steps": [
    "Count all the equal parts: 8. Count the shaded parts: 3.",
-   "The shaded fraction is 3/8.",
-   "Reem, 3/5: used the 5 white parts on the bottom. Not right.",
-   "Wafa, 3/8: 3 shaded of 8 equal parts. Right.",
-   "Dhiyab, 5/8: counted the 5 white parts on top. Not right.",
-   "So circle Wafa: Wafa is right, 3/8 is shaded."
+   "Reem, 3/5: the 5 is only the white parts. It must be all the parts. Not right.",
+   "Dhiyab, 5/8: the 5 is the white parts. The top must be the shaded parts. Not right.",
+   "So 3 of 8 equal parts are shaded: 3/8. Circle Wafa."
   ],
-  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8, and only Wafa said 3/8.",
+  "why": "The denominator counts all the parts. The numerator counts the shaded parts.",
   "say": [
-   "The denominator counts all the parts.",
-   "8 equal parts, 3 shaded.",
-   "It is 3 eighths.",
-   "Wafa is right."
+   "8 equal parts in all.",
+   "3 parts are shaded.",
+   "It is 3 eighths. Wafa is right."
   ],
-  "answer": "Wafa is right: 3/8 is shaded."
+  "answer": "Wafa is right: 3/8 is shaded. Reem used the white parts as the denominator. Dhiyab counted the white parts.",
+  "pic": {
+   "fp": "17mh4ht",
+   "make": [
+    ["Fold a paper strip in half 3 times. Open it. How many equal parts?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "? parts"]]}]}],
+    ["There are 8 equal parts. Color parts to match the card.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Make each child's fraction with a strip. Which strip matches the card?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "lab": "Reem 3/5"}, {"parts": [[0.625, "", "o"], [0.625, "", "o"], [0.625, "", "o"], [0.625, "", "w"], [0.625, "", "w"], [0.625, "", "w"], [0.625, "", "w"], [0.625, "", "w"]], "lab": "Wafa 3/8"}, {"parts": [[0.625, "", "o"], [0.625, "", "o"], [0.625, "", "o"], [0.625, "", "o"], [0.625, "", "o"], [0.625, "", "w"], [0.625, "", "w"], [0.625, "", "w"]], "lab": "Dhiyab 5/8"}]}]]
+   ],
+   "see": [
+    ["Look at the bar. Count all the equal parts, blue and white.", {"k": "own", "marks": [["t", 160, 164, "? parts in all", "b", 30]], "crop": [0, -6, 320, 196]}],
+    ["There are 8 equal parts in all.", {"k": "own", "marks": [["t", 160, 164, "8 parts in all", "b", 30]], "crop": [0, -6, 320, 196]}],
+    ["Now count the shaded parts. Then count the white parts.", {"k": "own", "marks": [["t", 160, 164, "8 parts in all", "b", 30], ["t", 66, 75, "? shaded", "n", 28], ["t", 216, 75, "? white", "n", 28]], "crop": [0, -6, 320, 196]}],
+    ["3 parts are shaded. 5 parts are white.", {"k": "own", "marks": [["t", 160, 164, "8 parts in all", "b", 30], ["t", 66, 75, "3 shaded", "n", 28], ["t", 216, 75, "5 white", "n", 28]], "crop": [0, -6, 320, 196]}],
+    ["So the top is the shaded parts. The bottom is all the parts. Circle who is right.", [{"k": "own", "marks": [["t", 160, 164, "8 parts in all", "b", 22], ["t", 66, 75, "3 shaded", "n", 19], ["t", 216, 75, "5 white", "n", 19]], "crop": [0, -6, 320, 196], "h": 190}, {"k": "cards", "items": [["Reem", "3/5"], ["Wafa", "3/8"], ["Dhiyab", "5/8"]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the fraction shaded in each circle, and what is the same and different.",
   "steps": [
-   "First circle: 6 equal parts, 3 shaded. It is 3/6.",
-   "Second circle: 4 equal parts, 3 shaded. It is 3/4.",
-   "Same: both numerators are 3.",
-   "Different: the denominators are 6 and 4.",
-   "So 3/6 and 3/4: same numerator 3, different denominators 6 and 4."
+   "First circle: 6 equal parts, 3 shaded.",
+   "Second circle: 4 equal parts, 3 shaded.",
+   "Write the shaded parts on top. Write all the parts on the bottom.",
+   "So the fractions are 3/6 and 3/4. The numerator 3 is the same. The denominators 6 and 4 are different."
   ],
-  "why": "Both circles have 3 parts shaded, but one has 6 equal parts and the other has 4.",
+  "why": "Both circles have 3 parts shaded, but the parts are not the same size.",
   "say": [
-   "Same numerator: 3 shaded.",
-   "Different denominators: 6 and 4.",
-   "It is 3 sixths and 3 fourths."
+   "3 parts are shaded in each.",
+   "6 parts and 4 parts.",
+   "3 sixths and 3 fourths."
   ],
-  "answer": "The fractions are 3/6 and 3/4: the numerator 3 is the same, and the denominators 6 and 4 are different."
+  "answer": "The fractions are 3/6 and 3/4. The numerator 3 is the same. The denominators 6 and 4 are different.",
+  "pic": {
+   "fp": "1omsozt",
+   "make": [
+    ["Fill a circle with sixth pieces. Fill a circle with fourth pieces.", {"k": "frac", "items": [[6, 6, "6 sixths"], [4, 4, "4 fourths"]], "as": "circle"}],
+    ["Keep only 3 pieces in each circle, like the card.", {"k": "frac", "items": [[3, 6], [3, 4]], "as": "circle"}],
+    ["Put the 2 circles side by side. What is the same? What is different?", "="]
+   ],
+   "see": [
+    ["Look at the 2 circles. How many equal parts are in each circle?", {"k": "own", "marks": [["ring", 6, 6, 120, 120], ["ring", 188, 6, 120, 120]], "crop": [-10, -4, 334, 234]}],
+    ["The first circle has 6 equal parts. The second has 4. Write them on the bottom.", {"k": "own", "marks": [["t", 66, 202, "6", "b", 36], ["t", 248, 202, "4", "b", 36]], "crop": [-10, -4, 334, 234]}],
+    ["Now look at the blue parts. How many are shaded in each circle?", {"k": "own", "marks": [["ring", 6, 6, 120, 120], ["ring", 188, 6, 120, 120], ["t", 66, 202, "6", "b", 36], ["t", 248, 202, "4", "b", 36], ["t", 66, 160, "?", "b", 36], ["t", 248, 160, "?", "b", 36]], "crop": [-10, -4, 334, 234]}],
+    ["So write the shaded parts on top. Then compare the top numbers and the bottom numbers.", {"k": "own", "marks": [["ring", 43, 140, 46, 40], ["ring", 225, 140, 46, 40], ["t", 66, 202, "6", "b", 36], ["t", 248, 202, "4", "b", 36]], "crop": [-10, -4, 334, 234]}]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",

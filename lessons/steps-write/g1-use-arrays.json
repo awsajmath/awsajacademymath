@@ -81,8 +81,9 @@
   "goal": "We find: 3 groups of 2 = ?",
   "steps": [
    "Each plate has 2.",
-   "Count in 2s, 3 times: 2, 4, 6.",
-   "So 3 groups of 2 = 6."
+   "There are 3 plates. Count in 2s, 3 times.",
+   "2 plates: 2 + 2 = 4.",
+   "So 4 + 2 = 6. 3 groups of 2 = 6."
   ],
   "why": "3 plates of 2 make 6.",
   "say": [
@@ -90,7 +91,16 @@
    "Count in 2s: 2, 4, 6.",
    "3 groups of 2 is 6."
   ],
-  "answer": "3 groups of 2 = 6."
+  "answer": "3 groups of 2 = 6.",
+  "pic": {
+   "fp": "1ktoeou",
+   "see": [
+    ["Look at the 3 plates. Each plate has 2.", {"k": "own"}],
+    ["Look at 2 plates. How many counters?", [{"k": "own", "marks": [["path", "M1 1H128V60H1Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "?"], {}]]}]],
+    ["2, 4. There are 4 counters.", [{"k": "own", "marks": [["path", "M1 1H128V60H1Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "4"], {}]]}]],
+    ["So count the last plate too. Write the total.", [{"k": "own", "marks": [["path", "M135 1H195V60H135Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "4", "?"], {}]]}]]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: is it a row or a column?",
@@ -107,7 +117,16 @@
    "It goes across.",
    "It is a row."
   ],
-  "answer": "It is a row."
+  "answer": "It is a row.",
+  "pic": {
+   "fp": "127y25w",
+   "see": [
+    ["Look at the line of counters.", {"k": "own"}],
+    ["Slide your finger along it. Across or down?", {"k": "own", "marks": [["arrow", 6, 52, 152, 52, "r"]], "crop": [0, 0, 158, 64]}],
+    ["Look: a row goes across. A column goes down.", {"k": "gk", "p": [["row", ["col", ["arr", 1, 4], ["t", "row"]], ["t", "or"], ["col", ["arr", 4, 1], ["t", "column"]]]]}],
+    ["So look at our line again. Write row or column.", [{"k": "own"}, {"k": "cards", "items": ["row", "column"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many apples? We read the rows.",
@@ -163,10 +182,9 @@
  "wedo-1": {
   "goal": "We find: 2 multiplications for the array.",
   "steps": [
-   "Rows: 3 rows of 4.",
-   "Count in 4s, 3 times: 4, 8, 12.",
-   "Columns: 4 columns of 3.",
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "Rows: there are 3 rows of 4. That is 3 × 4.",
+   "Columns: there are 4 columns of 3. That is 4 × 3.",
+   "It is the same array. The total is the same.",
    "So 3 × 4 = 12 and 4 × 3 = 12."
   ],
   "why": "One array read two ways. Both are 12.",
@@ -176,24 +194,54 @@
    "3 × 4 = 12.",
    "4 × 3 = 12."
   ],
-  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+  "answer": "3 × 4 = 12 and 4 × 3 = 12.",
+  "pic": {
+   "fp": "8gzwqq",
+   "make": [
+    ["Make the same array with counters.", {"k": "arr", "r": 3, "c": 4}],
+    ["Push the rows apart. How many rows? How many in each?", {"k": "arr", "r": 3, "c": 4, "rcuts": [1, 2]}],
+    ["There are 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "rcuts": [1, 2], "side": "3 rows", "top": "4 in each row"}],
+    ["Push the columns apart. How many columns? How many in each?", {"k": "arr", "r": 3, "c": 4, "cuts": [1, 2, 3]}]
+   ],
+   "see": [
+    ["Look at the array. It has rows and columns.", {"k": "own"}],
+    ["Look at the rows. How many? How many in each?", [{"k": "own", "marks": [["path", "M4 4H146V38H4Z", "o"], ["path", "M4 40H146V74H4Z", "o"], ["path", "M4 76H146V110H4Z", "o"]], "h": 230}, {"k": "eq", "rows": ["? × ? = ?"]}]],
+    ["There are 3 rows of 4. Write 3 × 4.", [{"k": "own", "marks": [["path", "M4 4H146V38H4Z", "o"], ["path", "M4 40H146V74H4Z", "o"], ["path", "M4 76H146V110H4Z", "o"]], "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["Now the columns. How many? How many in each?", [{"k": "own", "marks": [["path", "M4 4H38V110H4Z", "p"], ["path", "M40 4H74V110H40Z", "p"], ["path", "M76 4H110V110H76Z", "p"], ["path", "M112 4H146V110H112Z", "p"]], "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?", "? × ? = ?"]}]],
+    ["So write the columns too. Count all the dots.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?", "? × ? = ?"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: an array for 3 + 3 + 3 + 3 + 3 = 15.",
   "steps": [
-   "Count the 3s: 5.",
-   "Draw 5 rows of 3 dots.",
-   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "Each 3 is one row of 3 dots.",
+   "Draw a row for each 3 in the addition.",
+   "Count the rows.",
    "So the array is 5 rows of 3. 5 × 3 = 15."
   ],
   "why": "Each 3 is one row. 5 rows of 3 make 15.",
   "say": [
    "Each 3 is one row.",
-   "Draw 5 rows of 3.",
-   "Count in 3s to 15.",
+   "There are 5 rows of 3.",
    "5 × 3 = 15."
   ],
-  "answer": "The array is 5 rows of 3. 5 × 3 = 15."
+  "answer": "The array is 5 rows of 3. 5 × 3 = 15.",
+  "pic": {
+   "fp": "t5gpqr",
+   "make": [
+    ["Read the addition. Take a pile of counters.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "gk", "p": [["cu", [[15, "r"]], {"per": 8}]]}]],
+    ["Look at the first 3. Put down 1 row of 3.", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "arr", "r": 1, "c": 3}]],
+    ["Look at the next 3. Put 1 more row under it.", [{"k": "eq", "rows": ["3 + [3] + 3 + 3 + 3 = 15"]}, {"k": "arr", "r": 2, "c": 3}]],
+    ["Make a row for each 3. How many rows?", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15", "? × 3 = 15"]}, {"k": "arr", "r": 2, "c": 3}]]
+   ],
+   "see": [
+    ["Read the addition. Look at the empty box.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "h": 210}]],
+    ["The first 3 is 1 row. Draw 3 dots.", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"]], "h": 210}]],
+    ["The next 3 is a new row. Draw it under.", [{"k": "eq", "rows": ["3 + [3] + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"]], "h": 210}]],
+    ["So draw a row for each 3 left. Count the rows.", [{"k": "eq", "rows": ["3 + 3 + [3] + [3] + [3] = 15", "? × 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"]], "h": 210}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: an array for 7 × 3, and the answer.",
@@ -303,19 +351,33 @@
  "youdo-5": {
   "goal": "We find: an array for 2 + 2 + 2 = 6.",
   "steps": [
-   "Count the 2s: 3.",
-   "Draw 3 rows of 2 dots.",
-   "Count in 2s, 3 times: 2, 4, 6.",
+   "Each 2 is one row of 2 dots.",
+   "Draw a row for each 2 in the addition.",
+   "Count the rows.",
    "So the array is 3 rows of 2. 3 × 2 = 6."
   ],
   "why": "Each 2 is one row. 3 rows of 2 make 6.",
   "say": [
    "Each 2 is one row.",
-   "Draw 3 rows of 2.",
-   "Count in 2s: 2, 4, 6.",
+   "There are 3 rows of 2.",
    "3 × 2 = 6."
   ],
-  "answer": "The array is 3 rows of 2. 3 × 2 = 6."
+  "answer": "The array is 3 rows of 2. 3 × 2 = 6.",
+  "pic": {
+   "fp": "zk7d3u",
+   "make": [
+    ["Read the addition. Take a pile of counters.", [{"k": "eq", "rows": ["2 + 2 + 2 = 6"]}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}]]}]],
+    ["Look at the first 2. Put down 1 row of 2.", [{"k": "eq", "rows": ["[2] + 2 + 2 = 6"]}, {"k": "arr", "r": 1, "c": 2}]],
+    ["Look at the next 2. Put 1 more row under it.", [{"k": "eq", "rows": ["2 + [2] + 2 = 6"]}, {"k": "arr", "r": 2, "c": 2}]],
+    ["Make a row for each 2. How many rows?", [{"k": "eq", "rows": ["2 + 2 + 2 = 6", "? × 2 = 6"]}, {"k": "arr", "r": 2, "c": 2}]]
+   ],
+   "see": [
+    ["Read the addition. Look at the empty box.", [{"k": "eq", "rows": ["2 + 2 + 2 = 6"]}, {"k": "own", "h": 210}]],
+    ["The first 2 is 1 row. Draw 2 dots.", [{"k": "eq", "rows": ["[2] + 2 + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"]], "h": 210}]],
+    ["The next 2 is a new row. Draw it under.", [{"k": "eq", "rows": ["2 + [2] + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"]], "h": 210}]],
+    ["So draw a row for each 2 left. Count the rows.", [{"k": "eq", "rows": ["2 + 2 + [2] = 6", "? × 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"]], "h": 210}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how many cakes are left?",

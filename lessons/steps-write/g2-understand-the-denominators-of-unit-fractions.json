@@ -20,20 +20,35 @@
  "exit-1": {
   "goal": "We find: the denominator and the fraction that is shaded.",
   "steps": [
-   "Check: the parts are all the same size.",
-   "Count all the equal parts, shaded and white: 6.",
-   "The denominator (bottom number) is 6.",
-   "1 part is shaded: 1 of 6 equal parts.",
-   "So the denominator is 6, and 1/6 is shaded."
+   "Check: all the parts are the same size.",
+   "1 part is shaded. Write 1 on top.",
+   "The denominator is the number of all the equal parts.",
+   "So count 6 equal parts. The denominator is 6. 1/6 is shaded."
   ],
-  "why": "The hexagon has 6 equal parts and 1 is shaded, so the denominator is 6 and 1/6 is shaded.",
+  "why": "The denominator counts all the equal parts in the whole, shaded and white.",
   "say": [
-   "I count all the equal parts.",
-   "That is the denominator.",
+   "Count all the equal parts.",
    "The denominator is 6.",
-   "1/6 is shaded."
+   "1 sixth is shaded."
   ],
-  "answer": "The denominator is 6, and 1/6 (one sixth) is shaded."
+  "answer": "The denominator is 6. 1/6 (one sixth) is shaded.",
+  "pic": {
+   "fp": "1ydsk6m",
+   "make": [
+    ["Take a hexagon block. This is the whole.", {"k": "gk", "p": [["sh", "hexagon", {"z": 150, "c": "y"}]]}],
+    ["Cover it with triangle blocks. Put down the blue one first.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]]}],
+    ["Put a triangle next to it. It is the same size. Leave no gaps.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"], ["path", "M76,66.6 L111,127.2 L41,127.2 Z", "r"]]}],
+    ["Go on until the hexagon is covered. How many equal parts are in the whole?", {"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18], ["t", 111.0, 46.4, "?", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the whole. The whole is the hexagon.", {"k": "own", "marks": [["path", "M146,66.6 L111,127.2 L41,127.2 L6,66.6 L41,6 L111,6 Z", "r"]]}],
+    ["Look at the parts. Each part is a triangle. All the triangles are the same size.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"], ["path", "M76,66.6 L6,66.6 L41,6 Z", "r"]]}],
+    ["Look for the blue part. How many parts are shaded?", [{"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
+    ["1 part is shaded. Write 1 on top.", [{"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1/?"]}]],
+    ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
+    ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18], ["t", 111.0, 46.4, "?", "r", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: the denominator and the fraction that is shaded.",
@@ -57,21 +72,35 @@
  "ido-1": {
   "goal": "We find: the denominator and the fraction that is shaded.",
   "steps": [
-   "The whole is the hexagon.",
-   "Check: the 6 triangles are the same size.",
-   "Count all the equal parts: 6.",
-   "The denominator (bottom number) is 6.",
-   "1 part is shaded: 1 of 6 equal parts.",
-   "So the denominator is 6, and 1/6 is shaded."
+   "Check: all the parts are the same size.",
+   "1 part is shaded. Write 1 on top.",
+   "The denominator is the number of all the equal parts.",
+   "So count 6 equal parts. The denominator is 6. 1/6 is shaded."
   ],
-  "why": "6 equal triangles make the whole hexagon and 1 is shaded, so the denominator is 6 and 1/6 is shaded.",
+  "why": "The denominator counts all the equal parts in the whole, shaded and white.",
   "say": [
-   "6 equal triangles",
-   "make the whole hexagon.",
+   "Count all the equal parts.",
    "The denominator is 6.",
-   "1 part is 1/6."
+   "1 sixth is shaded."
   ],
-  "answer": "There are 6 equal parts, the denominator is 6, and 1/6 (one sixth) is shaded."
+  "answer": "The denominator is 6. 1/6 (one sixth) is shaded.",
+  "pic": {
+   "fp": "1ydsk6m",
+   "make": [
+    ["Take a hexagon block. This is the whole.", {"k": "gk", "p": [["sh", "hexagon", {"z": 150, "c": "y"}]]}],
+    ["Cover it with triangle blocks. Put down the blue one first.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]]}],
+    ["Put a triangle next to it. It is the same size. Leave no gaps.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,137.6 L6,71.8 Z", "r"]]}],
+    ["Go on until the hexagon is covered. How many equal parts are in the whole?", {"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]]}]
+   ],
+   "see": [
+    ["Look at the whole. The whole is the hexagon.", {"k": "own", "marks": [["path", "M120,137.6 L44,137.6 L6,71.8 L44,6 L120,6 L158,71.8 Z", "r"]]}],
+    ["Look at the parts. Each part is a triangle. All the triangles are the same size.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,6 L120,6 Z", "r"]]}],
+    ["Look for the blue part. How many parts are shaded?", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
+    ["1 part is shaded. Write 1 on top.", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1/?"]}]],
+    ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
+    ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: which shape has 1/2 shaded.",
@@ -205,17 +234,32 @@
  "youdo-1": {
   "goal": "We find: the denominator of the bar.",
   "steps": [
-   "Check: the parts are all the same size.",
-   "Touch and count all the equal parts, shaded and white: 5.",
-   "So the denominator (bottom number) is 5."
+   "Check: all the parts are the same size.",
+   "The denominator is the number of all the equal parts.",
+   "Count the blue part and the white parts.",
+   "So count 1, 2, 3, 4, 5. The denominator is 5."
   ],
-  "why": "The bar has 5 equal parts in all, so the denominator is 5.",
+  "why": "The denominator counts all the equal parts, shaded and white.",
   "say": [
-   "I count all the equal parts.",
-   "That is the denominator.",
+   "Count all the equal parts.",
+   "1, 2, 3, 4, 5.",
    "The denominator is 5."
   ],
-  "answer": "The denominator is 5."
+  "answer": "The denominator is 5.",
+  "pic": {
+   "fp": "d1isdy",
+   "make": [
+    ["Take a paper strip like this. Fold it into equal parts. Open it.", {"k": "own", "marks": [["path", "M4,4 H244 V104 H4 Z", "r"]]}],
+    ["Check that the parts are equal. Fold one part on top of the next. Is it the same size?", {"k": "own", "marks": [["path", "M4,4 H52 V104 H4 Z", "r"], ["path", "M52,4 H100 V104 H52 Z", "r"]]}],
+    ["Put a counter on every part. Start with 2 counters. How many counters do you need?", {"k": "own", "marks": [["dot", 28, 54, "r"], ["dot", 76, 54, "r"]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1 whole.", {"k": "own", "marks": [["path", "M4,4 H244 V104 H4 Z", "r"]]}],
+    ["Look at the parts. All the parts are the same size.", {"k": "own", "marks": [["path", "M4,4 H52 V104 H4 Z", "r"], ["path", "M52,4 H100 V104 H52 Z", "r"]]}],
+    ["The denominator counts all the equal parts, not only the blue one. Start: 1, 2.", {"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30]]}],
+    ["So count on to the last part. Write that number. It is the denominator.", [{"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30], ["t", 220, 54, "?", "r", 30]], "h": 150}, {"k": "eq", "rows": ["denominator: ?"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the fraction that is shaded.",
@@ -263,7 +307,22 @@
    "the number of equal parts.",
    "I circle c, 6."
   ],
-  "answer": "The denominator is 6, choice c)."
+  "answer": "The denominator is 6, choice c).",
+  "pic": {
+   "fp": "1dm4dxv",
+   "make": [
+    ["Take a paper strip. Fold it into 6 equal parts, like this one. Open it.", {"k": "own"}],
+    ["Fold one part on top of the next. The parts are the same size.", {"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "y"], ["path", "M44,4 H84 V94 H44 Z", "y"]]}],
+    ["Put a counter on every part, blue and white. Start with 2. Go on to the last part.", {"k": "own", "marks": [["dot", 24, 49, "r"], ["dot", 64, 49, "r"]]}]
+   ],
+   "see": [
+    ["Look at the whole. It is split into equal parts. 1 part is blue.", {"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "r"]]}],
+    ["Look at choice a) 1. It counts only the blue part. Are there more parts?", [{"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "now": [0]}]],
+    ["Now look only at the white parts. How many white parts are there?", [{"k": "own", "marks": [["path", "M44,4 H244 V94 H44 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0]}]],
+    ["There are 5 white parts. Does choice b) 5 count the blue part too?", [{"k": "own", "marks": [["path", "M44,4 H244 V94 H44 Z", "r"], ["t", 64, 49, "1", "b", 26], ["t", 104, 49, "2", "b", 26], ["t", 144, 49, "3", "b", 26], ["t", 184, 49, "4", "b", 26], ["t", 224, 49, "5", "b", 26]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0], "now": [1]}]],
+    ["So choose the number that counts all the equal parts, blue and white. Circle it.", [{"k": "own", "marks": [["path", "M4,4 H244 V94 H4 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0, 1]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: is the square split into halves, thirds or fourths?",
@@ -313,7 +372,25 @@
    "Each part is the same size.",
    "1 part is 1/4."
   ],
-  "answer": "Each rectangle is split into 4 equal parts a different way, and 1 part is 1/4."
+  "answer": "Each rectangle is split into 4 equal parts a different way, and 1 part is 1/4.",
+  "note": "Any 2 ways are right if the 4 parts in a rectangle are the same size: 4 strips across, 4 strips down, a 2 by 2 grid, or the 2 diagonals.",
+  "pic": {
+   "fp": "128zhin",
+   "make": [
+    ["Take 2 pieces of paper the same size.", {"k": "own"}],
+    ["Fold the first paper in half. Then fold it in half again the same way. Open it.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"]]}],
+    ["Fold the second paper in half. Do not make strips this time.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"]]}],
+    ["Fold it again the other way. Where is the new fold? Open it and check the parts are the same size.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["t", 59, 216, "?", "r", 30], ["t", 169, 216, "?", "r", 30]]}]
+   ],
+   "see": [
+    ["Look at the 2 rectangles. They are the same size.", {"k": "own"}],
+    ["Way 1: draw a line down the middle. Now there are 2 equal parts.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"]]}],
+    ["Cut each half in half again. How many equal parts are there now?", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"]]}],
+    ["There are 4 equal parts. They are 4 strips. Shade 1 part.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"]]}],
+    ["Way 2: draw a line down the middle of the other rectangle. Do not make strips this time.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]]}],
+    ["So cut each half a different way. Shade 1 part. Then write the bottom number of the fraction.", [{"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]], "h": 240}, {"k": "eq", "rows": ["1 part is 1/?"]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",

@@ -313,5 +313,87 @@
    "Both are right."
   ],
   "answer": "c) both. The counter faces up, so 2 squares up is 2 squares forwards."
+ },
+ "pre-1": {
+  "goal": "We find: how many squares are on the track.",
+  "steps": [
+   "Start at the first square.",
+   "Touch each square one time and count.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 squares."
+  ],
+  "why": "We count each square once.",
+  "say": [
+   "I touch each square once.",
+   "1, 2, 3, 4, 5, 6.",
+   "There are 6 squares."
+  ],
+  "answer": "There are 6 squares on the track.",
+  "pic": {
+   "fp": "unubto",
+   "see": [
+    ["Look at the track. Point to the first square.", {"k": "own", "marks": [["arrow", 29, -26, 29, 0, "r"]], "crop": [-4, -30, 316, 92]}],
+    ["Touch each square one time. Count: 1, 2, ...", {"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}],
+    ["So count to the last square. Write how many squares.", [{"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}, {"k": "eq", "rows": ["? squares"], "size": 34}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is forwards always up?",
+  "steps": [
+   "Forwards is the way the counter faces.",
+   "Look at the arrow. This counter faces down.",
+   "So forwards is down here, not up. Circle False."
+  ],
+  "why": "Forwards changes when the counter turns.",
+  "say": [
+   "The arrow points down.",
+   "Forwards is down here.",
+   "Majid is not right."
+  ],
+  "answer": "False. This counter faces down, so forwards is down.",
+  "pic": {
+   "fp": "7ji0mv",
+   "make": [
+    ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
+    ["Turn it to face up. Forwards is the way the arrow points.", {"k": "own", "marks": [["fill", 71, 71, 58, 58, "w"], ["path", "M74.4 100A25.6 25.6 0 1 1 125.6 100A25.6 25.6 0 1 1 74.4 100Z", "n"], ["arrow", 100, 118, 100, 80, "r"], ["t", 100, 36, "forwards", "b", 19]]}],
+    ["Turn it to face right. Forwards is a new way now.", {"k": "own", "marks": [["fill", 71, 71, 58, 58, "w"], ["path", "M74.4 100A25.6 25.6 0 1 1 125.6 100A25.6 25.6 0 1 1 74.4 100Z", "n"], ["arrow", 82, 100, 120, 100, "r"], ["t", 166, 100, "forwards", "b", 19]]}],
+    ["Turn it back like the card. Which way is forwards now?", {"k": "own", "marks": [["t", 100, 36, "?", "b", 40], ["t", 100, 164, "?", "b", 40], ["t", 36, 100, "?", "b", 40], ["t", 164, 100, "?", "b", 40]]}]
+   ],
+   "see": [
+    ["Look at the counter. Find its arrow.", {"k": "own", "marks": [["ring", 70, 70, 60, 60]]}],
+    ["Majid says forwards is always up. Point to the square above.", {"k": "own", "marks": [["t", 100, 36, "up", "b", 36]]}],
+    ["Follow the arrow with a finger. Which square do you touch?", {"k": "own", "marks": [["t", 100, 36, "up", "b", 36], ["t", 100, 164, "?", "r", 40], ["t", 36, 100, "?", "r", 40], ["t", 164, 100, "?", "r", 40]]}],
+    ["So is forwards up for this counter? Circle True or False.", [{"k": "own", "marks": [["t", 100, 36, "up", "b", 28]], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: which way the counter goes.",
+  "steps": [
+   "Look at the arrow. It shows the way the counter faces.",
+   "Forwards means the way it faces.",
+   "So it moves 1 square down on the page. Circle b)."
+  ],
+  "why": "Forwards is the way the counter faces.",
+  "say": [
+   "The counter faces down.",
+   "Forwards is down.",
+   "It moves 1 square down."
+  ],
+  "answer": "b) down",
+  "pic": {
+   "fp": "6o8ewd",
+   "make": [
+    ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
+    ["Practice: turn it to face right. Forwards is this way.", {"k": "own", "marks": [["fill", 135, 71, 58, 58, "w"], ["path", "M138.4 100A25.6 25.6 0 1 1 189.6 100A25.6 25.6 0 1 1 138.4 100Z", "n"], ["arrow", 146, 100, 184, 100, "r"], ["arrow", 200, 100, 250, 100, "b"]]}],
+    ["Turn it back like the card. Move it 1 square forwards.", {"k": "own", "marks": [["ring", 134, 70, 60, 60]]}]
+   ],
+   "see": [
+    ["Look at the counter. Find its arrow.", {"k": "own", "marks": [["ring", 134, 70, 60, 60]]}],
+    ["Read the 4 squares around it: up, down, left, right.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24]]}],
+    ["Forwards means the way the arrow points. Put a finger on the arrow.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24], ["ring", 134, 70, 60, 60]]}],
+    ["So slide your finger 1 square. Circle the word you touch.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24]]}]
+   ]
+  }
  }
 }

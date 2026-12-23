@@ -363,5 +363,67 @@
    "Both sides are the same."
   ],
   "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg."
+ },
+ "wedo-2": {
+  "goal": "We find: the mass of 1 part of the cube.",
+  "steps": [
+   "The whole cube is 30 g.",
+   "It is cut into 5 equal parts. We share 30 into 5.",
+   "Try 5, 5 times: 5, 10, 15, 20, 25. Not enough.",
+   "So try 6: 6, 12, 18, 24, 30. 30 ÷ 5 = 6. Each part is 6 g."
+  ],
+  "why": "5 equal parts of 6 g make 30 g.",
+  "say": [
+   "30 g in 5 equal parts.",
+   "30 ÷ 5 = 6.",
+   "Each part is 6 g."
+  ],
+  "answer": "Each part is 6 g.",
+  "pic": {
+   "fp": "2r97xr",
+   "make": [
+    ["Take 30 counters. 1 counter is 1 g.", {"k": "gk", "p": [["cu", [[30, "r"]], {}]]}],
+    ["Take 5 plates. Put 1 counter on each. Do it again.", {"k": "grp", "n": 5, "each": 2, "left": 20}],
+    ["Go on until all 30 are shared. Count 1 plate.", {"k": "grp", "n": 5, "each": 4, "left": 10}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 30 g.", {"k": "own", "marks": [["ring", 226, 14, 120, 54]]}],
+    ["The cube is cut into 5 equal parts. Count the parts.", {"k": "own", "marks": [["t", 62, 180, "1", "r", 26], ["t", 174, 180, "2", "r", 26], ["t", 286, 180, "3", "r", 26], ["t", 398, 180, "4", "r", 26], ["t", 510, 180, "5", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["Try 5 g in each part. Is it 30 g?", {"k": "own", "marks": [["t", 62, 121, "5", "b", 30], ["t", 174, 121, "5", "b", 30], ["t", 286, 121, "5", "b", 30], ["t", 398, 121, "5", "b", 30], ["t", 510, 121, "5", "b", 30], ["t", 62, 180, "5", "r", 26], ["t", 174, 180, "10", "r", 26], ["t", 286, 180, "15", "r", 26], ["t", 398, 180, "20", "r", 26], ["t", 510, 180, "25 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["25 g is not enough. Each part needs more than 5 g.", {"k": "own", "marks": [["t", 62, 121, "5", "b", 30], ["t", 174, 121, "5", "b", 30], ["t", 286, 121, "5", "b", 30], ["t", 398, 121, "5", "b", 30], ["t", 510, 121, "5", "b", 30], ["t", 62, 180, "5", "r", 26], ["t", 174, 180, "10", "r", 26], ["t", 286, 180, "15", "r", 26], ["t", 398, 180, "20", "r", 26], ["t", 510, 180, "25 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["So write the mass of 1 part.", [{"k": "own", "marks": [["t", 62, 121, "?", "b", 30]], "h": 170}, {"k": "eq", "rows": ["30 g ÷ 5 = ? g"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the mass of 1 part of the bar.",
+  "steps": [
+   "The whole bar is 40 g.",
+   "It is cut into 4 equal parts. We share 40 into 4.",
+   "Try 5, 4 times: 5, 10, 15, 20. Not enough.",
+   "So try 10: 10, 20, 30, 40. 40 ÷ 4 = 10. Each part is 10 g."
+  ],
+  "why": "4 equal parts of 10 g make 40 g.",
+  "say": [
+   "40 g in 4 equal parts.",
+   "40 ÷ 4 = 10.",
+   "Each part is 10 g."
+  ],
+  "answer": "Each part is 10 g.",
+  "pic": {
+   "fp": "i562fv",
+   "make": [
+    ["Take 40 counters. 1 counter is 1 g.", {"k": "gk", "p": [["cu", [[40, "r"]], {}]]}],
+    ["Take 4 plates. Put 1 counter on each. Do it again.", {"k": "grp", "n": 4, "each": 2, "left": 32}],
+    ["Go on until all 40 are shared. Count 1 plate.", {"k": "grp", "n": 4, "each": 7, "left": 12}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 40 g.", {"k": "own", "marks": [["ring", 226, 14, 120, 54]]}],
+    ["The bar is cut into 4 equal parts. Count the parts.", {"k": "own", "marks": [["t", 76, 180, "1", "r", 26], ["t", 216, 180, "2", "r", 26], ["t", 356, 180, "3", "r", 26], ["t", 496, 180, "4", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["Try 5 g in each part. Is it 40 g?", {"k": "own", "marks": [["t", 76, 121, "5", "b", 30], ["t", 216, 121, "5", "b", 30], ["t", 356, 121, "5", "b", 30], ["t", 496, 121, "5", "b", 30], ["t", 76, 180, "5", "r", 26], ["t", 216, 180, "10", "r", 26], ["t", 356, 180, "15", "r", 26], ["t", 496, 180, "20 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["20 g is not enough. Each part needs more than 5 g.", {"k": "own", "marks": [["t", 76, 121, "5", "b", 30], ["t", 216, 121, "5", "b", 30], ["t", 356, 121, "5", "b", 30], ["t", 496, 121, "5", "b", 30], ["t", 76, 180, "5", "r", 26], ["t", 216, 180, "10", "r", 26], ["t", 356, 180, "15", "r", 26], ["t", 496, 180, "20 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["So write the mass of 1 part.", [{"k": "own", "marks": [["t", 76, 121, "?", "b", 30]], "h": 170}, {"k": "eq", "rows": ["40 g ÷ 4 = ? g"]}]]
+   ]
+  }
  }
 }

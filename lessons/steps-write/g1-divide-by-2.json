@@ -70,20 +70,27 @@
   "answer": "43 + 20 = 63."
  },
  "pre-0": {
-  "goal": "We find: the missing number in 0, 2, 4, ?, 8.",
+  "goal": "We find: the missing number when we count in 2s.",
   "steps": [
+   "Read 0, 2, 4.",
    "Each number is 2 more.",
-   "4 + 2 = 6.",
-   "Check: 6 + 2 = 8. It fits.",
-   "So the missing number is 6."
+   "Add 2 to 4. Check that 2 more is 8.",
+   "So 4 + 2 = 6. The missing number is 6."
   ],
-  "why": "6 is 2 more than 4 and 2 less than 8.",
+  "why": "Counting in 2s adds 2 each time.",
   "say": [
    "Each number is 2 more.",
-   "4 + 2 = 6.",
-   "The missing number is 6."
+   "4 and 2 more is 6."
   ],
-  "answer": "The missing number is 6."
+  "answer": "The missing number is 6.",
+  "pic": {
+   "fp": "g8obsp",
+   "see": [
+    ["Point to each number. Read: 0, 2, 4.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M51.0 2Q88.0 -24 125.0 2", "r"], ["t", 88.0, -23, "+2", "r", 17], ["path", "M135.0 2Q172.0 -24 209.0 2", "r"], ["t", 172.0, -23, "+2", "r", 17]], "crop": [0, -42, 428, 108]}],
+    ["So jump 2 more. Write the missing number.", {"k": "own", "marks": [["path", "M51.0 2Q88.0 -24 125.0 2", "r"], ["t", 88.0, -23, "+2", "r", 17], ["path", "M135.0 2Q172.0 -24 209.0 2", "r"], ["t", 172.0, -23, "+2", "r", 17], ["path", "M219.0 2Q256.0 -24 293.0 2", "r"], ["t", 256.0, -23, "+2", "r", 17], ["t", 298.0, 34, "?", "o", 24]], "crop": [0, -42, 428, 108]}]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: 6 × 2 = ?",
@@ -116,7 +123,15 @@
    "Each ring has 2.",
    "Yes, these are groups of 2."
   ],
-  "answer": "Yes, these are groups of 2."
+  "answer": "Yes, these are groups of 2.",
+  "pic": {
+   "fp": "1jnj9n",
+   "see": [
+    ["Look at the 8 counters. They are in rings.", {"k": "own"}],
+    ["Count the counters in each ring.", {"k": "own", "marks": [["t", 64, -14, "2", "b", 28], ["t", 194, -14, "?", "o", 26], ["t", 324, -14, "?", "o", 26], ["t", 454, -14, "?", "o", 26]], "crop": [-0.5, -34, 519, 108]}],
+    ["So does each ring have 2? Circle Yes or No.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many bags?",

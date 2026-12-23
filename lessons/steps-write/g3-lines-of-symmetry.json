@@ -259,5 +259,238 @@
    "A pentagon has 5 sides."
   ],
   "answer": "A pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We decide: which line is diagonal?",
+  "steps": [
+   "Line A is horizontal. It goes straight across.",
+   "Line B is vertical. It goes straight up and down.",
+   "Diagonal means slanted.",
+   "So line C is diagonal. Circle C."
+  ],
+  "why": "A diagonal line is slanted.",
+  "say": [
+   "Across is horizontal.",
+   "Up and down is vertical.",
+   "Slanted is diagonal."
+  ],
+  "answer": "Line C is diagonal.",
+  "pic": {
+   "fp": "1vyupgw",
+   "see": [
+    ["Look at the 3 lines. Trace each line in the air.", {"k": "own"}],
+    ["Look at line A. It goes straight across.", {"k": "own", "marks": [["ring", 10, 68, 160, 44]]}],
+    ["Look at line B. It goes straight up and down.", {"k": "own", "marks": [["ring", 248, 10, 44, 160]]}],
+    ["Diagonal means slanted: not straight across and not straight up and down.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["across", "up and down", ["diagonal", "slanted"]], "now": [2], "w": 3}]],
+    ["So find the slanted line. Circle its letter.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the shapes that have a line of symmetry.",
+  "steps": [
+   "A: yes. The 2 halves of the triangle match.",
+   "B: no. No fold makes 2 halves that match.",
+   "C: yes. The 2 halves of the pentagon match.",
+   "D: no. No fold makes 2 halves that match.",
+   "E: yes. The 2 halves of the circle match.",
+   "So circle A, C and E."
+  ],
+  "why": "On a line of symmetry, one half fits exactly on the other half.",
+  "say": [
+   "Fold the shape.",
+   "Do the 2 halves match?",
+   "Then it has a line of symmetry."
+  ],
+  "answer": "A, C and E have a line of symmetry.",
+  "pic": {
+   "fp": "ggpv9a",
+   "make": [
+    ["Cut out the 5 shapes in paper. Fold each one to look for 2 halves that match.", {"k": "own"}],
+    ["Fold A down the middle. Look: does one half cover the other half?", {"k": "shape", "shapes": [{"p": [[98, -28], [161, -154], [35, -154]], "c": "g", "t": "A", "cut": [[98, -14, 98, -154]]}, {"p": [[98, -28], [161, -154], [98.0, -154.0]], "c": "g", "t": "A folded"}]}],
+    ["Fold B. One part sticks out. Try other folds too.", {"k": "shape", "shapes": [{"p": [[56, -31.5], [56, -164.5], [143.5, -164.5]], "c": "p", "t": "B", "cut": [[56, -164.5, 121, -99.5]]}, {"p": [[56, -164.5], [143.5, -164.5], [108.8, -111.7]], "c": "p", "t": "B folded"}, {"p": [[189.0, -164.5], [56.0, -164.5], [108.8, -111.7]], "c": "o", "t": "the part on top"}]}],
+    ["Fold D down the middle. One part sticks out. Try other folds too.", {"k": "shape", "shapes": [{"p": [[59.5, -56], [168, -56], [136.5, -140], [28, -140]], "c": "r", "t": "D", "cut": [[98, -40, 98, -140]]}, {"p": [[98.0, -56.0], [168, -56], [136.5, -140], [98.0, -140.0]], "c": "r", "t": "D folded"}, {"p": [[136.5, -56.0], [98.0, -56.0], [98.0, -140.0], [168.0, -140.0]], "c": "o", "t": "the part on top"}]}],
+    ["Now fold C and E. Does one half cover the other half?", {"k": "own", "marks": [["path", "M444 2 L640 2 L640 268 L444 268 Z", "o"], ["path", "M884 2 L1080 2 L1080 268 L884 268 Z", "o"]]}]
+   ],
+   "see": [
+    ["Look at the 5 shapes. A line of symmetry makes 2 halves that match.", {"k": "own"}],
+    ["Look at A. Put a small mirror on the line. Do the 2 halves match?", [{"k": "own", "marks": [["path", "M4 2 L200 2 L200 268 L4 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 102, 18, 102, 174, "r"]], "crop": [-4, 0, 212, 212], "h": 240}]],
+    ["Look at B. Fold the left part over the line. The red shape does not fit.", [{"k": "own", "marks": [["path", "M224 2 L420 2 L420 268 L224 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 265, 183.5, 360, 88.5, "r"], ["path", "M413.0 168.5 L280.0 168.5 L332.8 115.7 Z", "r"]], "crop": [216, 0, 212, 212], "h": 240}]],
+    ["Look at C. Put the mirror on the line. Do the 2 halves match?", [{"k": "own", "marks": [["path", "M444 2 L640 2 L640 268 L444 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 542, 18, 542, 174, "r"]], "crop": [436, 0, 212, 212], "h": 240}]],
+    ["Look at D. Fold the left part over the line. The red shape does not fit.", [{"k": "own", "marks": [["path", "M664 2 L860 2 L860 268 L664 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 762, 40, 762, 166, "r"], ["path", "M800.5 60.0 L762.0 60.0 L762.0 144.0 L832.0 144.0 Z", "r"]], "crop": [656, 0, 212, 212], "h": 240}]],
+    ["Look at E. The line goes through the center. Do the 2 halves match?", [{"k": "own", "marks": [["path", "M884 2 L1080 2 L1080 268 L884 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 982, 18, 982, 186, "r"]], "crop": [876, 0, 212, 212], "h": 240}]],
+    ["So circle the letter of each shape with 2 halves that match.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many lines of symmetry a regular hexagon has.",
+  "steps": [
+   "The triangle has 3 sides and 3 lines.",
+   "The pentagon has 5 sides and 5 lines.",
+   "The number of lines is the same as the number of sides.",
+   "So a hexagon has 6 sides and 6 lines."
+  ],
+  "why": "A regular shape has as many lines of symmetry as sides.",
+  "say": [
+   "Count the sides.",
+   "Lines are the same as sides."
+  ],
+  "answer": "A regular hexagon has 6 lines of symmetry.",
+  "pic": {
+   "fp": "i1r9xt",
+   "make": [
+    ["Cut out triangle A. Fold it on each line. The 2 halves match every time.", {"k": "own", "marks": [["path", "M8 4 L170 4 L170 160 L8 160 Z", "o"]]}],
+    ["Cut out pentagon B. Fold it on each line. The 2 halves match every time.", {"k": "own", "marks": [["path", "M206 4 L368 4 L368 160 L206 160 Z", "o"]]}],
+    ["Cut out hexagon C. Fold it from corner to corner. The 2 halves match.", {"k": "own", "marks": [["line", 409.0, 84.0, 559.0, 84.0, "r"]]}],
+    ["Open it. Now fold side to side. The 2 halves match again.", {"k": "own", "marks": [["line", 409.0, 84.0, 559.0, 84.0, "r"], ["line", 484.0, 9.0, 484.0, 159.0, "r"]]}],
+    ["Turn C a little. Find all the other folds. Count your folds.", {"k": "own", "marks": [["path", "M404 4 L568 4 L568 160 L404 160 Z", "o"], ["line", 409.0, 84.0, 559.0, 84.0, "r"], ["line", 484.0, 9.0, 484.0, 159.0, "r"]]}]
+   ],
+   "see": [
+    ["Look at the 3 shapes. A and B show their lines of symmetry. C has none yet.", {"k": "own"}],
+    ["Look at A. Count the sides. Then count the lines.", [{"k": "own", "marks": [["path", "M8 4 L170 4 L170 160 L8 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "?", "?"], ["B", "", ""], ["C", "", ""]], "first": true}]],
+    ["A has 3 sides and 3 lines.", [{"k": "own", "marks": [["path", "M8 4 L170 4 L170 160 L8 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "", ""], ["C", "", ""]], "first": true}]],
+    ["Look at B. Count the sides. Then count the lines.", [{"k": "own", "marks": [["path", "M206 4 L368 4 L368 160 L206 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "?", "?"], ["C", "", ""]], "first": true}]],
+    ["B has 5 sides and 5 lines. Look down the table. What do you notice?", [{"k": "own", "marks": [["path", "M206 4 L368 4 L368 160 L206 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "", ""]], "first": true}]],
+    ["Now look at C. Count its sides.", [{"k": "own", "marks": [["path", "M404 4 L568 4 L568 160 L404 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "?", "?"]], "first": true}]],
+    ["So use the pattern. Write how many lines C has.", "="]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: does a circle have only 2 lines of symmetry?",
+  "steps": [
+   "Lulwa found 2 lines. Both lines are right.",
+   "A slanted line through the center works too.",
+   "Every line through the center makes 2 halves that match.",
+   "So circle False. A circle has many (infinite) lines."
+  ],
+  "why": "Any line through the center cuts a circle into 2 halves that match.",
+  "say": [
+   "Fold through the center.",
+   "The 2 halves always match.",
+   "A circle has many lines."
+  ],
+  "answer": "False. A circle has many (infinite) lines of symmetry.",
+  "pic": {
+   "fp": "11e8lfu",
+   "make": [
+    ["Cut out a paper circle. Fold it in half. The 2 halves match.", {"k": "shape", "shapes": [{"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [93.0, -179.7], [86.1, -178.8], [79.3, -177.3], [72.6, -175.2], [66.2, -172.5], [60.0, -169.3], [54.1, -165.5], [48.6, -161.3], [43.4, -156.6], [38.7, -151.4], [34.5, -145.9], [30.7, -140.0], [27.5, -133.8], [24.8, -127.4], [22.7, -120.7], [21.2, -113.9], [20.3, -107.0], [20.0, -100.0], [20.3, -93.0], [21.2, -86.1], [22.7, -79.3], [24.8, -72.6], [27.5, -66.2], [30.7, -60.0], [34.5, -54.1], [38.7, -48.6], [43.4, -43.4], [48.6, -38.7], [54.1, -34.5], [60.0, -30.7], [66.2, -27.5], [72.6, -24.8], [79.3, -22.7], [86.1, -21.2], [93.0, -20.3], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "open", "cut": [[100.0, -180.0, 100.0, -5.0]]}, {"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "folded"}]}],
+    ["Open it. Turn it a little. Fold it in half again. Do the 2 halves match?", {"k": "shape", "shapes": [{"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [93.0, -179.7], [86.1, -178.8], [79.3, -177.3], [72.6, -175.2], [66.2, -172.5], [60.0, -169.3], [54.1, -165.5], [48.6, -161.3], [43.4, -156.6], [38.7, -151.4], [34.5, -145.9], [30.7, -140.0], [27.5, -133.8], [24.8, -127.4], [22.7, -120.7], [21.2, -113.9], [20.3, -107.0], [20.0, -100.0], [20.3, -93.0], [21.2, -86.1], [22.7, -79.3], [24.8, -72.6], [27.5, -66.2], [30.7, -60.0], [34.5, -54.1], [38.7, -48.6], [43.4, -43.4], [48.6, -38.7], [54.1, -34.5], [60.0, -30.7], [66.2, -27.5], [72.6, -24.8], [79.3, -22.7], [86.1, -21.2], [93.0, -20.3], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "open", "cut": [[100.0, -180.0, 100.0, -5.0], [60.0, -169.3, 147.5, -17.7]]}, {"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "folded"}]}],
+    ["Open it. Turn it a little more. Fold it again. Do the 2 halves match?", {"k": "shape", "shapes": [{"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [93.0, -179.7], [86.1, -178.8], [79.3, -177.3], [72.6, -175.2], [66.2, -172.5], [60.0, -169.3], [54.1, -165.5], [48.6, -161.3], [43.4, -156.6], [38.7, -151.4], [34.5, -145.9], [30.7, -140.0], [27.5, -133.8], [24.8, -127.4], [22.7, -120.7], [21.2, -113.9], [20.3, -107.0], [20.0, -100.0], [20.3, -93.0], [21.2, -86.1], [22.7, -79.3], [24.8, -72.6], [27.5, -66.2], [30.7, -60.0], [34.5, -54.1], [38.7, -48.6], [43.4, -43.4], [48.6, -38.7], [54.1, -34.5], [60.0, -30.7], [66.2, -27.5], [72.6, -24.8], [79.3, -22.7], [86.1, -21.2], [93.0, -20.3], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "open", "cut": [[100.0, -180.0, 100.0, -5.0], [60.0, -169.3, 147.5, -17.7], [30.7, -140.0, 182.3, -52.5]]}, {"p": [[180.0, -100.0], [179.7, -107.0], [178.8, -113.9], [177.3, -120.7], [175.2, -127.4], [172.5, -133.8], [169.3, -140.0], [165.5, -145.9], [161.3, -151.4], [156.6, -156.6], [151.4, -161.3], [145.9, -165.5], [140.0, -169.3], [133.8, -172.5], [127.4, -175.2], [120.7, -177.3], [113.9, -178.8], [107.0, -179.7], [100.0, -180.0], [100.0, -20.0], [107.0, -20.3], [113.9, -21.2], [120.7, -22.7], [127.4, -24.8], [133.8, -27.5], [140.0, -30.7], [145.9, -34.5], [151.4, -38.7], [156.6, -43.4], [161.3, -48.6], [165.5, -54.1], [169.3, -60.0], [172.5, -66.2], [175.2, -72.6], [177.3, -79.3], [178.8, -86.1], [179.7, -93.0]], "c": "r", "t": "folded"}]}],
+    ["Keep turning and folding. Do you ever run out of folds?", "="]
+   ],
+   "see": [
+    ["Look at the circle. Lulwa counts 2 lines of symmetry.", {"k": "own"}],
+    ["Draw a slanted line through the center. Do the 2 halves match?", {"k": "own", "marks": [["line", 49.6, 216.4, 216.4, 49.6, "r"]]}],
+    ["Yes, they match. This is a line of symmetry too.", {"k": "own", "marks": [["line", 49.6, 216.4, 216.4, 49.6, "r"], ["t", 236, 22, "yes", "r", 20]]}],
+    ["Draw another line through the center. Do the 2 halves match?", {"k": "own", "marks": [["line", 49.6, 216.4, 216.4, 49.6, "r"], ["line", 22.1, 173.4, 243.9, 92.6, "r"]]}],
+    ["Can you draw even more lines through the center? Try it.", {"k": "own", "marks": [["line", 49.6, 216.4, 216.4, 49.6, "r"], ["line", 22.1, 173.4, 243.9, 92.6, "r"], ["line", 92.6, 243.9, 173.4, 22.1, "r"]]}],
+    ["So ask: does a circle have only 2 lines? Circle True or False.", [{"k": "own", "marks": [["line", 49.6, 216.4, 216.4, 49.6, "r"], ["line", 22.1, 173.4, 243.9, 92.6, "r"], ["line", 92.6, 243.9, 173.4, 22.1, "r"]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Ali right that there is no line of symmetry?",
+  "steps": [
+   "A vertical line does not work.",
+   "A horizontal line does not work.",
+   "A slanted line from corner to corner works. One arm fits on the other arm.",
+   "So Ali is wrong. The shape has 1 diagonal line of symmetry."
+  ],
+  "why": "A line of symmetry can slant.",
+  "say": [
+   "Try every way to fold.",
+   "One arm fits on the other arm.",
+   "The line is diagonal."
+  ],
+  "answer": "Ali is wrong because the shape has 1 diagonal line of symmetry.",
+  "pic": {
+   "fp": "4d410g",
+   "make": [
+    ["Cut out the shape in paper.", {"k": "shape", "shapes": [{"p": [[40, -40], [110, -40], [110, -170], [240, -170], [240, -240], [40, -240]], "c": "o", "t": ""}]}],
+    ["Fold it with a line straight up and down. The 2 parts do not match.", {"k": "shape", "shapes": [{"p": [[40, -40], [110, -40], [110, -170], [240, -170], [240, -240], [40, -240]], "c": "o", "t": "open", "cut": [[140, -25, 140, -240]]}, {"p": [[140.0, -170.0], [240, -170], [240, -240], [140.0, -240.0]], "c": "o", "t": "right part"}, {"p": [[40, -40], [110, -40], [110, -170], [140.0, -170.0], [140.0, -240.0], [40, -240]], "c": "g", "t": "left part"}]}],
+    ["Fold it with a line straight across. The 2 parts do not match.", {"k": "shape", "shapes": [{"p": [[40, -40], [110, -40], [110, -170], [240, -170], [240, -240], [40, -240]], "c": "o", "t": "open", "cut": [[25, -140, 255, -140]]}, {"p": [[40, -40], [110, -40], [110.0, -140.0], [40.0, -140.0]], "c": "o", "t": "top part"}, {"p": [[110.0, -140.0], [110, -170], [240, -170], [240, -240], [40, -240], [40.0, -140.0]], "c": "g", "t": "bottom part"}]}],
+    ["Now fold one arm onto the other arm. Does it fit?", {"k": "shape", "shapes": [{"p": [[40, -40], [110, -40], [110, -170], [240, -170], [240, -240], [40, -240]], "c": "o", "t": "open", "cut": [[25, -255, 125, -155]]}, {"p": [[110, -170], [240, -170], [240, -240], [40, -240]], "c": "o", "t": "folded"}]}]
+   ],
+   "see": [
+    ["Look at the shape. It has 2 arms. Ali says it has no lines of symmetry.", {"k": "own"}],
+    ["Try a line straight up and down. The left part and the right part do not match.", {"k": "own", "marks": [["line", 140, 15, 140, 265, "r"]]}],
+    ["Try a line straight across. The top part and the bottom part do not match.", {"k": "own", "marks": [["line", 15, 140, 265, 140, "r"]]}],
+    ["Look at the 2 arms. Are they the same length and the same width?", {"k": "own", "marks": [["path", "M40 40 L110 40 L110 170 L40 240 Z", "r"], ["path", "M110 170 L240 170 L240 240 L40 240 Z", "b"]]}],
+    ["Yes, the arms are the same. Draw a line between them, from corner to corner.", {"k": "own", "marks": [["line", 15, 265, 135, 145, "r"]]}],
+    ["Look at this line. Is it straight up and down, straight across, or slanted?", "="],
+    ["So write the word for a line that slants like this.", "="]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many lines of symmetry a rectangle has.",
+  "steps": [
+   "Up and down: the halves match. This line works.",
+   "Across: the halves match. This line works.",
+   "Corner to corner: the halves do not match. These lines do not work.",
+   "So a rectangle has 2 lines. Circle c."
+  ],
+  "why": "Only a fold with 2 matching halves counts.",
+  "say": [
+   "Fold up and down.",
+   "Fold across.",
+   "Corner to corner does not fit."
+  ],
+  "answer": "c) A rectangle has 2 lines of symmetry.",
+  "pic": {
+   "fp": "1l768du",
+   "make": [
+    ["Cut out the rectangle in paper.", {"k": "shape", "shapes": [{"p": [[40, -80], [240, -80], [240, -200], [40, -200]], "c": "o", "t": ""}]}],
+    ["Fold the left side onto the right side. Does it fit?", {"k": "shape", "shapes": [{"p": [[40, -80], [240, -80], [240, -200], [40, -200]], "c": "o", "t": "open", "cut": [[140, -62, 140, -200]]}, {"p": [[140.0, -80.0], [240, -80], [240, -200], [140.0, -200.0]], "c": "o", "t": "folded"}]}],
+    ["Open it. Fold the top side onto the bottom side. Does it fit?", {"k": "shape", "shapes": [{"p": [[40, -80], [240, -80], [240, -200], [40, -200]], "c": "o", "t": "open", "cut": [[20, -140, 260, -140]]}, {"p": [[240.0, -140.0], [240, -200], [40, -200], [40.0, -140.0]], "c": "o", "t": "folded"}]}],
+    ["Open it. Fold from corner to corner. A piece sticks out.", {"k": "shape", "shapes": [{"p": [[40, -80], [240, -80], [240, -200], [40, -200]], "c": "o", "t": "open", "cut": [[25, -209, 255, -71]]}, {"p": [[240, -80], [240, -200], [40, -200]], "c": "o", "t": "bottom part"}, {"p": [[145.9, -256.5], [240.0, -80.0], [40.0, -200.0]], "c": "g", "t": "part on top"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Find the lines that make 2 halves that match.", {"k": "own"}],
+    ["Draw a line straight up and down. Do the 2 halves match?", {"k": "own", "marks": [["line", 140, 60, 140, 220, "r"]]}],
+    ["Yes, they match. Now try a line straight across. Do the 2 halves match?", {"k": "own", "marks": [["line", 20, 140, 260, 140, "r"]]}],
+    ["Try a line from corner to corner. Fold the top part over. Does the red shape fit?", {"k": "own", "marks": [["line", 20, 212, 260, 68, "r"], ["path", "M145.9 256.5 L240.0 80.0 L40.0 200.0 Z", "r"]], "crop": [0, 30, 280, 250]}],
+    ["No, it sticks out. The line from corner to corner does not work.", "="],
+    ["So count only the lines that work. Circle one choice.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["a) 0", "b) 1", "c) 2", "d) 4"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the shapes with more than 1 line of symmetry.",
+  "steps": [
+   "A: the rectangle has 2 lines.",
+   "B: the kite has 1 line.",
+   "C: the square has 4 lines.",
+   "D: the arrow has 1 line.",
+   "E: the octagon has 8 lines.",
+   "So circle A, C and E."
+  ],
+  "why": "One shape can have many lines of symmetry.",
+  "say": [
+   "Find 1 line.",
+   "Look for one more line.",
+   "More than 1? Circle it."
+  ],
+  "answer": "A, C and E have more than 1 line of symmetry.",
+  "pic": {
+   "fp": "1fu6bey",
+   "make": [
+    ["Cut out the 5 shapes in paper.", {"k": "own"}],
+    ["Fold A down the middle. Open it. Fold A across. Do both folds work?", {"k": "shape", "shapes": [{"p": [[28, -56], [168, -56], [168, -140], [28, -140]], "c": "o", "t": "A", "cut": [[98, -40, 98, -140], [12, -98, 184, -98]]}, {"p": [[98.0, -56.0], [168, -56], [168, -140], [98.0, -140.0]], "c": "o", "t": "first fold"}, {"p": [[168.0, -98.0], [168, -140], [28, -140], [28.0, -98.0]], "c": "o", "t": "second fold"}]}],
+    ["Fold B down the middle: it works. Fold B across: a part sticks out.", {"k": "shape", "shapes": [{"p": [[98, -28], [140, -73.5], [98, -168], [56, -73.5]], "c": "b", "t": "B", "cut": [[98, -14, 98, -168], [40, -98, 156, -98]]}, {"p": [[98, -28], [140, -73.5], [98, -168]], "c": "b", "t": "first fold"}, {"p": [[129.1, -98.0], [98, -168], [66.9, -98.0]], "c": "b", "t": "bottom part"}, {"p": [[98.0, -168.0], [140.0, -122.5], [129.1, -98.0], [66.9, -98.0], [56.0, -122.5]], "c": "o", "t": "part on top"}]}],
+    ["Fold C, D and E the same way. Look for more than 1 fold that works.", {"k": "own", "marks": [["path", "M444 2 L640 2 L640 268 L444 268 Z", "o"], ["path", "M664 2 L860 2 L860 268 L664 268 Z", "o"], ["path", "M884 2 L1080 2 L1080 268 L884 268 Z", "o"]]}]
+   ],
+   "see": [
+    ["Look at the 5 shapes. We look for shapes with more than 1 line.", {"k": "own"}],
+    ["Look at A. The red line works. Try the purple line. Does it work too?", [{"k": "own", "marks": [["path", "M4 2 L200 2 L200 268 L4 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 102, 44, 102, 160, "r"], ["line", 16, 102, 188, 102, "p"]], "crop": [-4, 0, 212, 212], "h": 240}]],
+    ["Look at B. The red line works. Across, the purple shape does not fit.", [{"k": "own", "marks": [["path", "M224 2 L420 2 L420 268 L224 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 322, 18, 322, 186, "r"], ["line", 264, 102, 380, 102, "p"], ["path", "M322.0 172.0 L364.0 126.5 L353.1 102.0 L290.9 102.0 L280.0 126.5 Z", "p"]], "crop": [216, 0, 212, 212], "h": 240}]],
+    ["Look at C. The red line works. Try the purple line. Does it work too?", [{"k": "own", "marks": [["path", "M444 2 L640 2 L640 268 L444 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 542, 16, 542, 188, "r"], ["line", 456, 102, 628, 102, "p"]], "crop": [436, 0, 212, 212], "h": 240}]],
+    ["Look at D. The red line works. Up and down, the purple shape does not fit.", [{"k": "own", "marks": [["path", "M664 2 L860 2 L860 268 L664 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 676, 102, 848, 102, "r"], ["line", 762, 34, 762, 170, "p"], ["path", "M832.0 81.0 L762.0 81.0 L762.0 123.0 L832.0 123.0 Z", "p"]], "crop": [656, 0, 212, 212], "h": 240}]],
+    ["Look at E. The red line works. Try the purple line. Does it work too?", [{"k": "own", "marks": [["path", "M884 2 L1080 2 L1080 268 L884 268 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 982, 18, 982, 186, "r"], ["line", 898, 102, 1066, 102, "p"]], "crop": [876, 0, 212, 212], "h": 240}]],
+    ["So circle the letter of each shape with more than 1 line that works.", {"k": "own"}]
+   ]
+  }
  }
 }

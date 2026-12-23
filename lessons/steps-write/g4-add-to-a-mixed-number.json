@@ -337,5 +337,88 @@
    "The denominator stays 5."
   ],
   "answer": "4/5"
+ },
+ "wedo-3": {
+  "goal": "We decide: is Ahmed right that 4 2/9 + 5/9 = 7/9?",
+  "steps": [
+   "4 2/9 is 4 wholes and 2 ninths.",
+   "Add the ninths: 2/9 + 5/9 = 7/9.",
+   "Ahmed wrote only the ninths. The 4 wholes are missing.",
+   "So the answer is No. 4 2/9 + 5/9 = 4 7/9."
+  ],
+  "why": "When we add a fraction, the wholes are still there.",
+  "say": [
+   "Add the ninths.",
+   "Keep the 4 wholes.",
+   "The total is 4 and 7 ninths."
+  ],
+  "answer": "No. 4 2/9 + 5/9 = 4 7/9. Ahmed forgot the 4 wholes.",
+  "pic": {
+   "fp": "1pi8c1r",
+   "make": [
+    ["Build 4 2/9: put down 4 whole strips and 2 ninths.", {"k": "bar", "rows": [{"lab": "4 2/9", "parts": [[9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Add 5/9: put 5 more ninths beside the 2 ninths.", {"k": "bar", "rows": [{"lab": "+ 5/9", "parts": [[9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Put Ahmed's 7/9 under it. Is it as long as your strips?", {"k": "bar", "rows": [{"lab": "You", "parts": [[9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [9, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "Ahmed", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at 4 2/9. There are 4 full bars and 2 parts of 9.", {"k": "own", "marks": [["ring", 84, 17, 358, 48]]}],
+    ["Add 5/9. Color 5 more parts of the last bar.", {"k": "own", "marks": [["fill", 466.2, 22, 8.9, 38, "o"], ["fill", 475.09999999999997, 22, 8.9, 38, "o"], ["fill", 484.0, 22, 8.9, 38, "o"], ["fill", 492.9, 22, 8.9, 38, "o"], ["fill", 501.79999999999995, 22, 8.9, 38, "o"]]}],
+    ["Ahmed says 7/9. That is only the last bar. Look at the full bars too.", {"k": "own", "marks": [["fill", 466.2, 22, 8.9, 38, "o"], ["fill", 475.09999999999997, 22, 8.9, 38, "o"], ["fill", 484.0, 22, 8.9, 38, "o"], ["fill", 492.9, 22, 8.9, 38, "o"], ["fill", 501.79999999999995, 22, 8.9, 38, "o"], ["ring", 444, 17, 88, 48]]}],
+    ["So decide: is 7/9 the whole total? Circle Yes or No.", [{"k": "own", "marks": [["fill", 466.2, 22, 8.9, 38, "o"], ["fill", 475.09999999999997, 22, 8.9, 38, "o"], ["fill", 484.0, 22, 8.9, 38, "o"], ["fill", 492.9, 22, 8.9, 38, "o"], ["fill", 501.79999999999995, 22, 8.9, 38, "o"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the whole number that goes with 1/3 to make 2 1/3.",
+  "steps": [
+   "2 1/3 has wholes and a part.",
+   "The part is 1/3.",
+   "So the wholes are 2. 2 1/3 = 2 + 1/3."
+  ],
+  "why": "A mixed number is wholes and a fraction together.",
+  "say": [
+   "The part is 1 third.",
+   "The wholes are 2."
+  ],
+  "answer": "2 1/3 = 2 + 1/3. The missing number is 2.",
+  "pic": {
+   "fp": "3898pg",
+   "see": [
+    ["Look at 2 1/3. The big number is the wholes. The fraction is a part of 1 whole.", {"k": "own", "marks": [["ring", 2, -2, 100, 118]], "crop": [-6, -8, 339, 130]}],
+    ["Draw 2 1/3. Full bars are wholes. Then color 1 of 3 parts.", {"k": "frac", "items": [[7, 3]]}],
+    ["So write the wholes in the empty box. The part 1/3 is there already.", [{"k": "own", "marks": [["ring", 146, 21, 70, 70]]}, {"k": "bar", "rows": [{"top": "2 1/3", "parts": [[2, "? wholes", "y"], [0.3333333333333333, "1/3", "o"]]}]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the fraction we add to 3 1/4 to make 3 7/8.",
+  "steps": [
+   "The wholes are the same: 3 and 3.",
+   "Change fourths to eighths: 1/4 = 2/8.",
+   "Now find the missing part: 2/8 + ?/8 = 7/8.",
+   "So 7 − 2 = 5. The missing fraction is 5/8."
+  ],
+  "why": "Make the parts the same size. Then count the parts that are missing.",
+  "say": [
+   "1 fourth is 2 eighths.",
+   "Add 5 eighths.",
+   "Now there are 7 eighths."
+  ],
+  "answer": "The missing fraction is 5/8. 3 1/4 + 5/8 = 3 7/8.",
+  "pic": {
+   "fp": "1ej07zk",
+   "make": [
+    ["Build 3 1/4: put down 3 whole strips and 1 fourth.", {"k": "bar", "rows": [{"lab": "3 1/4", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"], [6, "", "w"]]}]}],
+    ["Put 2 eighths under the fourth. They are the same length.", {"k": "bar", "rows": [{"lab": "3 1/4", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"], [6, "", "w"]]}, {"lab": "3 2/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "g"], [6, "", "w"]]}]}],
+    ["Put 3 7/8 above. Add 1 eighth. Go on until the 2 rows are the same length.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "g"], [1, "", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the sum. It starts at 3 1/4 and ends at 3 7/8. A fraction is missing.", {"k": "own", "marks": [["path", "M160,4 H232 V120 H160 Z", "g"]]}],
+    ["Draw 3 7/8. Draw 3 1/4 under it. The 3 wholes are the same.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"]]}]}],
+    ["Cut 1/4 into eighths. 1/4 is the same as 2/8.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "2/8", "g"]]}]}],
+    ["Look at the gap. The missing fraction fills it.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "2/8", "g"], [5, "?", "w", "d"]]}]}],
+    ["So find how many eighths go from 2/8 to 7/8. Write the number over 8.", [{"k": "own", "marks": [["ring", 160, 4, 72, 112]]}, {"k": "bar", "rows": [{"lab": "7/8", "parts": [[7, "7/8", "p"]]}, {"lab": "2/8", "parts": [[2, "2/8", "g"], [5, "?/8", "w", "d"]]}]}]]
+   ]
+  }
  }
 }

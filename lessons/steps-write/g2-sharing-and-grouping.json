@@ -331,5 +331,55 @@
    "12 ÷ 4 = 3."
   ],
   "answer": "3 ways are 12 ÷ 2 = 6, 12 ÷ 3 = 4 and 12 ÷ 4 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: how many groups, and how many in each group.",
+  "steps": [
+   "Each big ring is 1 group. Count the rings.",
+   "Count the dots in 1 ring.",
+   "Check that every ring has the same number of dots.",
+   "So there are 4 groups. There are 3 in each group."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count the groups.",
+   "Count the dots in 1 group.",
+   "4 groups of 3."
+  ],
+  "answer": "There are 4 groups, with 3 in each group.",
+  "pic": {
+   "fp": "r8wpnr",
+   "see": [
+    ["Look at the picture. Each big ring is 1 group.", {"k": "own", "marks": [["ring", 2, 2, 96, 96]]}],
+    ["Touch each big ring. Count the groups.", {"k": "own", "marks": [["t", 50, 116, "1", "b", 26], ["t", 154, 116, "2", "b", 26], ["t", 258, 116, "?", "r", 26], ["t", 362, 116, "?", "r", 26]], "crop": [0, 0, 412, 134]}],
+    ["Now look inside 1 ring. Count the dots.", {"k": "own", "marks": [["ring", 2, 2, 96, 96]]}],
+    ["So write how many groups. Then write how many in each group.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? groups", "? in each group"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count the dots in each group: 3, 3 and 2.",
+   "Equal groups have the same number in each group.",
+   "The last group has only 2 dots.",
+   "So the groups are not equal."
+  ],
+  "why": "Every group must have the same number to be equal.",
+  "say": [
+   "3, 3 and 2.",
+   "2 is not the same as 3.",
+   "The groups are not equal."
+  ],
+  "answer": "The groups are not equal.",
+  "pic": {
+   "fp": "1jr2s4v",
+   "see": [
+    ["Look at the 3 groups. Equal groups have the same number in each.", {"k": "own"}],
+    ["Count the dots in each group.", {"k": "own", "marks": [["t", 50, 116, "?", "r", 26], ["t", 160, 116, "?", "r", 26], ["t", 270, 116, "?", "r", 26]], "crop": [0, 0, 320, 134]}],
+    ["The groups have 3, 3 and 2 dots. Now line up the dots in rows.", [{"k": "own", "marks": [["t", 50, 116, "3", "b", 26], ["t", 160, 116, "3", "b", 26], ["t", 270, 116, "2", "b", 26]], "crop": [0, 0, 320, 134], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}]],
+    ["So look at the ends of the rows. Circle equal or not equal.", [{"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}, {"k": "cards", "items": ["equal", "not equal"]}]]
+   ]
+  }
  }
 }

@@ -229,5 +229,250 @@
    "Then lunch."
   ],
   "answer": "Breakfast comes first."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 11.",
+  "steps": [
+   "Say 9, 10, 11.",
+   "Each number is 1 more.",
+   "So 1 more than 11 is 12. Write 12."
+  ],
+  "why": "When we count on, each number is 1 more. 12 is at the top of a clock.",
+  "say": [
+   "9, 10, 11 ...",
+   "The next number is 12."
+  ],
+  "answer": "The next number is 12.",
+  "pic": {
+   "fp": "3d73me",
+   "see": [
+    ["Point to the numbers. Say 9, 10, 11.", {"k": "own"}],
+    ["Look from 9 to 10, then to 11. What happens?", {"k": "own", "crop": [0, 0, 264, 110], "marks": [["path", "M40,66 Q68,96 96,66", "b"], ["path", "M104,66 Q132,96 160,66", "b"]]}],
+    ["Each number is 1 more.", {"k": "own", "crop": [0, 0, 264, 110], "marks": [["path", "M40,66 Q68,96 96,66", "b"], ["path", "M104,66 Q132,96 160,66", "b"], ["t", 68, 98, "1 more", "b", 20], ["t", 132, 98, "1 more", "b", 20]]}],
+    ["So write the number that is 1 more than 11.", {"k": "own", "crop": [0, 0, 264, 110], "marks": [["path", "M168,66 Q196,96 224,66", "b"], ["t", 196, 98, "1 more", "b", 20], ["t", 228, 34, "?", "r", 34]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the longer hand.",
+  "steps": [
+   "Trace the blue hand. It is short.",
+   "Trace the red hand.",
+   "So the red hand is longer. Circle red hand."
+  ],
+  "why": "A clock has a long hand and a short hand. The red hand is the long hand.",
+  "say": [
+   "Blue is short.",
+   "Red is longer."
+  ],
+  "answer": "The red hand is longer.",
+  "pic": {
+   "fp": "1uuvz5q",
+   "see": [
+    ["Look at the clock. Point to the 2 hands.", {"k": "own"}],
+    ["Trace the blue hand with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M109.0,90.0 L146.0,90.0 L146.0,110.0 L109.0,110.0 Z", "g"]]}],
+    ["Trace the red hand with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,48 L90,91 L110,91 L110,48", "g"]]}],
+    ["So which hand is longer? Circle.", [{"k": "own", "h": 180}, {"k": "gk", "p": [["opt", ["red hand", "blue hand"]]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the clock that shows 9 o’clock.",
+  "steps": [
+   "All the long hands point to 12. They show o’clock.",
+   "A: the short hand points to 5.",
+   "C: the short hand points to 2.",
+   "So circle B. The short hand points to 9."
+  ],
+  "why": "The short hand tells the hour.",
+  "say": [
+   "Long hand on 12: o’clock.",
+   "Short hand on 9.",
+   "I circle B."
+  ],
+  "answer": "Clock B shows 9 o’clock.",
+  "pic": {
+   "fp": "6kbchv",
+   "make": [
+    ["Take a clock. Start with both hands on 12.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}]]]}],
+    ["Make 9 o’clock. Where do we put the short hand?", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["t", "9 o’clock", "b", 34]]]}],
+    ["Put the short hand on 9. Now it is 9 o’clock.", {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "9 o’clock"}]]]}],
+    ["Which card clock looks like your clock?", [{"k": "own", "h": 200, "crop": [-2, -2, 692, 282]}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"r": 70, "lab": "9 o’clock"}]]]}]]
+   ],
+   "see": [
+    ["Look at the 3 clocks. We look for 9 o’clock.", {"k": "own", "crop": [-2, -2, 692, 282]}],
+    ["Look at the long red hands. Where do they point?", {"k": "own", "marks": [["path", "M94,48 L94,91 L114,91 L114,48", "g"], ["path", "M334,48 L334,91 L354,91 L354,48", "g"], ["path", "M574,48 L574,91 L594,91 L594,48", "g"]], "crop": [-2, -2, 692, 282]}],
+    ["They all point to 12. They all show o’clock.", {"k": "own", "marks": [["path", "M91.0,19.0 h26 v26 h-26 Z", "g"], ["path", "M331.0,19.0 h26 v26 h-26 Z", "g"], ["path", "M571.0,19.0 h26 v26 h-26 Z", "g"]], "crop": [-2, -2, 692, 282]}],
+    ["Now look at clock A. Where does the short blue hand point?", {"k": "own", "crop": [-2, -2, 692, 282], "marks": [["path", "M6,2 h196 v234 h-196 Z", "b"]]}],
+    ["It points to 5. Clock A is 5 o’clock.", {"k": "own", "crop": [-2, -2, 692, 282], "marks": [["path", "M6,2 h196 v234 h-196 Z", "b"], ["path", "M125.0,145.9 h26 v26 h-26 Z", "g"]]}],
+    ["Read clocks B and C the same way.", {"k": "own", "crop": [-2, -2, 692, 282], "marks": [["path", "M246,2 h196 v234 h-196 Z", "b"], ["path", "M486,2 h196 v234 h-196 Z", "b"]]}],
+    ["So circle the clock that shows 9 o’clock.", [{"k": "own", "h": 230, "crop": [-2, -2, 692, 282]}, {"k": "gk", "p": [["opt", ["A", "B", "C"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it 12 o’clock?",
+  "steps": [
+   "The long hand points to 12. It is o’clock.",
+   "The short hand tells the hour.",
+   "The short hand does not point to 12.",
+   "So circle False. The short hand points to 5. It is 5 o’clock."
+  ],
+  "why": "Nouf read the long hand. The short hand tells the hour.",
+  "say": [
+   "Long hand on 12: o’clock.",
+   "Short hand on 5.",
+   "It is 5 o’clock."
+  ],
+  "answer": "False. It is 5 o’clock.",
+  "pic": {
+   "fp": "123kgo9",
+   "make": [
+    ["Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}],
+    ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "?"}]]]}],
+    ["It is 12 o’clock, the time Nouf says. Both hands are on 12.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 o’clock"}]]]}],
+    ["Look at the card clock. Is it the same as your clock?", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70, "lab": "12 o’clock"}]]]}]]
+   ],
+   "see": [
+    ["Look at the clock. Nouf says it is 12 o’clock.", {"k": "own"}],
+    ["Look at the long red hand. Where does it point?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,48 L90,91 L110,91 L110,48", "g"]]}],
+    ["It points to 12. This tells us it is o’clock.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M87.0,19.0 h26 v26 h-26 Z", "g"]]}],
+    ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M113.2,102.8 L131.7,134.8 L114.3,144.8 L95.8,112.8 Z", "g"]]}],
+    ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is it 12 o’clock?",
+  "steps": [
+   "The long hand points to 12. It is o’clock.",
+   "The short hand tells the hour.",
+   "The short hand does not point to 12.",
+   "So circle False. The short hand points to 4. It is 4 o’clock."
+  ],
+  "why": "Talal read the long hand. The short hand tells the hour.",
+  "say": [
+   "Long hand on 12: o’clock.",
+   "Short hand on 4.",
+   "It is 4 o’clock."
+  ],
+  "answer": "False. It is 4 o’clock.",
+  "pic": {
+   "fp": "8gd6tx",
+   "make": [
+    ["Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}],
+    ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "?"}]]]}],
+    ["It is 12 o’clock, the time Talal says. Both hands are on 12.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 o’clock"}]]]}],
+    ["Look at the card clock. Is it the same as your clock?", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70, "lab": "12 o’clock"}]]]}]]
+   ],
+   "see": [
+    ["Look at the clock. Talal says it is 12 o’clock.", {"k": "own"}],
+    ["Look at the long red hand. Where does it point?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,48 L90,91 L110,91 L110,48", "g"]]}],
+    ["It points to 12. This tells us it is o’clock.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M87.0,19.0 h26 v26 h-26 Z", "g"]]}],
+    ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M112.8,95.8 L144.8,114.3 L134.8,131.7 L102.8,113.2 Z", "g"]]}],
+    ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the time that comes next.",
+  "steps": [
+   "Read the clocks: 1, 2, 3 o’clock.",
+   "Each clock is 1 hour later.",
+   "Count on 1 more from 3.",
+   "So the next time is 4 o’clock."
+  ],
+  "why": "The short hand moves on 1 number each hour.",
+  "say": [
+   "1, 2, 3 o’clock.",
+   "1 hour later each time.",
+   "Next is 4 o’clock."
+  ],
+  "answer": "It is 4 o’clock.",
+  "pic": {
+   "fp": "1lqzr8j",
+   "make": [
+    ["Set a clock to 1 o’clock.", {"k": "gk", "p": [["row", ["clk", 1, 0, {"lab": "1 o’clock"}]]]}],
+    ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 1, 0, {"r": 80, "lab": "1 o’clock"}], ["clk", 2, 0, {"r": 80, "a": [0, 60], "lab": "?"}]]]}],
+    ["It is 2 o’clock. It is 1 hour later.", {"k": "gk", "p": [["row", ["clk", 1, 0, {"r": 80, "lab": "1 o’clock"}], ["clk", 2, 0, {"r": 80, "a": [0, 60], "lab": "2 o’clock"}]]]}],
+    ["Turn it all the way around again: 3 o’clock.", {"k": "gk", "p": [["row", ["clk", 2, 0, {"r": 80, "lab": "2 o’clock"}], ["clk", 3, 0, {"r": 80, "a": [0, 60], "lab": "3 o’clock"}]]]}],
+    ["Start at 3 o’clock. Turn it 1 more time. What time is it?", {"k": "gk", "p": [["row", ["clk", 3, 0, {"r": 80, "lab": "3 o’clock"}], ["t", "1 hour later", "b", 26], ["t", "?", "r", 50]]]}]
+   ],
+   "see": [
+    ["Look at the 3 clocks. They make a pattern.", {"k": "own"}],
+    ["Look at each short blue hand. What times are they?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]],
+    ["1 o’clock, 2 o’clock, 3 o’clock.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["1", "2", "3", "?"]]]}]],
+    ["What happens each time?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["1", "2", "3", "?"], {"j": "?"}]]}]],
+    ["The time is 1 hour later.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["1", "2", "3", "?"], {"j": "1 hour"}]]}]],
+    ["So what time is 1 hour after 3 o’clock? Write it.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "[?] o’clock", 40]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the better time for lunch at school.",
+  "steps": [
+   "Clock A shows 3 o’clock.",
+   "Clock B shows 12 o’clock.",
+   "We eat lunch in the middle of the day.",
+   "So circle B. 12 o’clock is the better time for lunch."
+  ],
+  "why": "12 o’clock is the middle of the day. 3 o’clock is late for lunch.",
+  "say": [
+   "A is 3 o’clock.",
+   "B is 12 o’clock.",
+   "Lunch is at 12. Circle B."
+  ],
+  "answer": "Clock B is better: 12 o’clock.",
+  "pic": {
+   "fp": "1qwxhbm",
+   "make": [
+    ["Set 1 clock to 3 o’clock. Set 1 clock to 12 o’clock.", {"k": "gk", "p": [["row", ["clk", 3, 0, {"r": 80, "lab": "3 o’clock"}], ["clk", 12, 0, {"r": 80, "lab": "12 o’clock"}]]]}],
+    ["Act out the school day. First we come to school.", {"k": "gk", "p": [["row", ["em", "🏫", "come to school"], ["em", "🍽️", "eat lunch"], ["em", "🏠", "go home"]]]}],
+    ["When do we eat: first, in the middle, or at the end?", {"k": "open", "stops": ["come to school", "?", "go home"]}],
+    ["We eat lunch in the middle of the day.", {"k": "open", "stops": ["come to school", "eat lunch", "go home"]}],
+    ["Look at your 2 clocks. Which one is the middle of the day?", {"k": "gk", "p": [["row", ["clk", 3, 0, {"r": 80, "lab": "3 o’clock"}], ["clk", 12, 0, {"r": 80, "lab": "12 o’clock"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. Point to A. Point to B.", {"k": "own", "crop": [-2, -2, 452, 282]}],
+    ["Look at the short blue hands. What time is it on each clock?", {"k": "own", "crop": [-2, -2, 452, 282], "marks": [["path", "M6,2 h196 v234 h-196 Z", "b"], ["path", "M246,2 h196 v234 h-196 Z", "b"]]}],
+    ["A is 3 o’clock. B is 12 o’clock.", [{"k": "own", "h": 230, "crop": [-2, -2, 452, 282]}, {"k": "gk", "p": [["row", ["t", "A: 3 o’clock", "b", 28], ["t", "B: 12 o’clock", "b", 28], {"gap": 50}]]}]],
+    ["Now put 12 o’clock and 3 o’clock on a day line.", [{"k": "own", "h": 230, "crop": [-2, -2, 452, 282]}, {"k": "open", "stops": ["morning", "12 o’clock", "3 o’clock", "evening"], "at": [0, 6, 9, 12]}]],
+    ["Mo eats lunch in the middle of the day. Find the middle.", [{"k": "own", "h": 230, "crop": [-2, -2, 452, 282]}, {"k": "open", "stops": ["morning", "12 o’clock", "3 o’clock", "evening"], "at": [0, 6, 9, 12]}]],
+    ["So circle the clock with a good time for lunch.", [{"k": "own", "h": 230, "crop": [-2, -2, 452, 282]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: who goes to bed first?",
+  "steps": [
+   "Khawla goes to bed at 6 o’clock.",
+   "Bilal goes to bed at 8 o’clock.",
+   "When we count, 6 comes before 8.",
+   "So circle Khawla. Khawla goes to bed first."
+  ],
+  "why": "The earlier time comes first.",
+  "say": [
+   "6 comes before 8.",
+   "6 o’clock is first.",
+   "Khawla goes to bed first."
+  ],
+  "answer": "Khawla goes to bed first.",
+  "pic": {
+   "fp": "y9dt5y",
+   "make": [
+    ["Set a clock to 6 o’clock. Khawla goes to bed.", {"k": "gk", "p": [["row", ["clk", 6, 0, {"lab": "Khawla: 6 o’clock"}]]]}],
+    ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 6, 0, {"r": 80, "lab": "Khawla: 6 o’clock"}], ["clk", 7, 0, {"r": 80, "a": [0, 60], "lab": "?"}]]]}],
+    ["It is 7 o’clock. Turn it 1 more time.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"r": 80, "lab": "7 o’clock"}], ["clk", 8, 0, {"r": 80, "a": [0, 60], "lab": "?"}]]]}],
+    ["It is 8 o’clock. Bilal goes to bed.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"r": 80, "lab": "7 o’clock"}], ["clk", 8, 0, {"r": 80, "a": [0, 60], "lab": "Bilal: 8 o’clock"}]]]}],
+    ["Which clock did you make first?", {"k": "gk", "p": [["row", ["clk", 6, 0, {"r": 80, "lab": "Khawla"}], ["clk", 8, 0, {"r": 80, "lab": "Bilal"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. Point to Khawla. Point to Bilal.", {"k": "own", "crop": [-2, -2, 472, 280]}],
+    ["Khawla: 6 o’clock. Find 6 on the number line.", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280], "marks": [["path", "M5,1 h198 v270 h-198 Z", "b"]]}, {"k": "line", "lo": 1, "hi": 12, "step": 1, "ring": [6]}]],
+    ["Bilal: 8 o’clock. Find 8 on the number line.", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280], "marks": [["path", "M265,1 h198 v270 h-198 Z", "b"]]}, {"k": "line", "lo": 1, "hi": 12, "step": 1, "ring": [6, 8]}]],
+    ["Count from 1. Which number do you say first?", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280]}, {"k": "line", "lo": 1, "hi": 12, "step": 1, "ring": [6, 8]}]],
+    ["So who goes to bed first? Circle the name.", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280]}, {"k": "gk", "p": [["opt", ["a) Khawla", "b) Bilal"]]]}]]
+   ]
+  }
  }
 }

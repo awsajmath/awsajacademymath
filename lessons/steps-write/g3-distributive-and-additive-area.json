@@ -354,5 +354,67 @@
    "56 + 27 = 83."
   ],
   "answer": "56 + 27 = 83."
+ },
+ "wedo-3": {
+  "goal": "We find: the number sentence that matches the picture.",
+  "steps": [
+   "Blue: 4 rows of 4 is 4 × 4.",
+   "Orange: 4 rows of 2 is 4 × 2.",
+   "4 + 4 + 2 adds only the sides. 4 × 6 is already all the squares.",
+   "So add the 2 parts. Circle 4 × 4 + 4 × 2."
+  ],
+  "why": "Find rows × squares for each part. Then add the parts.",
+  "say": [
+   "Blue: 4 times 4.",
+   "Orange: 4 times 2.",
+   "Add the 2 parts."
+  ],
+  "answer": "4 × 4 + 4 × 2 matches the picture.",
+  "pic": {
+   "fp": "j5l19w",
+   "make": [
+    ["Take square tiles. Make 4 rows of 4.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"]]}]]}],
+    ["Put 2 more tiles in each row. Now there are 2 parts.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [4, 0, "o"], [4, 1, "o"], [4, 2, "o"], [4, 3, "o"], [5, 0, "o"], [5, 1, "o"], [5, 2, "o"], [5, 3, "o"]]}]]}],
+    ["Pull the 2 parts apart. For each part, say how many rows and how many in each row.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [6, 0, "o"], [6, 1, "o"], [6, 2, "o"], [6, 3, "o"], [7, 0, "o"], [7, 1, "o"], [7, 2, "o"], [7, 3, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at the picture. The red line makes 2 parts: blue and orange.", {"k": "own"}],
+    ["Look at the blue part. It has 4 rows of 4 squares.", {"k": "own", "marks": [["path", "M70,46 h136 v136 h-136 Z", "r"], ["t", 138, 114, "4 rows of 4", "n", 28]]}],
+    ["Look at the orange part. It has 4 rows of 2 squares.", {"k": "own", "marks": [["path", "M206,46 h68 v136 h-68 Z", "r"], ["t", 240, 114, "4 rows of 2", "n", 20]]}],
+    ["So find the sentence that multiplies for each part, then adds. Circle it.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["4 × 4 + 4 × 2", "4 + 4 + 2", "4 × 6 + 4"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to make 2 rectangles, A and B.",
+   "A: 3 × 5 = 15.",
+   "B: 2 × 2 = 4.",
+   "So A + B = 15 + 4 = 19. The area is 19 square units."
+  ],
+  "why": "Split the shape into rectangles. The 2 areas together make the whole area.",
+  "say": [
+   "A is 15 squares.",
+   "B is 4 squares.",
+   "Add the 2 areas."
+  ],
+  "answer": "A + B = 15 + 4 = 19. The area is 19 square units.",
+  "pic": {
+   "fp": "3fugqo",
+   "make": [
+    ["Build the shape with square tiles. Is it 1 rectangle?", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [0, 3, "b"], [1, 3, "b"], [0, 4, "b"], [1, 4, "b"]]}]]}],
+    ["Pull the tiles apart to make 2 rectangles.", {"k": "gk", "p": [["grid", 5, 6, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [0, 4, "o"], [1, 4, "o"], [0, 5, "o"], [1, 5, "o"]]}]]}],
+    ["Count the rows and the tiles in each row. Do this for each rectangle.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the shape. The numbers tell how many squares long each side is.", {"k": "own"}],
+    ["Draw a line to make 2 rectangles. Call them A and B.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28]]}],
+    ["Look at A. It has 3 rows of 5 squares.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 46, 160, 96, "b"], ["path", "M70,46 h160 v96 h-160 Z", "b"], ["t", 150, 94, "A: 3 rows of 5", "n", 28]]}],
+    ["Look at B. It has 2 rows of 2 squares.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 142, 64, 64, "o"], ["path", "M70,142 h64 v64 h-64 Z", "o"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28], ["t", 240, 182, "2 rows of 2", "n", 28]]}],
+    ["So multiply to find A and to find B. Then add the 2 areas.", [{"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 46, 160, 96, "b"], ["fill", 70, 142, 64, 64, "o"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28]], "h": 260}, {"k": "eq", "rows": ["A + B = ?"]}]]
+   ]
+  },
+  "note": "Another split is right too: 5 × 2 = 10 and 3 × 3 = 9. The total is still 19."
  }
 }
