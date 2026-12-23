@@ -33,7 +33,7 @@
    },
    "answer": "16, 17, 18",
    "answer_full": "16, 17, 18",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 70\" width=\"246\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">16</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">18</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">17</text></svg>",
+   "svg": "<svg data-pics=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 154\" width=\"252\" height=\"154\"><svg x=\"3\" y=\"0\" width=\"246\" height=\"70\" viewBox=\"0 0 246 70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">16</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">18</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">17</text></svg><svg x=\"0\" y=\"94\" width=\"252\" height=\"60\" data-write=\"1\" viewBox=\"0 0 252 60\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"81.0\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">,</text><rect x=\"94\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"171.0\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">,</text><rect x=\"184\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/></svg></svg>",
    "work": "<div class=\"vis\"></div>",
    "teacher": {
     "introduce": "In this problem we order 16, 18 and 17.",
@@ -41,7 +41,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; allow the number line.",
     "if_stuck": "Reteach the prerequisite: compare 2 numbers on the 0 to 20 line. Ring both: the one further along is greater."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Order_numbers_to_20-exit-2",
@@ -58,7 +59,7 @@
    },
    "answer": "20, 19, 9",
    "answer_full": "20, 19, 9",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 70\" width=\"246\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">9</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">20</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">19</text></svg>",
+   "svg": "<svg data-pics=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 154\" width=\"252\" height=\"154\"><svg x=\"3\" y=\"0\" width=\"246\" height=\"70\" viewBox=\"0 0 246 70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">9</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">20</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">19</text></svg><svg x=\"0\" y=\"94\" width=\"252\" height=\"60\" data-write=\"1\" viewBox=\"0 0 252 60\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"81.0\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">,</text><rect x=\"94\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"171.0\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">,</text><rect x=\"184\" y=\"4\" width=\"64\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/></svg></svg>",
    "work": "<div class=\"vis\"></div>",
    "teacher": {
     "introduce": "In this problem we order 9, 20 and 19.",
@@ -66,7 +67,8 @@
     "ell": "Read “greatest first” aloud.",
     "tier2": "Read aloud; point to the line.",
     "if_stuck": "Reteach the prerequisite: a number with no ten is less than a teen number. Build both on ten frames: one has a full frame."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }
