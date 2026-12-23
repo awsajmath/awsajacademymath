@@ -87,7 +87,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-             work=OPS() + S1() + S2(), a="−, + · 46 − 18 = 28 · 28 + 25 = 53"),
+             work=OPS() + S1() + S2() + eqn("Answer: {B} books"), a="−, + · 46 − 18 = 28 · 28 + 25 = 53"),
         dict(wide=True, prompt="Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
              work=OPS() + S1() + S2(), a="+, + · 34 + 15 = 49 · 34 + 49 = 83"),
     ],
