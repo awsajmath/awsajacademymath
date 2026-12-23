@@ -13692,11 +13692,15 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       let T = aswEqs(end).pop(); const res = C.terms.reduce((p, f, i) => p + (i && C.op !== '+' ? -1 : 1) * f[0] * C.Lc / f[1], 0);
       if (!T || !T.some(t => t.k === 'o' && t.s !== '=')) T = aswTok(`${C.terms.map(f => `${f[0] * C.Lc / f[1]}/${C.Lc}`).join(` ${C.op} `)} = ${/\d+ [a-z]+ths?\b|\d+ (?:thirds?|halves|half)\b/.test(end) && !/\//.test(end) ? `${res} ${asfPl(C.Lc).replace(/^/, '')}` : `${res}/${C.Lc}`}`);
       S.T = T;
+      // steps in other words ("Change all the fractions to twelfths.", "Take away 3/12: ..."): the bars are shaded from the start, not left empty
+      const SHD = /\bShade\b|^Change (?:all |both |each |the |two |three |2 |3 |of |them |fractions? )*to\b|^Each whole is/, tk = all.reduce((p, t, j) => /^(?:Take away|Subtract) \d/.test(t) ? j : p, -1);
+      if (!all.some(t => SHD.test(t))) S.sh = N;
       for (let j = 0; j <= K; j++) { const t = all[j], c = j === K; if (j === all.length - 1 && last) { S.ans = true; S.eq = 4; S.cnt = null; if (S.ring || /\bfull bar/.test(t)) S.ring = true; if (kind === 'diff' && C.op !== '+' && !C.cmp) S.x = true; break; }
-        if (/\bShade\b|^Change to|^Each whole is/.test(t) && (kind !== 'same' || S.sh < N)) { const b4 = S.sh; S.sh = kind !== 'same' || C.op !== '+' || /and then|\bmore\b/.test(t) ? N : 1; if (c && !/^Change|^Each whole/.test(t)) S.nsh = kind === 'whole' ? 'whole' : b4; }
+        if (SHD.test(t) && (kind !== 'same' || S.sh < N)) { const b4 = S.sh; S.sh = kind !== 'same' || C.op !== '+' || /and then|\bmore\b/.test(t) ? N : 1; if (c && !/^Change|^Each whole/.test(t)) S.nsh = kind === 'whole' ? 'whole' : b4; }
         if (/\b[Ww]holes? (?:is|are) \d+\/\d+/.test(t)) S.wl = true;
-        if (kind === 'diff' && (/[Ss]plit each/.test(t) || /^Change to/.test(t))) { S.split = true; if (c && !/^Change/.test(t)) S.nsplit = true; }
-        if (kind === 'diff') { const v = C.terms.map((f, i) => t.includes(`${f[0]}/${f[1]} = `) ? i : -1).filter(i => i >= 0); S.conv = S.conv.concat(v); if (c && v.length) S.nconv = v; }
+        if (kind === 'diff' && (/[Ss]plit each/.test(t) || /^Change\b/.test(t) && SHD.test(t))) { S.split = true; if (c && !/^Change/.test(t)) S.nsplit = true; }
+        if (kind === 'diff') { const v = C.terms.map((f, i) => t.includes(`${f[0]}/${f[1]} = `) ? i : -1).filter(i => i >= 0); S.conv = S.conv.concat(v); if (v.length) S.split = true; if (c && v.length) S.nconv = v; }
+        if (C.op !== '+' && j === tk) S.x = true;
         S.tabs = c && /times tables/.test(t);
         if (/Cross out/.test(t) || /Subtract the numerators/.test(t)) { S.x = true; S.eq = Math.max(S.eq, kind === 'same' && !/Subtract/.test(t) ? 0 : 1); }
         if (/(?:Add|Subtract) the numerators/.test(t)) { S.eq = 2; S.neq = c; if (kind === 'diff' && C.op === '+') { S.join = true; S.njoin = c; } }
