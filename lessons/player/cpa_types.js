@@ -24754,6 +24754,164 @@
     s += `<rect x="${X}" y="54" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
     return svg(W, 118, s);
   }
+  /* The moving pictures of fraction-times-whole (Make it, See it, Write it). Every kind keeps one layout, and each step moves on by just what
+     its words say. A fraction times a whole number: the groups as cards, laid bar after bar, 2 colors in turn, the shaded parts counted, each
+     full bar ringed. A mixed number: the groups in rows, the wholes counted, the parts moved together into bars. A fraction of a number: the
+     bar for the number in equal parts, and the groups of the fraction in bars. A fraction times a fraction: 1 square, columns orange, rows
+     green, the parts with both colors counted. The number sentence is under it (beside the square), its answer blue on the last step only. */
+  const FTQ_C = ['#F6B26B', '#93C47D', '#C9A7E0'], FTQ_G = '#5F6B7A', FTQ_B = '#C9A94B';
+  const ftqTok = s => (aswFlat(s).match(/\d+ \d+\/\d+|\d+\/\d+|\d+|[+×=÷−]|[a-z]+/g) || []).map(x => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(x); return m ? { k: 'f', w: m[1] || '', n: m[2], d: m[3] } : /^[+×=÷−]$/.test(x) ? { k: 'o', s: x } : { k: 'n', n: x }; });
+  const ftqW = f => f.k === 'w' ? String(f.v) : f.k === 'f' ? `${f.n}/${f.d}` : `${f.w} ${f.n}/${f.d}`;
+  const ftqQ = o => Object.assign({ k: 'n', n: '?', q: '?' }, o || {});
+  // the answers of the last written step: "2/5 × 4 = 8/5 = 1 3/5" => ['8/5', '1 3/5']; else worked out
+  function ftqRes(C, last) { const x = '(?:\\d+ \\d+\\/\\d+|\\d+\\/\\d+|\\d+)', e = s => s.replace(/\//g, '\\/'), m = new RegExp(`${e(ftqW(C.A))} × ${e(ftqW(C.B))}((?: = ${x}(?![\\d\\/]))+)`).exec(last); if (m && !/^ = \d+$/.test(m[1]) || m && C.v % 1 === 0) return m[1].split(' = ').slice(1);
+    const g = (a, b) => b ? g(b, a % b) : a, [n, d] = C.nd, k = g(n, d), mix = (n, d) => n % d === 0 ? String(n / d) : n > d ? `${Math.floor(n / d)} ${n % d}/${d}` : `${n}/${d}`; return [...new Set(k > 1 && /[Dd]ivide/.test(C.all || '') ? [`${n}/${d}`, mix(n / k, d / k)] : [`${n}/${d}`, mix(n, d)])]; }
+  // the number sentence: what is found so far, then ?
+  function ftqSay(C, S, y, o) { o = o || {}; const T = ftqTok(`${ftqW(C.A)} × ${ftqW(C.B)} =`); T[0].col = EFW_E[0]; if (C.B.k !== 'w') T[2].col = EFW_E[1];
+    if (S.ans) S.res.forEach((r, i) => { const t = ftqTok(r)[0]; if (i === S.res.length - 1) t.col = t.dcol = BLUE; if (i) T.push({ k: 'o', s: '=' }); T.push(t); });
+    else { if (S.chain) S.chain.forEach(t => T.push(t)); if (S.chain && !S.open) T.push({ k: 'o', s: '=' }); if (!S.chain || !S.open) T.push(ftqQ(S.div ? { div: S.div } : null)); }
+    return aswLine(T, y, { cx: o.cx || 330, size: o.size || 34, max: o.max || 620 }); }
+  // groups of a fraction, bar after bar
+  function ftqBarAt(C, all, K, o) { const { a, b, n } = C, N0 = a * n, S = { N: {} };
+    for (let j = 0; j <= K; j++) { const N = S.N = {}; if (o.write && j === all.length - 1) { if (!S.sh) N.sh = true; S.grp = S.bars = S.sh = S.ans = true; if (N0 > b || N0 === b) S.ring = S.full = true; S.res = ftqRes(Object.assign({ all: all.join(' ') }, C), all[j]); S.div = 0; break; }
+      for (const t of efwSay(all[j])) {
+        if (/(?:means|is) \d+ groups? of|^Take \d+ groups/.test(t)) { S.grp = true; N.grp = true; }
+        if (/^Draw (?:1 bar|bars)/.test(t)) { S.bars = true; N.bars = true; }
+        if (/^Shade|Each color is 1 group|^Lay|^Multiply the numerator/.test(t)) { if (!S.sh) N.sh = true; S.bars = S.sh = true; if (!S.grp && !C.kit) S.grp = true; }
+        if (/^Multiply the numerator/.test(t)) { S.chain = [{ k: 'f', w: '', n: `${a} × ${n}`, d: String(b) }]; S.open = false; N.say = true; }
+        else if (/denominator stays/.test(t) && !S.chain) { S.chain = [{ k: 'f', w: '', n: '?', d: String(b), q: 'n' }]; S.open = true; N.say = true; }
+        if (/^The parts are all/.test(t)) N.same = true;
+        if (/^Count the (?:shaded|[a-z]+ pieces)/.test(t)) { S.cnt = true; N.cnt = true; }
+        if (/make 1 whole|^Ring each|fill 1 whole/.test(t)) { if (!S.ring) N.ring = true; S.ring = true; }
+        if (/^Count the full bars/.test(t)) { S.full = true; N.full = true; }
+        if (/^Write the fraction/.test(t)) { S.chain = ftqTok(`${N0}/${b}`); S.open = false; N.say = true; }
+        const m = /^Divide the numerator.*?( of the fraction part)? by (\d+)/.exec(t); if (m) { S.chain = ftqTok(m[1] ? `${Math.floor(N0 / b)} ${N0 % b}/${b}` : `${N0}/${b}`); S.open = false; S.div = +m[2]; N.say = true; }
+        if (/^So write|How many wholes/.test(t)) N.end = true; } }
+    return S; }
+  function ftqBarPic(C, S) { const { a, b, n, col } = C, P = efwPad(), N = S.N, N0 = a * n, nb = Math.max(1, Math.ceil(N0 / b)), cs = nb > 3 ? 2 : 1, rows = Math.ceil(nb / cs), BW = cs > 1 ? 284 : 560, kit = C.kit, BH = efwH(rows > 3 ? 34 : rows > 2 ? 42 : 50, BW, [b]), WH = kit ? 30 : 0, G = rows > 3 ? 14 : 20, y0 = kit ? 10 : 78, X = i => cs > 1 ? 40 + (i % 2) * (BW + 36) : 62, Y = i => y0 + WH + Math.floor(i / cs) * (BH + WH + G), cw = BW / b, yb = Y(nb - 1) + BH, gc = g => FTQ_C[g % (col || 2)];
+    // the pieces of each group, before they are laid together
+    if (kit && !S.sh) { let x = 16, y = 14; const H = 42, gw = a * cw * (cs > 1 ? 1 : .55), pw = gw / a; for (let g = 0; g < n; g++) { if (x + gw > 650) { x = 16; y += H + 22; } const t = P.nx(); P.box(t, x, y, gw, H); for (let i = 0; i < a; i++) P.put(t, `<rect x="${(x + i * pw + 1).toFixed(2)}" y="${y}" width="${(pw - 2).toFixed(2)}" height="${H}" rx="4" fill="${gc(g)}" stroke="${INK}" stroke-width="2"/>` + (pw >= 32 ? txt(x + (i + .5) * pw, y + H / 2 + 1, `1/${b}`, { size: pw > 42 ? 16 : 13, w: 600 }) : '')); x += gw + 26; } return svg(660, Math.max(y + H + 14, 120), P.s + P.top); }
+    // the groups as cards
+    if (!kit && S.grp) { const w = Math.min(64, 636 / n - 8), H = 56, xs = 330 - (n * (w + 8) - 8) / 2; for (let g = 0; g < n; g++) { const t = N.grp ? P.nx() : null, x = xs + g * (w + 8); P.box(t, x, 6, w, H); P.put(t, `<rect x="${x.toFixed(1)}" y="6" width="${w.toFixed(1)}" height="${H}" rx="8" fill="#fff" stroke="${gc(g)}" stroke-width="4"/>` + aswLine(ftqTok(C.card), 33, { cx: x + w / 2, size: 19, max: w - 8 })); } }
+    const T = {}, L = Array.from({ length: nb }, (_, i) => i), seg = (t, p, q) => { for (let c = p; c < q;) { const r = Math.floor(c / b), e = Math.min(q, (r + 1) * b); P.box(t, X(r) + (c % b) * cw, Y(r), (e - c) * cw, BH); c = e; } };
+    if (N.bars && !N.sh) L.forEach(i => P.box(P.nx(), X(i), Y(i), BW, BH));
+    const gt = []; if (N.sh) for (let g = 0; g < n; g++) { gt[g] = P.nx(); seg(gt[g], g * a, (g + 1) * a); }
+    if (N.same) L.forEach(i => P.box(P.nx(), X(i), Y(i), Math.min(b, N0 - i * b) * cw, BH));
+    const ct = []; if (N.cnt) { if (N.sh) for (let q = 0; q < N0; q++) ct[q] = gt[Math.floor(q / a)]; else if (N0 > 10) for (let g = 0; g < n; g++) { const t = P.nx(); seg(t, g * a, (g + 1) * a); for (let q = g * a; q < g * a + a; q++) ct[q] = t; } else for (let q = 0; q < N0; q++) { ct[q] = P.nx(); seg(ct[q], q, q + 1); } }
+    const full = Math.floor(N0 / b), rt = []; if (N.ring) for (let i = 0; i < full; i++) { rt[i] = P.nx(); P.box(rt[i], X(i), Y(i), BW, BH); }
+    const ft = []; if (N.full && !N.ring) for (let i = 0; i < full; i++) { ft[i] = P.nx(); P.box(ft[i], X(i), Y(i), BW, BH); } else if (N.full) rt.forEach((t, i) => { ft[i] = t; });
+    if (N.full && N0 % b) P.box(P.nx(), X(full), Y(full), (N0 % b) * cw, BH);
+    if (S.bars) L.forEach(i => { const num = {}; if (S.cnt) for (let q = i * b; q < Math.min(N0, i * b + b); q++) num[q - i * b] = [q + 1, ct[q]];
+      if (kit) { P.s += `<rect x="${X(i)}" y="${Y(i) - WH}" width="${BW}" height="${WH - 4}" rx="4" fill="#E8EEF7" stroke="${INK}" stroke-width="2"/>` + txt(X(i) + BW / 2, Y(i) - WH / 2 - 1, '1 whole', { size: 17, w: 600 }); for (let q = i * b; q < Math.min(N0, i * b + b); q++) P.put(gt[Math.floor(q / a)], `<rect x="${(X(i) + (q % b) * cw + 1).toFixed(2)}" y="${Y(i)}" width="${(cw - 2).toFixed(2)}" height="${BH}" rx="4" fill="${gc(Math.floor(q / a))}" stroke="${INK}" stroke-width="2"/>`); Object.entries(num).forEach(([q, v]) => P.over(v[1], txt(X(i) + (+q + .5) * cw, Y(i) + BH / 2 + 1, v[0], { size: Math.min(22, cw * .7), w: 800 }))); }
+      else efwBar(P, { x: X(i), y: Y(i), w: BW, h: BH, d: b, parts: true, fill: q => S.sh && i * b + q < N0 ? gc(Math.floor((i * b + q) / a)) : null, at: q => gt[Math.floor((i * b + q) / a)], num });
+      if (S.ring && i < full) P.over(rt[i], `<rect x="${X(i) - 6}" y="${Y(i) - 6}" width="${BW + 12}" height="${BH + 12}" rx="9" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`);
+      if (S.full && i < full && !kit) P.over(ft[i], txt(X(i) - 21, Y(i) + BH / 2 + 1, i + 1, { size: 24, w: 800, fill: S.ans ? BLUE : INK })); });
+    if (kit) return svg(660, yb + 16, P.s + P.top);
+    if (N.say || N.end) P.box(P.nx(), 150, yb + 16, 360, 78); return svg(660, yb + 98, P.s + ftqSay(C, S, yb + 56) + P.top); }
+  // a mixed number: the groups in rows, the wholes at the left, the parts at the right; the parts go together in bars under them
+  function ftqMixAt(C, all, K, o) { const S = { N: {}, g: 0 }, { W, n } = C;
+    for (let j = 0; j <= K; j++) { const N = S.N = {}, t0 = all[j]; if (o.write && j === all.length - 1) { S.g = n; S.cntW = S.tog = S.ans = true; if (C.nd2 >= C.b) S.ring = S.more = true; S.res = ftqRes(Object.assign({ all: '' }, C), t0).slice(-1); S.L = ftqTok(`${W} × ${n} = ${W * n}`); const q = C.nd2, d = C.b; S.R = ftqTok(`${C.a}/${d} × ${n} = ${q}/${d}` + (q > d ? ` = ${Math.floor(q / d)}${q % d ? ` ${q % d}/${d}` : ''}` : '')); S.chain = null; break; }
+      for (const t of efwSay(t0)) { let m;
+        if (/^Partition/.test(t)) { if (!S.g) S.g = 1; N.part = true; }
+        if (/groups of|sets like this|^Multiply each part/.test(t) && S.g < n) { N.from = N.part && !j && S.g === 1 ? 1 : S.g; S.g = n; N.grp = true; }
+        if (/^Multiply the wholes|^Wholes:|whole strips together|Count the wholes|^Multiply each part.*add/.test(t)) { S.cntW = true; N.cntW = true; if (o.write && (m = /\d+ × \d+(?: = \d+)?/.exec(t))) S.L = ftqTok(m[0]); }
+        if (/^Multiply the fraction|together, bar after bar|pieces together|^(?!Wholes)[A-Z][a-z]+s: \d+\/\d+ ×/.test(t)) { if (!S.tog) N.tog = true; S.tog = true; if (o.write && (m = /\d+\/\d+ × \d+(?: = \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
+        if (/make 1 (?:more )?whole|^Ring each/.test(t)) { if (!S.ring) N.ring = true; S.ring = true; if (o.write && (m = /\d+\/\d+ = \d+(?: \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
+        if (/^Add the|and the pieces|Then add/.test(t)) { N.add = true; if (S.ring) S.more = true; if (o.write && (m = /: (\d+ \+ [\d \/]*\d)\.?$/.exec(t))) { S.chain = ftqTok(m[1]); S.open = false; } }
+        if (/^So write/.test(t)) N.end = true; } }
+    return S; }
+  function ftqMixPic(C, S) { const { W, a, b, n } = C, P = efwPad(), N = S.N, kit = C.kit, GX = 14, BW = Math.min(200, (644 - W * GX) / (W + 1)), x0 = 330 - ((W + 1) * BW + W * GX) / 2, X = i => x0 + i * (BW + GX), cw = BW / b, BH = efwH(n > 4 ? 26 : n > 3 ? 30 : n > 2 ? 34 : 42, BW, [b]), G = 10, y0 = 50, Y = r => y0 + r * (BH + G), N0 = a * n, nb = Math.ceil(N0 / b), full = Math.floor(N0 / b), yT = Y(n) + 12, TX = i => X(i % (W + 1)), TY = i => yT + Math.floor(i / (W + 1)) * (BH + 16), yb = TY(nb - 1) + BH, gc = g => FTQ_C[g % 2], T = {};
+    const rowT = r => { const t = P.nx(); P.box(t, X(0), Y(r), W * (BW + GX) - GX, BH); P.box(t, X(W), Y(r), cw * a, BH); return t; };
+    if (N.part) { T.pw = P.nx(); P.box(T.pw, X(0), Y(0), W * (BW + GX) - GX, BH); T.pf = P.nx(); P.box(T.pf, X(W), Y(0), a * cw, BH); }
+    if (N.grp) for (let r = N.from; r < n; r++) T[`g${r}`] = rowT(r);
+    if (N.cntW) { const many = W * n > 8; for (let r = 0; r < n; r++) { const t = many ? P.nx() : null; if (many) P.box(t, X(0), Y(r), W * (BW + GX) - GX, BH); for (let i = 0; i < W; i++) { const u = many ? t : P.nx(); if (!many) P.box(u, X(i), Y(r), BW, BH); T[`c${r * W + i}`] = u; } } }
+    if (N.tog) for (let r = 0; r < n; r++) { const t = T[`t${r}`] = P.nx(); for (let c = r * a; c < r * a + a;) { const q = Math.floor(c / b), e = Math.min(r * a + a, q * b + b); P.box(t, TX(q) + (c % b) * cw, TY(q), (e - c) * cw, BH); c = e; } }
+    if (N.ring) for (let q = 0; q < full; q++) { T[`r${q}`] = P.nx(); P.box(T[`r${q}`], TX(q), TY(q), BW, BH); }
+    if (N.add) { if (!N.cntW) P.box(P.nx(), X(0), Y(0), W * (BW + GX) - GX, Y(n - 1) + BH - Y(0)); for (let q = 0; q < full && S.more; q++) { T[`m${q}`] = P.nx(); P.box(T[`m${q}`], TX(q), TY(q), BW, BH); } if (N0 % b) P.box(P.nx(), TX(full), TY(full), (N0 % b) * cw, BH); }
+    const cell = (x, y, g, t) => P.put(t, `<rect x="${(x + 1).toFixed(2)}" y="${y}" width="${(cw - 2).toFixed(2)}" height="${BH}" rx="3" fill="${gc(g)}" stroke="${INK}" stroke-width="2"/>`);
+    if (S.g) { P.s += aswLine([{ k: 'n', n: String(W) }], 26, { cx: (X(0) + X(W - 1) + BW) / 2, size: 25 }) + aswLine(ftqTok(`${a}/${b}`), 24, { cx: X(W) + (kit ? a * cw : BW) / 2, size: 20 }); }
+    for (let r = 0; r < S.g; r++) { const t = r === 0 && N.part ? null : T[`g${r}`], tw = r === 0 && N.part ? T.pw : t, tf = r === 0 && N.part ? T.pf : t;
+      for (let i = 0; i < W; i++) { P.put(tw, `<rect x="${X(i).toFixed(1)}" y="${Y(r)}" width="${BW.toFixed(1)}" height="${BH}" ${kit ? 'rx="4" ' : ''}fill="${gc(r)}" stroke="${INK}" stroke-width="3"/>`); if (S.cntW) P.over(T[`c${r * W + i}`], txt(X(i) + BW / 2, Y(r) + BH / 2 + 1, r * W + i + 1, { size: Math.min(24, BH * .75), w: 800 })); else if (kit) P.put(tw, txt(X(i) + BW / 2, Y(r) + BH / 2 + 1, '1 whole', { size: 17, w: 600 })); }
+      if (kit) { for (let c = 0; c < a; c++) if (!S.tog) cell(X(W) + c * cw, Y(r), r, tf); else P.s += `<rect x="${(X(W) + c * cw + 2).toFixed(2)}" y="${Y(r) + 1}" width="${(cw - 4).toFixed(2)}" height="${BH - 2}" rx="3" fill="#fff" stroke="${GOLD}" stroke-width="2" stroke-dasharray="5 4"/>`; }
+      else { efwBar(P, { x: X(W), y: Y(r), w: BW, h: BH, d: b, parts: true, fill: c => c < a ? gc(r) : null, at: () => tf }); if (S.tog) P.over(T[`t${r}`], `<rect x="${(X(W) + 1.75).toFixed(2)}" y="${Y(r) + 1.75}" width="${(a * cw - 3).toFixed(2)}" height="${BH - 3.5}" fill="#fff"/><rect x="${(X(W) + 4).toFixed(2)}" y="${Y(r) + 4}" width="${(a * cw - 8).toFixed(2)}" height="${BH - 8}" fill="none" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="6 4"/>`); } }
+    if (S.tog) for (let q = 0; q < nb; q++) { if (kit) { for (let c = q * b; c < Math.min(N0, q * b + b); c++) cell(TX(q) + (c % b) * cw, TY(q), Math.floor(c / a), T[`t${Math.floor(c / a)}`]); } else efwBar(P, { x: TX(q), y: TY(q), w: BW, h: BH, d: b, parts: true, fill: c => q * b + c < N0 ? gc(Math.floor((q * b + c) / a)) : null, at: c => T[`t${Math.floor((q * b + c) / a)}`] });
+      if (S.ring && q < full) P.over(T[`r${q}`], `<rect x="${(TX(q) - 6).toFixed(1)}" y="${TY(q) - 6}" width="${(BW + 12).toFixed(1)}" height="${BH + 12}" rx="9" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`);
+      if (S.more && q < full) P.over(T[`m${q}`], `<rect x="${(TX(q) + BW / 2 - 19).toFixed(1)}" y="${TY(q) + 3}" width="38" height="${BH - 6}" rx="6" fill="#fff"/>` + txt(TX(q) + BW / 2, TY(q) + BH / 2 + 1, W * n + q + 1, { size: Math.min(24, BH * .72), w: 800 })); }
+    if (kit) return svg(660, yb + 14, P.s + P.top);
+    let H = yb + 12; if (C.write) { if (S.L) P.s += aswLine(S.L.concat({ k: 'n', n: 'wholes' }), H + 28, { cx: 165, size: 24, max: 300 }); if (S.R) P.s += aswLine(S.R, H + 28, { cx: 490, size: 24, max: 310 }); H += 56; }
+    if (N.end) P.box(P.nx(), 150, H + 2, 360, 78); return svg(660, H + 84, P.s + ftqSay(C, S, H + 42) + P.top); }
+  // a fraction times a fraction in 1 square (or squares side by side)
+  function ftqSqAt(C, all, K, o) { const { p, q, c, r } = C, S = { N: {} };   // p of c columns, q of r rows
+    for (let j = 0; j <= K; j++) { const N = S.N = {}; if (o.write && j === all.length - 1) { if (!S.red) N.red = true; if (!S.blue) N.blue = true; S.sq = S.cols = S.rows = S.red = S.blue = S.both = S.cnt = S.ans = true; if (!S.cntD) N.cnt = true; S.res = ftqRes(Object.assign({ all: all.join(' ') }, C), all[j]); S.div = 0; break; }
+      for (const t of efwSay(all[j])) {
+        if (/×/.test(t) && /^The (?:area|comic)/.test(t)) { S.lead = N.lead = true; }
+        if (/^Draw|^Take a square|^Put \d+ paper/.test(t)) { S.sq = true; if (/^Draw/.test(t)) N.sq = true; }
+        if (/columns|^Fold (?:it|each) into|orange|one way/.test(t)) { S.sq = S.cols = true; } if (/orange|one way/.test(t)) { if (!S.red) N.red = true; S.red = true; }
+        if (/ rows|the other way|green/.test(t)) { S.rows = true; } if (/green|the other way\.?$|the other way\. /.test(t)) { if (!S.blue) N.blue = true; S.blue = true; }
+        if (/both colors show/.test(t)) { S.both = N.both = true; }
+        if (/^Count the small parts/.test(t)) { S.cntS = N.cntS = true; if (o.write) S.a1 = true; } if (/[Cc]ount the parts with both|and the parts with both colors/.test(t)) { S.both = S.cnt = N.cnt = S.cntD = true; }
+        if (/ultiply the numerators/.test(t)) { S.both = true; N.both = true; S.chain = [{ k: 'f', w: '', n: `${p} × ${q}`, d: `${c} × ${r}` }]; N.say = true; }
+        if (/^Write the fraction/.test(t)) { S.chain = ftqTok(`${p * q}/${c * r}`); N.say = true; }
+        const m = /^Divide the numerator.* by (\d+)/.exec(t); if (m) { S.chain = ftqTok(`${p * q}/${c * r}`); S.div = +m[1]; N.say = true; }
+        if (/^So write/.test(t)) N.end = true; } }
+    return S; }
+  function ftqSqPic(C, S) { const { p, q, c, r } = C, P = efwPad(), N = S.N, kit = C.kit, cs = Math.ceil(p / c), rs = Math.ceil(q / r), many = cs * rs > 1, SQ = many ? Math.min(210, 480 / cs, 240 / rs) : 272, X0 = many ? 330 - cs * SQ / 2 + 20 : 74, Y0 = 34, cw = SQ / c, rh = SQ / r, NR = rs * r, NC = cs * c, BX = X0 + cs * SQ, BY = Y0 + rs * SQ, u = C.unit, T = {};
+    const yR = i => BY - (i + 1) * rh;   // row i, from the bottom
+    if (N.lead) { T.la = P.nx(); P.box(T.la, X0, BY + 6, p * cw, 34); T.lb = P.nx(); P.box(T.lb, X0 - 62, BY - q * rh, 56, q * rh); }
+    if (N.sq) for (let i = 0; i < cs * rs; i++) P.box(P.nx(), X0 + (i % cs) * SQ, Y0 + Math.floor(i / cs) * SQ, SQ, SQ);
+    if (N.red) for (let i = 0; i < p; i++) { T[`c${i}`] = P.nx(); P.box(T[`c${i}`], X0 + i * cw, Y0, cw, rs * SQ); }
+    if (N.blue) for (let i = 0; i < q; i++) { T[`r${i}`] = P.nx(); P.box(T[`r${i}`], X0, yR(i), cs * SQ, rh); }
+    if (N.both) { T.both = P.nx(); P.box(T.both, X0, BY - q * rh, p * cw, q * rh); }
+    const cn = [], bn = []; if (S.cntS) for (let i = 0; i < r; i++) for (let k = 0; k < c; k++) cn.push([k, i]); if (N.cntS) for (let i = 0; i < r; i++) { T[`n${i}`] = P.nx(); P.box(T[`n${i}`], X0, Y0 + (rs - 1) * SQ + i * rh, SQ, rh); }
+    if (S.cnt) for (let i = q - 1; i >= 0; i--) for (let k = 0; k < p; k++) bn.push([k, i]); if (N.cnt) { const one = p * q <= 6; bn.forEach(([k, i], z) => { if (one) { T[`b${z}`] = P.nx(); P.box(T[`b${z}`], X0 + k * cw, yR(i), cw, rh); } else { if (!k) { T[`br${i}`] = P.nx(); P.box(T[`br${i}`], X0, yR(i), p * cw, rh); } T[`b${z}`] = T[`br${i}`]; } }); }
+    if (S.sq) { P.s += `<rect x="${X0}" y="${Y0}" width="${cs * SQ}" height="${rs * SQ}" fill="#fff"/>`; if (S.red) for (let i = 0; i < p; i++) P.put(T[`c${i}`], `<rect x="${(X0 + i * cw).toFixed(2)}" y="${Y0}" width="${(cw + .3).toFixed(2)}" height="${rs * SQ}" fill="${FTQ_C[0]}"/>`);
+      if (S.blue) for (let i = 0; i < q; i++) P.put(T[`r${i}`], `<rect x="${X0}" y="${yR(i).toFixed(2)}" width="${(p * cw).toFixed(2)}" height="${(rh + .3).toFixed(2)}" fill="${S.ans ? EFW_A : FTQ_B}"/>` + (p < NC ? `<rect x="${(X0 + p * cw).toFixed(2)}" y="${yR(i).toFixed(2)}" width="${((NC - p) * cw).toFixed(2)}" height="${(rh + .3).toFixed(2)}" fill="${FTQ_C[1]}"/>` : ''));
+      if (S.cols) for (let i = 1; i < NC; i++) if (i % c) P.s += `<line x1="${(X0 + i * cw).toFixed(2)}" x2="${(X0 + i * cw).toFixed(2)}" y1="${Y0}" y2="${BY}" stroke="${INK}" stroke-width="2.4"/>`; if (S.rows) for (let i = 1; i < NR; i++) if (i % r) P.s += `<line x1="${X0}" x2="${BX}" y1="${(Y0 + i * rh).toFixed(2)}" y2="${(Y0 + i * rh).toFixed(2)}" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let i = 0; i < cs * rs; i++) P.s += `<rect x="${X0 + (i % cs) * SQ}" y="${Y0 + Math.floor(i / cs) * SQ}" width="${SQ}" height="${SQ}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+      if (u) for (let i = 0; i < cs; i++) P.s += txt(X0 + (i + .5) * SQ, Y0 - 16, u === 'unit' ? '1 unit' : `1 ${u}`, { size: 19, w: 600, fill: FTQ_G }); }
+    if (S.lead || S.red) { P.put(T.la, (S.sq ? '' : `<path d="M${X0} ${BY}H${X0 + p * cw}" stroke="${FTQ_C[0]}" stroke-width="9" fill="none"/>`) + aswLine([Object.assign(ftqTok(ftqW(C.A))[0], { col: EFW_E[0] })], BY + 30, { cx: X0 + p * cw / 2, size: 22 })); }
+    if (S.lead || S.blue) P.put(T.lb, (S.sq ? '' : `<path d="M${X0} ${BY}V${BY - q * rh}" stroke="${FTQ_C[1]}" stroke-width="9" fill="none"/>`) + aswLine([Object.assign(ftqTok(ftqW(C.B))[0], { col: EFW_E[1] })], BY - q * rh / 2, { cx: X0 - 34, size: 22 }));
+    if (S.both) P.over(T.both, `<rect x="${X0 - 1}" y="${(BY - q * rh - 1).toFixed(2)}" width="${(p * cw + 2).toFixed(2)}" height="${(q * rh + 2).toFixed(2)}" fill="none" stroke="${S.ans ? BLUE : '#7A2E8E'}" stroke-width="7"/>`);
+    cn.forEach(([k, i], z) => P.over(T[`n${i}`], txt(X0 + k * cw + (z > 8 ? 12 : 10), Y0 + (rs - 1) * SQ + i * rh + 13, z + 1, { size: 14, w: 600, fill: '#333' }))); bn.forEach(([k, i], z) => P.over(T[`b${z}`], txt(X0 + (k + .5) * cw + 2, yR(i) + rh / 2 + 5, z + 1, { size: Math.min(26, cw * .6, rh * .6), w: 800 })));
+    if (kit) return svg(many ? 660 : BX + 24, BY + 58, P.s + P.top);
+    const L = []; if (C.write && (S.a1 || S.ans)) { const e = S.ans; L.push([ftqTok(`${c} × ${r}${e ? ` = ${c * r}` : ''}`), 'small parts'], [ftqTok(`${p} × ${q}${e ? ` = ${p * q}` : ''}`), p * q === 1 ? 'part with both colors' : 'parts with both colors']); }
+    if (many) { let H = BY + 60; if (C.write) { L.forEach(([k, w], i) => { P.s += aswLine(k, H + 14, { cx: 170 + i * 320, size: 23, max: 290 }) + txt(170 + i * 320, H + 40, w, { size: 18, w: 600, fill: FTQ_G }); }); H += 60; } if (N.say || N.end) P.box(P.nx(), 150, H, 360, 78); return svg(660, H + 84, P.s + ftqSay(C, S, H + 40) + P.top); }
+    L.forEach(([k, w], i) => { P.s += aswLine(k, Y0 + 14 + i * 68, { cx: 510, size: 25, max: 290 }) + txt(510, Y0 + 40 + i * 68, w, { size: 18, w: 600, fill: FTQ_G }); }); const ys = C.write ? Y0 + 214 : Y0 + 136; if (N.say || N.end) P.box(P.nx(), 372, ys - 42, 284, 84); return svg(660, BY + 58, P.s + ftqSay(C, S, ys, { cx: 512, size: 33, max: 290 }) + P.top); }
+  // a fraction of a number, and that many groups of the fraction
+  function ftqOpAt(C, all, K, o) { const S = { N: {} };
+    for (let j = 0; j <= K; j++) { const N = S.N = {}; if (o.write && j === all.length - 1) { S.bar = S.split = S.sh = S.grp = S.ring = S.val = S.ans = true; break; }
+      for (const t of efwSay(all[j])) { if (/draw a bar for/.test(t)) S.bar = N.bar = true; if (/^Split it/.test(t)) S.split = N.split = true; if (/^Each part is/.test(t)) { N.each = true; if (/ = \d/.test(t)) S.val = true; } if (/[Ss]hade \d+ part/.test(t)) S.sh = N.sh = true;
+        if (/groups of/.test(t)) { S.grp = N.grp = true; if (/ = \d+ [a-z]+/.test(t)) S.frac = true; } if (/make 1 whole/.test(t)) S.ring = N.ring = true; if (/^So write/.test(t)) N.end = true; } }
+    return S; }
+  function ftqOpPic(C, S) { const { a, b, n } = C, P = efwPad(), N = S.N, X = 40, BW = 580, Y = 42, BH = 50, pw = BW / b, v = n / b, M = a * n / b, N0 = a * n, per = Math.min(5, M), sw = Math.min(150, (640 - (per - 1) * 14) / per), rows = Math.ceil(M / per), h = efwH(rows > 2 ? 24 : 30, sw, [b]), y2 = Y + BH + 66, x2 = 330 - (per * (sw + 14) - 14) / 2, SX = i => x2 + (i % per) * (sw + 14), SY = i => y2 + Math.floor(i / per) * (h + 16), c2 = sw / b, T = {};
+    if (N.bar) P.box(P.nx(), X, Y, BW, BH); if (N.split || N.each && !N.sh) for (let i = 0; i < b; i++) { T[`v${i}`] = P.nx(); P.box(T[`v${i}`], X + i * pw, Y, pw, BH); } else if (N.each && S.val) { T.v = P.nx(); P.box(T.v, X, Y, pw, BH); }
+    if (N.sh) for (let i = 0; i < a; i++) { T[`s${i}`] = P.nx(); P.box(T[`s${i}`], X + i * pw, Y, pw, BH); }
+    if (N.grp) { const k = n > 10 ? Math.ceil(n / 6) : 1; let t = null; for (let g = 0; g < n; g++) { if (g % k === 0) t = P.nx(); T[`g${g}`] = t; for (let q = g * a; q < g * a + a;) { const r = Math.floor(q / b), e = Math.min(g * a + a, r * b + b); P.box(t, SX(r) + (q % b) * c2, SY(r), (e - q) * c2, h); q = e; } } }
+    if (N.ring) for (let i = 0; i < M; i++) { T[`r${i}`] = P.nx(); P.box(T[`r${i}`], SX(i), SY(i), sw, h); }
+    if (S.bar) { P.s += `<path d="M${X} ${Y - 6}V${Y - 14}H${X + BW}V${Y - 6}" fill="none" stroke="${INK}" stroke-width="2.4"/>` + txt(X + BW / 2, 13, n, { size: 24 }); efwBar(P, { x: X, y: Y, w: BW, h: BH, d: b, parts: S.split, fill: i => S.sh && i < a ? S.ans ? EFW_A : FTQ_C[0] : null, at: i => T[`s${i}`] }); if (S.split) for (let i = 0; i < b; i++) P.over(S.val && T.v != null ? T.v : null, txt(X + (i + .5) * pw, Y + BH / 2 + 1, S.val ? v : '?', { size: 25, w: 800, fill: S.val ? INK : EFW_Q }));
+      if (S.sh) { const m = X + a * pw / 2, y = Y + BH; P.put(a ? T[`s${a - 1}`] : null, `<path d="M${X + 2} ${y + 6}V${y + 14}H${X + a * pw - 2}V${y + 6}" fill="none" stroke="${EFW_E[0]}" stroke-width="2.6"/>`); P.s += S.ans ? txt(m, y + 32, M, { size: 25, w: 800, fill: BLUE }) : txt(m, y + 32, '?', { size: 25, w: 800, fill: EFW_Q }); } }
+    if (S.grp) for (let i = 0; i < M; i++) { efwBar(P, { x: SX(i), y: SY(i), w: sw, h, d: b, parts: true, fill: q => FTQ_C[Math.floor((i * b + q) / a) % 2], at: q => T[`g${Math.floor((i * b + q) / a)}`] }); if (S.ring) P.over(T[`r${i}`], `<rect x="${(SX(i) - 5).toFixed(1)}" y="${SY(i) - 5}" width="${(sw + 10).toFixed(1)}" height="${h + 10}" rx="7" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="4.5"/>`); if (S.ans) P.s += `<rect x="${(SX(i) + sw / 2 - 15).toFixed(1)}" y="${SY(i) + 2}" width="30" height="${h - 4}" rx="5" fill="#fff"/>` + txt(SX(i) + sw / 2, SY(i) + h / 2 + 1, i + 1, { size: 19, w: 800, fill: BLUE }); }
+    const H = SY(M - 1) + h + 14, f = () => Object.assign(ftqTok(`${a}/${b}`)[0], { col: EFW_E[0] }), an = S.ans ? { k: 'n', n: String(M), col: BLUE } : ftqQ(); if (N.end) [0, 1].forEach(i => P.box(P.nx(), 20 + i * 320, H + 4, 300, 74));
+    P.s += aswLine([f(), { k: 'n', n: 'of' }, { k: 'n', n: String(n) }, { k: 'o', s: '=' }, an], H + 42, { cx: 165, size: 30, max: 300 }) + aswLine([f(), { k: 'o', s: '×' }, { k: 'n', n: String(n) }, { k: 'o', s: '=' }].concat(S.ans || S.frac ? ftqTok(`${N0}/${b} =`) : [], an), H + 42, { cx: 490, size: 30, max: 310 });
+    return svg(660, H + 82, P.s + P.top); }
+  // counters shared into equal groups, 1 at a time (round after round when there are many)
+  function ftqShare(C, k) { const { a, b, n } = C, P = efwPad(), v = n / b, w = Math.min(150, 640 / b - 12), x0 = 330 - (b * (w + 12) - 12) / 2, pr = w > 90 ? 3 : 2, R = Math.min(15, (w - 12) / pr / 2 - 2), rows = Math.ceil(v / pr), H = rows * (2 * R + 8) + 14, T = {}, X = i => x0 + i * (w + 12), cx = z => (w - pr * (2 * R + 6)) / 2 + (z % pr + .5) * (2 * R + 6), cy = z => 12 + Math.floor(z / pr) * (2 * R + 8) + R + 7;
+    if (!k) { if (n <= 8) for (let q = 0; q < n; q++) { T[q] = P.nx(); P.box(T[q], X(q % b) + cx(Math.floor(q / b)) - R - 2, cy(Math.floor(q / b)) - R - 2, 2 * R + 4, 2 * R + 4); } else for (let z = 0; z < v; z++) { const t = P.nx(); for (let i = 0; i < b; i++) { P.box(t, X(i) + cx(z) - R - 2, cy(z) - R - 2, 2 * R + 4, 2 * R + 4); T[z * b + i] = t; } } }
+    else for (let i = 0; i < a; i++) { T[`k${i}`] = P.nx(); P.box(T[`k${i}`], X(i), 12, w, H); }
+    for (let i = 0; i < b; i++) { P.s += `<rect x="${X(i).toFixed(1)}" y="12" width="${w.toFixed(1)}" height="${H}" rx="10" fill="${k && i < a ? '#FFF6E3' : '#fff'}" stroke="${k && i < a ? EFW_Q : '#7a8594'}" stroke-width="${k && i < a ? 4 : 2.6}"/>`; for (let z = 0; z < v; z++) { P.put(k ? null : T[z * b + i], `<circle cx="${(X(i) + cx(z)).toFixed(1)}" cy="${cy(z).toFixed(1)}" r="${R.toFixed(1)}" fill="${k && i >= a ? '#E3E7EC' : FTQ_C[0]}" stroke="${k && i >= a ? '#9aa4b0' : INK}" stroke-width="2"/>`); if (k && i < a) P.over(T[`k${i}`], txt(X(i) + cx(z), cy(z) + 1, i * v + z + 1, { size: R > 12 ? 16 : 13, w: 800 })); } }
+    return svg(660, H + 28, P.s + P.top); }
+  // every step of Make it, See it and Write it gets its picture
+  function ftqDress(r, D) { const op = r.kind === 'operator', A = D.A, B = D.B; let C, At, Pic;
+    if (op) { C = { a: A.n, b: A.d, n: B.v, A, B }; At = ftqOpAt; Pic = ftqOpPic; }
+    else if (D.P) { C = { A, B, p: D.P.n, c: D.P.d, q: D.Q.n, r: D.Q.d, nd: [D.P.n * D.Q.n, D.P.d * D.Q.d], unit: D.unit }; At = ftqSqAt; Pic = ftqSqPic; }
+    else if (D.M && !D.col) { C = { A, B, W: D.M.w, a: D.M.n, b: D.M.d, n: D.n, nd: [(D.M.w * D.M.d + D.M.n) * D.n, D.M.d], nd2: D.M.n * D.n }; At = ftqMixAt; Pic = ftqMixPic; }
+    else { const F = D.F, a = (F.w || 0) * F.d + F.n; C = { A, B, a, b: F.d, n: D.n, nd: [a * D.n, F.d], card: ftqW(F), col: D.col ? 3 : 2 }; At = ftqBarAt; Pic = ftqBarPic; }
+    if (C.nd) C.v = C.nd[0] / C.nd[1];
+    const w = f => f.k === 'f' && f.word ? { k: 'f', n: f.n, d: f.d } : f; C.A = w(C.A); C.B = w(C.B);
+    const deck = (L, o) => { const all = L.map(x => aswFlat(x.text)), c = Object.assign({}, C, o); L.forEach((x, k) => { if (/^(?:Read|Circle)\b/.test(x.text)) return; x.pic = () => Pic(c, At(c, all, k, {})); }); };
+    if (op) r.make.forEach((x, k) => { x.pic = () => ftqShare(C, k); }); else if (D.col && r.make.length) { const M = D.M, m = { A, B, W: M.w, a: M.n, b: M.d, n: D.n, nd2: M.n * D.n, kit: true }, all = r.make.map(x => aswFlat(x.text)), c = Object.assign({}, C, { kit: true }); r.make[0].pic = () => ftqMixPic(m, ftqMixAt(m, all, 0, {})); r.make[1].pic = () => ftqBarPic(c, ftqBarAt(c, all, 1, {})); } else deck(r.make, { kit: true });
+    deck(r.see, {}); const c9 = Object.assign({}, C, { write: true });
+    return cuMark(r, (said, now, o) => { const all = o.all.map(aswFlat); if (/^(?:Read|Circle)\b/.test(all[o.k]))  return ''; return Pic(c9, At(c9, all, o.k, { write: true })); }); }
   T.push({ id: 'fraction-times-whole', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick', el = ctx.el;
@@ -24851,58 +25009,57 @@
     if (kind === 'frac-whole') {
       const a = F.n, b = F.d, FS = `${a}/${b}`, N = a * n, many = N >= b, one = N <= b;
       see.push(...read, ...leadS, { text: `${first} means ${n} groups of ${FS}.` });
-      see.push({ text: one ? `Draw 1 bar split into ${b} equal parts.` : `Draw bars split into ${b} equal parts. Each bar is 1 whole.`, pic: () => ftwBars(n, a, b, { empty: true }) });
-      see.push({ text: `Shade ${FS} for each group, one group after the other. Change color for each new group: orange, then green.`, pic: () => ftwBars(n, a, b) });
+      see.push({ text: one ? `Draw 1 bar split into ${b} equal parts.` : `Draw bars split into ${b} equal parts. Each bar is 1 whole.` });
+      see.push({ text: `Shade ${FS} for each group, one group after the other. Change color for each new group: orange, then green.` });
       see.push({ text: `The parts are all ${ftwPl(b)}. The denominator stays ${b}.` });
-      see.push({ text: `Count the shaded ${ftwPl(b)}.`, pic: () => ftwBars(n, a, b) });
+      see.push({ text: `Count the shaded ${ftwPl(b)}.` });
       const past1 = !/[BMW]/.test(flags) && N > b && N % b;   // more than 1 whole, the card asks for no form: the key gives the fraction and the mixed number (spot check, 21 Dec)
       const toWhole = /[BMW]/.test(flags) && many && N > b || /W/.test(flags) || past1;
-      if (toWhole) { see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar.`, pic: () => ftwBars(n, a, b, { ring: true }) });
+      if (toWhole) { see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar.` });
         see.push({ text: N % b ? `Count the full bars and the ${ftwPl(b)} left.` : 'Count the full bars.' }); }
       const g = /S/.test(flags) ? (/M/.test(flags) && N > b ? gcd(N % b, b) : gcd(N, b)) : 1;
       if (g > 1 && N % b) { if (!/M/.test(flags)) see.push({ text: 'Write the fraction.' }); see.push({ text: /M/.test(flags) && N > b ? `Divide the numerator and the denominator of the fraction part by ${g}.` : `Divide the numerator and the denominator by ${g}.` }); }
       see.push({ text: past1 ? 'So write the fraction. Then write the mixed number.' : /W/.test(flags) ? 'So write the fraction. Then write the whole number.' : /B/.test(flags) && N > b ? 'So write it as a fraction and as a mixed number.'
         : /M/.test(flags) && N > b ? `So write the mixed number${/S/.test(flags) ? ' in simplest form' : ''}.` : /S/.test(flags) ? 'So write the fraction in simplest form.' : 'So write the fraction.' });
-      qk = { text: `${first} is ${n} groups of ${FS}. Multiply the numerator: ${a} × ${n}. The denominator stays ${b}.${N % b === 0 ? ` How many wholes is that many ${ftwPl(b)}?` : ''}`, pic: () => ftwBars(n, a, b) };
+      qk = { text: `${first} is ${n} groups of ${FS}. Multiply the numerator: ${a} × ${n}. The denominator stays ${b}.${N % b === 0 ? ` How many wholes is that many ${ftwPl(b)}?` : ''}` };
       make = [{ text: `Take ${n} groups of ${ftwNm(a, b).replace(/ ([a-z]+)$/, ` ${ftwSg(b)} piece${a === 1 ? '' : 's'}`)} from a fraction strip set.` },
         { text: `Lay the pieces end to end under strips of 1 whole. Count the ${ftwSg(b)} pieces.${N > b ? ` ${b} pieces fill 1 whole strip.` : ''}` }];
     } else if (kind === 'mixed-whole' && /C/.test(flags)) {   // "Use the bars. Each color is 1 1/4.": the groups laid bar after bar, each its own color
       const { w: W, n: a, d: b } = M, MS = ftwS(M), k = W * b + a;
       see.push({ text: `${first} is ${n} groups of ${MS}.` });
-      see.push({ text: `${MS} is ${k} ${ftwPl(b)}. Each color is 1 group of ${MS}.`, pic: () => ftwBars(n, k, b, { three: true }) });
-      see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar.`, pic: () => ftwBars(n, k, b, { three: true, ring: true }) });
+      see.push({ text: `${MS} is ${k} ${ftwPl(b)}. Each color is 1 group of ${MS}.` });
+      see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar.` });
       see.push({ text: `Count the full bars and the ${ftwPl(b)} left.` });
       see.push({ text: 'So write the mixed number.' });
-      qk = { text: `${MS} is ${k} ${ftwPl(b)}. Lay ${n} groups bar after bar. Count the full bars and the ${ftwPl(b)} left.`, pic: () => ftwBars(n, k, b, { three: true, ring: true }) };
+      qk = { text: `${MS} is ${k} ${ftwPl(b)}. Lay ${n} groups bar after bar. Count the full bars and the ${ftwPl(b)} left.` };
       make = [{ text: `Make ${MS} with fraction strips: ${W} whole strip${W === 1 ? '' : 's'} of ${ftwPl(b)} and ${a} ${ftwSg(b)} piece${a === 1 ? '' : 's'}. Make ${n} sets like this.` },
         { text: `Lay all the ${ftwSg(b)} pieces end to end under whole strips. ${b} pieces fill 1 whole strip.` }];
     } else if (kind === 'mixed-whole') {
       const { w: W, n: a, d: b } = M, MS = ftwS(M), FS = `${a}/${b}`, many = a * n >= b;
-      see.push(...read, ...leadS, { text: `Partition ${MS} into ${W} and ${FS}.`, pic: () => ftwMixRows(W, a, b, 1) });
-      see.push({ text: `${first} is ${n} groups of ${MS}.`, pic: () => ftwMixRows(W, a, b, n) });
-      see.push({ text: `Multiply the wholes: ${W} × ${n}.`, pic: () => ftwMixRows(W, a, b, n, { goldW: true }) });
-      see.push({ text: `Multiply the fraction: ${FS} × ${n}. Put the ${ftwPl(b)} together, bar after bar.`, pic: () => ftwBars(n, a, b) });
-      if (many) see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar: it is 1 more whole.`, pic: () => ftwBars(n, a, b, { ring: true }) });
+      see.push(...read, ...leadS, { text: `Partition ${MS} into ${W} and ${FS}.` });
+      see.push({ text: `${first} is ${n} groups of ${MS}.` });
+      see.push({ text: `Multiply the wholes: ${W} × ${n}.` });
+      see.push({ text: `Multiply the fraction: ${FS} × ${n}. Put the ${ftwPl(b)} together, bar after bar.` });
+      if (many) see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Ring each full bar: it is 1 more whole.` });
       see.push({ text: many ? `Add the wholes, the full bars and the ${ftwPl(b)} left.` : `Add the wholes and the ${ftwPl(b)}.` });
       see.push({ text: 'So write the mixed number.' });
-      qk = { text: `Partition ${MS} into ${W} and ${FS}. Multiply each part by ${n}. Then add the parts.`, pic: () => ftwMixRows(W, a, b, n) };
+      qk = { text: `Partition ${MS} into ${W} and ${FS}. Multiply each part by ${n}. Then add the parts.` };
       make = [{ text: `Make ${MS} with fraction strips: ${W} whole strip${W === 1 ? '' : 's'} and ${a} ${ftwSg(b)} piece${a === 1 ? '' : 's'}. Make ${n} sets like this.` },
         { text: `Put all the whole strips together. Put all the ${ftwSg(b)} pieces together.${many ? ` ${b} pieces make 1 more whole strip.` : ''}` },
         { text: 'Count the wholes and the pieces.' }];
     } else if (kind === 'frac-frac' || kind === 'area') {
       const PS = ftwS(A), QS = ftwS(B), cs = Math.ceil(P.n / P.d), rs = Math.ceil(Q.n / Q.d), multi = cs > 1 || rs > 1, sq = kind === 'area';
-      const o = { pl: PS, ql: QS }, g0 = () => ftwGrid(P, Q, o), g1 = () => ftwGrid(P, Q, Object.assign({ red: true }, o)), g2 = () => ftwGrid(P, Q, Object.assign({ red: true, blue: true }, o)), g3 = () => ftwGrid(P, Q, Object.assign({ red: true, blue: true, ring: true }, o));
       const unitW = story && story.unit && story.unit !== 'unit' ? `1 ${story.unit} by 1 ${story.unit}` : '1 unit by 1 unit', it = multi ? 'each square' : 'the square';
       see.push(...read, ...leadS);
-      see.push({ text: multi ? `Draw ${cs * rs} squares${rs > 1 ? '' : ' in a row'}. Each square is ${unitW}.` : sq ? `Draw a square, ${unitW}. It is 1 whole.` : 'Draw a square. It is 1 whole.', pic: g0 });
-      see.push({ text: multi && P.n > P.d ? `Split ${it} into ${P.d} equal columns. Shade ${P.n} columns orange: ${PS}.` : `Split ${it} into ${P.d} equal columns. Shade ${P.n} of the ${P.d} columns orange.`, pic: g1 });
-      see.push({ text: multi && Q.n > Q.d ? `Split ${it} the other way into ${Q.d} equal rows. Shade ${Q.n} rows green: ${QS}.` : `Split ${it} the other way into ${Q.d} equal rows. Shade ${Q.n} of the ${Q.d} rows green.`, pic: g2 });
-      see.push({ text: `The parts with both colors show ${PS} × ${QS}.`, pic: g3 });
-      see.push({ text: 'Count the small parts in 1 square. Count the parts with both colors.', pic: g3 });
+      see.push({ text: multi ? `Draw ${cs * rs} squares${rs > 1 ? '' : ' in a row'}. Each square is ${unitW}.` : sq ? `Draw a square, ${unitW}. It is 1 whole.` : 'Draw a square. It is 1 whole.' });
+      see.push({ text: multi && P.n > P.d ? `Split ${it} into ${P.d} equal columns. Shade ${P.n} columns orange: ${PS}.` : `Split ${it} into ${P.d} equal columns. Shade ${P.n} of the ${P.d} columns orange.` });
+      see.push({ text: multi && Q.n > Q.d ? `Split ${it} the other way into ${Q.d} equal rows. Shade ${Q.n} rows green: ${QS}.` : `Split ${it} the other way into ${Q.d} equal rows. Shade ${Q.n} of the ${Q.d} rows green.` });
+      see.push({ text: `The parts with both colors show ${PS} × ${QS}.` });
+      see.push({ text: 'Count the small parts in 1 square. Count the parts with both colors.' });
       const g = /S/.test(flags) ? gcd(P.n * Q.n, P.d * Q.d) : 1;
       if (g > 1) { see.push({ text: 'Write the fraction.' }); see.push({ text: `Divide the numerator and the denominator by ${g}.` }); }
       see.push({ text: g > 1 ? `So write the fraction in simplest form.${sq ? ` The area is in square ${story.unit === 'unit' ? 'units' : story.unit === 'ft' ? 'feet' : story.unit === 'cm' ? 'centimeters' : 'meters'}.` : ''}` : `So write the parts with both colors over the small parts in 1 square${/S/.test(flags) ? ', in simplest form' : ''}.${sq ? ` The area is in square ${story.unit === 'unit' ? 'units' : story.unit === 'ft' ? 'feet' : story.unit === 'cm' ? 'centimeters' : 'meters'}.` : ''}` });
-      qk = { text: `Shade ${PS} of a square one way and ${QS} the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.`, pic: g3 };
+      qk = { text: `Shade ${PS} of a square one way and ${QS} the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.` };
       make = multi ? [{ text: `Put ${cs * rs} paper squares together${rs > 1 ? `, ${rs} rows of ${cs}` : ', side by side'}. Fold each into ${P.d} equal strips. Shade ${P.n} strips orange.` },
           { text: `Fold them the other way into ${Q.d} equal strips. Shade ${Q.n} ${Q.n === 1 ? 'strip' : 'strips'} green.` },
           { text: 'Open the paper. Count the small parts in 1 square, and the parts with both colors.' }]
@@ -24911,20 +25068,21 @@
           { text: 'Open the paper. Count the small parts in all, and the parts with both colors.' }];
     } else {   // operator
       const a = A.n, b = A.d, N = B.v, FS = `${a}/${b}`;
-      see.push({ text: `${FS} of ${N}: draw a bar for ${N}.`, pic: () => ftwOpBar(N, 1, 0) });
-      see.push({ text: `Split it into ${b} equal parts.`, pic: () => ftwOpBar(N, b, 0) });
-      see.push({ text: `Each part is ${N} ÷ ${b}. Shade ${a} part${a === 1 ? '' : 's'}: that is ${FS} of ${N}.`, pic: () => ftwOpBar(N, b, a) });
+      see.push({ text: `${FS} of ${N}: draw a bar for ${N}.` });
+      see.push({ text: `Split it into ${b} equal parts.` });
+      see.push({ text: `Each part is ${N} ÷ ${b}. Shade ${a} part${a === 1 ? '' : 's'}: that is ${FS} of ${N}.` });
       see.push({ text: `${FS} × ${N} is ${N} groups of ${FS}: ${a} × ${N} ${ftwPl(b)}.` });
       see.push({ text: `${b} ${ftwPl(b)} make 1 whole. Divide by ${b}.` });
       see.push({ text: `So write both answers. ${FS} × ${N} and ${FS} of ${N} are the same.` });
-      qk = { text: `${FS} of ${N}: share ${N} into ${b} equal parts and take ${a}. ${FS} × ${N} is the same.`, pic: () => ftwOpBar(N, b, a) };
+      qk = { text: `${FS} of ${N}: share ${N} into ${b} equal parts and take ${a}. ${FS} × ${N} is the same.` };
       make = [{ text: `Take ${N} counters. Share them into ${b} equal groups, 1 at a time.` }, { text: `Keep ${a} group${a === 1 ? '' : 's'}. Count the counters.` }];
     }
     const all = see.concat(make, [qk]);
     if (all.some(x => /undefined|NaN/.test(x.text))) return null;
     if (see.slice(0, -1).some(x => /^So\b/.test(x.text)) || !/^So\b/.test(see[see.length - 1].text)) return null;
-    if (quick) return { type: 'fraction-times-whole', kind, make: [], see: [qk] };
-    return { type: 'fraction-times-whole', kind, make, see };
+    const dress = r => ftqDress(r, { A, B, F, n, M: kind === 'mixed-whole' ? M : null, P, Q, col: /C/.test(flags), unit: story && story.unit });   // every step draws its own picture
+    if (quick) return dress({ type: 'fraction-times-whole', kind, make: [], see: [qk] });
+    return dress({ type: 'fraction-times-whole', kind, make, see });
   } });
 
   /* ---------------------------------------------------------------- volume: volume with cubes, cuboids and compound solids (G4-G5)
