@@ -39,7 +39,7 @@
     S.forEach((s, j) => { const t = plain(s.replace(/\[\[.*?\]\]/g, '')); if (j > at && !/\[\[/.test(s) && got.some(x => reN(x).test(t))) { cut = true; return; } let u = s; got.forEach(x => { const r = new RegExp('(\\d), ' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=\\.(?:\\s|$|<))'); if (/^[\d,.]+$/.test(x) && r.test(u) && !/\[\[/.test(u.slice(0, u.search(r)))) { u = u.replace(r, '$1, ...').replace('....', '...'); cut = true; } }); out.push(u); });
     return own || cut ? out.join(' ') : null;
   }
-  const LIT = ['hr', 'hc', 'c', 'ring', 'foot', 'col', 'lab', 'guide', 'runs', 'runs1', 'line', 'gap', 'hot', 'num', 'loops', 'lit', 'bad', 'res', 'link', 'loop', 'left', 'ends', 'row1'], bare = D => { const z = JSON.parse(JSON.stringify(D || {})); LIT.forEach(k => delete z[k]); return z; };
+  const LIT = ['hr', 'hc', 'c', 'ring', 'foot', 'col', 'lab', 'guide', 'runs', 'runs1', 'line', 'gap', 'hot', 'num', 'loops', 'lit', 'bad', 'res', 'link', 'loop', 'left', 'ends', 'row1', 'lx', 'ly', 'an', 'hi', 'ans'], bare = D => { const z = JSON.parse(JSON.stringify(D || {})); LIT.forEach(k => delete z[k]); return z; };
   // where a place is in the picture's own units, and never too small to touch
   function rects(svg, T) {
     const M = svg.getScreenCTM(); if (!M) return []; const I = M.inverse(), z = M.a || 1, vb = svg.viewBox.baseVal, L = (typeof T.cand === 'function' ? T.cand(svg) : T.cand).map(c => {
@@ -86,14 +86,49 @@
           if (T === false) return false; if (!T || !T.ask) return null; if (T.cand || T.add) { if (m > 1 || T.cand && !T.ans.length && !T.ok) return T.alt ? { ask: T.alt } : null; m++; return moveOf(T, c); } return { ask: T.ask, hint: T.hint }; }); return L; };
       p.steps.forEach((x, i) => { if (x.try === undefined) x.try = c => plan(c || ctx)[i]; }); return p;
     };
-    def.draw = function (ctx) { if (!on(ctx)) return dr.apply(this, arguments); ctx.mode = 'show'; try { dr.apply(this, arguments); } finally { ctx.mode = 'try'; } try { overlay(ctx); } catch (e) { console.warn('try it', def.key, e); } };
+    def.draw = function (ctx) { ctx.v.box.querySelectorAll('.tap-g').forEach(e => e.remove()); if (!on(ctx)) return dr.apply(this, arguments); ctx.mode = 'show'; try { dr.apply(this, arguments); } finally { ctx.mode = 'try'; } try { overlay(ctx); } catch (e) { console.warn('try it', def.key, e); } };
     ['note', 'read', 'controls'].forEach(k => { const f = def[k]; if (typeof f === 'function') def[k] = function (ctx) { return on(ctx) ? k === 'note' ? '' : [] : f.apply(this, arguments); }; });
     return def;
   }
+  // a set-up `job` in a narrow window (its own rules put the arrows in the row of the number keys): the keys first, Check under them
+  if (!document.getElementById('tap-css')) { const e = document.createElement('style'), q = '.wyt.wyt.narrow.dmstack:has(svg.jb) .wy-dm:has(.tr-pad)'; e.id = 'tap-css'; e.textContent = `${q} .dm-nav { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; } ${q} .dm-next { flex: 1; justify-content: center; } ${q} .dm-play { grid-column: 1 / -1; grid-row: 4; }`; document.head.appendChild(e); }
   const chip = '<span class="dm-a">?</span>', fresh = (a, b) => { const A = a || [], B = b || []; return Array.isArray(A) ? A.filter(x => !B.includes(x)) : Object.keys(A).filter(x => !(x in (b || {}))); };
   // the words with each answer as a "?" (for a tap): what says it again is left out
   const blank = html => { const e = el(html), W = []; e.querySelectorAll('.dm-a').forEach(x => { W.push(x.textContent.trim()); x.textContent = '?'; }); const S = sents(e.innerHTML); return { W, t: S.filter(s => />\?</.test(s) || !W.some(w => reN(w).test(plain(s)))).join(' ') }; };
-  window.AwsajTap = { tool, boxes, plain, bare, fresh, blank, chip, sents, rnd, esc, el, reN };
+/*JOB*/
+  // word answers as choices: pairs that go together, names in the problem, letters on the picture
+  const PAIR = [['yes', 'no'], ['true', 'false'], ['right', 'left'], ['up', 'down'], ['across', 'up'], ['vertical', 'horizontal', 'diagonal'], ['same', 'different'], ['the same', 'different'], ['more', 'fewer', 'less'], ['longer', 'shorter'], ['taller', 'shorter'], ['greater', 'smaller'], ['odd', 'even'], ['before', 'after'], ['above', 'below'], ['not turn', 'turn'], ['not flip', 'flip'], ['fits', 'not fit'], ['fit', 'not fit'], ['wider', 'narrower'], ['x', 'y'], ['x-coordinate', 'y-coordinate'], ['x-axis', 'y-axis'], ['the x-coordinate', 'the y-coordinate'], ['forwards', 'backwards'], ['clockwise', 'counterclockwise'], ['a quarter turn', 'a half turn', 'a three-quarter turn', 'a full turn'], ['quarter turn', 'half turn', 'three-quarter turn', 'full turn'], ['a slide', 'a flip', 'a turn'], ['translate', 'reflect', 'rotate'], ['highest point', 'lowest point'], ['a horizontal line', 'a vertical line'], ['line', 'line segment', 'ray'], ['right side up', 'upside down'], ['the first', 'the second'], ['square', 'rectangle', 'triangle'], ['a square', 'a rectangle', 'a triangle'], ['day', 'night'], ['<', '>', '=']];
+  const lw = x => String(x).toLowerCase().trim(), asIn = (w, z) => lw(z) === lw(w) ? w : /^[A-Z]/.test(w) ? z.charAt(0).toUpperCase() + z.slice(1) : z, prob = () => { try { const E = TK.probEl && TK.probEl(); return E ? TK.textOf(E) : ''; } catch (e) { return ''; } };
+  const pair = w => { const L = PAIR.find(z => z.includes(lw(w))); return L ? L.map(z => asIn(w, z)) : null; };
+  const who = w => { if (!/^[A-Z][a-z]+$/.test(w)) return null; const L = [...new Set([...prob().matchAll(/\b([A-Z][a-z]{2,})\s+(?:says|said|thinks|is|has|goes|went|puts|put|plots|plotted|wrote|writes|draws|drew|makes|made|did|starts|walks)\b/g)].map(m => m[1]).filter(z => !/^(What|Which|Who|Where|This|That|There|Here|The|How|When|Point|Shape|It|One)$/.test(z)))]; return L.length > 1 && L.length < 5 && L.includes(w) ? L : null; };
+  const letters = (w, D) => { const m = /^([A-Z])$/.exec(w), L = m && D && D.el ? [...new Set(D.el.map(e => String(e.tx || '')).filter(t => /^[A-Z]$/.test(t)))].sort() : []; return L.length > 1 && L.includes(w) ? L : null; };
+  const words = (html, own, D) => boxes(html, (w, a) => { const L = opt(w, a, own, D), t = plain(html).toLowerCase(); return L && !L.some(z => lw(z) !== lw(w) && t.includes('not ' + lw(z)) ) ? L : null; });
+  const opt = (w, a, own, D) => ((own && own(w, a)) || (a || pair(w) && !/^(x|y|line|square)$/i.test(w) ? pair(w) || a && (who(w) || letters(w, D)) : null));
+  // "Count the vertices: 1, 2, 3, 4." asks for the last number only
+  const count = html => { const t = plain(html), m = /^((?:\d\. )?(?:Now )?[Cc]ount[^:.]*): 1(?:, \d+)*(?: \.\.\.)?,? ?(\d+)?\.$/.exec(t); if (!m) return null; const N = m[2] || '1'; return +N > 1 ? `${m[1]}. There are [[${N}]].` : null; };
+  // the first step's picture with nothing of the step on it: the grid and what the problem gives
+  const clean = (D, J, ring) => { const B = (J.base || []).map(q => q[1]).concat(ring ? D.el.filter(e => e.t !== 'g').map(e => e.i) : []); return Object.assign({}, D, { el: D.el.filter(e => /^(gl|ax|mir|xx|yy|xt|yt|x\d+|y\d+|Ln?\d.*)$/.test(e.i) || e.t === 'p' && !/h$/.test(e.i) || B.some(b => e.i === b || e.i === b + 'l' || e.i === b + 'h' || e.i === b + 'n')) }); };
+  // the pictures of a set-up `job` (position.js): a grid with numbers along the sides
+  function job(c) {
+    const { D, P, i } = c, Q = c.i ? P : { el: [] }, S = sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), L = D.el || [], old = (Q.el || []), at = e => `${Math.round(e.x)},${Math.round(e.y)}`, nw = L.filter(e => !old.some(z => z.i === e.i && at(z) === at(e))), axis = k => L.filter(e => e.t === 't' && new RegExp('^' + k + '\\d+$').test(e.i)).map(e => ({ v: +e.i.slice(1), x: e.x, y: e.y, tx: String(e.tx) })), ax = axis('x').filter(e => e.v || e.tx !== '0' || L.some(z => z.i === 'y0')), ay = axis('y');
+    if (c.s.job.job === 'grid' || c.s.job.job === 'reflect' || c.s.job.job === 'move') {
+      const text = S.map(plain), p0 = text.join(' '), cs = L.filter(e => e.t === 'c' && e.R === 11), oldc = old.filter(e => e.t === 'c').map(at), np = cs.filter(e => !oldc.includes(at(e))), rg = nw.filter(e => e.t === 'g'), wA = [...el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent).join(' ');
+      if (ax.length > 1 && ay.length > 1) {
+        const f = /^(?:.*?\. )?(Find .*?)\.(?: |$)/.exec(p0), side = rg.length === 1 && ax.concat(ay).find(e => Math.hypot(e.x - rg[0].x, e.y - rg[0].y) < 14);
+        if (f && side && !wA) { const X = ax.includes(side), T = X ? ax : ay; return { ask: `${S.find(s => /^Find /.test(plain(s)))} Tap it.`, cand: T.map(e => ({ id: e.v, r: [e.x - 24, e.y - 15, 48, 30] })), ans: [side.v], dm: i ? null : clean(D, c.s.job, true), hint: X ? 'Read along the bottom.' : 'Read the numbers up the side.' }; }
+        const k = ax.length - 1, gx = (ax[k].x - ax[0].x) / (ax[k].v - ax[0].v), y0 = ay[0], y1 = ay[ay.length - 1], gy = (y0.y - y1.y) / (y1.v - y0.v), X = v => ax[0].x + (v - ax[0].v) * gx, Y = v => y0.y - (v - y0.v) * gy, V = e => [(e.x - ax[0].x) / gx + ax[0].v, y0.v - (e.y - y0.y) / gy];
+        const np2 = cs.filter(e => !old.some(z => z.R === 11 && at(z) === at(e))); if (np2.length === 1 && /^(Go|March)|to the (line|point)/.test(p0) && /\bGo\b.*(line|point)/.test(p0) && !wA) { const ids = old.filter(e => e.t === 'c').concat(np), l = L.filter(e => e.t === 'l' && !/^(gl|ax|mir|u|a|b)$/.test(e.i)).map(e => [...String(e.d).matchAll(/[ML]([\d.]+) ([\d.]+)/g)].map(m => ({ x: +m[1], y: +m[2] }))).sort((p, q) => q.length - p.length)[0] || [], C = l.length > 2 ? l : ids, hit = C.find(p => Math.hypot(p.x - np2[0].x, p.y - np2[0].y) < 6); if (C.length > 2 && hit && 44 * (c.ctx.v.box.getBoundingClientRect().width || D.W) / D.W * Math.min(1, D.W / C.length / 60) > 26) return { ask: `${blankDir(S[0])} Tap the point.`, cand: C.map((p, j) => ({ id: j, r: [p.x - 24, p.y - 24, 48, 48] })), ans: [C.indexOf(hit)], hint: 'Go straight from the place you found.' }; }
+        if (np.length === 1 && !wA && /plot|mark it|across .*up|stays?\b|\bGo\b|\bup\b/i.test(p0) && !/look at the cards|it is here|^\(\d+, \d+\) is|^find/i.test(p0)) {
+          const v = V(np[0]).map(z => Math.round(z * 100) / 100), xs = [], ys = []; for (let q = 0; X(q) <= Math.max(...ax.map(e => e.x)) + 1; q++) xs.push(q); const st = ay[1].v - ay[0].v || 1; for (let q = y0.v > 0 ? 0 : y0.v; q <= y1.v + 1e-6; q += st) ys.push(q); if (!ys.includes(v[1])) return null; const w = Math.min(gx, st * gy) / 2;
+          const keep = S.filter(s => !/It is at \(|is \(\d|^(A|B|C|D) is /.test(plain(s))); if (c.m > 1 || 2 * w * (c.ctx.v.box.getBoundingClientRect().width || D.W) / D.W < 36) return null; if (keep.length) return { ask: `${keep.join(' ')} Tap the place.`, cand: xs.flatMap(a => ys.map(b => ({ id: a + ',' + b, r: [X(a) - w, Y(b) - w, 2 * w, 2 * w] }))), ans: [v.join(',')], quiet: true, dm: i ? null : clean(D, c.s.job), hint: 'Go across first. Then go up.' };
+        }
+      }
+    }
+    const q = count(c.html) || words(c.html, null, D); void i; return q ? { ask: q } : null;
+  }
+  const blankDir = h => h;
+/*END JOB*/
+  window.AwsajTap = { tool, boxes, words, pair, who, letters, job, count, prob, plain, bare, fresh, blank, chip, sents, rnd, esc, el, reN };
   void SM;
 })();
 

@@ -101,7 +101,11 @@
   const { J, K } = A, { txt, lab, line, pl, upto, eqA, C, INK, BLUE } = K, f1 = v => (+v).toFixed(1), GR = '#c3ccd6', DK = { o: C.o[1], g: C.g[1], y: C.y[1], b: BLUE, a: BLUE, r: '#c02626', n: '#7b8896', k: INK };
   const mk = t => { const [s, why, ec] = t.replace(/\((\d+), (\d+)\)/g, '($1,\u00a0$2)').split(' // '); return s.replace(/\{(.*?)\}/g, (_, x) => K.y(x)).replace(/\|(.*?)\|/g, (_, x) => K.o(x)).replace(/~(.*?)~/g, (_, x) => K.g(x)).replace(/\[(.*?)\]/g, (_, x) => K.a(x)) + (why ? K.end(why, (ec || '').replace(/\*(.*?)\*/g, '<b>$1</b>')) : ''); };
   const RANK = { sh: 1, ln: 2, jn: 2, go: 3, rg: 4, pt: 5, tx: 6 }, say = p => `(${p[0]},\u00a0${p[1]})`;
+  // the card takes the key `steps` out of a tool's set-up (tk.js resolve): the grid finds its own steps again in the row of the problem on screen
+  const own = c => { if (Array.isArray(c.steps)) return true; const DEL = ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'], bare = z => JSON.stringify(Object.keys(z).filter(k => !DEL.includes(k)).sort().map(k => [k, z[k]])), me = bare(c);
+    for (const e of document.querySelectorAll('[data-best]')) { let L = []; try { L = JSON.parse(e.dataset.best); } catch (x) { continue; } const r = Array.isArray(L) && L.find(z => z && z.job === 'grid' && Array.isArray(z.steps) && bare(z) === me); if (r) { c.steps = JSON.parse(JSON.stringify(r.steps)); return true; } } return false; };
   J.grid = c => {
+    if (!own(c)) return null;
     const n = c.nums !== false, gr = !!(c.lines || c.ys || c.xl), ys = c.ys || 1, nx = c.x1 - (c.x0 && !c.xl ? c.x0 : 0), ny = c.y1 / ys, L = n ? gr ? (c.yt ? 92 : 62) : 44 : 14, B = n ? (c.xt ? 74 : 40) : 14, Tp = n ? c.yt ? 44 : 30 : 14, u = Math.min((n ? 560 : 612) / nx, (gr ? 300 : 370) / ny, 66), ux = gr ? 520 / nx : u, uy = gr ? 290 / ny : u, x0 = c.x0 && !c.xl ? c.x0 : 0, W = L + nx * ux + (n ? 40 : 14), H = Tp + ny * uy + B, X = v => L + (v - x0) * ux, Y = v => Tp + (c.y1 - v) / ys * uy;
     const fs = gr ? 22 : Math.min(23, u * 0.6), G = [line('gl', upto(nx + 1).map(i => `M${f1(X(x0 + i - 1))} ${f1(Y(0))}V${f1(Y(c.y1))}`).concat(upto(ny + 1).map(j => `M${f1(X(x0))} ${f1(Y((j - 1) * ys))}H${f1(X(c.x1))}`)).join(''), GR, 2.5, { w: 1 })];
     if (n) { const yn = c.yn || ys; G.push(line('ax', `M${f1(X(x0))} ${f1(Y(c.y1) - 6)}V${f1(Y(0))}H${f1(X(c.x1) + 6)}`, INK, 5, { w: 1 })); upto(nx + 1).forEach(i => { const v = x0 + i - 1; if (v || gr) G.push(txt('x' + v, X(v), Y(0) + fs * 0.95, c.xl ? c.xl[v] : c.xn ? c.xn[i - 1] : v, fs, INK, { w: 1 })); }); for (let v = gr ? 0 : yn; v <= c.y1; v += yn) G.push(txt('y' + v, X(x0) - (gr ? 26 : fs * 0.85), Y(v), v, fs, INK, { w: 1 })); if (!gr) G.push(txt('x0', X(0) - fs * 0.8, Y(0) + fs * 0.9, 0, fs, INK, { w: 1 }), txt('xx', X(c.x1) + 24, Y(0), 'x', 24, INK, { w: 1 }), txt('yy', X(0), Y(c.y1) - 20, 'y', 24, INK, { w: 1 }));
@@ -472,6 +476,7 @@
       const pl = D.pts || []; pl.forEach((p, i) => { const [x, y2] = at(p[0], p[1]), c = PC[p[3] || 'y'], t = String(p[2]), w = t.length * 15 + 10, lt = x + 16 + w > G.W ? -1 : pl.some((q, k) => k !== i && q[2] !== '' && q[1] === p[1] && q[0] > p[0] && at(q[0], 0)[0] - x < w + 26 + (at(q[0], 0)[0] + 26 + String(q[2]).length * 15 > G.W ? String(q[2]).length * 15 + 20 : 0)) ? 0 : 1, cx2 = lt ? x + lt * (16 + w / 2) : Math.max(w / 2 + 2, x - w / 2 - 4), below = pl.some((q, k) => k !== i && q[0] === p[0] && q[1] > p[1]) || y2 < 40, cy = y2 + (below ? 26 : -24);
         top += `<g data-pt="${i}"><circle cx="${x}" cy="${y2}" r="12" fill="${c[1]}" stroke="#fff" stroke-width="3"/>${t ? halo(cx2, Math.min(cy, y0 - 20), t, 28, p[3] === 'b' ? '#1857b8' : INK) : ''}</g>`; });
     }
+    { const sq = (i, j, w, h) => { const [x, y0] = at(i, j); return [x - w / 2, y0 - h / 2, w, h]; }, st = D.sy || (D.Y > 12 ? 2 : 1), up = (m, k) => Array.from({ length: Math.floor(m / k) + 1 }, (_, q) => q * k); ctx._cells = { cell: (i, j) => sq(i, j, u - 6, u - 6), nx: up(D.X || 0, 1).map(v => { const [x, y0] = at(v, 0); return { id: v, r: [x - 26, y0 + 3, 52, 42] }; }), cross: () => up(D.X, 1).flatMap(x => up(D.Y, st).map(y0 => ({ id: x + ',' + y0, r: sq(x, y0, at(1, 0)[0] - at(0, 0)[0], at(0, 0)[1] - at(0, st)[1]) }))) }; }
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W.toFixed(0)} ${G.H.toFixed(0)}" xmlns="${NS}" role="img" aria-label="Grid">${g}${top}</svg>`; size(ctx, G.W, G.H);
   }
   /* ---- the motion */
@@ -735,5 +740,35 @@
     moveText,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the thing on the map, tap the square where it stops, tap the
+     crossing of a point; the way, the turn and the kind of line are choices. */
+  const AT = window.AwsajTap;
+  if (AT) AT.tool(def, c => {
+    if (c.s.job) return AT.job(c);
+    const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), low = x => String(x).toLowerCase(), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), g = () => c.ctx._cells, last = i === n - 1, DIR = ['up', 'right', 'down', 'left'];
+    const dirs = (w, a) => { const m = /^(up|down|left|right)$/i.exec(w); return m && (D.turn || a) ? (D.k === 'ce' && D.R === 1 && !D.turn ? ['left', 'right'] : DIR).map(z => /^[A-Z]/.test(w) ? z[0].toUpperCase() + z.slice(1) : z) : null; };
+    const line = w => { const m = /^(line segment|line|ray) ([A-Z]{2})$/.exec(w); return m ? ['line', 'line segment', 'ray'].map(z => `${z} ${m[2]}`) : null; };
+    const things = D.k === 'ce' ? (D.items || []).filter((p, q, L) => L.findIndex(z => z[2] === p[2]) === q) : [], names = things.map(p => String(p[2])), one = D.k === 'ce' && names.length === (D.items || []).length;
+    const pick = w => { const a = /^(the |a |an )/.exec(w), t = low(w).replace(/^(the|a|an) /, ''); if (!names.some(z => low(z) === t)) return null; const L = [t].concat(AT.rnd(names.map(low).filter(z => z !== t)).slice(0, 3)); return L.length > 1 ? AT.rnd(L).map(z => (a ? a[0] : '') + z) : null; };
+    const own = (w, a) => dirs(w, a) || line(w) || (a ? pick(w) : null);
+    if (D.k === 'ce') {
+      const cell = p => ({ id: p[0] + '_' + p[1], r: g().cell(p[0], p[1]) }), cand = () => D.items.map(cell), hl = z => (z.hl || []).map(q => q[0][0] + '_' + q[0][1] + q[1]), nh = (D.hl || []).filter(q => !(i ? hl(P) : []).includes(q[0][0] + '_' + q[0][1] + q[1])), id = nh.length === 1 ? nh[0][0][0] + '_' + nh[0][0][1] : null, hit = id && D.items && D.items.some(p => p[0] + '_' + p[1] === id), clear = Object.assign(JSON.parse(JSON.stringify(P)), {});
+      if (one && hit && D.items.length > 1) {
+        const it = nh[0][0][2], f = T.findIndex(t => /^(Now )?Find the /.test(t)); if (f >= 0 && AT.reN(it).test(T[f]) && !W.length) return { ask: `${S[f]} Tap it.`, cand, ans: [id], hint: 'Look at each picture.' };
+        const h = say.match(/^Here is (the .*?)\.$/); if (h) return { ask: `Find ${h[1]}. Tap it.`, cand, ans: [id], hint: 'Look at each picture.' };
+        if (last && W.length === 1 && /^(Circle|It is|Cross)/.test(say) && low(W[0]).replace(/^(the|a|an) /, '') === low(it)) { const A = (c.Ds[i - 1].hl || []).map(q => q[0][0] + '_' + q[0][1]); return { ask: `${/^Circle/.test(say) ? 'Which one do we circle?' : 'Which one is it?'} Tap it.`, cand: () => D.items.filter(p => !A.includes(p[0] + '_' + p[1])).length > 1 ? D.items.filter(p => !A.includes(p[0] + '_' + p[1])).map(cell) : cand(), ans: [id], hint: c.all[i - 1] ? c.all[i - 1].split(/(?<=\.) /)[0] : 'Look again.', dm: clear }; }
+      }
+      const m = say.match(/^Move (?:it )?(\d+) squares? (\w+)\./); if (m && D.tok && P.tok && i && (D.tok[0] !== P.tok[0] || D.tok[1] !== P.tok[1])) { const all = Array.from({ length: D.C * D.R }, (_, q) => [q % D.C, Math.floor(q / D.C)]); return { ask: `${T[0]} Tap the square where it stops.`, cand: () => all.map(cell), quiet: all.length > 14, ans: [D.tok[0] + '_' + D.tok[1]], hint: 'Do not count the square it is on. Count each square it goes into.', alt: null }; }
+      const q = say.match(/^(Count the squares \w+): ([\d, ]+)\.$/); if (q) { const N = q[2].split(', ').length; return { ask: `${q[1]}: [[${N}]].`, hint: 'Do not count the square it starts on.' }; }
+    } else if (D.k !== 'ln' && !D.turn) {
+      const nx = i ? P.hx : null, f = T.findIndex(t => /^(Now )?Find /.test(t)); if (D.hx != null && D.hx !== nx && f >= 0 && !W.length) return { ask: `${S[f]} Tap it.`, cand: () => g().nx, ans: [D.hx], dm: Object.assign({}, i ? P : D, { hx: null, hy: null, L: [], pts: [] }), hint: 'Read along the bottom.' };
+      const key = p => p[0] + ',' + p[1], np = (D.pts || []).filter(p => !(P.pts || []).some(z => key(z) === key(p))); if (np.length === 1 && i + 1 <= n && /\bacross\b.*\bup\b/.test(say) && !/It is \(|is at \(|^Start at/.test(say) && !W.length && (i || c.s)) { if (c.m > 1) return null; const p = np[0]; return { ask: `${S.filter(z => !/different place/.test(z)).join(' ')} Tap the place.`, cand: () => g().cross(), ans: [key(p)], quiet: true, dm: i ? P : Object.assign({}, D, { pts: (D.pts || []).filter(z => key(z) !== key(p)), L: [], hx: null, hy: null }), hint: 'Go across first. Then go up.' }; }
+      if (kind === 'read a point' && !W.length) { const m = say.match(/^(Start at 0\. )?(?:Then go|Go) (across|up)(?: to the point)?: (\d+)\.$/); if (m) return { ask: `${m[1] || ''}How far ${m[2]} is the point? [[${m[3]}]]`, hint: m[2] === 'up' ? 'Read the numbers up the side.' : 'Read the numbers along the bottom.' }; }
+      const mk = say.match(/^(Count the jumps \w+): ([\d, ]+)\.(.*)$/); if (mk && !W.length) { const N = mk[2].split(', ').length; return { ask: `${mk[1]}: [[${N}]].`, hint: 'Count the jumps, not the points.' }; }
+    }
+    const q = AT.count(c.html) || AT.words(c.html, own, D); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
 })();
