@@ -20,6 +20,7 @@
 .wyt .ar-grip-t { fill: var(--accent-ink); pointer-events: none; }
 .wyt .ar-gripline { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 6 6; pointer-events: none; }
 .wyt[data-tool="array"] .wy-pic { min-width: 100%; }
+.wyt:has(svg[data-try]) .wy-note { display: none !important; }
 .wyt .ar-brace { fill: none; stroke: var(--muted); stroke-width: 3; stroke-linecap: round; pointer-events: none; }`;
     document.head.appendChild(st);
   }
@@ -274,7 +275,7 @@
     return tiles ? `<rect x="${e1(x - r)}" y="${e1(y - r)}" width="${e1(2 * r)}" height="${e1(2 * r)}" fill="${f === DOT.p ? '#dbe7f3' : f}" stroke="#fff" stroke-width="1.5" data-d1="${id || ''}"/>` : `<circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(r)}" fill="${f}" stroke="rgba(0,0,0,.35)" stroke-width="1.5" data-d1="${id || ''}"/>`;
   }
   ARR.scene = (D, w, h) => {
-    w = Math.max(240, w || 640); h = Math.max(150, h || 300);
+    w = Math.max(240, w || 640); h = Math.max(D.low ? 70 : 150, h || 300);
     if (ARR.looks && ARR.looks[D.look]) return ARR.looks[D.look](D, w, h);      // a look from another file (grid.js: 'poly')
     if (D.look === 'box') return boxScene(D, w, h);
     if (D.look === 'plates') return plateScene(D, w, h);
@@ -294,7 +295,7 @@
     void allW;
     const cx = j => x0 + (j + 0.5) * cell + (sp && j >= sp ? gap : 0), cy = i => y0 + (i + 0.5) * cell + (sr && i >= sr ? gap : 0), r = tiles ? cell / 2 : cell * 0.4;
     const show = D.show == null ? R : D.show, fil = D.fill == null ? C : D.fill, lit = D.lit == null ? null : D.lit;
-    const hue = (i, j) => lit != null && (ax ? j : i) >= lit ? 'p' : D.col === 'row' ? (i % 2 ? 'g' : 'o') : D.col === 'colm' ? (j % 2 ? 'g' : 'o') : D.col === 'split' ? ((sp ? j >= sp : i >= sr) ? 'g' : 'o') : 'o';
+    const hue = (i, j) => D.on ? (D.on[ax ? j : i] ? 'o' : 'p') : lit != null && (ax ? j : i) >= lit ? 'p' : D.col === 'row' ? (i % 2 ? 'g' : 'o') : D.col === 'colm' ? (j % 2 ? 'g' : 'o') : D.col === 'split' ? ((sp ? j >= sp : i >= sr) ? 'g' : 'o') : 'o';
     let g = '', n = 0; const crossed = D.x ? R * C - D.x : Infinity;
     if (tiles && !D.nob) g += `<g data-m="edge" pointer-events="none">${(sp ? [[0, sp], [sp, C]] : [[0, C]]).map(([a, b]) => (sr ? [[0, sr], [sr, R]] : [[0, R]]).map(([p, q]) => `<rect x="${e1(cx(a) - cell / 2 - 2)}" y="${e1(cy(p) - cell / 2 - 2)}" width="${e1((b - a) * cell + 4)}" height="${e1((q - p) * cell + 4)}" fill="none" stroke="#1d2733" stroke-width="4"/>`).join('')).join('')}</g>`;
     if (mp) g += `<rect data-m="mat" x="${e1(x0 - mp)}" y="${e1(y0 - mp)}" width="${e1(aw + 2 * mp)}" height="${e1(ah + 2 * mp)}" rx="16" fill="#f7f5f1" stroke="#e5ded1" stroke-width="2" pointer-events="none"/>`;
@@ -303,7 +304,7 @@
       if (i >= show && !D.ghost) continue;
       g += `<g data-r="${i}">`;
       const seg = [0, 1].map(() => []);
-      for (let j = 0; j < C; j++) { n = i * C + j; if (j >= fil && !D.ghost) continue; seg[sp && j >= sp ? 1 : 0].push(dotAt(cx(j), cy(i), r, i >= show || j >= fil ? '-' : hue(i, j), tiles, i + '_' + j) + (D.dt && cell > 20 ? `<text data-m="dt" x="${e1(cx(j))}" y="${e1(cy(i) + 1)}" text-anchor="middle" dominant-baseline="central" font-size="${e1(Math.min(24, cell * 0.72 / (0.6 * D.dt.length)))}" font-weight="800" fill="#fff" pointer-events="none">${esc(D.dt)}</text>` : '') + (n >= crossed ? `<path data-m="x${n - crossed}" d="M${e1(cx(j) - r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) + r * 0.8)} ${e1(cy(i) + r * 0.8)} M${e1(cx(j) + r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) - r * 0.8)} ${e1(cy(i) + r * 0.8)}" fill="none" stroke="#1d2733" stroke-width="${e1(Math.max(2.5, cell * 0.09))}" stroke-linecap="round"/>` : '')); }
+      for (let j = 0; j < C; j++) { n = i * C + j; if (j >= (D.gs ? D.gs[i] : fil) && !D.ghost) continue; seg[sp && j >= sp ? 1 : 0].push(dotAt(cx(j), cy(i), r, i >= show || j >= fil ? '-' : hue(i, j), tiles, i + '_' + j) + (D.dt && cell > 20 ? `<text data-m="dt" x="${e1(cx(j))}" y="${e1(cy(i) + 1)}" text-anchor="middle" dominant-baseline="central" font-size="${e1(Math.min(24, cell * 0.72 / (0.6 * D.dt.length)))}" font-weight="800" fill="#fff" pointer-events="none">${esc(D.dt)}</text>` : '') + (n >= crossed ? `<path data-m="x${n - crossed}" d="M${e1(cx(j) - r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) + r * 0.8)} ${e1(cy(i) + r * 0.8)} M${e1(cx(j) + r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) - r * 0.8)} ${e1(cy(i) + r * 0.8)}" fill="none" stroke="#1d2733" stroke-width="${e1(Math.max(2.5, cell * 0.09))}" stroke-linecap="round"/>` : '')); }
       g += `<g data-part="0">${seg[0].join('')}</g>` + (sp ? `<g data-part="1">${seg[1].join('')}</g>` : '') + '</g>';
     }
     const yb = y0 + ah + mp + ((exR || addR) ? 10 : 0);
@@ -312,7 +313,7 @@
     if (D.add) for (let k = 0; k < D.add; k++) g += `<g data-m="ad${k}">${dotAt(cx(k % C), yb + (Math.floor(k / C) + 0.5) * cell, r, 'g', tiles, 'a' + k)}</g>`;
     if (D.ex && D.exl) g += chip('exl', exX + D.ex * cell + 12, yb + cell / 2, D.exl, exF, 'n', { a: 'start' });
     // the labels: a bracket along the side they count
-    if (D.rl) { const bx = x0 - 13 - mp, a = y0 + 2, b = y0 + ah - 2; g += `<path data-m="rb" d="M${e1(bx + 6)} ${e1(a)} H${e1(bx)} V${e1(b)} H${e1(bx + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('rl', bx - 8, (a + b) / 2, D.rl.t, fs, D.rl.k, { a: 'end' }); }
+    if (D.rl) { const bx = x0 - 13 - mp, a = y0 + 2, b = y0 + ah - 2; g += (D.nobr ? '' : `<path data-m="rb" d="M${e1(bx + 6)} ${e1(a)} H${e1(bx)} V${e1(b)} H${e1(bx + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>`) + chip('rl', bx - 8, (a + b) / 2, D.rl.t, fs, D.rl.k, { a: 'end' }); }
     if (D.cl) { const by = y0 - 12 - mp, a = x0 + 2, b = x0 + aw - 2, cw = chipW(D.cl.t, fs, D.cl.k); g += `<path data-m="cb" d="M${e1(a)} ${e1(by + 6)} V${e1(by)} H${e1(b)} V${e1(by + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('cl', clamp((a + b) / 2, cw / 2 + 4, w - cw / 2 - 4), by - 8 - fs * 0.67, D.cl.t, fs, D.cl.k); }
     if (D.tot) D.tot.forEach((t, i) => { if (!t) return; const f = ax ? Math.min(tf, Math.max(14, cell * 0.5)) : Math.min(tf, Math.max(14, cell * 0.66)), tk = cell < 21 && t.k === 'n' ? 't' : t.k; g += ax ? chip('tot' + i, cx(i), y0 + ah + mp + 8 + tf * 0.67, t.t, f, tk) : chip('tot' + i, x0 + aw + mp + 14 + (tk === 't' ? 5 : 0), cy(i), t.t, f, tk, { a: 'start' }); });
     if (facts.length) {
@@ -323,9 +324,7 @@
         facts.forEach((p, i) => { if (p) g += chip('pt' + i, m[i] + sh, y0 + ah + mp + totB + 12 + fs * 0.67, p.t, fs, p.k); }); }
     }
     if (D.cap) g += chip('cap', clamp(x0 + aw / 2, chipW(D.cap.t, fs, D.cap.k) / 2 + 4, w - chipW(D.cap.t, fs, D.cap.k) / 2 - 4), yb + (exR + addR) * cell + totB + fb + 10 + fs * 0.67, D.cap.t, fs, D.cap.k);
-    if (D.pile) { /* the counters to share, loose, on the tracks' right */
-      const N = D.pile, pw = w - (x0 + aw) - 24, k = Math.ceil(Math.sqrt(N * pw / Math.max(40, ah))) || 1; void k; }
-    return { svg: g, W: w, H: h };
+    return { svg: g, W: w, H: h, G: { x0, y0, aw, ah, cell, mp, gap, fs, at: i => ({ x: x0 - 4, y: cy(i) - cell / 2, w: aw + 8, h: cell }), col: j => ({ x: cx(j) - cell / 2, y: y0 - 4, w: cell, h: ah + 8 }) } };
   };
   // equal groups: R plates with C counters on each, the running total under each plate
   function plateScene(D, w, h) {
@@ -335,12 +334,13 @@
     if (!best) best = { c: n0, q: 1, d: 12 };
     const { c, q, d } = best, pw = Math.max(d, tot ? Math.min((w - 12 - 2 * mp - (c - 1) * gx) / c, chipW(String(R * C), fs, 'a')) : 0), ds = Math.min((d - 18) / (Math.hypot(cols - 1, rows - 1) + 0.95), d * 0.42, 54), allH = q * (d + under) + (q - 1) * 8, y0 = 6 + headH + mp + Math.max(0, (H - allH) / 2), mw = Math.min(c, n0) * (pw + gx) - gx + 2 * mp;
     // the soft mat the plates sit on, with room around them (as on the array: Tim, 22 Dec)
-    let g = `<rect data-m="mat" x="${e1(w / 2 - mw / 2)}" y="${e1(y0 - mp)}" width="${e1(mw)}" height="${e1(allH + 2 * mp - (under ? 4 : 0))}" rx="22" fill="#f7f5f1" stroke="#e5ded1" stroke-width="2" pointer-events="none"/>` + (D.head ? chip('head', w / 2, y0 - mp - 6 - fs * 0.67, D.head.t, fs, D.head.k) : ''); const show = D.show == null ? R : D.show, fil = D.fill == null ? C : D.fill;
+    let g = `<rect data-m="mat" x="${e1(w / 2 - mw / 2)}" y="${e1(y0 - mp)}" width="${e1(mw)}" height="${e1(allH + 2 * mp - (under ? 4 : 0))}" rx="22" fill="#f7f5f1" stroke="#e5ded1" stroke-width="2" pointer-events="none"/>` + (D.head ? chip('head', w / 2, y0 - mp - 6 - fs * 0.67, D.head.t, fs, D.head.k) : ''); const show = D.show == null ? R : D.show, fil = D.fill == null ? C : D.fill, PL = [];
     for (let i = 0; i < n0; i++) {
       const ln = Math.floor(i / c), inL = Math.min(c, n0 - ln * c), x = w / 2 + (i % c - (inL - 1) / 2) * (pw + gx), y = y0 + ln * (d + under + 8) + d / 2, ex = i >= R;
+      if (!ex) PL[i] = { x: x - d / 2, y: y - d / 2, w: d, h: d, rd: 1 };
       if (!ex && i >= show && !D.trk) continue;
-      const hu = ex ? 'x' : D.lit != null && i >= D.lit ? 'p' : D.col === 'row' ? (i % 2 ? 'g' : 'o') : 'o', nn = ex ? D.ex : i < show ? (D.gs ? D.gs[i] : Math.min(C, fil)) : 0, sc = Math.max(1, Math.ceil(Math.sqrt(nn))), sr = Math.ceil(nn / sc);
-      if (!ex) g += `<g data-m="trk${i}" pointer-events="none"><circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(d / 2 - 2)}" fill="#fff" stroke="${hu === 'g' ? '#1e8a4c' : hu === 'p' ? '#b9afa2' : '#e07a1f'}" stroke-width="4"/><circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(Math.max(1, d / 2 - 9))}" fill="none" stroke="#e5ded1" stroke-width="2"/></g>`;
+      const hu = D.dc && !ex ? D.dc : ex ? 'x' : D.on ? (D.on[i] ? 'o' : 'p') : D.lit != null && i >= D.lit ? 'p' : D.col === 'row' ? (i % 2 ? 'g' : 'o') : 'o', nn = ex ? D.ex : i < show ? (D.gs ? D.gs[i] : Math.min(C, fil)) : 0, sc = Math.max(1, Math.ceil(Math.sqrt(nn))), sr = Math.ceil(nn / sc);
+      if (!ex) g += `<g data-m="trk${i}" pointer-events="none"><circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(d / 2 - 2)}" fill="#fff" stroke="${D.dc ? '#7d8aa0' : hu === 'g' ? '#1e8a4c' : hu === 'p' ? '#b9afa2' : '#e07a1f'}" stroke-width="4"/><circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(Math.max(1, d / 2 - 9))}" fill="none" stroke="#e5ded1" stroke-width="2"/></g>`;
       g += `<g data-${ex ? 'm="exg"' : `r="${i}"`}><g data-part="0">`;
       const tx = D.txt ? D.txt : big ? n0f(nn) : null;
       if (tx && !ex) g += nn ? chip('bn' + i, x, y, tx, Math.min(fs * 1.5, (d - 22) / (twd(tx, 1) + 0.1)), 't') : '';
@@ -350,7 +350,7 @@
       const t = !ex && D.tot && D.tot[i]; if (t) g += chip('tot' + i, x, ty, t.t, Math.min(fs, (pw + gx - 6) / (twd(t.t, 1) + 0.7)), t.k);
     }
     if (D.cap) g += chip('cap', w / 2, h - 6 - fs * 0.67, D.cap.t, fs, D.cap.k);
-    return { svg: g, W: w, H: h };
+    return { svg: g, W: w, H: h, G: { fs, plate: 1, at: i => PL[i] } };
   }
   const n0f = x => String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
   /* the area model: xs, ys: the sides' parts; xl, yl: their labels { t, k }; cells[i][j]: { t, k } or null; top / side: the
@@ -407,12 +407,90 @@
   ARR.kit = { HUE, chip, chipW };
   // draw the step's picture in a tool's box; true when it did (the tool's own drawing is for Try it)
   ARR.draw = (ctx, label) => {
-    const D = ctx.s.D; if (!D || ctx.mode !== 'show') return false;
+    if (ctx.tr && ctx.s.T) return ARR.hand(ctx, label);
+    const D = ctx.s.D || (ctx.tr && ctx.dplan && ctx.dplan.steps.D0); if (!D || ctx.mode !== 'show') return false;
     const rm = ctx.room(), S = ARR.scene(D, rm.w, rm.h - 4);
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${e1(S.W)} ${e1(S.H)}" xmlns="${NS}" role="img" aria-label="${esc(label || 'Show me picture')}" data-scene="1">${S.svg}</svg>`;
     size(ctx, S.W, S.H); return true;
   };
   ARR.words1 = ctx => [...(ctx.svg() ? ctx.svg().querySelectorAll('text') : [])].map(t => t.textContent);
+  /* ---------------------------------------------------------------- Try it: the student makes the picture (tk.js step.try, move).
+     The step's D is drawn with one thing to touch (blue dashes). S.T is what the student has done:
+       rows   tap + to add a row (or a plate) of C; to: how many rows the words give, or of: use this many counters in all
+       deal   one to each: tap a row (or plate) to put 1 in; more than 15 counters: tap the counters, 1 goes to each
+       color  tap the parts to color them; to: how many
+       cut    drag the cut (or tap) between two columns (rows); to: where
+       look   a box on the card; the picture is D as it is, ring: the row it asks about
+     The arrow takes the last one back. ARR.try.rows(D, ask, o) and so on give the step's try. */
+  const bare = D => { const c = Object.assign({}, D), y = t => t && t.k === 'y' ? t : null; if (D.look === 'poly' && D.S) return Object.assign({}, D, { S: D.S.map(q => Object.assign({}, q, { el: (q.el || []).map(y), hh: null, tot: null, cap: y(q.cap), part: null })) }); if (D.look && !['dots', 'tiles', 'plates'].includes(D.look)) return D; ['rl', 'cl', 'cap', 'head'].forEach(k => { if (c[k]) c[k] = y(c[k]); }); c.tot = null; c.parts = null; if (!D.on) c.lit = null; return c; };
+  const TAP = { fill: 'rgba(24,87,184,.12)', st: '#1857b8' };
+  const zone = (id, b, txt, o) => { o = o || {}; const hw = Math.max(48, b.w), hh = Math.max(48, b.h), x = b.x + b.w / 2, y = b.y + b.h / 2;
+    return `<g data-hand="${id}" role="button" tabindex="0" aria-label="${esc(o.label || txt || 'Tap')}" style="cursor:pointer;outline:none;touch-action:manipulation">` +
+      `<rect x="${e1(x - hw / 2)}" y="${e1(o.low ? b.y : y - hh / 2)}" width="${e1(hw)}" height="${e1(hh)}" fill="transparent"/>` +
+      `<rect x="${e1(b.x + 1.5)}" y="${e1(b.y + 1.5)}" width="${e1(b.w - 3)}" height="${e1(b.h - 3)}" rx="${e1(b.rd ? b.w / 2 : Math.min(14, b.h / 2))}" fill="${o.clear ? 'transparent' : TAP.fill}" stroke="${TAP.st}" stroke-width="3" stroke-dasharray="9 6"/>` +
+      (txt ? `<text x="${e1(x)}" y="${e1(y + 1)}" text-anchor="middle" dominant-baseline="central" font-size="${e1(Math.min(o.f || 44, b.h * 0.95))}" font-weight="800" fill="${TAP.st}" pointer-events="none">${esc(txt)}</text>` : '') + '</g>'; };
+  ARR.hand = (ctx, label) => {
+    const S = ctx.s, T = S.T, D = Object.assign({}, S.D), rm = ctx.room(), W = rm.w, H = rm.h - 4, back = T.m === 'rows' && T.n > T.from || T.m === 'deal' && T.h.length;
+    const side = T.m === 'rows' && !T.of ? 60 : 0, N = T.m === 'deal' ? T.N - T.h.length : T.of ? T.of - T.n * T.C : 0, pile = T.m === 'deal' || T.of, ph = pile ? clamp(H * 0.2, 50, 92) : 0; D.low = 1;
+    if (T.m === 'rows') { D.show = T.n; D.trk = 0; D.ex = 0; D.exl = null; D.tot = null; D.cap = null; D.nobr = 1; D.R = T.max; if (D.rl && D.rl.k !== 'y') D.rl = null; if (D.head && D.head.k !== 'y') D.head = null; }
+    if (T.m === 'deal') { const g = Array(T.R).fill(0); T.h.forEach(i => { g[i]++; }); T.g = g; D.gs = g; D.trk = 1; D.show = T.R; D.fill = null; D.C = Math.max(T.C + 1, ...g); D.cap = null; D.cl = null; D.ex = 0; D.exl = null; D.tot = null; D.nobr = 1; if (D.head && D.head.k !== 'y') D.head = null; }
+    if (T.m === 'color') { D.on = T.on; D.lit = null; D.tot = null; if (D.cap && D.cap.k !== 'y') D.cap = null; }
+    if (T.m === 'cut') { D.sp = T.ax === 'r' ? 0 : T.at; D.sr = T.ax === 'r' ? T.at : 0; D.col = 'split'; D.join = 1; D.parts = null; const p = T.ax === 'r' ? [[T.at, D.C], [D.R - T.at, D.C]] : [[D.R, T.at], [D.R, D.C - T.at]]; D.cap = { t: p.map(q => q.join(' × ')).join('  and  '), k: 'n' }; }
+    const sc = ARR.scene(D, W - 2 * side, H - ph), G = sc.G || {}; let g = `<g transform="translate(${side} 0)">${sc.svg}`;
+    if (T.m === 'rows' && T.n < T.max && !(T.of && N < T.C)) { const b = G.at(T.n); g += zone('add', b, '+', { low: 1, label: 'Add 1' }); }
+    if (T.m === 'deal' && !T.all && N > 0) for (let i = 0; i < T.R; i++) g += zone('to' + i, G.at(i), '', { clear: 1, label: `Put 1 in number ${i + 1}` });
+    if (T.m === 'color') for (let i = 0; i < T.on.length; i++) g += zone('on' + i, D.ax === 'c' ? G.col(i) : G.at(i), '', { clear: 1, label: `Part ${i + 1}` });
+    if (T.m === 'look' && T.ring != null && G.at) { const b = D.ax === 'c' ? G.col(T.ring) : G.at(T.ring); g += `<rect x="${e1(b.x)}" y="${e1(b.y)}" width="${e1(b.w)}" height="${e1(b.h)}" rx="${e1(b.rd ? b.w / 2 : 14)}" fill="none" stroke="${TAP.st}" stroke-width="3.5" stroke-dasharray="9 6" pointer-events="none"/>`; }
+    if (T.m === 'cut') { const v = T.ax !== 'r', p = (v ? G.x0 : G.y0) + T.at * G.cell; T.geo = [v ? G.x0 + side : G.y0, G.cell];
+      const a = v ? [p, G.y0 - G.mp - 2, p, G.y0 + G.ah + G.mp + 2] : [G.x0 - G.mp - 2, p, G.x0 + G.aw + G.mp + 2, p], hx = v ? p : a[2] + 4, hy = v ? G.y0 + G.ah / 2 : p;
+      g += `<rect data-hand="cut" x="${e1(G.x0 - 20)}" y="${e1(G.y0 - 20)}" width="${e1(G.aw + 40)}" height="${e1(G.ah + 40)}" fill="transparent" style="cursor:pointer;touch-action:none"/><line x1="${e1(a[0])}" y1="${e1(a[1])}" x2="${e1(a[2])}" y2="${e1(a[3])}" stroke="${TAP.st}" stroke-width="5" stroke-dasharray="10 7" pointer-events="none"/>` +
+        `<g data-hand="cut" style="cursor:${v ? 'ew' : 'ns'}-resize;touch-action:none"><circle cx="${e1(hx)}" cy="${e1(hy)}" r="26" fill="#e3eefc" stroke="${TAP.st}" stroke-width="3" stroke-dasharray="7 5"/><path d="${v ? `M${e1(hx - 6)} ${e1(hy - 8)} l-8 8 l8 8 M${e1(hx + 6)} ${e1(hy - 8)} l8 8 l-8 8` : `M${e1(hx - 8)} ${e1(hy - 6)} l8 -8 l8 8 M${e1(hx - 8)} ${e1(hy + 6)} l8 8 l8 -8`}" fill="none" stroke="${TAP.st}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`; }
+    g += '</g>';
+    if (pile) {      // the counters that are not used yet
+      const y = H - ph, fs = clamp(Math.min(W / 26, ph / 3), 18, 26), tx = `${n0f(N)} left`, tw = chipW(tx, fs, 'n'), bw = Math.min(W - 2 * 66, 720), bx = (W - bw) / 2, pw = bw - tw - 34, k0 = Math.min(T.N || T.of, 60);
+      let cs = 0, per = 1; for (let q = 1; q <= 5; q++) { const p = Math.ceil(k0 / q), c = Math.min(pw / p, (ph - 18) / q, 32); if (c > cs) { cs = c; per = p; } }
+      const all = T.m === 'deal' && T.all && N >= T.R;
+      g += `<rect x="${e1(bx)}" y="${e1(y + 2)}" width="${e1(bw)}" height="${e1(ph - 4)}" rx="16" fill="#fff" stroke="#e5ded1" stroke-width="2"/>` + chip('left', bx + bw - tw / 2 - 12, y + ph / 2, tx, fs, 'n');
+      const rows = Math.ceil(k0 / per), nn = Math.min(N, 60); for (let i = 0; i < nn; i++) g += dotAt(bx + 14 + (i % per + 0.5) * cs, y + ph / 2 + (Math.floor(i / per) - (rows - 1) / 2) * cs, cs * 0.4, D.dc || 'x', false, '');
+      if (all) g += zone('all', { x: bx, y: y + 2, w: bw, h: ph - 4 }, '', { clear: 1, label: 'Put 1 in each' });
+    }
+    if (back) g += `<g data-hand="back" role="button" tabindex="0" aria-label="Take 1 back" style="cursor:pointer;outline:none;touch-action:manipulation"><circle cx="${e1(W - 32)}" cy="${e1(pile ? H - ph / 2 : 34)}" r="26" fill="#fff" stroke="${TAP.st}" stroke-width="2.5"/><g transform="translate(${e1(W - 46)} ${e1((pile ? H - ph / 2 : 34) - 14)}) scale(1.17)" fill="none" stroke="${TAP.st}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></g></g>`;
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${e1(W)} ${e1(H)}" xmlns="${NS}" role="group" aria-label="${esc(label || 'Your picture')}" data-scene="1" data-try="${T.m}">${g}</svg>`;
+    size(ctx, W, H); const svg = ctx.svg();
+    if (T.m === 'slide') {      // drag the cut part to the dashed place
+      const a = svg.querySelector('[data-m^="pa"]'), bw = a && a.getBBox ? a.getBBox().width : 0; T.px = T.dx * bw / T.w;
+      if (a) { const q = a.cloneNode(true); q.removeAttribute('data-m'); [q, ...q.querySelectorAll('*')].forEach(e => { if (e.tagName === 'g') return; e.setAttribute('fill', 'none'); e.setAttribute('stroke', TAP.st); e.setAttribute('stroke-width', 3.5); e.setAttribute('stroke-dasharray', '9 6'); }); a.before(q); a.parentNode.appendChild(a); const bb = q.getBBox(), hit = document.createElementNS(NS, 'rect'), P = Math.max(0, (52 - Math.min(bb.width, bb.height)) / 2); Object.entries({ x: bb.x - P, y: bb.y - P, width: bb.width + 2 * P, height: bb.height + 2 * P, fill: 'transparent' }).forEach(([k, v]) => hit.setAttribute(k, v)); a.appendChild(hit); a.querySelectorAll('path').forEach(e => { e.setAttribute('stroke', TAP.st); e.setAttribute('stroke-width', 4); e.setAttribute('stroke-dasharray', '9 6'); }); a.dataset.hand = 'slide'; a.style.cursor = 'grab'; a.style.touchAction = 'none'; a.setAttribute('transform', `translate(${e1((1 - T.x) * T.px)} 0)`); }
+    }
+    const go = id => { const f = () => { const t = ctx.s.T; if (id === 'add') t.n++; else if (id === 'back') { if (t.m === 'rows') t.n--; else t.h.splice(-(t.all ? t.R : 1)); } else if (id === 'all') for (let i = 0; i < t.R; i++) t.h.push(i); else if (/^to/.test(id)) t.h.push(+id.slice(2)); else if (/^on/.test(id)) t.on[+id.slice(2)] = !t.on[+id.slice(2)]; };
+      ctx.act(f); const n = ctx.svg() && ctx.svg().querySelector(`[data-hand="${id}"]`); if (n) try { n.focus({ preventScroll: true }); } catch (e) { /* */ } };
+    const id = e => { const h = e.target.closest && e.target.closest('[data-hand]'); return h ? h.dataset.hand : null; };
+    ['pointerup', 'pointercancel', 'dblclick', 'touchstart'].forEach(k => svg.addEventListener(k, e => e.stopPropagation(), { passive: true }));
+    svg.addEventListener('click', e => e.stopPropagation());      // a tap acts as the finger lands: the picture may be drawn again before it lifts
+    svg.addEventListener('keydown', e => { const h = id(e); if (h && h !== 'cut' && h !== 'slide' && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); go(h); } });
+    svg.addEventListener('pointerdown', e => { e.stopPropagation(); const h0 = id(e); if (!e.button && h0 && h0 !== 'cut' && h0 !== 'slide') { e.preventDefault(); return go(h0); } if (e.button || !/^(cut|slide)$/.test(id(e))) return; e.preventDefault(); ctx.save();
+      if (id(e) === 'slide') { const x0 = svgPt(ctx.svg(), e)[0], f = ctx.s.T.x, go2 = ev => { const t = ctx.s.T, a = ctx.svg().querySelector('[data-hand="slide"]'); t.x = clamp(f - (svgPt(ctx.svg(), ev)[0] - x0) / t.px, 0, 1); if (a) a.setAttribute('transform', `translate(${e1((1 - t.x) * t.px)} 0)`); }, end = () => { removeEventListener('pointermove', go2); removeEventListener('pointerup', end); removeEventListener('pointercancel', end); const t = ctx.s.T; if (!t) return; if (t.x > 0.85) t.x = 1; if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; } ctx.draw(); }; addEventListener('pointermove', go2); addEventListener('pointerup', end); addEventListener('pointercancel', end); return; }
+      const put = ev => { const t = ctx.s.T, n = t.ax === 'r' ? ctx.s.D.R : ctx.s.D.C, p = svgPt(ctx.svg(), ev), at = clamp(Math.round((p[t.ax === 'r' ? 1 : 0] - t.geo[0]) / t.geo[1]), 1, n - 1); if (at !== t.at) { t.at = at; ctx.draw(); } };
+      const up = () => { if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; ctx.draw(); } removeEventListener('pointermove', put); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); }; addEventListener('pointermove', put); addEventListener('pointerup', up); addEventListener('pointercancel', up); put(e); });
+    return true;
+  };
+  const NM = D => D.nm ? [D.nm, D.nm + 's'] : D.look === 'plates' ? ['group', 'groups'] : ['row', 'rows'], cntW = (n, w) => `${n} ${n === 1 ? w[0] : w[1]}`;
+  ARR.try = {
+    // to: the rows the words give; of: counters in all (make rows until they are used)
+    rows: (D, ask, o) => { o = o || {}; const w = NM(D), R = D.R, C = D.C; if (R < 2 || R > 12 || (o.from || 0) >= R) return undefined;
+      return { move: true, ask, start: S => { S.D = D; S.T = { m: 'rows', n: o.from || 0, from: o.from || 0, C, max: R + 1, of: o.of || 0 }; },
+        check: S => { const n = S.T.n; if (n === R) return true; if (!n) return 'Tap the + first.'; if (o.of) return `${n0f(o.of - n * C)} are left. Can you make 1 more ${w[0]}?`; return `You have ${cntW(n, w)}.${o.hint ? ' ' + o.hint : ''}`; } }; },
+    deal: (D, ask, N, o) => { o = o || {}; const w = NM(D), R = D.R, all = N > 15; if (R < 2 || R > 10 || D.C > 20 || N > 200) return undefined;
+      return { once: !!o.once, move: true, ask: ask + (all ? ` Tap the counters: 1 goes in each ${w[0]}.` : ` Tap a ${w[0]} to put 1 in.`), start: S => { S.D = D; S.T = { m: 'deal', N, R, C: D.C, h: Array.from({ length: (o.from || 0) * R }, (_, i) => i % R), all }; },
+        check: S => { const T = S.T, g = Array(R).fill(0); T.h.forEach(i => { g[i]++; }); const l = N - T.h.length, eq = g.every(x => x === g[0]); if (o.once) return eq && g[0] === 1 ? true : !T.h.length ? (all ? 'Tap the counters.' : `Tap a ${w[0]}.`) : eq ? `Only 1 in each ${w[0]} for now.` : `Look at each ${w[0]}. Has every one got 1?`; if (eq && l < R) return true; if (!T.h.length) return all ? 'Tap the counters.' : `Tap a ${w[0]}.`; return eq || l >= R ? `${n0f(l)} are left. Put 1 more in each ${w[0]}.` : `The ${w[1]} are not equal. Look for the ${w[0]} with more.`; } }; },
+    color: (D, ask, to) => { const n = D.ax === 'c' ? D.C : D.R; if (n > 12) return undefined; return { to, move: true, ask, start: S => { S.D = D; S.T = { m: 'color', on: Array(n).fill(false) }; }, check: S => { const k = S.T.on.filter(Boolean).length; return k === to ? true : k ? `You colored ${k} ${k === 1 ? 'part' : 'parts'}.` : 'Tap a part to color it.'; } }; },
+    cut: (D, ask, to, ax) => { const n = ax === 'r' ? D.R : D.C, w = ax === 'r' ? ['row', 'rows'] : ['column', 'columns']; if (n < 3) return undefined; return { to, move: true, ask: ask + ' Drag the blue line.', start: S => { S.D = D; S.T = { m: 'cut', ax, at: to === 1 ? n - 1 : to === n - 1 && n > 3 ? 2 : 1 }; }, check: S => S.T.at === to || S.T.at === n - to ? (S.T.at === to ? true : `Put the ${to} first.`) : `Your parts are ${S.T.at} and ${n - S.T.at} ${w[1]}.` }; },
+    // the cut part D.part moves by dx (w: how wide it is) to its place in D
+    slide: (D, ask, dx, w) => ({ move: true, ask, start: S => { S.D = D; S.T = { m: 'slide', dx, w, x: 0 }; }, check: S => S.T.x > 0.9 ? true : 'Drag the green part to the dashed place.' }),
+    // a box on the card with its own picture
+    box: (D, ask, o) => { o = o || {}; return { move: true, ask, hint: o.hint, start: S => { S.D = D; S.T = { m: 'look', ring: o.ring }; } }; },
+  };
+  // "Count in 3s: 3, 6, [9], ?": the last ones before the end are the student's; the end is the next step
+  const countTry = (say, D, R, C) => { if (R < 3) return undefined; const n = R > 4 ? 2 : 1, a = R - 1 - n; return ARR.try.box(Object.assign({}, D, { tot: D.tot.map((t, i) => i >= a ? { t: '?', k: 'q' } : t) }), `${say} ${Array.from({ length: R }, (_, i) => i === R - 1 ? '…' : i >= a ? `[[${n0f((i + 1) * C)}]]` : n0f((i + 1) * C)).join(', ')}`, { ring: a, hint: `Start at ${n0f(a * C)}. Count ${n0f(C)} more.` }); };
   /* what moves in a step: [what, which, options] in order, over the END picture (AwsajMotion.seq)
        rows: the rows come in one at a time   deal: one to each row, again and again   count: a ring round each row as its total
        comes in   split: the parts slide apart   join: they slide together   in: labels fade in   draw: crosses draw   pop: come in one by one */
@@ -437,7 +515,7 @@
     return q.play();
   };
   // steps as the frame wants them: { say, D, mv } -> { say, run, anim }
-  ARR.steps = L => L.map(x => ({ say: x.say, D: x.D, run: S => { S.D = x.D; if (x.run) x.run(S); }, anim: x.mv ? c => ARR.anim(c, x.mv) : null }));
+  ARR.steps = L => { const out = L.map(x => ({ say: x.say, D: x.D, run: S => { S.D = x.D; if (x.run) x.run(S); }, anim: x.mv ? c => ARR.anim(c, x.mv) : null, try: x.try })); if (L[0] && L[0].D) out.D0 = bare(L[0].D); return out; };
   /* ---------------------------------------------------------------- the plans. ARR.plan(G, { look }) -> { kind, eq, steps } for a goal from ARR.goal:
      3 to 6 steps, one idea a step, the answer only in the last one, then a Why line and a Class echo. */
   const Y = x => `<span class="dm-y">${esc(String(x))}</span>`, O = x => `<span class="dm-o">${esc(String(x))}</span>`, GR = x => `<span class="dm-g">${esc(String(x))}</span>`, A = x => `<span class="dm-a">${esc(String(x))}</span>`, B = x => `<b>${esc(String(x))}</b>`;
@@ -461,7 +539,7 @@
   ARR.oneLine = eq => !eq ? eq : d => { const h = eq(d); if (/^<span style/.test(h)) return h; const n = h.replace(/<[^>]+>/g, '').length + (d ? 0 : 3); return n <= 8 ? h : `<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:${(Math.max(0.62, 1 - (n - 8) * 0.035)).toFixed(2)}em">${h}</span>`; };
   ARR.plan = (G, o) => {
     o = o || {}; const look = o.look || 'dots', W = NOUN(look), plate = look === 'plates';
-    let { R, C } = G; const T = R * C, L = [], add = (say, D, mv) => L.push({ say, D, mv });
+    let { R, C } = G; const T = R * C, L = [], add = (say, D, mv, tr) => L.push({ say, D, mv, try: tr }), TY = ARR.try, tap = ` Tap + to add a ${W.one}.`;
     const base = x => Object.assign({ look, R, C }, x), rl = (k, t) => ({ t: t || pl(R, W.one), k }), cl = (k, t) => ({ t: t || `${n0(C)} ${W.on}`, k });
     const U = G.unit ? ' square ' + ({ m: 'meters', cm: 'cm', in: 'inches', ft: 'feet', yd: 'yards' }[G.unit] || G.unit) : '';
     const list = (n, k, q) => Array.from({ length: n }, (_, i) => i === n - 1 && q ? '?' : n0((i + 1) * k)).join(', ');
@@ -490,13 +568,13 @@
     const before = () => (G.pre || []).forEach((q, i) => add(`${i ? 'Next' : 'First'}: ${n0(q.a)} ${SG[q.op]} ${n0(q.b)} = ${B(n0(q.r))}.`, base(Object.assign({ cap: { t: `${n0(q.a)} ${SG[q.op]} ${n0(q.b)} = ${n0(q.r)}`, k: 'y' }, show: plate ? R : R, lit: 0 }, {})), [['in', 'cap']]));
     // count the rows (or split) to get R × C; first: the words of the picture step; so: the end sum
     const product = (first, a, b, so) => {
-      if (first) add(first, base(lab), [['rows']]);
+      if (first) add(first, base(lab), [['rows']], R <= 10 && C <= 20 ? TY.rows(base(lab), (G.kind === 'mul' && !G.back && !G.pre.length || G.kind === 'rows' ? `Make ${Y(pl(R, W.one))} of ${Y(n0(C))}.` : first.replace(/^Double means/, 'Double: make').replace(/Build it back: /, '<br>Build it: ').replace(/ It makes a square\./, '').replace(/That is (\d)/, 'Make $1')) + tap) : undefined);
       const cnt = (C <= 5 || C === 10) && R <= 12 || R <= 3 && C <= 12, colc = !plate && !cnt && R <= 5 && C <= 12 && C > 5 && false;
       if (R === 1 || C === 1) {
         why = why || (R === 1 ? `1 ${W.one} of ${n0(C)} is ${n0(C)}.` : `1 in each ${W.one}: count the ${W.many}.`); echo = echo || `${B(n0(R))} times ${B(n0(C))} is ${B(n0(T))}.`;
         chainEnd(T, d => `${R === 1 ? `There is only 1 ${W.one}` : `Count the ${W.many}: ${n0(R)}`}.<br>${so(d)}`, d => base(Object.assign({}, lab, { col: 'row', tot: R > 12 || R === 1 ? null : tots(R, C, d ? 'a' : 'n') })), R > 12 || R === 1 ? [['light', 'dots']] : [['count']]);
       } else if (cnt || plate && R <= 12 && C <= 12) {
-        add(R === 2 ? `Count in ${n0(C)}s: ${n0(C)}, …` : `Count in ${n0(C)}s: ${list(R, C, true)}`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), [['count']]);
+        add(R === 2 ? `Count in ${n0(C)}s: ${n0(C)}, …` : `Count in ${n0(C)}s: ${list(R, C, true)}`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), [['count']], countTry(`Count in ${n0(C)}s:`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), R, C));
         why = why || `${pl(R, W.one)} with ${n0(C)} ${W.on}.`; echo = echo || `${B(n0(R))} ${W.many} of ${B(n0(C))} make ${B(n0(T))}.`;
         chainEnd(T, d => `${n0(T - C)} + ${n0(C)} = ${d ? A(n0(T)) : B(n0(T))}.<br>${so(d)}`, d => base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, d ? 'a' : 'n') })), [['count', '', { from: R - 1 }]]);
       } else if (plate) {
@@ -516,8 +594,8 @@
         const byR = !plate && R > 12 && C <= 12 || R > 10 && C <= 10 && C > 5, N = byR ? R : C, s = o.split && !byR && o.split < N ? o.split : N <= 10 ? 5 : N < 20 ? 10 : N % 10 ? N - N % 10 : 10, t = N - s, p = byR ? [s, C, t, C] : [R, s, R, t], x = p[0] * p[1], y = p[2] * p[3];
         const S = byR ? { sr: s } : { sp: s }, F = (i, v, k) => ({ t: `${n0(p[2 * i])} × ${n0(p[2 * i + 1])}` + (v ? ` = ${n0(i ? y : x)}` : ''), k });
         const lb = Object.assign({}, lab);
-        add(`Split the ${n0(N)} ${byR ? 'rows' : plate ? 'in each group' : 'columns'} into ${O(n0(s))} and ${GR(n0(t))}.`, base(Object.assign({}, lb, S, { col: 'split', parts: [F(0, 0, 'o'), F(1, 0, 'g')] })), [['split', '', { sr: s }], ['in', 'pt']]);
-        add(`${n0(p[0])} × ${n0(p[1])} = ${O(n0(x))}. ${n0(p[2])} × ${n0(p[3])} = ${GR(n0(y))}.`, base(Object.assign({}, lb, S, { col: 'split', parts: [F(0, 1, 'o'), F(1, 1, 'g')] })), [['in', 'pt0'], ['wait', 500], ['in', 'pt1']]);
+        add(`Split the ${n0(N)} ${byR ? 'rows' : plate ? 'in each group' : 'columns'} into ${O(n0(s))} and ${GR(n0(t))}.`, base(Object.assign({}, lb, S, { col: 'split', parts: [F(0, 0, 'o'), F(1, 0, 'g')] })), [['split', '', { sr: s }], ['in', 'pt']], TY.cut(base(lb), `Split the ${n0(N)} ${byR ? 'rows' : plate ? 'in each group' : 'columns'} into ${O(n0(s))} and ${GR(n0(t))}.`, s, byR ? 'r' : 'c'));
+        add(`${n0(p[0])} × ${n0(p[1])} = ${O(n0(x))}. ${n0(p[2])} × ${n0(p[3])} = ${GR(n0(y))}.`, base(Object.assign({}, lb, S, { col: 'split', parts: [F(0, 1, 'o'), F(1, 1, 'g')] })), [['in', 'pt0'], ['wait', 500], ['in', 'pt1']], { ask: `${n0(p[0])} × ${n0(p[1])} = [[${n0(x)}]]. ${n0(p[2])} × ${n0(p[3])} = [[${n0(y)}]].`, hint: `Count the orange ${W.it}s. Then count the green ones.` });
         why = why || `${n0(s)} and ${n0(t)} make ${n0(N)}, so no ${W.it} is missed.`; echo = echo || `${B(n0(x))} and ${B(n0(y))} make ${B(n0(T))}.`;
         chainEnd(T, d => `Add the parts: ${O(n0(x))} + ${GR(n0(y))} = ${d ? A(n0(T)) : B(n0(T))}.<br>${so(d)}`, d => base(Object.assign({}, lb, S, { join: 1, col: 'split', cap: { t: `${n0(x)} + ${n0(y)} = ${n0(T)}`, k: d ? 'a' : 'n' } })), [['in', 'cap']]);
       }
@@ -526,13 +604,13 @@
     const share = (N, rem, unk) => {              // N into R rows; unk: how the answer is said
       const q0 = plate ? { head: { t: `${n0(N)} in all`, k: 'y' } } : { rl: rl('y') };
       add(`Share ${Y(n0(N))} into ${Y(n0(R))} ${o.equal || 'equal'} ${W.many}.`, base(Object.assign({ trk: 1, fill: 0, show: R, cap: plate ? null : { t: `${n0(N)} to share`, k: 'y' } }, q0)), [['in', 'trk'], ['in', 'cap,head']]);
-      add(`Put 1 in each ${W.one}. Do it again until ${rem ? `you can't fill every ${W.one}` : `all ${n0(N)} are used`}.`, base(Object.assign({ trk: 1, ex: rem || 0, exl: rem ? 'left over' : null }, q0, plate ? {} : { cl: { t: `? ${W.on}`, k: 'q' } })), [['deal'], ['pop', 'ex'], ['in', plate ? 'none' : 'cl,cb']]);
+      add(`Put 1 in each ${W.one}. Do it again until ${rem ? `you can't fill every ${W.one}` : `all ${n0(N)} are used`}.`, base(Object.assign({ trk: 1, ex: rem || 0, exl: rem ? 'left over' : null }, q0, plate ? {} : { cl: { t: `? ${W.on}`, k: 'q' } })), [['deal'], ['pop', 'ex'], ['in', plate ? 'none' : 'cl,cb']], TY.deal(base(q0), rem ? `Share ${Y(n0(N))} equally until you can't fill every ${W.one}.` : `Share all ${Y(n0(N))} equally.`, N));
       return unk;
     };
     const group = (N, rem) => {
       const hd = plate ? { head: { t: `${n0(C)} in each group`, k: 'y' } } : { cl: cl('y') };
       add(`${Y(n0(N))} in all. Put ${Y(n0(C))} in each ${W.one}.`, base(Object.assign({ show: 1, cap: { t: `${n0(N)} in all`, k: 'y' } }, hd)), [['rows']]);
-      add(`Make ${W.many} of ${n0(C)}. Count to ${n0(N - rem)}: ${R <= 10 ? list(R, C) : `${n0(C)}, ${n0(2 * C)}, … ${n0(T)}`}.${rem ? ` ${n0(rem)} left over.` : ''}`, base(Object.assign({ col: 'row', tot: R <= 12 ? tots(R, C, 'n') : null, ex: rem || 0, exl: rem ? 'left over' : null }, hd)), R <= 12 ? [['rows', '', { from: 1 }], ['count'], ['pop', 'ex'], ['in', 'exl']] : [['rows', '', { from: 1 }], ['pop', 'ex']]);
+      add(`Make ${W.many} of ${n0(C)}. Count to ${n0(N - rem)}: ${R <= 10 ? list(R, C) : `${n0(C)}, ${n0(2 * C)}, … ${n0(T)}`}.${rem ? ` ${n0(rem)} left over.` : ''}`, base(Object.assign({ col: 'row', tot: R <= 12 ? tots(R, C, 'n') : null, ex: rem || 0, exl: rem ? 'left over' : null }, hd)), R <= 12 ? [['rows', '', { from: 1 }], ['count'], ['pop', 'ex'], ['in', 'exl']] : [['rows', '', { from: 1 }], ['pop', 'ex']], TY.rows(base(hd), `Make ${W.many} of ${Y(n0(C))} until ${rem ? 'you can\'t make 1 more' : `all ${Y(n0(N))} are used`}.${tap}`, { from: 1, of: N }));
     };
     switch (G.kind) {
       case 'div': case 'miss': {
@@ -568,22 +646,22 @@
         if (G.kind === 'whole') {
           const pt = n * q; add(`${FR2(n, d)} is ${Y(n0(pt))}. That is ${pl(n, 'part')}.`, D({ show: r ? n : R, lit: n, trk: 1, cap: { t: `${F} is ${n0(pt)}`, k: 'y' }, fill: r ? null : n }), [['light', 'dots'], ['in', 'cap']]);
           if (n > 1) add(`Find 1 part: ${n0(pt)} ÷ ${n} = ${O(n0(q))}.`, D({ lit: 1, show: r ? n : R, trk: 1, fill: r ? null : n, cap: { t: `${f1} is ${n0(q)}`, k: 'o' } }), [['light', 'lit'], ['in', 'cap']]);
-          add(`The whole has ${d} parts. Draw all ${d}, with ${O(n0(q))} in each.`, D({ col: r ? 'row' : 'colm', trk: r && !plate ? 1 : 0, tot: tots(d, q, 'q') }), [['rows'], ['count', '', { ax }]]);
+          add(`The whole has ${d} parts. Draw all ${d}, with ${O(n0(q))} in each.`, D({ col: r ? 'row' : 'colm', trk: r && !plate ? 1 : 0, tot: tots(d, q, 'q') }), [['rows'], ['count', '', { ax }]], r ? TY.rows(D({ col: 'row' }), `The whole has ${Y(d)} parts. Make all ${Y(d)}, with ${O(n0(q))} in each.${tap}`, { from: n }) : undefined);
           eq = d1 => `<b>${F} of</b> ${TK.EQ.a(n0(T), d1)}<span class="eq-op">=</span>${TK.EQ.g(n0(pt))}`; why = `${d} equal parts of ${n0(q)} make the whole.`; echo = `${B(d)} parts of ${B(n0(q))} make ${B(n0(T))}.`;
           chainEnd(T, () => `${d} × ${n0(q)} = ${A(n0(T))}.<br>The whole is ${A(n0(T))}.`, () => D({ col: r ? 'row' : 'colm', tot: tots(d, q, 'a') }), [['count', '', { ax, from: d - 1 }]]); break;
         }
         if (G.pct) eq = d1 => `${TK.EQ.g(G.pct + '%')}<b>of</b> ${TK.EQ.g(n0(T))}<span class="eq-op">=</span>${TK.EQ.a(n0(n * q), d1)}`;
         const pc = G.pct ? `${Y(G.pct + '%')} is ${F}. ` : '';
-        add(`${pc}${Y(n0(T))} in all. Make ${Y(d)} equal parts.`, D({ lit: 0, trk: r && !plate ? 1 : 0, cap: { t: `${n0(T)} in all`, k: 'y' }, rl: r && !plate ? { t: `${d} parts`, k: 'y' } : null, cl: !r ? { t: `${d} parts`, k: 'y' } : null }), [['rows'], ['in', 'rl,rb,cl,cb']]);
+        add(`${pc}${Y(n0(T))} in all. Make ${Y(d)} equal parts.`, D({ lit: 0, trk: r && !plate ? 1 : 0, cap: { t: `${n0(T)} in all`, k: 'y' }, rl: r && !plate ? { t: `${d} parts`, k: 'y' } : null, cl: !r ? { t: `${d} parts`, k: 'y' } : null }), [['rows'], ['in', 'rl,rb,cl,cb']], r && G.n === 1 ? TY.deal(D(plate ? { head: { t: `${d} equal parts`, k: 'y' } } : { rl: { t: `${d} parts`, k: 'y' } }), `${pc}Share ${Y(n0(T))} into ${Y(d)} equal parts.`, T) : undefined);
         const lf = G.left, m = lf ? d - n : n, eq0 = G.pct && !lf ? eq : null; eq = eq0 ? eq0 : lf ? (d1 => `${TK.EQ.g(n0(T))}${TK.EQ.op('-')}<b>${F} of ${n0(T)}</b><span class="eq-op">=</span>${TK.EQ.a(n0(m * q), d1)}`) : (d1 => `<b>${F} of</b> ${TK.EQ.g(n0(T))}<span class="eq-op">=</span>${TK.EQ.a(n0(n * q), d1)}`);
         if (n === 1 && !lf) {
-          add(`${FR2(1, d)} is 1 part. ${n0(T)} ÷ ${d}: count 1 ${axw}.`, D({ lit: 1, trk: r && !plate ? 1 : 0, tot: [{ t: f1, k: 'o' }] }), [['light', 'lit'], ['in', 'tot']]);
+          add(`${FR2(1, d)} is 1 part. ${n0(T)} ÷ ${d}: count 1 ${axw}.`, D({ lit: 1, trk: r && !plate ? 1 : 0, tot: [{ t: f1, k: 'o' }] }), [['light', 'lit'], ['in', 'tot']], TY.color(D({}), `Color ${FR2(1, d)} of the ${W.it}s. Tap 1 part.`, 1));
           why = `${d} parts of ${n0(q)} make ${n0(T)}.`; echo = `One of ${B(d)} equal parts is ${B(n0(q))}.`;
           chainEnd(q, () => `1 part has ${A(n0(q))}.<br>So ${G.pct ? `${G.pct}%` : FR2(1, d)} of ${n0(T)} = ${A(n0(q))}.`, () => D({ lit: 1, trk: r && !plate ? 1 : 0, tot: [{ t: n0(q), k: 'a' }] }), [['count', '', { ax }]]); break;
         }
         add(`1 part: ${n0(T)} ÷ ${d} = ${O(n0(q))}.`, D({ lit: 1, trk: r && !plate ? 1 : 0, tot: [{ t: n0(q), k: 'o' }] }), [['light', 'lit'], ['in', 'tot']]);
-        if (lf) add(`${n} of the ${d} parts are used. ${pl(m, 'part')} left.`, D({ lit: m, trk: r && !plate ? 1 : 0, cap: { t: `${pl(m, 'part')} left`, k: 'o' } }), [['light', 'lit'], ['in', 'cap']]);
-        else add(`${FR2(n, d)} is ${n} parts. Color ${n} parts.`, D({ lit: n, trk: r && !plate ? 1 : 0, cap: { t: `${n} parts`, k: 'o' } }), [['light', 'lit'], ['in', 'cap']]);
+        if (lf) add(`${n} of the ${d} parts are used. ${pl(m, 'part')} left.`, D({ lit: m, trk: r && !plate ? 1 : 0, cap: { t: `${pl(m, 'part')} left`, k: 'o' } }), [['light', 'lit'], ['in', 'cap']], TY.box(D({ col: '' }), `${n} of the ${d} parts are used. [[${m}]] ${m === 1 ? 'part' : 'parts'} left.`, { hint: `Start with ${d} parts. Take away ${n}.` }));
+        else add(`${FR2(n, d)} is ${n} parts. Color ${n} parts.`, D({ lit: n, trk: r && !plate ? 1 : 0, cap: { t: `${n} parts`, k: 'o' } }), [['light', 'lit'], ['in', 'cap']], TY.color(D({}), `Color ${FR2(n, d)} of the ${W.it}s. Tap the parts.`, n));
         why = lf ? `${n}/${d} are used, so ${m}/${d} ${m === 1 ? 'is' : 'are'} left.` : `The bottom number makes ${d} parts. The top takes ${n}.`; echo = `${B(m)} ${m === 1 ? 'part' : 'parts'} of ${B(n0(q))} ${m === 1 ? 'is' : 'make'} ${B(n0(m * q))}.`;
         chainEnd(m * q, () => `${m} × ${n0(q)} = ${A(n0(m * q))}.<br>${lf ? `${A(n0(m * q))} left.` : `So ${G.pct ? `${G.pct}%` : FR2(n, d)} of ${n0(T)} = ${A(n0(m * q))}.`}`, () => D({ lit: m, trk: r && !plate ? 1 : 0, tot: tots(m, q, 'a') }), [['count', '', { ax }]]);
         break;
@@ -591,17 +669,17 @@
       case 'factor': {
         const k = G.a, N = G.N, rem = G.rem, yes = !rem; if (G.by === 'r') [R, C] = [G.b, k]; if (R > 12) return null;
         add(`Can ${Y(n0(N))} make full rows of ${Y(n0(k))}?`, base({ show: 1, cl: cl('y'), cap: { t: `${n0(N)} in all`, k: 'y' } }), [['rows']]);
-        add(`Count in ${n0(k)}s: ${list(R, k)}.${rem ? ` ${n0(rem)} left over.` : ''}`, base({ col: 'row', cl: cl('y'), tot: tots(R, k, 'n'), ex: rem, exl: rem ? `${n0(rem)} left over` : null }), [['rows', '', { from: 1 }], ['count'], ['pop', 'ex']]);
+        add(`Count in ${n0(k)}s: ${list(R, k)}.${rem ? ` ${n0(rem)} left over.` : ''}`, base({ col: 'row', cl: cl('y'), tot: tots(R, k, 'n'), ex: rem, exl: rem ? `${n0(rem)} left over` : null }), [['rows', '', { from: 1 }], ['count'], ['pop', 'ex']], TY.rows(base({ cl: cl('y') }), `Make rows of ${Y(n0(k))} until you can't make 1 more.${tap}`, { from: 1, of: N }));
         eq = d1 => `<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:.74em">${TK.EQ.g(n0(k))}<b>a factor of</b>${TK.EQ.g(n0(N))}<b>?</b>${TK.EQ.a(G.verdict, d1)}</span>`; why = yes ? `${n0(R)} × ${n0(k)} = ${n0(N)}. None left over.` : `A factor leaves none left over.`; echo = `${B(n0(k))} is ${yes ? '' : 'not '}a factor of ${B(n0(N))}.`;
         add(`${yes ? `${n0(R)} full rows, none left over` : `The rows are not full`}.<br>${A(G.verdict)}: ${n0(k)} is ${yes ? '' : 'not '}a factor of ${n0(N)}.` + TK.EQ.end(why, echo), base({ col: 'row', cl: cl('y'), rl: rl(yes ? 'a' : 'n'), ex: rem, exl: rem ? `${n0(rem)} left over` : null }), [['in', 'rl,rb']]);
         break;
       }
       case 'turn': {
         if (R === C) return null;
-        add(`${Y(pl(R, W.one))} of ${Y(n0(C))}.`, base(lab), [['rows']]);
-        if (R <= 12) add(`Count in ${n0(C)}s: ${R > 6 ? `${n0(C)}, ${n0(2 * C)}, … ?` : list(R, C, true)}`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), [['count']]);
+        add(`${Y(pl(R, W.one))} of ${Y(n0(C))}.`, base(lab), [['rows']], R <= 10 && C <= 20 ? TY.rows(base(lab), `Make ${Y(pl(R, W.one))} of ${Y(n0(C))}.${tap}`) : undefined);
+        if (R <= 12) { const Dt = base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })); add(`Count in ${n0(C)}s: ${R > 6 ? `${n0(C)}, ${n0(2 * C)}, … ?` : list(R, C, true)}`, Dt, [['count']], countTry(`Count in ${n0(C)}s:`, Dt, R, C)); }
         const r0 = R, c0 = C; [R, C] = [C, R];
-        add(`Turn it: ${pl(R, W.one)} of ${n0(C)}. No ${W.it}s added, none taken away.`, base({ rl: rl('g'), cl: cl('g'), col: 'row' }), [['cols'], ['in', 'rl,rb,cl,cb']]);
+        add(`Turn it: ${pl(R, W.one)} of ${n0(C)}. No ${W.it}s added, none taken away.`, base({ rl: rl('g'), cl: cl('g'), col: 'row' }), [['cols'], ['in', 'rl,rb,cl,cb']], { ask: `Turn it: the columns are now the ${W.many}.<br>[[${R}]] ${W.many} of [[${C}]].`, hint: `Look at the picture. Count the columns, then the ${W.it}s in 1 column.` });
         eq = d1 => `<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:.8em">${TK.EQ.g(n0(r0))}${TK.EQ.op('*')}${TK.EQ.g(n0(c0))}<span class="eq-op">=</span>${TK.EQ.g(n0(c0))}${TK.EQ.op('*')}${TK.EQ.g(n0(r0))}<span class="eq-op">=</span>${TK.EQ.a(n0(T), d1)}</span>`;
         why = `Same ${W.it}s, turned around.`; echo = `${B(n0(r0))} times ${B(n0(c0))} is ${B(n0(c0))} times ${B(n0(r0))}.`;
         add(`Both make ${A(n0(T))}.<br>${n0(r0)} × ${n0(c0)} = ${A(n0(T))} and ${n0(c0)} × ${n0(r0)} = ${A(n0(T))}.` + vEnd() + TK.EQ.end(why, echo), base({ rl: rl('g'), cl: cl('g'), col: 'row', cap: { t: `${n0(T)} ${W.it}s`, k: 'a' } }), [['in', 'cap']]);
@@ -610,7 +688,7 @@
       case 'skip': {
         R = Math.round(G.end / C); if (R > 12) return null; const bx = new Set(G.boxes), D = q => base({ col: 'row', cl: cl('y'), tot: Array.from({ length: R }, (_, i) => { const v = (i + 1) * C, b = bx.has(v); return { t: b && q ? '?' : n0(v), k: b ? (q ? 'q' : 'a') : 'n' }; }) });
         add(`Each ${W.one} has ${Y(n0(C))}. Count in ${n0(C)}s.`, base({ show: 1, cl: cl('y') }), [['rows']]);
-        add(`Count the ${W.many}: ${Array.from({ length: R }, (_, i) => bx.has((i + 1) * C) ? '?' : n0((i + 1) * C)).join(', ')}`, D(true), [['count']]);
+        add(`Count the ${W.many}: ${Array.from({ length: R }, (_, i) => bx.has((i + 1) * C) ? '?' : n0((i + 1) * C)).join(', ')}`, D(true), [['count']], bx.size > 1 ? TY.box(D(true), `Count the ${W.many}: ${Array.from({ length: R }, (_, i) => { const v = (i + 1) * C; return i === R - 1 ? '…' : bx.has(v) ? `[[${n0(v)}]]` : n0(v); }).join(', ')}`, { hint: `Each ${W.one} is ${n0(C)} more.` }) : undefined);
         eq = d1 => '<span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:.84em">' + Array.from({ length: R }, (_, i) => (i + 1) * C).slice(-4).map(v => bx.has(v) ? TK.EQ.a(n0(v), d1) : TK.EQ.g(n0(v))).join('<span class="eq-op">,</span>') + '</span>';
         why = `Every jump is ${n0(C)} more.`; echo = `Count in ${B(n0(C))}s to ${B(n0(G.end))}.`;
         add(`Add ${n0(C)} each time: ${n0(G.end - C)} + ${n0(C)} = ${A(n0(G.end))}.` + TK.EQ.end(why, echo), D(false), [['count', '', { from: Math.max(0, R - 2) }]]);
@@ -619,8 +697,8 @@
       case 'tell': {
         const N = G.word === 'groups' && plate ? 'groups' : W.many, cw = G.word === 'columns';
         if (cw && !plate) {
-          add(`Count the columns: ${B(n0(C))}.`, base({ col: 'colm', cl: { t: `${n0(C)} columns`, k: 'o' } }), [['cols'], ['in', 'cl,cb']]);
-          add(`Count 1 column: ${B(n0(R))} ${W.it}s.`, base({ ax: 'c', lit: 1, col: 'colm', cl: { t: `${n0(C)} columns`, k: 'o' }, rl: { t: `${n0(R)} in each`, k: 'g' } }), [['light', 'lit'], ['in', 'rl,rb']]);
+          add(`Count the columns: ${B(n0(C))}.`, base({ col: 'colm', cl: { t: `${n0(C)} columns`, k: 'o' } }), [['cols'], ['in', 'cl,cb']], TY.box(base({}), `Count the columns: [[${n0(C)}]].`, { hint: `Columns go up and down. Touch each one once.` }));
+          add(`Count 1 column: ${B(n0(R))} ${W.it}s.`, base({ ax: 'c', lit: 1, col: 'colm', cl: { t: `${n0(C)} columns`, k: 'o' }, rl: { t: `${n0(R)} in each`, k: 'g' } }), [['light', 'lit'], ['in', 'rl,rb']], TY.box(base({ ax: 'c', lit: 1, col: 'colm' }), `Count the ${W.it}s in 1 column: [[${n0(R)}]].`, { hint: `Go down 1 column. Touch each ${W.it} once.` }));
           eq = d1 => `${TK.EQ.a(n0(C), d1)}<b> columns of </b>${TK.EQ.a(n0(R), d1)}`; why = `Each column has the same number.`; echo = `${B(n0(C))} columns of ${B(n0(R))} make ${B(n0(T))}.`;
           if (C > 12) return null;
           add(`${n0(C)} columns of ${n0(R)}: ${C > 6 ? '' : list(C, R) + '. '}${A(n0(T))} in all.` + TK.EQ.end(why, echo), base({ ax: 'c', col: 'colm', tot: tots(C, R, 'a'), cl: { t: `${n0(C)} columns`, k: 'a' }, rl: { t: `${n0(R)} in each`, k: 'a' } }), [['count', '', { ax: 'c' }]]); break;
@@ -634,13 +712,13 @@
         }
         if (G.find === 'c') {
           if (C > 12) return null;
-          add(`There are ${B(n0(R))} ${N}.`, base(Object.assign({ col: 'row' }, plate ? { head: { t: pl(R, 'group'), k: 'n' } } : { rl: rl('n') })), [['rows']]);
-          add(`Look at 1 ${W.one}. Count: 1, ${C > 2 ? '2, ' : ''}…`, base({ lit: 1, tot: [{ t: '?', k: 'q' }] }), [['light', 'lit'], ['in', 'tot']]);
+          add(`There are ${B(n0(R))} ${N}.`, base(Object.assign({ col: 'row' }, plate ? { head: { t: pl(R, 'group'), k: 'n' } } : { rl: rl('n') })), [['rows']], TY.box(base({}), `Count the ${N}: [[${n0(R)}]].`, { hint: `Touch each ${W.one} once.` }));
+          add(`Look at 1 ${W.one}. Count: 1, ${C > 2 ? '2, ' : ''}…`, base({ lit: 1, tot: [{ t: '?', k: 'q' }] }), [['light', 'lit'], ['in', 'tot']], TY.color(base({}), `Find 1 ${W.one}. Tap it.`, 1));
           eq = d1 => `${TK.EQ.g(n0(R))}<b> ${N} of </b>${TK.EQ.a(n0(C), d1)}`;
           add(`${A(n0(C))} ${W.on}.` + TK.EQ.end(`Every ${W.one} has the same number.`, `${B(n0(R))} ${N} of ${B(n0(C))} make ${B(n0(T))}.`), base(Object.assign({ tot: Array.from({ length: R }, () => ({ t: n0(C), k: 'a' })) }, plate ? { head: { t: `${n0(C)} in each group`, k: 'a' } } : { rl: rl('n'), cl: cl('a') })), [['count']]); break;
         }
-        add(`Count the ${N}: ${B(n0(R))}.`, base(Object.assign({ col: 'row' }, plate ? { head: { t: pl(R, 'group'), k: 'o' } } : { rl: rl('o') })), [['rows'], ['in', 'rl,rb,head']]);
-        add(`Count 1 ${W.one}: ${B(n0(C))}. Each ${W.one} has the same.`, base(Object.assign({ lit: 1 }, plate ? { head: { t: `${n0(C)} in each group`, k: 'o' } } : { rl: rl('o'), cl: cl('g') })), [['light', 'lit'], ['in', 'cl,cb,head']]);
+        add(`Count the ${N}: ${B(n0(R))}.`, base(Object.assign({ col: 'row' }, plate ? { head: { t: pl(R, 'group'), k: 'o' } } : { rl: rl('o') })), [['rows'], ['in', 'rl,rb,head']], TY.box(base({}), `Count the ${N}: [[${n0(R)}]].`, { hint: `Touch each ${W.one} once.` }));
+        add(`Count 1 ${W.one}: ${B(n0(C))}. Each ${W.one} has the same.`, base(Object.assign({ lit: 1 }, plate ? { head: { t: `${n0(C)} in each group`, k: 'o' } } : { rl: rl('o'), cl: cl('g') })), [['light', 'lit'], ['in', 'cl,cb,head']], TY.box(base({ lit: 1 }), `Count 1 ${W.one}: [[${n0(C)}]].`, { hint: `Touch each ${W.it} in 1 ${W.one}.` }));
         eq = d1 => `${G.u === 'gc' ? TK.EQ.a(n0(R), d1) : TK.EQ.g(n0(R))}<b> ${N} of </b>${G.u === 'gc' ? TK.EQ.a(n0(C), d1) : TK.EQ.g(n0(C))}${G.all === false ? '' : `<span class="eq-op">=</span>${TK.EQ.a(n0(T), d1)}`}`;
         why = `Every ${W.one} has ${n0(C)}, so the ${N} are equal.`; echo = `${B(n0(R))} ${N} of ${B(n0(C))} make ${B(n0(T))}.`;
         add(`${A(n0(R))} ${N} of ${A(n0(C))}.<br>${R <= 6 ? list(R, C).replace(/, [^,]*$/, '') + `, ` : ''}${A(n0(T))} in all.` + TK.EQ.end(why, echo), base(Object.assign({ col: 'row', tot: tots(R, C, 'a') }, plate ? { head: { t: `${pl(R, 'group')} of ${n0(C)}`, k: 'a' } } : { rl: rl('a'), cl: cl('a') })), [['count']]);
@@ -648,7 +726,7 @@
       }
       case 'equal': {
         if (C > 20) return null; const word = G.fair ? 'fair' : 'equal', hd = t => plate ? { head: t } : {};
-        add(`Are the ${W.many} ${word}? Count 1 ${W.one}: ${B(C)}.`, base({ lit: 1, tot: [{ t: n0(C), k: 'o' }] }), [['light', 'lit'], ['in', 'tot']]);
+        add(`Are the ${W.many} ${word}? Count 1 ${W.one}: ${B(C)}.`, base({ lit: 1, tot: [{ t: n0(C), k: 'o' }] }), [['light', 'lit'], ['in', 'tot']], TY.box(base({ lit: 1 }), `Are the ${W.many} ${word}? Count 1 ${W.one}: [[${n0(C)}]].`, { hint: `Touch each ${W.it} in 1 ${W.one}.` }));
         add(`Now count every ${W.one}: ${Array(R).fill(C).join(', ')}.`, base({ col: 'row', tot: Array.from({ length: R }, () => ({ t: n0(C), k: 'n' })) }), [['count']]);
         eq = d1 => `<b>${word}?</b> ${TK.EQ.a(G.verdict, d1)}`; why = `Every ${W.one} has the same number.`; echo = `${B(R)} ${W.many} of ${B(C)} are ${word}.`;
         add(`They all have ${n0(C)}.<br>${G.verdict === 'Fair' ? `It is ${A('fair')}` : `${A(G.verdict)}, ${G.show ? `${R} equal groups show ${G.show}` : `they are ${word}`}`}.` + TK.EQ.end(why, echo), base(Object.assign({ tot: Array.from({ length: R }, () => ({ t: n0(C), k: 'a' })) }, hd({ t: `${n0(C)} in each group`, k: 'a' }))), [['in', 'tot,head']]);
@@ -656,8 +734,8 @@
       }
       case 'add': {
         if (R > 12) return null; const s = Array(R).fill(n0(C)).join(' + '), lg = R > 6;
-        add(`${lg ? `${n0(R)} times ${n0(C)}` : s}: that is ${Y(pl(R, W.one))} of ${Y(n0(C))}.`, base(lab), [['rows']]);
-        add(R === 2 ? `Count in ${n0(C)}s: ${n0(C)}, …` : `Count in ${n0(C)}s: ${list(R, C, true)}`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), [['count']]);
+        add(`${lg ? `${n0(R)} times ${n0(C)}` : s}: that is ${Y(pl(R, W.one))} of ${Y(n0(C))}.`, base(lab), [['rows']], R <= 10 && C <= 20 ? TY.rows(base(Object.assign({}, lab, { rl: null, head: null })), `${lg ? `${n0(R)} times ${n0(C)}` : s}. Make 1 ${W.one} for each ${Y(n0(C))}.${tap}`, { hint: `Count the ${n0(C)}s in the sum.` }) : undefined);
+        add(R === 2 ? `Count in ${n0(C)}s: ${n0(C)}, …` : `Count in ${n0(C)}s: ${list(R, C, true)}`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), [['count']], countTry(`Count in ${n0(C)}s:`, base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'q') })), R, C));
         eq = lg || R > 4 ? strip(G, R, '*', C) : d1 => `${Array(R).fill(TK.EQ.g(n0(C))).join(TK.EQ.op('+'))}<span class="eq-op">=</span>${TK.EQ.a(n0(T), d1)}`;
         why = `Adding the same number again and again is multiplying.`; echo = `${B(n0(R))} ${W.many} of ${B(n0(C))} make ${B(n0(T))}.`;
         chainEnd(T, () => `${lg ? '' : `${s} = ${A(n0(T))}.<br>`}${n0(R)} × ${n0(C)} = ${A(n0(T))}.`, () => base(Object.assign({}, lab, { col: 'row', tot: tots(R, C, 'a') })), [['count', '', { from: R - 1 }]]);
@@ -833,7 +911,7 @@
     if (!asks.length && /show the steps/i.test(t + pt)) [...at.matchAll(/(\d[\d,]*) × (\d[\d,]*)(?: =|:)/g)].forEach(q => asks.push([evalX(q[1]), '×', evalX(q[2])]));
     // 3 × 9 from 3 × 10: one column less; 3 × (5 + 2) and (3 × 5) + (3 × 2): the same dots, split
     if ((m = t.match(/use (\d+) × (\d+) = (\d+)\.? find (\d+) × (\d+)\b/i)) && m[1] === m[4] && +m[5] < +m[2] && +m[2] <= 12 && +m[1] <= 12) { const [a, b, T, , c] = m.slice(1).map(Number), d = b - c, D = x => Object.assign({ look: 'dots', R: a, C: b, rl: { t: `${a} rows`, k: 'y' } }, x); if (okA(a * c)) return mk('less', [`${a} × ${c} =`, String(a * c)], [{ say: `Start with ${B(`${a} × ${b} = ${T}`)}. ${a} rows of ${b}.`, D: D({ col: 'row', cl: { t: `${b} in each row`, k: 'y' } }), mv: [['rows']] }, { say: `We need only ${Y(c)} in each row. Take away ${GR(d)} from each row: ${a} × ${d} = ${GR(a * d)}.`, D: D({ sp: c, col: 'split', parts: [{ t: `${a} × ${c}`, k: 'o' }, { t: `${a * d}`, k: 'g' }] }), mv: [['split'], ['in', 'pt']] }, { say: `${T} − ${a * d} = ${A(a * c)}. So ${a} × ${c} = ${A(a * c)}.` + end(`${c} is ${d} less than ${b}.`, `${B(T)} take away ${B(a * d)} is ${B(a * c)}.`), D: { look: 'dots', R: a, C: c, col: 'row', rl: { t: `${a} rows`, k: 'y' }, cl: { t: `${c} in each row`, k: 'y' }, cap: { t: `${T} − ${a * d} = ${a * c}`, k: 'a' } }, mv: [['in', 'cap']] }]); }
-    if ((m = t.match(/(\d+) × \((\d+) \+ (\d+)\) = (\d+)\./)) && /\((\d+) × (\d+)\) \+ \((\d+) × (\d+)\)/.test(t)) { const [a, b, c, T] = m.slice(1).map(Number), D = x => Object.assign({ look: 'dots', R: a, C: b + c, rl: { t: `${a} rows`, k: 'y' } }, x); if (T === a * (b + c) && a <= 12 && b + c <= 20 && okA(T)) return mk('distr', ['The same:', String(T)], [{ say: `${b} + ${c} = ${b + c}. So ${a} rows of ${b + c} is ${B(T)}.`, D: D({ cl: { t: `${b} + ${c}`, k: 'y' } }), mv: [['rows']] }, { say: `Split the dots: ${O(`${a} × ${b}`)} and ${GR(`${a} × ${c}`)}.`, D: D({ sp: b, col: 'split', parts: [{ t: `${a} × ${b}`, k: 'o' }, { t: `${a} × ${c}`, k: 'g' }] }), mv: [['split'], ['in', 'pt']] }, { say: `No dots are added. No dots are lost. It is still ${A(T)}.` + end('The same dots make the same total.', `Split it. Still ${B(T)}.`), D: D({ sp: b, col: 'split', join: 1, cap: { t: `(${a} × ${b}) + (${a} × ${c}) = ${T}`, k: 'a' } }), mv: [['in', 'cap']] }]); }
+    if ((m = t.match(/(\d+) × \((\d+) \+ (\d+)\) = (\d+)\./)) && /\((\d+) × (\d+)\) \+ \((\d+) × (\d+)\)/.test(t)) { const [a, b, c, T] = m.slice(1).map(Number), D = x => Object.assign({ look: 'dots', R: a, C: b + c, rl: { t: `${a} rows`, k: 'y' } }, x); if (T === a * (b + c) && a <= 12 && b + c <= 20 && okA(T)) return mk('distr', ['The same:', String(T)], [{ say: `${b} + ${c} = ${b + c}. So ${a} rows of ${b + c} is ${B(T)}.`, D: D({ cl: { t: `${b} + ${c}`, k: 'y' } }), mv: [['rows']], try: { ask: `${b} + ${c} = [[${b + c}]]. How many dots in 1 row?`, hint: 'Count the dots in 1 row.' } }, { say: `Split the dots: ${O(`${a} × ${b}`)} and ${GR(`${a} × ${c}`)}.`, D: D({ sp: b, col: 'split', parts: [{ t: `${a} × ${b}`, k: 'o' }, { t: `${a} × ${c}`, k: 'g' }] }), mv: [['split'], ['in', 'pt']], try: ARR.try.cut(D({ cl: { t: `${b} + ${c}`, k: 'y' } }), `Split the dots: ${O(`${a} × ${b}`)} and ${GR(`${a} × ${c}`)}.`, b, 'c') }, { say: `No dots are added. No dots are lost. It is still ${A(T)}.` + end('The same dots make the same total.', `Split it. Still ${B(T)}.`), D: D({ sp: b, col: 'split', join: 1, cap: { t: `(${a} × ${b}) + (${a} × ${c}) = ${T}`, k: 'a' } }), mv: [['in', 'cap']] }]); }
     const steps2 = /2 steps|the steps|the 2 steps/i.test(t), toCh = ([a, s, b]) => { const kb = zeros(b), ka = zeros(a); if (s === '×' && (kb ? b / 10 ** kb : a / 10 ** ka) === 1) return null; return s === '÷' ? kb ? [a, ['÷', 10 ** kb], ['÷', b / 10 ** kb]] : null : kb ? [a, ['×', b / 10 ** kb], ['×', 10 ** kb]] : ka ? [a / 10 ** ka, ['×', b], ['×', 10 ** ka]] : null; };
     if (/3[,]?\d* ÷|÷/.test(t) && /who is right/i.test(t) && (m = t.match(/work out (\d[\d,]*) ÷ (\d[\d,]*)/i))) { const c = toCh([evalX(m[1]), '÷', evalX(m[2])]); const q = c && chain([c], { rule: `${m[2]} = 10 × ${c[2][1]}. So ÷ 10, then ÷ ${c[2][1]}.`, sum: `${m[1]} ÷ ${m[2]}`, why: 'We divide 2 times. We do not multiply.', echo: `Divide by ${B(10)}. Then divide again.` }); if (q) return q; }
     if (asks.length && asks.length < 4 && asks.every(q => zeros(q[0]) || zeros(q[2]) || kn)) {
@@ -855,7 +933,7 @@
     /* 3 the whole from one equal part */
     const NM = { half: 2, third: 3, fourth: 4, quarter: 4, fifth: 5 }; if ((m = t.match(/(?:\b1\/(\d+)|\b(?:an? |1 )?(half|third|fourth|quarter|fifth)) of (?:a number|my number|the \w+|\[[^\]]*\]|) ?(?:is|=) (\d+)/i)) || (m = t.match(/ (\d+) m\. That is 1\/(\d+) of/)) && (m = [0, m[2], null, m[1]])) {
       const d = +m[1] || NM[(m[2] || '').toLowerCase()], v = +m[3], T = d * v; if (d <= 10 && v <= 20 && okA(T) && !(t.match(/1\/\d of/g) || [])[1]) { const PW = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths' }[d] || 'parts', D = x => Object.assign({ look: 'plates', R: d, C: v, trk: 1 }, x), no = /^no\b/i.test(yn || '');
-        return mk('whole', ['The whole =', String(T)], [{ say: `${Y(v)} is only 1 part. There are ${O(d)} equal parts (${PW}).`, D: D({ show: 1 }), mv: [['pop', 'trk'], ['rows']] }, { say: `Every part has the same: ${v}.`, D: D({ col: 'row' }), mv: [['rows', '', { from: 1 }]] }, { say: `${d} parts of ${v}: ${d} × ${v} = ${A(T)}.${no ? `<br>The answer is ${A('No')}.` : ''}` + end(`All the ${PW} together make the whole.`, `${B(d)} parts of ${B(v)} make ${B(T)}.`), D: D({ col: 'row', head: { t: `${d} × ${v} = ${T}`, k: 'a' } }), mv: [['count'], ['in', 'head']] }]); }
+        return mk('whole', ['The whole =', String(T)], [{ say: `${Y(v)} is only 1 part. There are ${O(d)} equal parts (${PW}).`, D: D({ show: 1 }), mv: [['pop', 'trk'], ['rows']], try: { ask: `${Y(v)} is only 1 part. The whole has [[${d}]] equal parts (${PW}).`, hint: `Think: how many ${PW} make 1 whole?` } }, { say: `Every part has the same: ${v}.`, D: D({ col: 'row' }), mv: [['rows', '', { from: 1 }]], try: ARR.try.rows(D({ col: 'row', trk: 0 }), `Make all ${Y(d)} parts. Every part has ${Y(v)}. Tap + to add a part.`, { from: 1 }) }, { say: `${d} parts of ${v}: ${d} × ${v} = ${A(T)}.${no ? `<br>The answer is ${A('No')}.` : ''}` + end(`All the ${PW} together make the whole.`, `${B(d)} parts of ${B(v)} make ${B(T)}.`), D: D({ col: 'row', head: { t: `${d} × ${v} = ${T}`, k: 'a' } }), mv: [['count'], ['in', 'head']] }]); }
     }
     /* 4 groups that are the same or not */
     const same = (g, x) => { if (/fraction|\d\/\d/i.test(t)) return null; const ok = g.every(v => v === g[0]), n = g.length, F = [...new Set(g)], odd = !ok && F.map(v => [v, g.filter(y => y === v).length]).sort((a, b) => a[1] - b[1])[0], w1 = x.word ? x.word(ok) : ok ? 'Yes' : 'No'; if (g.some(v => v > 12) || n < 2 || n > 10) return null; if (yn && !x.word && /^yes|^true/i.test(yn) !== ok) return null; const D = y => Object.assign({ look: 'plates', R: n, C: Math.max(...g), gs: g }, y), tk = (k, h) => g.map((v, i) => ({ t: String(v), k: h ? (ok ? 'a' : v === odd[0] ? 'o' : 'g') : k }));

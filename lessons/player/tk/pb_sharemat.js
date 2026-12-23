@@ -295,7 +295,7 @@
     },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, total: s.mode === 'build' ? onPlates(s) : s.T, pile: s.mode === 'build' ? null : pileN(s), plates: counts(s), G: s.G, E: s.E, hoops: s.hoops, plate: s.plate, kind: s.kind, pairs: s.pairs, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      if (ctx.s.D && window.AwsajArr && window.AwsajArr.draw(ctx, 'Equal groups on plates')) return;
+      if ((ctx.s.D || ctx.tr) && window.AwsajArr && window.AwsajArr.draw(ctx, 'Equal groups on plates')) return;
       const s = ctx.s, rm = ctx.room(), plan = !!(ctx.mode === 'show' && ctx.dplan && ctx.stp && ctx.stp.demo); let best = null;
       Object.defineProperty(s, '_pl', { value: plan, writable: true, configurable: true, enumerable: false });
       const setW = w => Object.defineProperty(s, '_w', { value: w, writable: true, configurable: true, enumerable: false });
