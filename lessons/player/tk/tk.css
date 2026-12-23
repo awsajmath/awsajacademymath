@@ -849,3 +849,12 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 .wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) { flex-wrap: nowrap; }
 .wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) .wy-eqn { flex: 1 1 0; min-width: 0; padding: 0 4px; }
 .dm-fin { display: block; margin-top: 4px; }
+/* a Show me made from an MW4K sheet's own steps (lessons/sheet/steps.js) */
+.dm-own b.u { background: var(--dm-y); border: 2px solid var(--dm-yb); color: #1d2733; border-radius: 8px; padding: 0 6px; }
+.dm-own.z b.u { background: var(--win); border-color: var(--dm-blue); color: var(--dm-blue); font-weight: 800; }
+.dm-own-e { display: inline-block; font-weight: 800; }
+.dm-own-eq .bx { display: inline-block; min-width: 1.3em; padding: 0 10px; border: 2.5px solid var(--dm-blue); border-radius: 10px; background: #fff; color: var(--dm-blue); text-align: center; }
+.wy-svg svg.dm-ownp { width: 100%; height: 100%; animation: dmOwn .35s ease-out; }
+@keyframes dmOwn { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .wy-svg svg.dm-ownp { animation: none; } }
+.dm-own-e .l { display: block; }
