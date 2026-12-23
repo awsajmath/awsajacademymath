@@ -33665,6 +33665,71 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec warm-3",
+   "pre": "></div><h5>Teacher words</h5><p>“The hour hand goes round 2 times in a day.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Hours"
+     ],
+     "rows": [
+      "day time",
+      "night time",
+      "1 day"
+     ],
+     "data": [
+      [
+       "12"
+      ],
+      [
+       "12"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part of 1 day",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part of 1 day",
+       "Hours"
+      ],
+      "rows": [
+       [
+        "day time",
+        "12"
+       ],
+       [
+        "night time",
+        "12"
+       ],
+       [
+        "1 day",
+        "24@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Day time is {12 hours}.",
+       "Night time is |12 hours|.",
+       "12 + 12 = 24. 1 day is [24 hours]. // 1 day is day time and night time. // 1 day is *24* hours."
+      ],
+      "eq": [
+       "1 day =",
+       "24 hours"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g2-multiples-of-10": [
@@ -33939,6 +34004,22 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-7",
+   "pre": "]\"></div><h5>Teacher words</h5><p>“One part ends in 0, the other ends in 5.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
+   "add": [
+    {
+     "k": "partwhole",
+     "whole": 65,
+     "parts": [
+      60,
+      "?"
+     ],
+     "answer": 5
+    }
+   ]
   }
  ],
  "g2-multiplication-equal-groups": [
@@ -33953,6 +34034,71 @@
      "b": 4,
      "kind_a": "counter",
      "kind_b": "counter"
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-6",
+   "pre": "quot;: 0}]\"></div><h5>Teacher words</h5><p>“5 groups of nothing is nothing.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "How many"
+     ],
+     "rows": [
+      "1 group of 0",
+      "2 groups of 0",
+      "5 groups of 0"
+     ],
+     "data": [
+      [
+       "0"
+      ],
+      [
+       "0"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Groups",
+     "work": {
+      "do": "table",
+      "head": [
+       "Groups",
+       "How many"
+      ],
+      "rows": [
+       [
+        "1 group of 0",
+        "0"
+       ],
+       [
+        "2 groups of 0",
+        "0"
+       ],
+       [
+        "5 groups of 0",
+        "0@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "1 empty group has {0}.",
+       "2 empty groups have |0|. There is still nothing.",
+       "5 groups of 0 are [0]. Circle 0. // Every group is empty. // 5 groups of 0 is *0*."
+      ],
+      "eq": [
+       "5 groups of 0 =",
+       "0"
+      ]
+     }
     }
    ]
   }
@@ -38782,6 +38928,71 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-7",
+   "pre": "ime&quot;: &quot;2:31&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem Joud is wrong.</p><h4>Teaching point</h4><p>The hour ",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "What it shows"
+     ],
+     "rows": [
+      "minute hand",
+      "hour hand is going to",
+      "the time"
+     ],
+     "data": [
+      [
+       "29 minutes to"
+      ],
+      [
+       "3"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Look at",
+     "work": {
+      "do": "table",
+      "head": [
+       "Look at",
+       "What it shows"
+      ],
+      "rows": [
+       [
+        "minute hand",
+        "29 minutes to"
+       ],
+       [
+        "hour hand is going to",
+        "3"
+       ],
+       [
+        "the time",
+        "29 minutes to 3@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "The minute hand shows {29 minutes to}.",
+       "The hour hand is past 2. It is going to |3|.",
+       "It is [29 minutes to 3]. Joud is wrong. // To means before the next hour. // The next hour is *3*."
+      ],
+      "eq": [
+       "The time:",
+       "29 minutes to 3"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g2-the-3-times-table": [
@@ -38830,6 +39041,81 @@
        "pentagon"
       ],
       "ask": "sides"
+     }
+    }
+   ]
+  }
+ ],
+ "g2-the-8-times-table": [
+  {
+   "q": "smd-back-22dec youdo-0",
+   "pre": "&quot;], [72, 80, &quot;&quot;], [80, 88, &quot;&quot;], [88, 96, &quot;&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count back in 8s.</p><h4>Teaching point</h4><p>★ 7",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Number"
+     ],
+     "rows": [
+      "start",
+      "72 − 8",
+      "64 − 8",
+      "56 − 8"
+     ],
+     "data": [
+      [
+       "72"
+      ],
+      [
+       "64"
+      ],
+      [
+       "56"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Take away 8",
+     "work": {
+      "do": "table",
+      "head": [
+       "Take away 8",
+       "Number"
+      ],
+      "rows": [
+       [
+        "start",
+        "72"
+       ],
+       [
+        "72 − 8",
+        "64"
+       ],
+       [
+        "64 − 8",
+        "56"
+       ],
+       [
+        "56 − 8",
+        "48@1"
+       ]
+      ],
+      "hl": [
+       0,
+       2,
+       3
+      ],
+      "say": [
+       "Start at {72}. Take away 8 each time.",
+       "72 − 8 = 64. 64 − 8 = |56|.",
+       "56 − 8 = [48]. // Each number is 8 less. // 72, 64, 56, *48*."
+      ],
+      "eq": [
+       "72, 64, 56,",
+       "48"
+      ]
      }
     }
    ]
@@ -41238,6 +41524,73 @@
    ]
   }
  ],
+ "g3-11-times-table-and-division-facts": [
+  {
+   "q": "smd-back-22dec wedo-3",
+   "pre": ". Then it is False.”</p><h5>More ideas</h5><p>Look only at 99 and 110 first.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Product"
+     ],
+     "rows": [
+      "8 × 11",
+      "9 × 11",
+      "10 × 11"
+     ],
+     "data": [
+      [
+       "88"
+      ],
+      [
+       "99"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Multiply by 11",
+     "work": {
+      "do": "table",
+      "head": [
+       "Multiply by 11",
+       "Product"
+      ],
+      "rows": [
+       [
+        "8 × 11",
+        "88"
+       ],
+       [
+        "9 × 11",
+        "99"
+       ],
+       [
+        "10 × 11",
+        "110@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "8 × 11 = {88}. The 2 digits are the same.",
+       "9 × 11 = |99|. The 2 digits are the same.",
+       "10 × 11 = [110]. The digits are not all the same. The answer is False. // 1 example that does not fit makes it false. // *110* breaks the pattern."
+      ],
+      "eq": [
+       "10 × 11 =",
+       "110"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g3-add-two-or-more-fractions": [
   {
    "q": "smd-back-22dec warm-3",
@@ -41783,6 +42136,44 @@
     {
      "k": "clock",
      "time": "18:00"
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-0",
+   "pre": "r meets the scale.”</p><h5>More ideas</h5><p>Count up the scale in 2s first.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Banana"
+     ],
+     "counts": [
+      20
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Banana",
+        20
+       ]
+      ],
+      "by": 5,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "Find {Banana}. Read the scale at the end of the bar. Make 1 mark for each child.",
+       "Ring the marks in |5s|: 4 fives.",
+       "Count: 5, 10, 15, 20. [20] children chose banana. // The bar ends at 20 on the scale. // *20* children chose banana."
+      ],
+      "eq": [
+       "Banana:",
+       "20"
+      ],
+      "ans": 20
+     }
     }
    ]
   }
@@ -43054,6 +43445,138 @@
    ]
   }
  ],
+ "g3-divide-a-2-digit-number-by-10": [
+  {
+   "q": "smd-back-22dec wedo-2",
+   "pre": "al\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 56, &quot;parts&quot;: [50, 6]}]\"></div><h5>Teacher words</h5><p>“Divide by 10: each digit moves 1 place right.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "÷ 10"
+     ],
+     "rows": [
+      "50",
+      "6",
+      "56"
+     ],
+     "data": [
+      [
+       "5"
+      ],
+      [
+       "0.6"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part",
+       "÷ 10"
+      ],
+      "rows": [
+       [
+        "50",
+        "5"
+       ],
+       [
+        "6",
+        "0.6"
+       ],
+       [
+        "56",
+        "5.6@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "56 is 50 and 6. 50 ÷ 10 = {5}.",
+       "6 ÷ 10 = |0.6|.",
+       "5 + 0.6 = 5.6. So 56 ÷ 10 = [5.6]. // Divide each part. Then add the parts. // 56 ÷ 10 is *5.6*."
+      ],
+      "eq": [
+       "56 ÷ 10 =",
+       "5.6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-2",
+   "pre": "al\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [70, 1]}]\"></div><h5>Teacher words</h5><p>“Divide by 10: each digit moves 1 place right.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "÷ 10"
+     ],
+     "rows": [
+      "70",
+      "1",
+      "71"
+     ],
+     "data": [
+      [
+       "7"
+      ],
+      [
+       "0.1"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part",
+       "÷ 10"
+      ],
+      "rows": [
+       [
+        "70",
+        "7"
+       ],
+       [
+        "1",
+        "0.1"
+       ],
+       [
+        "71",
+        "7.1@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "71 is 70 and 1. 70 ÷ 10 = {7}.",
+       "1 ÷ 10 = |0.1|.",
+       "7 + 0.1 = 7.1. So 71 ÷ 10 = [7.1]. // Divide each part. Then add the parts. // 71 ÷ 10 is *7.1*."
+      ],
+      "eq": [
+       "71 ÷ 10 =",
+       "7.1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g3-divide-a-2-digit-number-by-a-1-digit-number-2": [
   {
    "q": "smd-back-22dec warm-3",
@@ -43169,6 +43692,65 @@
      "start": "3:30",
      "end": "3:50",
      "ticks": 5
+    }
+   ]
+  }
+ ],
+ "g3-divide-a-number-by-1-and-itself": [
+  {
+   "q": "smd-back-22dec youdo-4",
+   "pre": "ber. A number ÷ itself is 1.”</p><h5>More ideas</h5><p>Do one box at a time.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Missing number"
+     ],
+     "rows": [
+      "? ÷ 1 = 18",
+      "15 ÷ ? = 1"
+     ],
+     "data": [
+      [
+       "18"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Division",
+     "work": {
+      "do": "table",
+      "head": [
+       "Division",
+       "Missing number"
+      ],
+      "rows": [
+       [
+        "? ÷ 1 = 18",
+        "18"
+       ],
+       [
+        "15 ÷ ? = 1",
+        "15@1"
+       ]
+      ],
+      "hl": [
+       0,
+       0,
+       1
+      ],
+      "say": [
+       "Dividing by {1} does not change the number.",
+       "? ÷ 1 = 18. The missing number is |18|.",
+       "15 ÷ ? = 1. The missing number is [15]. // A number divided by itself is 1. // 15 ÷ *15* is 1."
+      ],
+      "eq": [
+       "18 ÷ 1 = 18, 15 ÷ ? = 1:",
+       "15"
+      ]
+     }
     }
    ]
   }
@@ -45165,6 +45747,79 @@
      "answer": 5900
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-6",
+   "pre": ";: 200, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;marks&quot;: [289, 312]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all answers of about 600.</p><h4>Teaching p",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "About"
+     ],
+     "rows": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ],
+     "data": [
+      [
+       "600"
+      ],
+      [
+       "600"
+      ],
+      [
+       "800"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Calculation",
+     "work": {
+      "do": "table",
+      "head": [
+       "Calculation",
+       "About"
+      ],
+      "rows": [
+       [
+        "a",
+        "600"
+       ],
+       [
+        "b",
+        "600"
+       ],
+       [
+        "c",
+        "800"
+       ],
+       [
+        "d",
+        "600@1"
+       ]
+      ],
+      "hl": [
+       0,
+       2,
+       3
+      ],
+      "say": [
+       "Round both numbers. Then estimate. a is about {600}.",
+       "b is about 600. c is about |800|. c does not fit.",
+       "d is about [600]. Circle a, b and d. // More than 1 answer can be about 600. // Check every one."
+      ],
+      "eq": [
+       "d is about",
+       "600"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g3-estimate-on-a-number-line-to-10000": [
@@ -46641,6 +47296,234 @@
        1
       ],
       "ans": 10
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec ido-0",
+   "pre": "circle is half of 4.”</p><h5>More ideas</h5><p>Count Monday first: 4, 8, 12.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Tue"
+     ],
+     "counts": [
+      10
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Tue",
+        10
+       ]
+      ],
+      "by": 4,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "1 circle is 4 T-shirts. Find {Tue}. Make 1 mark for each T-shirt.",
+       "Ring the marks in |4s|: 4, 8. Half a circle is 2 more.",
+       "8 + 2 = 10. Tuesday is [10]. // Half of 4 is 2. // Tuesday is *10* T-shirts."
+      ],
+      "eq": [
+       "Tue:",
+       "10"
+      ],
+      "ans": 10
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-0",
+   "pre": "le is 2 children.”</p><h5>More ideas</h5><p>Count the pears row first: 2, 4.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Apples"
+     ],
+     "counts": [
+      8
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Apples",
+        8
+       ]
+      ],
+      "by": 2,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "1 circle is 2 children. Find {Apples}. Make 1 mark for each child.",
+       "Ring the marks in |2s|: 4 circles are 4 twos.",
+       "Count: 2, 4, 6, 8. Apples is [8]. // Each circle is 2. // Apples is *8* children."
+      ],
+      "eq": [
+       "Apples:",
+       "8"
+      ],
+      "ans": 8
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-3",
+   "pre": "h5><p>“Half of 2 is 1.”</p><h5>More ideas</h5><p>Cut a paper circle in half.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Sara"
+     ],
+     "counts": [
+      7
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Sara",
+        7
+       ]
+      ],
+      "by": 2,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "1 circle is 2. Find {Sara}. Make 1 mark for each one.",
+       "Ring the marks in |2s|: 2, 4, 6. Half a circle is 1 more.",
+       "6 + 1 = 7. Sara is [7]. // Half of 2 is 1. // Sara has *7*."
+      ],
+      "eq": [
+       "Sara:",
+       "7"
+      ],
+      "ans": 7
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-1",
+   "pre": "t&quot;: 15, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 15}]}]\"></div><h5>Teacher words</h5><p>“The scale goes up in 5s.”</p><h5>More ideas</h5><p>Count up in 5s with a finger.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Walk"
+     ],
+     "counts": [
+      15
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Walk",
+        15
+       ]
+      ],
+      "by": 5,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "Find {Walk}. Read the scale at the end of the bar. Make 1 mark for each child.",
+       "Ring the marks in |5s|: 3 fives.",
+       "Count: 5, 10, 15. Walk is [15]. // The scale goes up in 5s. // *15* children walk."
+      ],
+      "eq": [
+       "Walk:",
+       "15"
+      ],
+      "ans": 15
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec ido-1",
+   "pre": "ween 2 and 4 is 3.”</p><h5>More ideas</h5><p>Count up the scale in 2s first.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Music"
+     ],
+     "counts": [
+      3
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Music",
+        3
+       ]
+      ],
+      "by": 2,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "Find {Music}. The bar ends between 2 and 4. Make 1 mark for each child.",
+       "Ring |2| marks. 1 mark is left.",
+       "2 and 1 more is 3. Music is [3]. // 3 is halfway from 2 to 4. // *3* children chose music."
+      ],
+      "eq": [
+       "Music:",
+       "3"
+      ],
+      "ans": 3
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-4",
+   "pre": "een 8 and 10 is 9.”</p><h5>More ideas</h5><p>Count up the scale in 2s first.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "tally",
+     "cats": [
+      "Team B"
+     ],
+     "counts": [
+      9
+     ],
+     "work": {
+      "do": "twos",
+      "rows": [
+       [
+        "Team B",
+        9
+       ]
+      ],
+      "by": 2,
+      "unit": "none",
+      "lim": 99,
+      "say": [
+       "Find {Team B}. The bar ends between 8 and 10. Make 1 mark for each goal.",
+       "Ring the marks in |2s|: 2, 4, 6, 8. 1 mark is left.",
+       "8 and 1 more is 9. Team B is [9]. // 9 is halfway from 8 to 10. // Team B has *9* goals."
+      ],
+      "eq": [
+       "Team B:",
+       "9"
+      ],
+      "ans": 9
      }
     }
    ]
@@ -48450,6 +49333,252 @@
        ]
       ],
       "den": 4
+     }
+    }
+   ]
+  }
+ ],
+ "g3-multiply-by-1-and-0": [
+  {
+   "q": "smd-back-22dec youdo-3",
+   "pre": "makes the product 0.”</p><h5>More ideas</h5><p>The 0 can be first or second.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Product"
+     ],
+     "rows": [
+      "95 × 0",
+      "0 × 16"
+     ],
+     "data": [
+      [
+       "0"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Multiply",
+     "work": {
+      "do": "table",
+      "head": [
+       "Multiply",
+       "Product"
+      ],
+      "rows": [
+       [
+        "95 × 0",
+        "0"
+       ],
+       [
+        "0 × 16",
+        "0@1"
+       ]
+      ],
+      "hl": [
+       0,
+       0,
+       1
+      ],
+      "say": [
+       "Look for a factor of {0}.",
+       "95 × 0 = |0|. Circle it.",
+       "0 × 16 = [0]. Circle it too. // A factor of 0 makes the product 0. // 0 × 16 is *0*."
+      ],
+      "eq": [
+       "0 × 16 =",
+       "0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-4",
+   "pre": " is 0. Same number: b is 1.”</p><h5>More ideas</h5><p>Forced choice: 0 or 1.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "b"
+     ],
+     "rows": [
+      "37 × b = 0",
+      "25 × b = 25"
+     ],
+     "data": [
+      [
+       "0"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Equation",
+     "work": {
+      "do": "table",
+      "head": [
+       "Equation",
+       "b"
+      ],
+      "rows": [
+       [
+        "37 × b = 0",
+        "0"
+       ],
+       [
+        "25 × b = 25",
+        "1@1"
+       ]
+      ],
+      "hl": [
+       0,
+       0,
+       1
+      ],
+      "say": [
+       "The product of 37 × b is {0}.",
+       "× 0 makes 0. So b is |0|.",
+       "25 × b = 25. The number stays the same. b is [1]. // × 1 keeps the number. // *b* is 1."
+      ],
+      "eq": [
+       "25 × b = 25, b =",
+       "1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-11",
+   "pre": "is still nothing.”</p><h5>More ideas</h5><p>Forced choice: “Is it 250 or 0?”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Product"
+     ],
+     "rows": [
+      "250 × 1",
+      "250 × 0",
+      "greater"
+     ],
+     "data": [
+      [
+       "250"
+      ],
+      [
+       "0"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Multiply",
+     "work": {
+      "do": "table",
+      "head": [
+       "Multiply",
+       "Product"
+      ],
+      "rows": [
+       [
+        "250 × 1",
+        "250"
+       ],
+       [
+        "250 × 0",
+        "0"
+       ],
+       [
+        "greater",
+        "250 × 1@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "250 × 1 = {250}. × 1 keeps the number.",
+       "250 × 0 = |0|. 250 groups of nothing is 0.",
+       "250 > 0. So [250 × 1] is greater. // × 1 keeps the number. × 0 makes 0. // 250 is greater than *0*."
+      ],
+      "eq": [
+       "The greater:",
+       "250 × 1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec exit-1",
+   "pre": "otal&quot;: &quot;?&quot;, &quot;answer&quot;: 0}]\"></div><h5>Teacher words</h5><p>“15 groups of 0 = 0.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "How many"
+     ],
+     "rows": [
+      "1 group of 0",
+      "2 groups of 0",
+      "15 groups of 0"
+     ],
+     "data": [
+      [
+       "0"
+      ],
+      [
+       "0"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Groups",
+     "work": {
+      "do": "table",
+      "head": [
+       "Groups",
+       "How many"
+      ],
+      "rows": [
+       [
+        "1 group of 0",
+        "0"
+       ],
+       [
+        "2 groups of 0",
+        "0"
+       ],
+       [
+        "15 groups of 0",
+        "0@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "1 group of 0 is {0}.",
+       "2 groups of 0 are |0|.",
+       "15 groups of 0 are [0], not 15. The answer is False. // Any number × 0 is 0. // 15 × 0 is *0*."
+      ],
+      "eq": [
+       "15 × 0 =",
+       "0"
+      ]
      }
     }
    ]
@@ -55009,6 +56138,87 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec ido-2",
+   "pre": " 4 years.”</p><h5>More ideas</h5><p>Say the next leap year after 2024: 2028.</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Year"
+     ],
+     "rows": [
+      "leap year",
+      "+ 1",
+      "+ 2",
+      "+ 3",
+      "+ 4"
+     ],
+     "data": [
+      [
+       "2020"
+      ],
+      [
+       "2021"
+      ],
+      [
+       "2022"
+      ],
+      [
+       "2023"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Count on",
+     "work": {
+      "do": "table",
+      "head": [
+       "Count on",
+       "Year"
+      ],
+      "rows": [
+       [
+        "leap year",
+        "2020"
+       ],
+       [
+        "+ 1",
+        "2021"
+       ],
+       [
+        "+ 2",
+        "2022"
+       ],
+       [
+        "+ 3",
+        "2023"
+       ],
+       [
+        "+ 4",
+        "2024@1"
+       ]
+      ],
+      "hl": [
+       0,
+       3,
+       4
+      ],
+      "say": [
+       "{2020} is a leap year. Leap years come every 4 years.",
+       "Count on: 2021, 2022, |2023|.",
+       "4 years on is [2024]. It is a leap year. // Leap years are 4 years apart. // The next is *2024*."
+      ],
+      "eq": [
+       "2020 + 4 =",
+       "2024"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g4-3d-shapes": [
@@ -58045,6 +59255,349 @@
     {
      "k": "angle",
      "deg": 90
+    }
+   ]
+  }
+ ],
+ "g4-compare-calculations": [
+  {
+   "q": "smd-back-22dec wedo-2",
+   "pre": ">Teacher words</h5><p>“1 less here, 1 more there: the total stays the same.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Change"
+     ],
+     "rows": [
+      "564 to 563",
+      "478 to 479",
+      "the total"
+     ],
+     "data": [
+      [
+       "1 less"
+      ],
+      [
+       "1 more"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Number",
+     "work": {
+      "do": "table",
+      "head": [
+       "Number",
+       "Change"
+      ],
+      "rows": [
+       [
+        "564 to 563",
+        "1 less"
+       ],
+       [
+        "478 to 479",
+        "1 more"
+       ],
+       [
+        "the total",
+        "the same@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "563 is {1 less} than 564.",
+       "479 is |1 more| than 478.",
+       "1 less and 1 more: the total is [the same]. Tariq is right. // The 1 moves from one number to the other. // The total stays *the same*."
+      ],
+      "eq": [
+       "The total is",
+       "the same"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec wedo-3",
+   "pre": "iv><h5>Teacher words</h5><p>“1 more on either part makes the total greater.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Total"
+     ],
+     "rows": [
+      "478 + 218",
+      "479 + 217",
+      "477 + 217",
+      "478 + 117"
+     ],
+     "data": [
+      [
+       "1 more"
+      ],
+      [
+       "1 more"
+      ],
+      [
+       "1 less"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Next to 478 + 217",
+     "work": {
+      "do": "table",
+      "head": [
+       "Next to 478 + 217",
+       "Total"
+      ],
+      "rows": [
+       [
+        "478 + 218",
+        "1 more"
+       ],
+       [
+        "479 + 217",
+        "1 more"
+       ],
+       [
+        "477 + 217",
+        "1 less"
+       ],
+       [
+        "478 + 117",
+        "100 less@1"
+       ]
+      ],
+      "hl": [
+       1,
+       2,
+       3
+      ],
+      "say": [
+       "478 + 218 and 479 + 217 each have {1 more}. Circle them.",
+       "477 + 217 has |1 less|. It is not greater.",
+       "478 + 117 has [100 less]. It is not greater. // Add more and the total is greater. // Circle the 2 with *1 more*."
+      ],
+      "eq": [
+       "478 + 117 has",
+       "100 less"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-3",
+   "pre": "best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 463, &quot;b&quot;: 563}]\"></div><h5>Teacher words</h5><p>“The same part does not change the comparison. Look at what changes.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "First number"
+     ],
+     "rows": [
+      "a",
+      "c",
+      "b"
+     ],
+     "data": [
+      [
+       "463"
+      ],
+      [
+       "483"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Calculation",
+     "work": {
+      "do": "table",
+      "head": [
+       "Calculation",
+       "First number"
+      ],
+      "rows": [
+       [
+        "a",
+        "463"
+       ],
+       [
+        "c",
+        "483"
+       ],
+       [
+        "b",
+        "563@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "127 is in all 3. So look at the first numbers. a starts with {463}.",
+       "c starts with |483|. It has 4 hundreds too.",
+       "b starts with [563]. 5 hundreds is the most. Circle b. // The same 127 is added each time. // The greatest is *563* + 127."
+      ],
+      "eq": [
+       "The greatest starts with",
+       "563"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-5",
+   "pre": "57&quot;]]}]\"></div><h5>Teacher words</h5><p>“Take away less, more is left.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "What is left"
+     ],
+     "rows": [
+      "5,619 − 3,257",
+      "6,618 − 3,257",
+      "5,618 − 1,257",
+      "5,618 − 4,257"
+     ],
+     "data": [
+      [
+       "more"
+      ],
+      [
+       "more"
+      ],
+      [
+       "more"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Next to 5,618 − 3,257",
+     "work": {
+      "do": "table",
+      "head": [
+       "Next to 5,618 − 3,257",
+       "What is left"
+      ],
+      "rows": [
+       [
+        "5,619 − 3,257",
+        "more"
+       ],
+       [
+        "6,618 − 3,257",
+        "more"
+       ],
+       [
+        "5,618 − 1,257",
+        "more"
+       ],
+       [
+        "5,618 − 4,257",
+        "less@1"
+       ]
+      ],
+      "hl": [
+       1,
+       2,
+       3
+      ],
+      "say": [
+       "5,619 and 6,618 start greater. So {more} is left.",
+       "5,618 − 1,257 takes away less. So |more| is left.",
+       "5,618 − 4,257 takes away more. So [less] is left. Circle the other 3. // Take away less and more is left. // Take away more: *less* is left."
+      ],
+      "eq": [
+       "5,618 − 4,257 leaves",
+       "less"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-7",
+   "pre": "uot;: 1731, &quot;to&quot;: 2168, &quot;open&quot;: true, &quot;jumps&quot;: [[2168, 1731, &quot;−437&quot;]]}]\"></div><h5>Teacher words</h5><p>“The more we take away, the less is left.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Compare"
+     ],
+     "rows": [
+      "start",
+      "take away",
+      "what is left"
+     ],
+     "data": [
+      [
+       "2,168 in both"
+      ],
+      [
+       "437 is more than 435"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Look at",
+     "work": {
+      "do": "table",
+      "head": [
+       "Look at",
+       "Compare"
+      ],
+      "rows": [
+       [
+        "start",
+        "2,168 in both"
+       ],
+       [
+        "take away",
+        "437 is more than 435"
+       ],
+       [
+        "what is left",
+        "less@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Both start with {2,168}.",
+       "|437 is more| than 435. So more is taken away.",
+       "2,168 − 437 leaves [less]. Amna is not right. // Take away more and less is left. // 2,168 − 437 is *less*."
+      ],
+      "eq": [
+       "2,168 − 437 leaves",
+       "less"
+      ]
+     }
     }
    ]
   }
@@ -64814,6 +66367,73 @@
    ]
   }
  ],
+ "g4-multi-step-word-problems-divide-and-interpret-the-remainder": [
+  {
+   "q": "smd-back-22dec youdo-3",
+   "pre": "t;}]\"></div><h5>Teacher words</h5><p>“Cake can be cut: share the remainder.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Each gets"
+     ],
+     "rows": [
+      "6 cakes",
+      "1 cake left",
+      "7 cakes"
+     ],
+     "data": [
+      [
+       "3"
+      ],
+      [
+       "1/2"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Share for 2",
+     "work": {
+      "do": "table",
+      "head": [
+       "Share for 2",
+       "Each gets"
+      ],
+      "rows": [
+       [
+        "6 cakes",
+        "3"
+       ],
+       [
+        "1 cake left",
+        "1/2"
+       ],
+       [
+        "7 cakes",
+        "3 1/2@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "7 ÷ 2 = 3 r 1. Each child gets {3} whole cakes.",
+       "1 cake is left. Cut it into 2 halves. Each gets |1/2|.",
+       "Each child gets [3 1/2] cakes. // A cake can be cut, so share the last one. // Each gets *3 and a half*."
+      ],
+      "eq": [
+       "7 ÷ 2 =",
+       "3 1/2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g4-multiples": [
   {
    "q": "smd-back-22dec youdo-7",
@@ -70904,6 +72524,130 @@
    ]
   }
  ],
+ "g4-read-and-write-numbers-to-1000000": [
+  {
+   "q": "smd-back-22dec youdo-0",
+   "pre": "0, 281]}]\"></div><h5>Teacher words</h5><p>“Stop at the comma. Say thousand.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Words"
+     ],
+     "rows": [
+      "426 thousands",
+      "281"
+     ],
+     "data": [
+      [
+       "four hundred twenty-six thousand"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part",
+       "Words"
+      ],
+      "rows": [
+       [
+        "426 thousands",
+        "four hundred twenty-six thousand"
+       ],
+       [
+        "281",
+        "two hundred eighty-one@1"
+       ]
+      ],
+      "hl": [
+       0,
+       0,
+       1
+      ],
+      "say": [
+       "Find the comma in 426,281. {426} is before it.",
+       "Say |four hundred twenty-six thousand|.",
+       "Then say [two hundred eighty-one]. // The comma splits thousands from ones. // Say *thousand* at the comma."
+      ],
+      "eq": [
+       "426,281: … thousand,",
+       "two hundred eighty-one"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-9",
+   "pre": "div><h5>Teacher words</h5><p>“The comma splits the thousands from the ones.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Say"
+     ],
+     "rows": [
+      "213",
+      "the comma",
+      "640"
+     ],
+     "data": [
+      [
+       "two hundred thirteen"
+      ],
+      [
+       "thousand"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part of 213,640",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part of 213,640",
+       "Say"
+      ],
+      "rows": [
+       [
+        "213",
+        "two hundred thirteen"
+       ],
+       [
+        "the comma",
+        "thousand"
+       ],
+       [
+        "640",
+        "six hundred forty@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Read the part before the comma: {two hundred thirteen}.",
+       "At the comma, say |thousand|.",
+       "Read the part after it: [six hundred forty]. // The comma splits the number into 2 small numbers. // Say *thousand* at the comma."
+      ],
+      "eq": [
+       "213,640: … thousand,",
+       "six hundred forty"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g4-reflection-in-horizontal-and-vertical-lines": [
   {
    "q": "smd-back-22dec warm-3",
@@ -73692,6 +75436,140 @@
    ]
   }
  ],
+ "g5-add-or-multiply": [
+  {
+   "q": "smd-back-22dec pre-1",
+   "pre": " words</h5><p>“Multiply makes it 4 times bigger. Divide by 4 takes it back.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Number"
+     ],
+     "rows": [
+      "start",
+      "× 4",
+      "÷ 4"
+     ],
+     "data": [
+      [
+       "2"
+      ],
+      [
+       "8"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Step",
+     "work": {
+      "do": "table",
+      "head": [
+       "Step",
+       "Number"
+      ],
+      "rows": [
+       [
+        "start",
+        "2"
+       ],
+       [
+        "× 4",
+        "8"
+       ],
+       [
+        "÷ 4",
+        "2@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Try a number. Start with {2}.",
+       "2 × 4 = |8|.",
+       "8 ÷ 4 = [2]. We are back at the start. The inverse is ÷ 4. // ÷ 4 undoes × 4. // Divide undoes *multiply*."
+      ],
+      "eq": [
+       "2 × 4 ÷ 4 =",
+       "2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "g5-angles-in-a-triangle": [
+  {
+   "q": "smd-back-22dec wedo-2",
+   "pre": "ss=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 100}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test Ahmed's idea.</p><h4>Teaching point</h4><p>An",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Degrees"
+     ],
+     "rows": [
+      "obtuse angle 1",
+      "obtuse angle 2",
+      "the 2 together"
+     ],
+     "data": [
+      [
+       "100°"
+      ],
+      [
+       "100°"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Angles",
+     "work": {
+      "do": "table",
+      "head": [
+       "Angles",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "obtuse angle 1",
+        "100°"
+       ],
+       [
+        "obtuse angle 2",
+        "100°"
+       ],
+       [
+        "the 2 together",
+        "200°@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Obtuse is more than 90°. Try {100°}.",
+       "The second obtuse angle: |100°|.",
+       "100° + 100° = [200°]. That is more than 180°. The answer is False. // All 3 angles of a triangle make 180°. // *200°* is too big."
+      ],
+      "eq": [
+       "100° + 100° =",
+       "200°"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g5-angles-in-a-triangle-special-cases": [
   {
    "q": "smd-back-22dec pre-0",
@@ -75397,6 +77275,138 @@
    ]
   }
  ],
+ "g5-convert-customary-units-of-weight-and-capacity": [
+  {
+   "q": "smd-back-22dec pre-0",
+   "pre": "of 16 small parts.</li></ol><h5>Teacher words</h5><p>“1 pound is 16 ounces.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ounces"
+     ],
+     "rows": [
+      "1/4 pound",
+      "1/2 pound",
+      "1 pound"
+     ],
+     "data": [
+      [
+       "4"
+      ],
+      [
+       "8"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Pounds",
+     "work": {
+      "do": "table",
+      "head": [
+       "Pounds",
+       "Ounces"
+      ],
+      "rows": [
+       [
+        "1/4 pound",
+        "4"
+       ],
+       [
+        "1/2 pound",
+        "8"
+       ],
+       [
+        "1 pound",
+        "16@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "A quarter of a pound is {4 ounces}.",
+       "Half a pound is |8 ounces|.",
+       "8 + 8 = 16. 1 pound is [16 ounces]. // 2 halves make 1 whole pound. // 1 pound is *16* ounces."
+      ],
+      "eq": [
+       "1 pound =",
+       "16 ounces"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec pre-1",
+   "pre": "lon bar: 4 quarts.</li></ol><h5>Teacher words</h5><p>“1 gallon is 4 quarts.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Quarts"
+     ],
+     "rows": [
+      "1/4 gallon",
+      "1/2 gallon",
+      "1 gallon"
+     ],
+     "data": [
+      [
+       "1"
+      ],
+      [
+       "2"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Gallons",
+     "work": {
+      "do": "table",
+      "head": [
+       "Gallons",
+       "Quarts"
+      ],
+      "rows": [
+       [
+        "1/4 gallon",
+        "1"
+       ],
+       [
+        "1/2 gallon",
+        "2"
+       ],
+       [
+        "1 gallon",
+        "4@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "A quarter of a gallon is {1 quart}.",
+       "Half a gallon is |2 quarts|.",
+       "2 + 2 = 4. 1 gallon is [4 quarts]. // 4 quarts fill 1 gallon. // 1 gallon is *4* quarts."
+      ],
+      "eq": [
+       "1 gallon =",
+       "4 quarts"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g5-convert-metric-measures": [
   {
    "q": "smd-back-22dec pre-2",
@@ -75595,6 +77605,71 @@
      ]
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-7",
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“First find what is left. Then share it.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Fraction"
+     ],
+     "rows": [
+      "the part to share",
+      "the same part in 27ths",
+      "each of 3 pieces"
+     ],
+     "data": [
+      [
+       "5/9"
+      ],
+      [
+       "15/27"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Pizza",
+     "work": {
+      "do": "table",
+      "head": [
+       "Pizza",
+       "Fraction"
+      ],
+      "rows": [
+       [
+        "the part to share",
+        "5/9"
+       ],
+       [
+        "the same part in 27ths",
+        "15/27"
+       ],
+       [
+        "each of 3 pieces",
+        "5/27@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Share {5/9} of the pizza into 3.",
+       "Split every ninth into 3. 5/9 = |15/27|.",
+       "15 ÷ 3 = 5. Each piece is [5/27] of the pizza. // 9 × 3 = 27 parts in the whole. // 5/9 ÷ 3 is *5/27*."
+      ],
+      "eq": [
+       "5/9 ÷ 3 =",
+       "5/27"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-divide-any-fraction-by-an-integer": [
@@ -75667,6 +77742,71 @@
      ],
      "ask": "find",
      "tell": "3 right, 2 up"
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-6",
+   "pre": ": &quot;2/3&quot;}]\"></div><h5>Teacher words</h5><p>“First add. Then share.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Liters"
+     ],
+     "rows": [
+      "1/3 + 1/3",
+      "2/3 ÷ 4",
+      "each glass"
+     ],
+     "data": [
+      [
+       "2/3"
+      ],
+      [
+       "2/12"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Juice",
+     "work": {
+      "do": "table",
+      "head": [
+       "Juice",
+       "Liters"
+      ],
+      "rows": [
+       [
+        "1/3 + 1/3",
+        "2/3"
+       ],
+       [
+        "2/3 ÷ 4",
+        "2/12"
+       ],
+       [
+        "each glass",
+        "1/6@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Add the 2 drinks: 1/3 + 1/3 = {2/3}.",
+       "Share into 4 glasses: 2/3 ÷ 4 = |2/12|.",
+       "2/12 = 1/6. Each glass has [1/6] of a liter. // Divide 2 and 12 by 2. // Each glass is *1/6* liter."
+      ],
+      "eq": [
+       "2/3 ÷ 4 =",
+       "1/6"
+      ]
+     }
     }
    ]
   }
@@ -76672,6 +78812,81 @@
    ]
   }
  ],
+ "g5-evaluate-expressions-with-parentheses-brackets-and-braces": [
+  {
+   "q": "smd-back-22dec exit-1",
+   "pre": "xpression&quot;, &quot;expr&quot;: &quot;{24 ÷ [2 × (1 + 2)]} + 5&quot;, &quot;steps&quot;: true, &quot;model&quot;: true}]\"></div><h5>Teacher words</h5><p>“Open the inside layer first.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Value"
+     ],
+     "rows": [
+      "(1 + 2)",
+      "[2 × 3]",
+      "{24 ÷ 6}",
+      "4 + 5"
+     ],
+     "data": [
+      [
+       "3"
+      ],
+      [
+       "6"
+      ],
+      [
+       "4"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Work out",
+     "work": {
+      "do": "table",
+      "head": [
+       "Work out",
+       "Value"
+      ],
+      "rows": [
+       [
+        "(1 + 2)",
+        "3"
+       ],
+       [
+        "[2 × 3]",
+        "6"
+       ],
+       [
+        "{24 ÷ 6}",
+        "4"
+       ],
+       [
+        "4 + 5",
+        "9@1"
+       ]
+      ],
+      "hl": [
+       0,
+       2,
+       3
+      ],
+      "say": [
+       "Start inside the parentheses: 1 + 2 = {3}.",
+       "Then the brackets: 2 × 3 = 6. Then the braces: 24 ÷ 6 = |4|.",
+       "Last, add: 4 + 5 = [9]. // Work from the inside out. // The value is *9*."
+      ],
+      "eq": [
+       "4 + 5 =",
+       "9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g5-factors": [
   {
    "q": "smd-back-22dec youdo-5",
@@ -76740,6 +78955,24 @@
       ],
       "ans": 48
      }
+    }
+   ]
+  }
+ ],
+ "g5-find-pairs-of-values": [
+  {
+   "q": "smd-back-22dec wedo-2",
+   "pre": "uot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [3, 3, 4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test pairs.</p><h4>Teaching point</h4><p>2a + b: a",
+   "add": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      4
+     ],
+     "answer": 10
     }
    ]
   }
@@ -78026,6 +80259,71 @@
        "c = 2k + 3"
       ],
       "noaxis": true
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-7",
+   "pre": "ray&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the right formulae.</p><h4>Teaching poi",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Value"
+     ],
+     "rows": [
+      "perimeter: 3 + 3 + 3 + 3",
+      "4 × t",
+      "area: t × t"
+     ],
+     "data": [
+      [
+       "12"
+      ],
+      [
+       "12"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Square, t = 3",
+     "work": {
+      "do": "table",
+      "head": [
+       "Square, t = 3",
+       "Value"
+      ],
+      "rows": [
+       [
+        "perimeter: 3 + 3 + 3 + 3",
+        "12"
+       ],
+       [
+        "4 × t",
+        "12"
+       ],
+       [
+        "area: t × t",
+        "9@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Test with t = 3. The 4 sides make {12}.",
+       "4 × 3 = |12|. So P = 4t is right.",
+       "3 × 3 = [9]. So A = t × t is right. // A square has 4 equal sides. // Area is *side × side*."
+      ],
+      "eq": [
+       "Area when t = 3:",
+       "9"
+      ]
      }
     }
    ]
@@ -81812,6 +84110,87 @@
      "answer": 40
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-5",
+   "pre": "ls\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 30}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that are more than 50.</p><h4>Teaching ",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Value"
+     ],
+     "rows": [
+      "10%",
+      "A 30%",
+      "B 20%",
+      "C 35%",
+      "D 15%"
+     ],
+     "data": [
+      [
+       "20"
+      ],
+      [
+       "60"
+      ],
+      [
+       "40"
+      ],
+      [
+       "70"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part of 200",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part of 200",
+       "Value"
+      ],
+      "rows": [
+       [
+        "10%",
+        "20"
+       ],
+       [
+        "A 30%",
+        "60"
+       ],
+       [
+        "B 20%",
+        "40"
+       ],
+       [
+        "C 35%",
+        "70"
+       ],
+       [
+        "D 15%",
+        "30@1"
+       ]
+      ],
+      "hl": [
+       0,
+       3,
+       4
+      ],
+      "say": [
+       "10% of 200 is {20}. A is 3 × 20 = 60.",
+       "B is 40. C is 60 + 10 = |70|.",
+       "D is 20 + 10 = [30]. Circle A and C. They are more than 50. // 5% is half of 10%. // A is 60. C is *70*."
+      ],
+      "eq": [
+       "15% of 200 =",
+       "30"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-powers-of-10": [
@@ -81989,6 +84368,79 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-back-22dec youdo-1",
+   "pre": "uot;: true}]\"></div><h5>Teacher words</h5><p>“Odd is not the same as prime.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Factors"
+     ],
+     "rows": [
+      "21",
+      "35",
+      "17",
+      "23"
+     ],
+     "data": [
+      [
+       "1, 3, 7, 21"
+      ],
+      [
+       "1, 5, 7, 35"
+      ],
+      [
+       "1, 17"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Number",
+     "work": {
+      "do": "table",
+      "head": [
+       "Number",
+       "Factors"
+      ],
+      "rows": [
+       [
+        "21",
+        "1, 3, 7, 21"
+       ],
+       [
+        "35",
+        "1, 5, 7, 35"
+       ],
+       [
+        "17",
+        "1, 17"
+       ],
+       [
+        "23",
+        "1, 23@1"
+       ]
+      ],
+      "hl": [
+       1,
+       2,
+       3
+      ],
+      "say": [
+       "21 and 35 have {more than 2 factors}. They are not prime.",
+       "17 has 2 factors: |1 and 17|. Circle 17.",
+       "23 has 2 factors: [1 and 23]. Circle 23. // A prime has exactly 2 factors. // 17 and *23* are prime."
+      ],
+      "eq": [
+       "Factors of 23:",
+       "1, 23"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-problem-solving-across-strands": [
@@ -82151,6 +84603,148 @@
       ],
       "h": "Arrives:",
       "show": "10:10"
+     }
+    }
+   ]
+  }
+ ],
+ "g5-ratio-and-fractions": [
+  {
+   "q": "smd-back-22dec youdo-6",
+   "pre": "quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [1, 2, 3]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we decide true or false.</p><h4>Teaching point</h4><p",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Parts in all"
+     ],
+     "rows": [
+      "2 : 3",
+      "1 : 1",
+      "1 : 2 : 3"
+     ],
+     "data": [
+      [
+       "5"
+      ],
+      [
+       "2"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Ratio",
+     "work": {
+      "do": "table",
+      "head": [
+       "Ratio",
+       "Parts in all"
+      ],
+      "rows": [
+       [
+        "2 : 3",
+        "5"
+       ],
+       [
+        "1 : 1",
+        "2"
+       ],
+       [
+        "1 : 2 : 3",
+        "6@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "2 + 3 = {5} parts. The first one is true.",
+       "1 + 1 = |2| parts. Each is half. The second one is true.",
+       "1 + 2 + 3 = [6] parts. The last part is 3/6. The third one is false. // Add all the parts to find the whole. // 1 : 2 : 3 has *6* parts."
+      ],
+      "eq": [
+       "1 + 2 + 3 =",
+       "6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "g5-ratio-problems": [
+  {
+   "q": "smd-back-22dec wedo-3",
+   "pre": "t;value&quot;: 2}, {&quot;label&quot;: &quot;4 : 6&quot;, &quot;value&quot;: 4}]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the same ratio.</p><h4>Teaching point</h4><",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "First",
+      "Second"
+     ],
+     "rows": [
+      "start",
+      "add 2",
+      "× 2"
+     ],
+     "data": [
+      [
+       "2",
+       "3"
+      ],
+      [
+       "4",
+       "5"
+      ],
+      [
+       "4",
+       "?"
+      ]
+     ],
+     "corner": "Ratio",
+     "work": {
+      "do": "table",
+      "head": [
+       "Ratio",
+       "First",
+       "Second"
+      ],
+      "rows": [
+       [
+        "start",
+        "2",
+        "3"
+       ],
+       [
+        "add 2",
+        "4",
+        "5"
+       ],
+       [
+        "× 2",
+        "4",
+        "6@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "The ratio is {2 : 3}.",
+       "Adding 2 gives |4 : 5|. That is a different ratio.",
+       "× 2 for both gives [4 : 6]. Circle 4 : 6. // Multiply both by the same number. // 2 : 3 is *4 : 6*."
+      ],
+      "eq": [
+       "2 : 3 =",
+       "4 : 6"
+      ]
      }
     }
    ]
@@ -83943,6 +86537,81 @@
    ]
   }
  ],
+ "g5-solve-multi-step-problems": [
+  {
+   "q": "smd-back-22dec youdo-9",
+   "pre": "er words</h5><p>“Every child needs water, so a remainder needs 1 more pack.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "How many",
+      "Cost"
+     ],
+     "rows": [
+      "packs of 6",
+      "packs of 9",
+      "cheaper by"
+     ],
+     "data": [
+      [
+       "45",
+       "QR 180"
+      ],
+      [
+       "30",
+       "QR 150"
+      ],
+      [
+       "",
+       "?"
+      ]
+     ],
+     "corner": "Packs",
+     "work": {
+      "do": "table",
+      "head": [
+       "Packs",
+       "How many",
+       "Cost"
+      ],
+      "rows": [
+       [
+        "packs of 6",
+        "45",
+        "QR 180"
+       ],
+       [
+        "packs of 9",
+        "30",
+        "QR 150"
+       ],
+       [
+        "cheaper by",
+        "",
+        "QR 30@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "268 ÷ 6 = 44 r 4, so 45 packs. 45 × QR 4 = {QR 180}.",
+       "268 ÷ 9 = 29 r 7, so 30 packs. 30 × QR 5 = |QR 150|.",
+       "180 − 150 = 30. Packs of 9 are cheaper by [QR 30]. // Every child needs a bottle, so buy 1 more pack. // Packs of *9* are cheaper."
+      ],
+      "eq": [
+       "180 − 150 =",
+       "QR 30"
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "g5-solve-one-step-equations-with-a-bar-model": [
   {
    "q": "smd-back-22dec pre-0",
@@ -84187,6 +86856,146 @@
        ]
       ],
       "sq": 1
+     }
+    }
+   ]
+  }
+ ],
+ "g5-solve-problems-with-division": [
+  {
+   "q": "smd-back-22dec wedo-1",
+   "pre": "uot;: 48}]\"></div><h5>Teacher words</h5><p>“The factors must multiply to 6.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Same as"
+     ],
+     "rows": [
+      "1 time",
+      "2 times",
+      "3 times"
+     ],
+     "data": [
+      [
+       "÷ 2"
+      ],
+      [
+       "÷ 4"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Divide by 2",
+     "work": {
+      "do": "table",
+      "head": [
+       "Divide by 2",
+       "Same as"
+      ],
+      "rows": [
+       [
+        "1 time",
+        "÷ 2"
+       ],
+       [
+        "2 times",
+        "÷ 4"
+       ],
+       [
+        "3 times",
+        "÷ 8@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "1 time is {÷ 2}.",
+       "2 times: 2 × 2 = 4. That is |÷ 4|.",
+       "3 times: 2 × 2 × 2 = 8. That is [÷ 8], not ÷ 6. Circle No. // For ÷ 6, divide by 2, then by 3. // 2 × 2 × 2 is *8*."
+      ],
+      "eq": [
+       "÷ 2, ÷ 2, ÷ 2 is",
+       "÷ 8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec youdo-4",
+   "pre": ";col&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Check with multiplication.”</p></details>",
+   "post": "",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Answer"
+     ],
+     "rows": [
+      "500 ÷ 200",
+      "1,200 ÷ 300",
+      "90 ÷ 5",
+      "4,800 ÷ 60"
+     ],
+     "data": [
+      [
+       "2.5"
+      ],
+      [
+       "4"
+      ],
+      [
+       "18"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Division",
+     "work": {
+      "do": "table",
+      "head": [
+       "Division",
+       "Answer"
+      ],
+      "rows": [
+       [
+        "500 ÷ 200",
+        "2.5"
+       ],
+       [
+        "1,200 ÷ 300",
+        "4"
+       ],
+       [
+        "90 ÷ 5",
+        "18"
+       ],
+       [
+        "4,800 ÷ 60",
+        "80@1"
+       ]
+      ],
+      "hl": [
+       1,
+       2,
+       3
+      ],
+      "say": [
+       "500 ÷ 200 = {2.5} and 1,200 ÷ 300 = {4}. Both are true.",
+       "90 ÷ 5 = |18|. It is true.",
+       "4,800 ÷ 60 = [80], not 8. Circle the other 3. // 48 ÷ 6 = 8, so 480 ÷ 6 = 80. // 4,800 ÷ 60 is *80*."
+      ],
+      "eq": [
+       "4,800 ÷ 60 =",
+       "80"
+      ]
      }
     }
    ]
@@ -86431,6 +89240,71 @@
       ],
       "sq": 1,
       "noaxis": true
+     }
+    }
+   ]
+  },
+  {
+   "q": "smd-back-22dec wedo-2",
+   "pre": "quot;each&quot;: 3, &quot;total&quot;: 9, &quot;item&quot;: &quot;counters&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we fix an additive idea.</p><h4>Teaching point</h4><p",
+   "add": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Blue"
+     ],
+     "rows": [
+      "1",
+      "2",
+      "3"
+     ],
+     "data": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Red",
+     "work": {
+      "do": "table",
+      "head": [
+       "Red",
+       "Blue"
+      ],
+      "rows": [
+       [
+        "1",
+        "2"
+       ],
+       [
+        "2",
+        "4"
+       ],
+       [
+        "3",
+        "6@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Ring {1 red with 2 blue}.",
+       "Ring 1 red with 2 blue again. 2 red go with |4 blue|.",
+       "3 red go with [6 blue]. For every 1 red, there are 2 blue. // A ratio multiplies. It is not 1 more. // For every 1 red, *2* blue."
+      ],
+      "eq": [
+       "3 red go with",
+       "6 blue"
+      ]
      }
     }
    ]
