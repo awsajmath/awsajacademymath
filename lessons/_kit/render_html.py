@@ -3,6 +3,7 @@ Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
+import fit_letter_boxes
 import grid_slides as GS
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -301,7 +302,7 @@ def box_letters(v, letters):
         return (f'<rect x="{x0:.1f}" y="{y - fs * 0.8 - 5:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{fs * 0.3:.1f}" fill="#fff" '
                 f'stroke="#9aa3ad" stroke-width="2.5"/>' + m.group(0))
     out = re.sub(r'<text([^>]*)>\s*([A-D])\s*</text>', rep, v)
-    return out if found == set(letters) else None
+    return re.sub(r'<svg\b.*</svg>', lambda m: fit_letter_boxes.fit(m.group(0)), out, flags=re.S) if found == set(letters) else None
 
 
 # Check and warm-up slide text (slide content fixes, Tim, 4 Dec; handoff/slide-size-audit/REPORT.md "Content problems"):
