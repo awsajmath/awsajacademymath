@@ -29,5 +29,625 @@
    "5 − 2 = 3."
   ],
   "answer": "5 − 2 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: the shape above the circle.",
+  "steps": [
+   "Find the circle. It is in the middle.",
+   "Above means higher up. Move your finger up.",
+   "So the star is above the circle."
+  ],
+  "why": "Above means higher up.",
+  "say": [
+   "Find the circle.",
+   "Move up.",
+   "The star is above the circle."
+  ],
+  "answer": "The star is above the circle.",
+  "pic": {
+   "fp": "4yndbh",
+   "see": [
+    ["Look at the 3 shapes. Find the circle.", {"k": "own", "crop": [-70, -6, 250, 262], "marks": [["path", "M13.0,125.0 a42,40 0 1,0 84,0 a42,40 0 1,0 -84,0", "r"]]}],
+    ["Above means higher up. Move your finger up from the circle.", {"k": "own", "crop": [-70, -6, 250, 262], "marks": [["path", "M13.0,125.0 a42,40 0 1,0 84,0 a42,40 0 1,0 -84,0", "r"], ["arrow", 118, 140, 118, 70, "r"], ["t", 143, 105, "up", "r", 24]]}],
+    ["So say the shape that is above the circle.", {"k": "own", "crop": [-70, -6, 250, 262]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the full glass.",
+  "steps": [
+   "A has a little water. It is not full.",
+   "C has no water. It is empty.",
+   "So B is full. The water is up to the top. Circle B."
+  ],
+  "why": "Full means it holds all it can.",
+  "say": [
+   "Look at the water.",
+   "Up to the top is full.",
+   "B is full."
+  ],
+  "answer": "B is the full glass.",
+  "pic": {
+   "fp": "12a01m4",
+   "see": [
+    ["Look at the water in each glass.", {"k": "own", "crop": [-6, -4, 380, 178]}],
+    ["Full means the water is up to the top. Point to each top line.", {"k": "own", "crop": [-6, -4, 380, 178], "marks": [["line", 14, 13.5, 86, 13.5, "r"], ["line", 146, 13.5, 218, 13.5, "r"], ["line", 278, 13.5, 350, 13.5, "r"]]}],
+    ["Look at A. Is the water up to the top?", {"k": "own", "crop": [-6, -4, 380, 178], "marks": [["line", 14, 13.5, 86, 13.5, "r"], ["line", 146, 13.5, 218, 13.5, "r"], ["line", 278, 13.5, 350, 13.5, "r"], ["arrow", 30, 96, 30, 16, "r"], ["t", 60, 56, "?", "b", 26]]}],
+    ["Now look at B and C. Is the water up to the top?", {"k": "own", "crop": [-6, -4, 380, 178], "marks": [["line", 14, 13.5, 86, 13.5, "r"], ["line", 146, 13.5, 218, 13.5, "r"], ["line", 278, 13.5, 350, 13.5, "r"], ["t", 182, 56, "?", "b", 26], ["t", 314, 56, "?", "b", 26]]}],
+    ["So circle the glass that is full.", {"k": "own", "crop": [-6, -4, 380, 178]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "A has 4 corners. It is a square.",
+   "C has 3 corners. It is a triangle.",
+   "So B is the circle. It is round, with no corners."
+  ],
+  "why": "A circle is round. It has no corners.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "B is the circle."
+  ],
+  "answer": "B is the circle.",
+  "pic": {
+   "fp": "iuawsl",
+   "see": [
+    ["Look at the 3 shapes. Point to A, B, C.", {"k": "own"}],
+    ["Trace A. Does it have corners?", {"k": "own", "marks": [["path", "M19.3,45.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"], ["path", "M79.3,45.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"], ["path", "M19.3,105.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"], ["path", "M79.3,105.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"]]}],
+    ["Trace C. Does it have corners?", {"k": "own", "marks": [["path", "M274.2,45.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"], ["path", "M307.5,105.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"], ["path", "M241.0,105.3 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0", "r"]]}],
+    ["Trace B. Does it have corners?", {"k": "own", "marks": [["path", "M135.5,75.2 a33.25,33.25 0 1,0 66.5,0 a33.25,33.25 0 1,0 -66.5,0", "r"]]}],
+    ["So circle the shape that is round, with no corners.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape you can hold.",
+  "steps": [
+   "A is a square. It is flat.",
+   "B has many faces. It is solid.",
+   "So you can hold B, the cube."
+  ],
+  "why": "You can hold a solid shape. A flat shape is only on paper.",
+  "say": [
+   "A is flat.",
+   "B is solid.",
+   "You can hold B."
+  ],
+  "answer": "You can hold B, the cube.",
+  "pic": {
+   "fp": "v1wrw1",
+   "see": [
+    ["Look at A and B.", {"k": "own"}],
+    ["Trace A. Is it flat, like a drawing on paper?", {"k": "own", "marks": [["path", "M26.8,47.8 h68 v68 h-68 Z", "r"]]}],
+    ["Trace the faces of B. Can you see more than 1 face?", {"k": "own", "marks": [["path", "M221.4,104.4 L221.4,53.0 L192.0,70.6 L192.0,122.0 Z", "r"], ["path", "M145.0,111.0 L192.0,122.0 L192.0,70.6 L145.0,59.6 Z", "r"], ["path", "M174.4,42.0 L221.4,53.0 L192.0,70.6 L145.0,59.6 Z", "r"]]}],
+    ["So circle the solid shape. You can hold it.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the shape that rolls.",
+  "steps": [
+   "A is a cube. It has flat faces. It does not roll.",
+   "B is a sphere. It is curved all over.",
+   "So B, the sphere, rolls."
+  ],
+  "why": "A curved surface rolls. A flat face does not roll.",
+  "say": [
+   "A has flat faces.",
+   "B is curved.",
+   "B, the sphere, rolls."
+  ],
+  "answer": "B, the sphere, rolls.",
+  "pic": {
+   "fp": "7kgyd3",
+   "see": [
+    ["Look at A and B. Think: give each one a push.", {"k": "own"}],
+    ["Trace this face of A. It is flat. Can A roll on it?", {"k": "own", "marks": [["path", "M23.0,111.0 L70.0,122.0 L70.0,70.6 L23.0,59.6 Z", "b"]]}],
+    ["Trace B. It is curved. Can B roll?", {"k": "own", "marks": [["path", "M143.0,82.0 a40.0,40.0 0 1,0 80.0,0 a40.0,40.0 0 1,0 -80.0,0", "r"]]}],
+    ["So circle the shape that rolls.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the cubes.",
+  "steps": [
+   "A: all the faces are squares. It is a cube.",
+   "B: some faces are long. It is not a cube.",
+   "C: small, but all the faces are squares. It is a cube.",
+   "D: it is round. It is not a cube.",
+   "So circle A and C."
+  ],
+  "why": "All 6 faces of a cube are squares. Size and color do not matter.",
+  "say": [
+   "A cube has square faces.",
+   "B is long. D is round.",
+   "A and C are cubes."
+  ],
+  "answer": "A and C are cubes.",
+  "pic": {
+   "fp": "o0sz38",
+   "make": [
+    ["Take a cube, a cuboid and a sphere.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"], ["sol", "sphere", "sphere"]]]}],
+    ["Take the cube. Put a face on paper. Trace around it.", [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "gk", "p": [["sh", "square", {"lab": "square", "z": 110}]]}]],
+    ["Turn the cube. Trace more faces. Is each one a square?", [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "square"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "?"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "?"}]}]],
+    ["Put a hoop on the table. Put every cube in it.", {"k": "own", "crop": [0, 30, 552.0, 242.0], "marks": [["path", "M110.4,214.0 a165.6,48 0 1,0 331.2,0 a165.6,48 0 1,0 -331.2,0", "b"], ["t", 276.0, 214.0, "cubes", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D.", {"k": "own"}],
+    ["All the faces of a cube are squares.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sh", "square", {"lab": "face", "z": 90}]]]}]],
+    ["Look at A. Trace this face. Is it a square?", {"k": "own", "marks": [["path", "M23.0,124.8 L79.4,138.0 L79.4,76.3 L23.0,63.1 Z", "r"]]}],
+    ["Look at B. Trace this face. Is it a square?", {"k": "own", "marks": [["path", "M159.0,123.1 L233.0,137.8 L233.0,101.2 L159.0,86.5 Z", "r"]]}],
+    ["Look at C. Trace this face. Is it a square?", {"k": "own", "marks": [["path", "M313.0,129.0 L352.5,138.2 L352.5,95.0 L313.0,85.8 Z", "b"]]}],
+    ["Look at D. Trace it. Does it have a flat face?", {"k": "own", "marks": [["path", "M435.0,90.0 a48.0,48.0 0 1,0 96.0,0 a48.0,48.0 0 1,0 -96.0,0", "r"]]}],
+    ["So circle every cube. It can be big or small.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the cylinders.",
+  "steps": [
+   "A: it has 2 circle faces. It is a cylinder.",
+   "B: it has 1 circle face and a point. It is not a cylinder.",
+   "C: small, but it has 2 circle faces. It is a cylinder.",
+   "D: it has square faces. It is not a cylinder.",
+   "So circle A and C."
+  ],
+  "why": "A cylinder has 2 flat circle faces and a curved surface.",
+  "say": [
+   "A cylinder has 2 circle faces.",
+   "B has a point. D has squares.",
+   "A and C are cylinders."
+  ],
+  "answer": "A and C are cylinders.",
+  "pic": {
+   "fp": "k23qgb",
+   "make": [
+    ["Take a cylinder, a cone and a cube.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"], ["sol", "cube", "cube"]]]}],
+    ["Take the cylinder. Trace the flat face on paper.", [{"k": "gk", "p": [["sol", "cylinder", "cylinder"]]}, {"k": "gk", "p": [["sh", "circle", {"lab": "top", "z": 90}]]}]],
+    ["Turn it over. Trace the other end. What shape is it?", [{"k": "gk", "p": [["sol", "cylinder", "cylinder"]]}, {"k": "gk", "p": [["row", ["sh", "circle", {"lab": "top", "z": 90}], ["t", "?", "b", 44]]]}]],
+    ["Put a hoop on the table. Put every cylinder in it.", {"k": "own", "crop": [0, 30, 496.0, 238.0], "marks": [["path", "M99.2,210.0 a148.79999999999998,48 0 1,0 297.59999999999997,0 a148.79999999999998,48 0 1,0 -297.59999999999997,0", "b"], ["t", 248.0, 210.0, "cylinders", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D.", {"k": "own"}],
+    ["A cylinder has 2 flat circle faces, like a can.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sh", "circle", {"lab": "top", "z": 80}], ["sh", "circle", {"lab": "bottom", "z": 80}]]]}]],
+    ["Look at A. Trace the ends. Are there 2 circles?", {"k": "own", "marks": [["path", "M31.0,52.5 a31.0,10.5 0 1,0 62.0,0 a31.0,10.5 0 1,0 -62.0,0", "r"], ["path", "M31.0,123.0 a31.0,10.5 0 1,0 62.0,0 a31.0,10.5 0 1,0 -62.0,0", "r"]]}],
+    ["Look at B. Trace the bottom. Is the top a circle too?", {"k": "own", "marks": [["arrow", 222, 51, 198, 51, "r"], ["path", "M150.0,122.1 a36.1,11.6 0 1,0 72.2,0 a36.1,11.6 0 1,0 -72.2,0", "r"]]}],
+    ["Look at C. Trace the ends. Are there 2 circles?", {"k": "own", "marks": [["path", "M287.0,72.9 a23.2,7.9 0 1,0 46.4,0 a23.2,7.9 0 1,0 -46.4,0", "r"], ["path", "M287.0,125.8 a23.2,7.9 0 1,0 46.4,0 a23.2,7.9 0 1,0 -46.4,0", "r"]]}],
+    ["Look at D. Trace a face. Is it a circle?", {"k": "own", "marks": [["path", "M393.0,122.2 L443.5,134.0 L443.5,78.8 L393.0,66.9 Z", "r"]]}],
+    ["So circle every cylinder. It can be big or small.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the sphere.",
+  "steps": [
+   "A has a point and a flat face. It is a cone.",
+   "C has 2 flat circle faces. It is a cylinder.",
+   "So B is the sphere. It is round all over. Circle B."
+  ],
+  "why": "A sphere is round all over. It has no flat face.",
+  "say": [
+   "A sphere is round all over.",
+   "It has no flat face.",
+   "B is the sphere."
+  ],
+  "answer": "B is the sphere.",
+  "pic": {
+   "fp": "lnq0ds",
+   "make": [
+    ["Take a cone, a sphere and a cylinder.", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"]]]}],
+    ["Hold the sphere. Feel it. Is there a flat face?", {"k": "gk", "p": [["sol", "sphere", "sphere"]]}],
+    ["Hold the cone and the cylinder. Is there a flat face?", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["sol", "cylinder", "cylinder"]]]}],
+    ["Put a hoop on the table. Put every sphere in it.", {"k": "own", "crop": [0, 30, 396.0, 242.0], "marks": [["path", "M79.2,214.0 a118.8,48 0 1,0 237.6,0 a118.8,48 0 1,0 -237.6,0", "b"], ["t", 198.0, 214.0, "spheres", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C.", {"k": "own"}],
+    ["A sphere is round all over, like a ball.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["sol", "sphere", "sphere"]]}]],
+    ["Look at A. Point to the top. Is it round all over?", {"k": "own", "marks": [["path", "M56.8,51.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "r"], ["path", "M28.0,125.5 a37.8,12.1 0 1,0 75.6,0 a37.8,12.1 0 1,0 -75.6,0", "r"]]}],
+    ["Look at B. Trace it. Is it round all over?", {"k": "own", "marks": [["path", "M153.0,93.0 a45.0,45.0 0 1,0 90.0,0 a45.0,45.0 0 1,0 -90.0,0", "b"]]}],
+    ["Look at C. Trace the ends. Is it round all over?", {"k": "own", "marks": [["path", "M297.5,53.0 a32.4,11.0 0 1,0 64.8,0 a32.4,11.0 0 1,0 -64.8,0", "r"], ["path", "M297.5,126.8 a32.4,11.0 0 1,0 64.8,0 a32.4,11.0 0 1,0 -64.8,0", "r"]]}],
+    ["So circle the sphere.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the cubes.",
+  "steps": [
+   "A: all the faces are squares. It is a cube.",
+   "B: it has circle faces. It is a cylinder.",
+   "C: small, but all the faces are squares. It is a cube.",
+   "D: it has a point. It is a cone.",
+   "So circle A and C."
+  ],
+  "why": "All 6 faces of a cube are squares. Size and color do not matter.",
+  "say": [
+   "A cube has square faces.",
+   "B and D have circle faces.",
+   "A and C are cubes."
+  ],
+  "answer": "A and C are cubes.",
+  "pic": {
+   "fp": "o0sz38",
+   "make": [
+    ["Take a cube, a cylinder and a cone.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"]]]}],
+    ["Take the cube. Put a face on paper. Trace around it.", [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "gk", "p": [["sh", "square", {"lab": "square", "z": 110}]]}]],
+    ["Turn the cube. Trace more faces. Is each one a square?", [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "square"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "?"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "?"}]}]],
+    ["Put a hoop on the table. Put every cube in it.", {"k": "own", "crop": [0, 30, 496.0, 238.0], "marks": [["path", "M99.2,210.0 a148.79999999999998,48 0 1,0 297.59999999999997,0 a148.79999999999998,48 0 1,0 -297.59999999999997,0", "b"], ["t", 248.0, 210.0, "cubes", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D.", {"k": "own"}],
+    ["All the faces of a cube are squares.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sh", "square", {"lab": "face", "z": 90}]]]}]],
+    ["Look at A. Trace the faces. Are they squares?", {"k": "own", "marks": [["path", "M103.1,115.1 L103.1,59.8 L71.5,78.8 L71.5,134.0 Z", "r"], ["path", "M21.0,122.2 L71.5,134.0 L71.5,78.8 L21.0,66.9 Z", "r"], ["path", "M52.6,48.0 L103.1,59.8 L71.5,78.8 L21.0,66.9 Z", "r"]]}],
+    ["Look at B. Trace the top. Is it a square?", {"k": "own", "marks": [["path", "M155.0,52.5 a31.0,10.5 0 1,0 62.0,0 a31.0,10.5 0 1,0 -62.0,0", "r"]]}],
+    ["Look at C. Trace the faces. Are they squares?", {"k": "own", "marks": [["path", "M340.6,120.3 L340.6,78.9 L316.9,93.1 L316.9,134.5 Z", "r"], ["path", "M279.0,125.6 L316.9,134.5 L316.9,93.1 L279.0,84.2 Z", "r"], ["path", "M302.7,70.0 L340.6,78.9 L316.9,93.1 L279.0,84.2 Z", "r"]]}],
+    ["Look at D. Trace the bottom. Is it a square?", {"k": "own", "marks": [["path", "M398.0,122.1 a36.1,11.6 0 1,0 72.2,0 a36.1,11.6 0 1,0 -72.2,0", "r"]]}],
+    ["So circle every cube. It can be big or small.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the cone.",
+  "steps": [
+   "C is round all over. It has no point.",
+   "A has a point, but its faces are flat with straight sides. It is a pyramid.",
+   "So B is the cone. It has a point and a circle face. Circle B."
+  ],
+  "why": "A cone has a point and 1 flat circle face, like a party hat.",
+  "say": [
+   "A cone has a point.",
+   "It has 1 circle face.",
+   "B is the cone."
+  ],
+  "answer": "B is the cone.",
+  "pic": {
+   "fp": "fsmc0k",
+   "make": [
+    ["Take a pyramid, a cone and a sphere.", {"k": "gk", "p": [["row", ["sol", "pyramid", "pyramid"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Take the cone. Touch the point. Trace the flat face.", [{"k": "gk", "p": [["sol", "cone", "cone"]]}, {"k": "gk", "p": [["sh", "circle", {"lab": "flat face", "z": 90}]]}]],
+    ["Take the pyramid. Touch the point. Trace a face. Is it a circle?", [{"k": "gk", "p": [["sol", "pyramid", "pyramid"]]}, {"k": "gk", "p": [["sh", "triangle", {"lab": "a face", "z": 90}]]}]],
+    ["Put a hoop on the table. Put every cone in it.", {"k": "own", "crop": [0, 30, 390.0, 234.0], "marks": [["path", "M78.0,206.0 a117.0,48 0 1,0 234.0,0 a117.0,48 0 1,0 -234.0,0", "b"], ["t", 195.0, 206.0, "cones", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C.", {"k": "own"}],
+    ["A cone has a point and 1 flat circle face.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["sh", "circle", {"lab": "flat face", "z": 80}]]]}]],
+    ["Look for a point. Which shapes have a point?", {"k": "own", "marks": [["ring", 10.0, 41.0, 110.0, 99.0], ["ring", 147.0, 33.0, 96.0, 107.0], ["ring", 270.0, 32.0, 110.0, 108.0]]}],
+    ["A and B have a point. C has no point.", {"k": "own", "marks": [["path", "M56.0,53.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "r"], ["path", "M186.0,45.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "r"], ["x", 275, 36, 100, 100]]}],
+    ["Look at A and B. Which one has a circle at the bottom?", {"k": "own", "marks": [["ring", 10.0, 41.0, 110.0, 99.0], ["ring", 147.0, 33.0, 96.0, 107.0], ["x", 275, 36, 100, 100]]}],
+    ["So circle the cone.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: all the pyramids.",
+  "steps": [
+   "A: it has a point and triangle faces. It is a pyramid.",
+   "B: it has a point, but the side is curved. It is a cone.",
+   "C: small, but it has a point and triangle faces. It is a pyramid.",
+   "D: it has no point at the top. It is a cube.",
+   "So circle A and C."
+  ],
+  "why": "A pyramid has a point and flat triangle faces.",
+  "say": [
+   "A pyramid has a point.",
+   "Its side faces are triangles.",
+   "A and C are pyramids."
+  ],
+  "answer": "A and C are pyramids.",
+  "pic": {
+   "fp": "wew1jt",
+   "make": [
+    ["Take a pyramid, a cone and a cube.", {"k": "gk", "p": [["row", ["sol", "pyramid", "pyramid"], ["sol", "cone", "cone"], ["sol", "cube", "cube"]]]}],
+    ["Take the pyramid. Touch the point. Trace a side face.", [{"k": "gk", "p": [["sol", "pyramid", "pyramid"]]}, {"k": "gk", "p": [["sh", "triangle", {"lab": "triangle", "z": 90}]]}]],
+    ["Take the cone. Touch the point. Feel the side. Is it flat?", {"k": "gk", "p": [["sol", "cone", "cone"]]}],
+    ["Put a hoop on the table. Put every pyramid in it.", {"k": "own", "crop": [0, 30, 512.0, 232.0], "marks": [["path", "M102.4,204.0 a153.6,48 0 1,0 307.2,0 a153.6,48 0 1,0 -307.2,0", "b"], ["t", 256.0, 204.0, "pyramids", "b", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D.", {"k": "own"}],
+    ["A pyramid has a point and flat triangle faces.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "pyramid", "pyramid"], ["sh", "triangle", {"lab": "face", "z": 80}]]]}]],
+    ["Look at A. Point to the top. Trace a face. Is it a triangle?", {"k": "own", "marks": [["path", "M55.0,53.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "b"], ["path", "M82.3,127.9 L21.0,121.1 L64.0,51.0 Z", "r"]]}],
+    ["Look at B. Point to the top. Is the side flat or curved?", {"k": "own", "marks": [["path", "M183.1,45.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "b"], ["path", "M156.0,116.1 a36.1,11.6 0 1,0 72.2,0 a36.1,11.6 0 1,0 -72.2,0", "r"]]}],
+    ["Look at C. Point to the top. Trace a face. Is it a triangle?", {"k": "own", "marks": [["path", "M311.1,76.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "b"], ["path", "M332.9,127.9 L290.0,123.1 L320.1,74.0 Z", "b"]]}],
+    ["Look at D. Does it have a point at the top?", {"k": "own", "marks": [["path", "M438.6,42.0 L489.1,53.8 L457.5,72.8 L407.0,60.9 Z", "r"]]}],
+    ["So circle all the pyramids. They can be big or small.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the thing that matches each shape.",
+  "steps": [
+   "The sphere is round all over, like the ball.",
+   "The cylinder has 2 circle ends, like the can.",
+   "The cuboid has flat faces, like the box.",
+   "So match sphere to ball, cylinder to can, cuboid to box."
+  ],
+  "why": "Things around us have the same shapes as the solids.",
+  "say": [
+   "A ball is a sphere.",
+   "A can is a cylinder.",
+   "A box is a cuboid."
+  ],
+  "answer": "The sphere matches the ball. The cylinder matches the can. The cuboid matches the box.",
+  "pic": {
+   "fp": "92wtcf",
+   "make": [
+    ["Take a sphere, a cylinder and a cuboid.", {"k": "gk", "p": [["row", ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"], ["sol", "cuboid", "cuboid"]]]}],
+    ["Take a box, a ball and a can. Put them under the solids.", {"k": "own", "crop": [0, -8, 432, 350]}],
+    ["Pick up the sphere. Which thing feels the same?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["ring", 15.0, 2.0, 114.0, 112.0], ["line", 72, 134, 72, 152, "b"], ["t", 72, 170, "?", "b", 24]]}],
+    ["Pick up the cylinder. Which thing feels the same?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["ring", 174.0, -2.0, 84.0, 114.0], ["line", 216, 134, 216, 152, "b"], ["t", 216, 170, "?", "b", 24]]}],
+    ["Pick up the cuboid. Which thing feels the same?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["ring", 305.0, 32.0, 110.0, 80.0], ["line", 360, 134, 360, 152, "b"], ["t", 360, 170, "?", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to the 3 shapes. Say sphere, cylinder, cuboid.", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M12,-2 H420 V136 H12 Z", "b"]]}],
+    ["Look at the sphere. It is round all over. What else is round?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M26.0,58.0 a46.0,46.0 0 1,0 92.0,0 a46.0,46.0 0 1,0 -92.0,0", "b"], ["line", 72, 134, 72, 152, "b"], ["t", 72, 170, "?", "b", 24]]}],
+    ["Look at the cylinder. It has 2 circle ends. What else has them?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M183.0,17.3 a33.1,11.3 0 1,0 66.2,0 a33.1,11.3 0 1,0 -66.2,0", "r"], ["path", "M183.0,92.7 a33.1,11.3 0 1,0 66.2,0 a33.1,11.3 0 1,0 -66.2,0", "r"], ["line", 216, 134, 216, 152, "b"], ["t", 216, 170, "?", "b", 24]]}],
+    ["Look at the cuboid. It has flat faces. What else has them?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M406.0,89.2 L406.0,54.1 L384.9,69.0 L384.9,104.0 Z", "r"], ["path", "M314.0,89.9 L384.9,104.0 L384.9,69.0 L314.0,54.8 Z", "r"], ["path", "M335.1,40.0 L406.0,54.1 L384.9,69.0 L314.0,54.8 Z", "r"], ["line", 360, 134, 360, 152, "b"], ["t", 360, 170, "?", "b", 24]]}],
+    ["So draw a line from each shape to its match.", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["line", 72, 134, 72, 152, "b"], ["line", 216, 134, 216, 152, "b"], ["line", 360, 134, 360, 152, "b"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the thing that matches each shape.",
+  "steps": [
+   "The cube has square faces, like the dice.",
+   "The cone has a point, like the party hat.",
+   "The sphere is round all over, like the ball.",
+   "So match cube to dice, cone to hat, sphere to ball."
+  ],
+  "why": "Things around us have the same shapes as the solids.",
+  "say": [
+   "A dice is a cube.",
+   "A party hat is a cone.",
+   "A ball is a sphere."
+  ],
+  "answer": "The cube matches the dice. The cone matches the party hat. The sphere matches the ball.",
+  "pic": {
+   "fp": "92wtcf",
+   "make": [
+    ["Take a cube, a cone and a sphere.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Take a party hat, a dice and a ball. Put them under the solids.", {"k": "own", "crop": [0, -8, 396, 320]}],
+    ["Pick up the cube. Which thing feels the same?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["ring", 19.0, -2.0, 94.0, 96.0], ["line", 66, 116, 66, 134, "b"], ["t", 66, 152, "?", "b", 24]]}],
+    ["Pick up the cone. Which thing feels the same?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["ring", 155.5, -1.0, 85.0, 95.0], ["line", 198, 116, 198, 134, "b"], ["t", 198, 152, "?", "b", 24]]}],
+    ["Pick up the sphere. Which thing feels the same?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["ring", 281.0, -2.0, 98.0, 96.0], ["line", 330, 116, 330, 134, "b"], ["t", 330, 152, "?", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to the 3 shapes. Say cube, cone, sphere.", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["path", "M10,-4 H386 V118 H10 Z", "b"]]}],
+    ["Look at the cube. It has square faces. What else has them?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["path", "M104.4,68.4 L104.4,17.0 L75.0,34.6 L75.0,86.0 Z", "r"], ["path", "M28.0,75.0 L75.0,86.0 L75.0,34.6 L28.0,23.6 Z", "r"], ["path", "M57.4,6.0 L104.4,17.0 L75.0,34.6 L28.0,23.6 Z", "r"], ["line", 66, 116, 66, 134, "b"], ["t", 66, 152, "?", "b", 24]]}],
+    ["Look at the cone. It has a point. What else has a point?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["path", "M189.1,9.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "r"], ["line", 198, 116, 198, 134, "b"], ["t", 198, 152, "?", "b", 24]]}],
+    ["Look at the sphere. It is round all over. What else is round?", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["path", "M290.0,46.0 a40.0,40.0 0 1,0 80.0,0 a40.0,40.0 0 1,0 -80.0,0", "b"], ["line", 330, 116, 330, 134, "b"], ["t", 330, 152, "?", "b", 24]]}],
+    ["So draw a line from each shape to its match.", {"k": "own", "crop": [0, -8, 396, 320], "marks": [["line", 66, 116, 66, 134, "b"], ["line", 198, 116, 198, 134, "b"], ["line", 330, 116, 330, 134, "b"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is it a cube or a cuboid?",
+  "steps": [
+   "Look at the faces.",
+   "Some faces are long. They are not squares.",
+   "So it is a cuboid."
+  ],
+  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "say": [
+   "Look at the faces.",
+   "Some faces are long.",
+   "It is a cuboid."
+  ],
+  "answer": "It is a cuboid.",
+  "pic": {
+   "fp": "lg8ise",
+   "make": [
+    ["Take a solid like this one.", {"k": "own", "crop": [-50, -10, 238.0, 160.0]}],
+    ["Put this face on paper. Trace around it.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"]]}, {"k": "gk", "p": [["sh", [[0, 26], [100, 26], [100, 74], [0, 74]], {"lab": "first face", "z": 190}]]}]],
+    ["Turn the solid. Trace another face.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M156.0,86.2 L156.0,29.0 L121.6,53.2 L121.6,110.4 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}]],
+    ["Look at your 2 faces. Are they all squares?", [{"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}, {"k": "cards", "items": ["all squares", "some long"]}]]
+   ],
+   "see": [
+    ["Look at the picture. Find the flat faces.", {"k": "own", "crop": [-50, -10, 238.0, 160.0]}],
+    ["All the faces of a cube are squares. A cuboid can have long faces.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
+    ["Trace this face. Are all 4 sides the same length?", {"k": "own", "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"], ["t", 59.8, 115.9, "?", "b", 20], ["t", -11.0, 58.800000000000004, "?", "b", 20]]}],
+    ["One side is long. One side is short.", {"k": "own", "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"], ["t", 59.8, 118.9, "long", "r", 19], ["t", -20.0, 58.800000000000004, "short", "r", 18]]}],
+    ["Is this long face a square?", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "this face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "a square"}]}]],
+    ["So circle the name of this shape.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0]}, {"k": "cards", "items": ["cube", "cuboid"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: is it a cube or a cuboid?",
+  "steps": [
+   "Look at the faces.",
+   "All the faces are squares.",
+   "So it is a cube."
+  ],
+  "why": "All 6 faces of a cube are squares, like a dice.",
+  "say": [
+   "Look at the faces.",
+   "All the faces are squares.",
+   "It is a cube."
+  ],
+  "answer": "It is a cube.",
+  "pic": {
+   "fp": "lg8ise",
+   "make": [
+    ["Take a solid like this one.", {"k": "own", "crop": [-50, -10, 222.0, 196.0]}],
+    ["Put this face on paper. Trace around it.", [{"k": "own", "h": 150, "crop": [-50, -10, 222.0, 196.0], "marks": [["path", "M6.0,126.7 L88.3,146.0 L88.3,56.1 L6.0,36.8 Z", "r"]]}, {"k": "gk", "p": [["sh", "square", {"lab": "first face", "z": 110}]]}]],
+    ["Turn the solid. Trace another face.", [{"k": "own", "h": 150, "crop": [-50, -10, 222.0, 196.0], "marks": [["path", "M139.7,115.2 L139.7,25.3 L88.3,56.1 L88.3,146.0 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [1.6, 0], [1.6, 1.6], [0, 1.6]], "t": "first face"}, {"p": [[0, 0], [1.6, 0], [1.6, 1.6], [0, 1.6]], "t": "next face"}]}]],
+    ["Look at your 2 faces. Are they all squares?", [{"k": "shape", "shapes": [{"p": [[0, 0], [1.6, 0], [1.6, 1.6], [0, 1.6]], "t": "first face"}, {"p": [[0, 0], [1.6, 0], [1.6, 1.6], [0, 1.6]], "t": "next face"}]}, {"k": "cards", "items": ["all squares", "some long"]}]]
+   ],
+   "see": [
+    ["Look at the picture. Find the flat faces.", {"k": "own", "crop": [-50, -10, 222.0, 196.0]}],
+    ["All the faces of a cube are squares. A cuboid can have long faces.", [{"k": "own", "h": 150, "crop": [-50, -10, 222.0, 196.0]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
+    ["Trace this face. Are all 4 sides the same length?", {"k": "own", "crop": [-50, -10, 222.0, 196.0], "marks": [["path", "M6.0,126.7 L88.3,146.0 L88.3,56.1 L6.0,36.8 Z", "r"], ["t", 43.15, 153.35, "?", "b", 20], ["t", -11.0, 81.75, "?", "b", 20]]}],
+    ["The sides are the same length. This face is a square.", {"k": "own", "crop": [-50, -10, 222.0, 196.0], "marks": [["path", "M6.0,126.7 L88.3,146.0 L88.3,56.1 L6.0,36.8 Z", "r"], ["t", 43.15, 156.35, "same", "r", 19], ["t", -20.0, 81.75, "same", "r", 18]]}],
+    ["Look at the other faces. Are they all squares?", {"k": "own", "crop": [-50, -10, 222.0, 196.0], "marks": [["path", "M139.7,115.2 L139.7,25.3 L88.3,56.1 L88.3,146.0 Z", "r"], ["path", "M57.4,6.0 L139.7,25.3 L88.3,56.1 L6.0,36.8 Z", "r"]]}],
+    ["So circle the name of this shape.", [{"k": "own", "h": 150, "crop": [-50, -10, 222.0, 196.0]}, {"k": "cards", "items": ["cube", "cuboid"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Rania right?",
+  "steps": [
+   "Look at the faces.",
+   "Some faces are long. They are not squares.",
+   "A cube has only square faces.",
+   "So No. Rania is not right. It is a cuboid."
+  ],
+  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "say": [
+   "Look at the faces.",
+   "Some faces are long.",
+   "It is a cuboid."
+  ],
+  "answer": "No. Rania is not right. It is a cuboid: not all the faces are squares.",
+  "pic": {
+   "fp": "z7zfv1",
+   "make": [
+    ["Take a solid like this one.", {"k": "own", "crop": [-50, -10, 238.0, 160.0]}],
+    ["Put this face on paper. Trace around it.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"]]}, {"k": "gk", "p": [["sh", [[0, 26], [100, 26], [100, 74], [0, 74]], {"lab": "first face", "z": 190}]]}]],
+    ["Turn the solid. Trace another face.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M156.0,86.2 L156.0,29.0 L121.6,53.2 L121.6,110.4 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}]],
+    ["Look at your 2 faces. Are they all squares?", [{"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}, {"k": "cards", "items": ["all squares", "some long"]}]]
+   ],
+   "see": [
+    ["Read what Rania says. Look at the picture.", [{"k": "gk", "p": [["t", "Rania: This is a cube.", "k", 30]]}, {"k": "own", "h": 190, "crop": [-50, -10, 238.0, 160.0]}]],
+    ["All the faces of a cube are squares. A cuboid can have long faces.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
+    ["Trace this face. Are all 4 sides the same length?", {"k": "own", "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"], ["t", 59.8, 115.9, "?", "b", 20], ["t", -11.0, 58.800000000000004, "?", "b", 20]]}],
+    ["One side is long. One side is short.", {"k": "own", "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"], ["t", 59.8, 118.9, "long", "r", 19], ["t", -20.0, 58.800000000000004, "short", "r", 18]]}],
+    ["Is this long face a square?", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0], "marks": [["path", "M6.0,87.4 L121.6,110.4 L121.6,53.2 L6.0,30.2 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "this face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "a square"}]}]],
+    ["So circle Yes or No.", [{"k": "own", "h": 150, "crop": [-50, -10, 238.0, 160.0]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is it a cube or a cuboid?",
+  "steps": [
+   "Look at the faces.",
+   "Some faces are long. They are not squares.",
+   "So it is a cuboid."
+  ],
+  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "say": [
+   "Look at the faces.",
+   "Some faces are long.",
+   "It is a cuboid."
+  ],
+  "answer": "It is a cuboid.",
+  "pic": {
+   "fp": "lg8ise",
+   "make": [
+    ["Take a solid like this one.", {"k": "own", "crop": [-50, -10, 208.0, 140.0]}],
+    ["Put this face on paper. Trace around it.", [{"k": "own", "h": 150, "crop": [-50, -10, 208.0, 140.0], "marks": [["path", "M6.0,71.1 L98.5,89.5 L98.5,43.8 L6.0,25.4 Z", "r"]]}, {"k": "gk", "p": [["sh", [[0, 26], [100, 26], [100, 74], [0, 74]], {"lab": "first face", "z": 190}]]}]],
+    ["Turn the solid. Trace another face.", [{"k": "own", "h": 150, "crop": [-50, -10, 208.0, 140.0], "marks": [["path", "M126.0,70.1 L126.0,24.4 L98.5,43.8 L98.5,89.5 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}]],
+    ["Look at your 2 faces. Are they all squares?", [{"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "first face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "end face"}]}, {"k": "cards", "items": ["all squares", "some long"]}]]
+   ],
+   "see": [
+    ["Look at the picture. Find the flat faces.", {"k": "own", "crop": [-50, -10, 208.0, 140.0]}],
+    ["All the faces of a cube are squares. A cuboid can have long faces.", [{"k": "own", "h": 150, "crop": [-50, -10, 208.0, 140.0]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
+    ["Trace this face. Are all 4 sides the same length?", {"k": "own", "crop": [-50, -10, 208.0, 140.0], "marks": [["path", "M6.0,71.1 L98.5,89.5 L98.5,43.8 L6.0,25.4 Z", "r"], ["t", 48.25, 97.3, "?", "b", 20], ["t", -11.0, 48.25, "?", "b", 20]]}],
+    ["One side is long. One side is short.", {"k": "own", "crop": [-50, -10, 208.0, 140.0], "marks": [["path", "M6.0,71.1 L98.5,89.5 L98.5,43.8 L6.0,25.4 Z", "r"], ["t", 48.25, 100.3, "long", "r", 19], ["t", -20.0, 48.25, "short", "r", 18]]}],
+    ["Is this long face a square?", [{"k": "own", "h": 150, "crop": [-50, -10, 208.0, 140.0], "marks": [["path", "M6.0,71.1 L98.5,89.5 L98.5,43.8 L6.0,25.4 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.1, 0], [2.1, 1], [0, 1]], "t": "this face"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "t": "a square"}]}]],
+    ["So circle the name of this shape.", [{"k": "own", "h": 150, "crop": [-50, -10, 208.0, 140.0]}, {"k": "cards", "items": ["cube", "cuboid"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which shapes are flat and which are solid?",
+  "steps": [
+   "A is a triangle. It is flat: blue.",
+   "B is a cube. It is solid: red.",
+   "C is a circle. It is flat: blue.",
+   "D is a cylinder. It is solid: red.",
+   "So color A and C blue. Color B and D red."
+  ],
+  "why": "A flat shape lies on paper. You can hold a solid shape.",
+  "say": [
+   "Flat shapes lie on paper.",
+   "You can hold solid shapes.",
+   "A and C are flat.",
+   "B and D are solid."
+  ],
+  "answer": "A and C are flat: blue. B and D are solid: red.",
+  "pic": {
+   "fp": "18kvfh1",
+   "make": [
+    ["Take a paper square and a cube.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "paper square", "z": 90}], ["sol", "cube", "cube"]]]}],
+    ["Lay them on the table. The paper is flat. The cube is thick.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 90}], ["sol", "cube", "solid"]]]}],
+    ["Make 2 hoops: flat and solid. Put each shape in a hoop.", {"k": "own", "crop": [0, 30, 532.0, 222.0], "marks": [["path", "M37.2,204.0 a106.4,42 0 1,0 212.8,0 a106.4,42 0 1,0 -212.8,0", "b"], ["t", 143.64000000000001, 204.0, "flat", "b", 28], ["path", "M282.0,204.0 a106.4,42 0 1,0 212.8,0 a106.4,42 0 1,0 -212.8,0", "r"], ["t", 388.36, 204.0, "solid", "r", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D.", {"k": "own"}],
+    ["Flat shapes lie on paper. You can hold solid shapes.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 80}], ["sol", "sphere", "solid"]]]}]],
+    ["Trace A. Is it flat or solid?", [{"k": "own", "h": 150, "marks": [["path", "M24.0,128.5 L66.5,51.5 L109.3,128.5 Z", "r"]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["Trace B. You can see 3 faces. Is it flat or solid?", [{"k": "own", "h": 150, "marks": [["path", "M242.4,115.2 L242.4,57.4 L209.4,77.2 L209.4,135.0 Z", "r"], ["path", "M156.5,122.6 L209.4,135.0 L209.4,77.2 L156.5,64.8 Z", "r"], ["path", "M189.5,45.0 L242.4,57.4 L209.4,77.2 L156.5,64.8 Z", "r"]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["Trace C. Is it flat or solid?", [{"k": "own", "h": 150, "marks": [["path", "M289.8,90.0 a42.75,42.75 0 1,0 85.5,0 a42.75,42.75 0 1,0 -85.5,0", "r"]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["Look at D. You can see the top and the side. Flat or solid?", [{"k": "own", "h": 150, "marks": [["path", "M433.0,53.0 a32.4,11.0 0 1,0 64.8,0 a32.4,11.0 0 1,0 -64.8,0", "r"], ["ring", 424.0, 34.0, 83.0, 112.0]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["So color the flat shapes blue and the solid shapes red.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["t", "flat = blue", "b", 30], ["t", "solid = red", "r", 30]]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: which shapes are flat and which are solid?",
+  "steps": [
+   "A, a square, is flat. B, a cone, is solid.",
+   "C, a hexagon, is flat. D, a prism, is solid.",
+   "E, a triangle, is flat. F, a cuboid, is solid.",
+   "So color A, C and E blue. Color B, D and F red."
+  ],
+  "why": "A flat shape lies on paper. You can hold a solid shape.",
+  "say": [
+   "Flat shapes lie on paper.",
+   "You can hold solid shapes.",
+   "A, C and E are flat.",
+   "B, D and F are solid."
+  ],
+  "answer": "A, C and E are flat: blue. B, D and F are solid: red.",
+  "pic": {
+   "fp": "18kvfh1",
+   "make": [
+    ["Take a paper square and a cube.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "paper square", "z": 90}], ["sol", "cube", "cube"]]]}],
+    ["Lay them on the table. The paper is flat. The cube is thick.", {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 90}], ["sol", "cube", "solid"]]]}],
+    ["Make 2 hoops: flat and solid. Put each shape in a hoop.", {"k": "own", "crop": [0, 30, 372.0, 352.0], "marks": [["path", "M26.0,334.0 a74.4,42 0 1,0 148.8,0 a74.4,42 0 1,0 -148.8,0", "b"], ["t", 100.44000000000001, 334.0, "flat", "b", 28], ["path", "M197.2,334.0 a74.4,42 0 1,0 148.8,0 a74.4,42 0 1,0 -148.8,0", "r"], ["t", 271.56, 334.0, "solid", "r", 28]]}]
+   ],
+   "see": [
+    ["Point to each shape. Say A, B, C, D, E, F.", {"k": "own"}],
+    ["Flat shapes lie on paper. You can hold solid shapes.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "flat", "z": 80}], ["sol", "sphere", "solid"]]]}]],
+    ["Look at A and B. Is each one flat or solid?", [{"k": "own", "h": 230, "marks": [["ring", 17.7, 37.2, 88.69, 86.69], ["ring", 144.0, 34.0, 84.0, 93.0]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["Look at C and D. Is each one flat or solid?", [{"k": "own", "h": 230, "marks": [["ring", 263.9, 35.5, 92.1, 90.1], ["ring", 14.0, 188.0, 96.0, 83.0]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["Look at E and F. Is each one flat or solid?", [{"k": "own", "h": 230, "marks": [["ring", 139.9, 188.2, 92.1, 82.69], ["ring", 262.0, 194.5, 96.0, 70.0]]}, {"k": "cards", "items": ["flat", "solid"]}]],
+    ["So color the flat shapes blue and the solid shapes red.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["row", ["t", "flat = blue", "b", 30], ["t", "solid = red", "r", 30]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the shape that fits the 2 clues.",
+  "steps": [
+   "It rolls. A and B roll. C does not roll.",
+   "A is round all over. It has no flat face.",
+   "So it is B, the cylinder. It rolls and it has 2 flat faces."
+  ],
+  "why": "The shape must fit both clues, not only one.",
+  "say": [
+   "Clue 1: it rolls.",
+   "Clue 2: 2 flat faces.",
+   "It is B, the cylinder."
+  ],
+  "answer": "It is B, the cylinder.",
+  "pic": {
+   "fp": "xzq1i3",
+   "make": [
+    ["Take a sphere, a cylinder and a cube.", {"k": "own", "crop": [-6, 0, 408, 196]}],
+    ["Lay each one on its side. Push it. Does it roll?", {"k": "own", "crop": [-6, 0, 408, 196], "marks": [["arrow", 40.0, 162, 92.0, 162, "b"], ["t", 66.0, 182, "?", "b", 24], ["arrow", 172.0, 162, 224.0, 162, "b"], ["t", 198.0, 182, "?", "b", 24], ["arrow", 304.0, 162, 356.0, 162, "b"], ["t", 330.0, 182, "?", "b", 24]]}],
+    ["The sphere and the cylinder roll. Put the cube away.", {"k": "own", "crop": [-6, 0, 408, 196], "marks": [["arrow", 40.0, 162, 92.0, 162, "b"], ["t", 66.0, 182, "rolls", "b", 24], ["arrow", 172.0, 162, 224.0, 162, "b"], ["t", 198.0, 182, "rolls", "b", 24], ["x", 281, 42, 98, 102]]}],
+    ["Feel the sphere and the cylinder. Which one has 2 flat faces?", {"k": "own", "crop": [-6, 0, 408, 196], "marks": [["ring", 10.0, 38.0, 112.0, 110.0], ["ring", 156.5, 34.0, 83.0, 112.0], ["x", 281, 42, 98, 102]]}]
+   ],
+   "see": [
+    ["Read the 2 clues. Point to A, B, C.", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."]}, {"k": "own", "h": 190}]],
+    ["Clue 1: it rolls. Which shapes have a curved surface?", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."], "now": [0]}, {"k": "own", "h": 190}]],
+    ["A and B are curved. C has only flat faces. Cross it out.", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."], "now": [0]}, {"k": "own", "h": 190, "marks": [["x", 281, 42, 98, 102]]}]],
+    ["Clue 2. Look at A. Does it have 2 flat faces?", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."], "now": [1]}, {"k": "own", "h": 190, "marks": [["x", 281, 42, 98, 102], ["ring", 10.0, 38.0, 112.0, 110.0]]}]],
+    ["Look at B. Does it have 2 flat faces?", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."], "now": [1]}, {"k": "own", "h": 190, "marks": [["x", 281, 42, 98, 102], ["ring", 156.5, 34.0, 83.0, 112.0]]}]],
+    ["So circle the shape that fits the 2 clues.", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."]}, {"k": "own", "h": 190, "marks": [["x", 281, 42, 98, 102]]}]]
+   ]
+  }
  }
 }

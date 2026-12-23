@@ -56,7 +56,22 @@
    "3 columns are 3 tenths.",
    "2 squares are 2 hundredths."
   ],
-  "answer": "32/100 = 3/10 + 2/100."
+  "answer": "32/100 = 3/10 + 2/100.",
+  "pic": {
+   "fp": "1pa52ts",
+   "make": [
+    ["Take a hundred square. Color 1 column. It is 1 of 10 columns: 1/10.", {"k": "sq100", "n": [10], "names": ["1/10"]}],
+    ["Color 3 full columns.", {"k": "sq100", "n": [30], "names": ["3 columns"]}],
+    ["Color 2 small squares more. Each small square is 1/100. Now 32 squares have color.", {"k": "sq100", "n": [30], "names": ["32/100"], "n2": 2}]
+   ],
+   "see": [
+    ["Look at the hundred square. 32 of the 100 small squares have color: 32/100.", {"k": "own", "marks": [["t", 262, 104, "32/100", "b", 28]], "crop": [-4, -4, 320, 216]}],
+    ["Look at the blue part. How many full columns are there?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "? columns", "r", 22]], "crop": [-4, -4, 320, 216]}],
+    ["There are 3 full columns. Each column is 1/10. How many tenths is this?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "3 columns", "r", 22], ["t", 262, 130, "?/10", "r", 28]], "crop": [-4, -4, 320, 216]}],
+    ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M64 4H84V44H64Z", "r"], ["t", 262, 80, "?/10", "b", 28], ["t", 262, 140, "?/100", "r", 28]], "crop": [-4, -4, 320, 216]}],
+    ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 262, 64, "32/100 =", "n", 26], ["t", 262, 124, "?/10 + ?/100", "r", 24]], "crop": [-4, -4, 320, 216]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the fractions on the left and the right of the Rekenrek.",
@@ -88,7 +103,22 @@
    "More parts, smaller parts.",
    "1/10 is greater."
   ],
-  "answer": "No. 1/100 is 1 small square, 1/10 is a whole column, so 1/10 is greater."
+  "answer": "No. 1/100 is 1 small square, 1/10 is a whole column, so 1/10 is greater.",
+  "pic": {
+   "fp": "17s8h4t",
+   "make": [
+    ["Take 2 paper squares of the same size. Color 1 small square on the first. This is 1/100.", {"k": "sq100", "n": [1, 0], "names": ["1/100", "1/10"]}],
+    ["Color 1 column on the other. This is 1/10.", {"k": "sq100", "n": [1, 10], "names": ["1/100", "1/10"]}],
+    ["Cut out the 2 colored parts. Put one under the other. Look at the size.", {"k": "bar", "rows": [{"lab": "1/100", "parts": [[1, "", "o"]]}, {"lab": "1/10", "n": [10, 1, "", "o"]}]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. They are the same size. The first shows 1/100. The other shows 1/10.", {"k": "own", "marks": [["t", 69, 162, "1/100", "b", 24], ["t", 247, 162, "1/10", "b", 24]], "crop": [-4, -4, 324, 190]}],
+    ["Look at the blue column. How many small squares are in 1 column?", {"k": "own", "marks": [["path", "M182 4H195V134H182Z", "r"], ["t", 69, 162, "1/100", "b", 24], ["t", 247, 162, "? small squares", "r", 22]], "crop": [-4, -4, 324, 190]}],
+    ["There are 10 small squares in 1 column. 1/10 is the same as 10/100.", {"k": "own", "marks": [["path", "M182 4H195V134H182Z", "r"], ["t", 69, 162, "1/100", "b", 24], ["t", 247, 162, "1/10 = 10/100", "r", 22]], "crop": [-4, -4, 324, 190]}],
+    ["Badr looks at 100 and 10. But 100 parts are more parts. Each part is smaller.", {"k": "own", "marks": [["ring", 0, 0, 21, 21], ["path", "M182 4H195V134H182Z", "r"], ["t", 69, 162, "100 parts", "b", 22], ["t", 247, 162, "10 parts", "b", 22]], "crop": [-4, -4, 324, 190]}],
+    ["So look at the 2 blue parts. Is 1/100 greater than 1/10? Circle Yes or No.", [{"k": "own", "marks": [["t", 69, 162, "1/100", "b", 24], ["t", 247, 162, "1/10", "b", 24]], "h": 190, "crop": [-4, -4, 324, 190]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: which are equal to 6 tenths?",
@@ -168,7 +198,22 @@
    "4 tenths is 40 hundredths.",
    "40 is more than 32."
   ],
-  "answer": "No. 4/10 = 40/100, and 40 hundredths is more than 32 hundredths."
+  "answer": "No. 4/10 = 40/100, and 40 hundredths is more than 32 hundredths.",
+  "pic": {
+   "fp": "27hnz0",
+   "make": [
+    ["Take 2 hundred squares. Color 32 small squares on the first: 32/100.", {"k": "sq100", "n": [32, 0], "names": ["32/100", "4/10"]}],
+    ["Color 4 columns on the other: 4/10.", {"k": "sq100", "n": [32, 40], "names": ["32/100", "4/10"]}],
+    ["Look at the 2 squares. Which one has more color?", {"k": "sq100", "n": [32, 40], "names": ["32/100", "4/10"]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. The first shows 32/100. The other shows 4/10.", {"k": "own", "marks": [["t", 69, 162, "32/100", "b", 24], ["t", 247, 162, "4/10", "b", 24]], "crop": [-4, -4, 324, 190]}],
+    ["Now use small squares for both. 4 columns of 10: 4 × 10 = ?", {"k": "own", "marks": [["path", "M182 4H234V134H182Z", "r"], ["t", 69, 162, "32/100", "b", 24], ["t", 247, 162, "4/10 = ?/100", "r", 24]], "crop": [-4, -4, 324, 190]}],
+    ["4 × 10 = 40. 4/10 is the same as 40/100.", {"k": "own", "marks": [["path", "M182 4H234V134H182Z", "r"], ["t", 69, 162, "32/100", "b", 24], ["t", 247, 162, "4/10 = 40/100", "r", 24]], "crop": [-4, -4, 324, 190]}],
+    ["Now both are hundredths. Draw a bar for 32 and a bar for 40. Start at the same place.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "32/100", "parts": [[32, "32", "b"]]}, {"lab": "4/10", "parts": [[40, "40", "g"]]}]}]],
+    ["So look at the bars. Is Eman right? Circle Yes or No. Write why.", [{"k": "bar", "rows": [{"lab": "32/100", "parts": [[32, "32", "b"]]}, {"lab": "4/10", "parts": [[40, "40", "g"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -213,7 +258,22 @@
    "5 columns are 5 tenths.",
    "7 squares are 7 hundredths."
   ],
-  "answer": "57/100 = 5/10 + 7/100."
+  "answer": "57/100 = 5/10 + 7/100.",
+  "pic": {
+   "fp": "161c7vr",
+   "make": [
+    ["Take a hundred square. Color 1 column. A column is 1/10. It has 10 small squares.", {"k": "sq100", "n": [10], "names": ["1/10"]}],
+    ["Color more columns. Count in 10s: 10, 20, 30, 40, 50. Stop before 57.", {"k": "sq100", "n": [50], "names": ["50 small squares"]}],
+    ["Now color 1 small square at a time: 51, 52, 53. Go on to 57. How many more squares?", {"k": "sq100", "n": [50], "names": ["50 and ? more"], "n2": 3}]
+   ],
+   "see": [
+    ["Look at the hundred square. 57 small squares have color: 57/100.", {"k": "own", "marks": [["t", 222, 84, "57/100", "b", 26]], "crop": [-4, -4, 280, 176]}],
+    ["Look at the blue part. Each column has 10 squares. Count in 10s. How many blue squares?", {"k": "own", "marks": [["path", "M4 4H84V164H4Z", "r"], ["t", 222, 84, "? squares", "r", 22]], "crop": [-4, -4, 280, 176]}],
+    ["There are 50 blue squares. They are in full columns. How many tenths is this?", {"k": "own", "marks": [["path", "M4 4H84V164H4Z", "r"], ["t", 222, 58, "50 squares", "r", 22], ["t", 222, 108, "?/10", "r", 26]], "crop": [-4, -4, 280, 176]}],
+    ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M84 4H100V116H84Z", "r"], ["t", 222, 58, "?/10", "b", 26], ["t", 222, 116, "?/100", "r", 26]], "crop": [-4, -4, 280, 176]}],
+    ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 222, 50, "57/100 =", "n", 24], ["t", 222, 108, "?/10 + ?/100", "r", 22]], "crop": [-4, -4, 280, 176]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: is each one true or false?",

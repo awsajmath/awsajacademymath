@@ -146,5 +146,451 @@
   ],
   "answer": "A square-based pyramid has 5 vertices.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: which shape is a cylinder.",
+  "steps": [
+   "A cylinder has 2 flat circle faces.",
+   "A has 1 flat circle face. It has a point at the top.",
+   "So B has 2 flat circle faces. B is the cylinder."
+  ],
+  "why": "A cylinder has a circle at each end and a curved side.",
+  "say": [
+   "A cylinder has 2 circle faces.",
+   "B has 2 circle faces.",
+   "B is a cylinder."
+  ],
+  "answer": "B is the cylinder.",
+  "pic": {
+   "fp": "1o1byoy",
+   "see": [
+    ["Look at A and B. Point to each shape.", {"k": "own"}],
+    ["Find the flat faces. Trace each flat face. Is it a circle?", {"k": "own", "marks": [["path", "M34.0 115.5A29.4 9.4 0 1 1 92.8 115.5A29.4 9.4 0 1 1 34.0 115.5Z", "r"], ["path", "M165.5 58.6A25.2 8.6 0 1 1 215.9 58.6A25.2 8.6 0 1 1 165.5 58.6Z", "r"], ["path", "M165.5 116A25.2 8.6 0 1 1 215.9 116A25.2 8.6 0 1 1 165.5 116Z", "r"]]}],
+    ["So circle the letter of the shape with 2 flat circle faces.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Touch each vertex one time and count.",
+   "So 1, 2, 3. A triangle has 3 vertices."
+  ],
+  "why": "Each vertex is where 2 sides meet.",
+  "say": [
+   "2 sides meet at a vertex.",
+   "1, 2, 3.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices.",
+  "pic": {
+   "fp": "1y7w0ns",
+   "see": [
+    ["Look at the triangle.", {"k": "own", "crop": [-14, -14, 134, 124]}],
+    ["A vertex is where 2 sides meet. Look at this one.", {"k": "own", "marks": [["path", "M33.8 50.7L53.0 18.0L72.2 50.7", "b"], ["path", "M47.0 18.0A6 6 0 1 1 59.0 18.0A6 6 0 1 1 47.0 18.0Z", "r"]], "crop": [-14, -14, 134, 124]}],
+    ["So touch each vertex one time. Count. Write how many.", [{"k": "own", "marks": [["path", "M47.0 18.0A6 6 0 1 1 59.0 18.0A6 6 0 1 1 47.0 18.0Z", "r"], ["t", 66, 4, "1", "r", 28]], "crop": [-14, -14, 134, 124], "h": 290}, {"k": "eq", "rows": ["? vertices"], "size": 34}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how many vertices a sphere and a cylinder have.",
+  "steps": [
+   "A vertex is a corner point.",
+   "The sphere is round all over.",
+   "The cylinder has curved edges. They do not meet at a point.",
+   "So the sphere has 0 vertices. The cylinder has 0 vertices."
+  ],
+  "why": "No corner points means 0 vertices.",
+  "say": [
+   "A sphere has no corner points.",
+   "A cylinder has no corner points.",
+   "Both have 0 vertices."
+  ],
+  "answer": "The sphere has 0 vertices and the cylinder has 0 vertices.",
+  "pic": {
+   "fp": "v3kl41",
+   "make": [
+    ["Hold a cube. Feel a corner point. It is a vertex.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}],
+    ["Hold a ball. Feel all around it. Is there a corner point?", {"k": "gk", "p": [["row", ["sol", "sphere", "sphere"]]]}],
+    ["Hold a can. Run a finger around the edges. Is there a corner point?", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}]
+   ],
+   "see": [
+    ["Look at shape A and shape B.", {"k": "own"}],
+    ["A cube has corner points. Each one is a vertex.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]],
+    ["Look at A, the sphere. Look for a corner point.", {"k": "own", "marks": [["ring", 26, 52, 166, 166]]}],
+    ["Look at B, the cylinder. The edges are curved. Look for a corner point.", {"k": "own", "marks": [["path", "M273 68.4A54 18.4 0 1 1 381 68.4A54 18.4 0 1 1 273 68.4Z", "r"], ["path", "M273 191.4A54 18.4 0 1 1 381 191.4A54 18.4 0 1 1 273 191.4Z", "r"]]}],
+    ["So write how many vertices under each shape.", {"k": "own", "marks": [["path", "M63 232H155V296H63Z", "n"], ["path", "M281 232H373V296H281Z", "n"]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rashid right that a cube has 7 vertices?",
+  "steps": [
+   "Rashid has 7 dots.",
+   "Look at the back of the cube. 3 edges meet there.",
+   "That is 1 more vertex. It has no dot.",
+   "So 7 + 1 = 8. Rashid is not right. Circle No. A cube has 8 vertices."
+  ],
+  "why": "In a picture we can miss the vertex at the back. Turn a real cube to see it.",
+  "say": [
+   "Rashid missed 1 at the back.",
+   "7 and 1 more is 8.",
+   "A cube has 8 vertices."
+  ],
+  "answer": "No. A cube has 8 vertices.",
+  "pic": {
+   "fp": "3xdh9o",
+   "make": [
+    ["Hold a cube. Put a sticker on each vertex you see.", {"k": "own", "crop": [-26, -20, 238, 232]}],
+    ["Turn the cube. Look at the back. Is there a vertex with no sticker?", {"k": "own", "marks": [["ring", 56, 100, 38, 38]], "crop": [-26, -20, 238, 232]}],
+    ["Put 1 more sticker there. How many stickers now?", [{"k": "own", "marks": [["ring", 56, 100, 38, 38], ["dot", 50, 190, "b"], ["arrow", 53, 182, 70, 142, "b"]], "crop": [-26, -20, 238, 232], "h": 290}, {"k": "eq", "rows": ["7 + 1 = ?"], "size": 32}]]
+   ],
+   "see": [
+    ["Read what Rashid says. Look at the orange dots.", [{"k": "own", "crop": [-26, -20, 238, 232], "h": 290}, {"k": "eq", "rows": ["“A cube has 7 vertices.”"], "size": 30}]],
+    ["Count Rashid's dots.", {"k": "own", "marks": [["t", -6, 42, "1", "k", 24], ["t", 74.7, -4, "2", "k", 24], ["t", 189, 30, "3", "k", 24], ["t", 110, 97, "4", "k", 24], ["t", -6, 160, "5", "k", 24], ["t", 110, 200, "6", "k", 24], ["t", 189, 148, "7", "k", 24]], "crop": [-26, -20, 238, 232]}],
+    ["The thin lines are edges at the back. Look where they meet.", {"k": "own", "marks": [["path", "M74.7 60L74.7 118.8L40 139.6", "b"], ["path", "M74.7 118.8L130 131.7", "b"]], "crop": [-26, -20, 238, 232]}],
+    ["Is this a vertex too? Does it have a dot?", {"k": "own", "marks": [["ring", 56, 100, 38, 38]], "crop": [-26, -20, 238, 232]}],
+    ["So circle Yes or No. Then write how many vertices.", [{"k": "own", "marks": [["ring", 56, 100, 38, 38]], "crop": [-26, -20, 238, 232], "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[] vertices", 34]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many vertices a cone has.",
+  "steps": [
+   "The bottom edge is curved. It has no corner point.",
+   "The top comes to a point. A point is a vertex.",
+   "So a cone has 1 vertex. Circle 1."
+  ],
+  "why": "The point at the top is the only corner point.",
+  "say": [
+   "The edge is curved.",
+   "The top is a point.",
+   "A cone has 1 vertex."
+  ],
+  "answer": "A cone has 1 vertex. It is the point at the top.",
+  "pic": {
+   "fp": "1tub40p",
+   "make": [
+    ["Hold a cone. Feel the top. Does it come to a point?", {"k": "gk", "p": [["row", ["sol", "cone", "cone"]]]}],
+    ["Run a finger around the edge. Is there a corner point?", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["t", "curved edge", "n", 26]]]}],
+    ["Put a sticker on each corner point. How many stickers do you use?", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["eq", "[?] stickers", 32]]]}]
+   ],
+   "see": [
+    ["Look at the cone. A vertex is a corner point.", {"k": "own", "crop": [-12, -14, 190, 212]}],
+    ["Trace the bottom edge. It is curved. Look for a corner.", {"k": "own", "marks": [["path", "M16.0 152A67.2 21.5 0 1 1 150.4 152A67.2 21.5 0 1 1 16.0 152Z", "r"]], "crop": [-12, -14, 190, 212]}],
+    ["Look at the top. Is it a corner point?", {"k": "own", "marks": [["ring", 63, -4, 40, 40]], "crop": [-12, -14, 190, 212]}],
+    ["So count the corner points. Circle 0, 1 or 2.", [{"k": "own", "crop": [-12, -14, 190, 212], "h": 250}, {"k": "cards", "items": ["0", "1", "2"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the shape in the wrong place.",
+  "steps": [
+   "Count the vertices: A 0, B 8, C 5, D 6.",
+   "The numbers must get bigger each time.",
+   "0, 8, 5, 6: 5 comes after 8, but 5 is smaller.",
+   "So the cube is in the wrong place. Circle B. It goes last."
+  ],
+  "why": "8 is the most, so the cube goes last.",
+  "say": [
+   "I count the vertices.",
+   "8 is the most.",
+   "The cube goes last."
+  ],
+  "answer": "B, the cube, is in the wrong place. It has 8 vertices, so it goes last.",
+  "pic": {
+   "fp": "1bh7o8k",
+   "make": [
+    ["Hold each shape. Put a sticker on each vertex.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"]]}],
+    ["Count the stickers. Write each number on a card.", [{"k": "own", "h": 150}, {"k": "cards", "items": [["0", "A"], ["?", "B"], ["?", "C"], ["?", "D"]]}]],
+    ["Put the cards under the shapes. Do the numbers get bigger each time?", "="]
+   ],
+   "see": [
+    ["Look at the 4 shapes. The one with the fewest vertices goes first.", {"k": "own"}],
+    ["A has 0 vertices. Look at B. Count the top, then the bottom.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"], ["dot", 339.1, 66.5, "r"], ["dot", 295.0, 92.9, "r"], ["t", 212.5, 76.4, "1", "r", 26], ["t", 254, 45, "2", "r", 26], ["t", 351.1, 66.5, "3", "r", 26], ["t", 308.2, 98.9, "4", "r", 26]], "crop": [182, -2, 200, 194]}],
+    ["C has 1 vertex at the top. Count the bottom ones too.", {"k": "own", "marks": [["dot", 470, 63, "r"], ["dot", 410, 160.8, "r"], ["t", 483.2, 63, "1", "r", 26], ["t", 399.2, 169.2, "2", "r", 26]], "crop": [370, -2, 200, 194]}],
+    ["D has 3 vertices at each end. Count them all.", {"k": "own", "marks": [["path", "M627.3 102.6L598 144.9L656.6 169.5Z", "b"], ["dot", 627.3, 102.6, "r"], ["dot", 598, 144.9, "r"], ["dot", 656.6, 169.5, "r"], ["t", 614.1, 96.6, "1", "r", 26], ["t", 588.4, 154.5, "2", "r", 26], ["t", 665.0, 180.3, "3", "r", 26]], "crop": [558, -2, 200, 194]}],
+    ["So write the numbers. Circle the shape that is in the wrong place.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["0", "?", "?", "?"]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Esraa right that a cuboid has 8 vertices?",
+  "steps": [
+   "Count the top vertices: 4.",
+   "Count the bottom vertices: 4.",
+   "A cube has 4 on the top and 4 on the bottom too.",
+   "So 4 + 4 = 8. Esraa is right. Circle Yes. A cuboid has 8 vertices."
+  ],
+  "why": "A cuboid and a cube both have 4 vertices on the top and 4 on the bottom.",
+  "say": [
+   "4 on the top.",
+   "4 on the bottom.",
+   "4 and 4 make 8."
+  ],
+  "answer": "Yes. A cuboid has 8 vertices, like a cube.",
+  "pic": {
+   "fp": "1j6x6ug",
+   "make": [
+    ["Hold a box (a cuboid). Put a sticker on each top vertex.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"]], "crop": [-28, -22, 268, 198]}],
+    ["Turn the box over. Put a sticker on each bottom vertex.", {"k": "own", "marks": [["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "b"]], "crop": [-28, -22, 268, 198]}],
+    ["Do the same with a cube. Do you use the same number of stickers?", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 200}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]]
+   ],
+   "see": [
+    ["Read what Esraa says. Look at the cuboid.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 280}, {"k": "eq", "rows": ["“A cuboid has 8 vertices.”"], "size": 30}]],
+    ["Look at the top. Count its vertices.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"], ["t", -6, 38, "1", "b", 28], ["t", 57, -6, "2", "b", 28], ["t", 217, 36, "3", "b", 28], ["t", 150, 54, "4", "b", 28]], "crop": [-28, -22, 268, 198]}],
+    ["Look at the bottom. Count its vertices. 1 is at the back.", {"k": "own", "marks": [["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "r"], ["t", -6, 120, "1", "r", 28], ["t", 155, 163, "2", "r", 28]], "crop": [-28, -22, 268, 198]}],
+    ["Look at a cube. Its top and bottom have vertices too.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]],
+    ["So add the top and the bottom. Circle Yes or No.", [{"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"], ["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "r"]], "crop": [-28, -22, 268, 198], "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "4 + [] = [] vertices", 34]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the order of the shapes, fewest vertices first.",
+  "steps": [
+   "Count the vertices of each shape.",
+   "A has 8, B has 10, C has 6 and D has 4.",
+   "Put the numbers in order: 4, 6, 8, 10.",
+   "So the order is D, C, A, B."
+  ],
+  "why": "4 is the fewest and 10 is the most. The letters follow the numbers.",
+  "say": [
+   "I count the vertices of each shape.",
+   "4, 6, 8, 10.",
+   "The order is D, C, A, B."
+  ],
+  "answer": "D (4), C (6), A (8), B (10).",
+  "pic": {
+   "fp": "1c94n9m",
+   "make": [
+    ["Hold each shape. Put a sticker on each vertex.", {"k": "own", "marks": [["dot", 37, 77.5, "r"], ["dot", 82.9, 50, "r"]]}],
+    ["Make a cube train for A: 1 cube for each sticker.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]],
+    ["Make trains for B, C and D. Find the shortest train first.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[10, "?", "w", "d"]]}, {"lab": "C", "parts": [[10, "?", "w", "d"]]}, {"lab": "D", "parts": [[10, "?", "w", "d"]]}]}]]
+   ],
+   "see": [
+    ["Look at shapes A, B, C and D.", {"k": "own"}],
+    ["Count the vertices of A: the top first, then the bottom.", {"k": "own", "marks": [["path", "M37 77.5L82.9 50L156.3 67.2L110.4 94.7Z", "b"], ["dot", 37, 77.5, "r"], ["dot", 82.9, 50, "r"], ["dot", 156.3, 67.2, "r"], ["dot", 110.4, 94.7, "r"], ["t", 25, 77.5, "1", "r", 26], ["t", 93.7, 42.8, "2", "r", 26], ["t", 168.3, 67.2, "3", "r", 26], ["t", 123.6, 100.7, "4", "r", 26]], "crop": [0, -2, 200, 198]}],
+    ["Do the same for B. Count the top, then the bottom.", {"k": "own", "marks": [["path", "M248 68.2L276 50L327.3 55.2L330.9 76.6L282 84.7Z", "b"], ["dot", 248, 68.2, "r"], ["dot", 276, 50, "r"], ["t", 236, 68.2, "1", "r", 26], ["t", 266.4, 44.0, "2", "r", 26]], "crop": [190, -2, 200, 198]}],
+    ["C has 3 vertices at each end. D: count the top, then the bottom.", {"k": "own", "marks": [["path", "M450.5 105.1L420 149.2L481 174.8Z", "b"], ["dot", 450.5, 105.1, "r"], ["dot", 420, 149.2, "r"], ["dot", 481, 174.8, "r"], ["t", 437.5, 97.3, "1", "r", 24], ["t", 409.6, 159.6, "2", "r", 24], ["t", 490.1, 186.5, "3", "r", 24], ["dot", 690.7, 50, "r"], ["t", 705.0, 50, "1", "r", 24]], "crop": [386, -2, 376, 198]}],
+    ["So write each number. Put the letters in order, fewest first.", [{"k": "own", "h": 165}, {"k": "gk", "p": [["row", ["t", "fewest"], ["trk", ["", "", "", ""]], ["t", "most"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Dana right that it has 11 vertices?",
+  "steps": [
+   "Count the top vertices: 6.",
+   "The bottom is the same shape. Count its vertices: 6.",
+   "Add the top and the bottom.",
+   "So 6 + 6 = 12. Dana is not right. Circle No. It has 12 vertices."
+  ],
+  "why": "Both ends are hexagons. Each hexagon has 6 vertices.",
+  "say": [
+   "6 on the top.",
+   "6 on the bottom.",
+   "6 and 6 make 12."
+  ],
+  "answer": "No. A hexagonal prism has 12 vertices.",
+  "pic": {
+   "fp": "fiw3dw",
+   "make": [
+    ["Hold a prism like this. Find the 2 hexagon ends.", {"k": "own", "marks": [["path", "M16 32.2L57.1 16L112.1 22.4L125.9 45L84.8 61.1L29.8 54.7Z", "b"], ["path", "M16 147L29.8 169.6L84.8 176L125.9 159.8L112.1 137.3L57.1 130.9Z", "b"]], "crop": [-26, -18, 196, 226]}],
+    ["Put a sticker on each top vertex.", {"k": "own", "marks": [["dot", 16, 32.2, "r"], ["dot", 57.1, 16, "r"]], "crop": [-26, -18, 196, 226]}],
+    ["Turn it over. Put a sticker on each bottom vertex.", {"k": "own", "marks": [["dot", 16, 32.2, "r"], ["dot", 57.1, 16, "r"], ["dot", 112.1, 22.4, "r"], ["dot", 125.9, 45, "r"], ["dot", 84.8, 61.1, "r"], ["dot", 29.8, 54.7, "r"], ["dot", 16, 147, "b"], ["dot", 29.8, 169.6, "b"]], "crop": [-26, -18, 196, 226]}]
+   ],
+   "see": [
+    ["Read what Dana says. Look at the prism.", [{"k": "own", "crop": [-26, -18, 196, 226], "h": 290}, {"k": "eq", "rows": ["“It has 11 vertices.”"], "size": 30}]],
+    ["The top is a hexagon. Count its vertices.", {"k": "own", "marks": [["path", "M16 32.2L57.1 16L112.1 22.4L125.9 45L84.8 61.1L29.8 54.7Z", "b"], ["dot", 16, 32.2, "r"], ["dot", 57.1, 16, "r"], ["dot", 112.1, 22.4, "r"], ["dot", 125.9, 45, "r"], ["dot", 84.8, 61.1, "r"], ["dot", 29.8, 54.7, "r"], ["t", 2, 32.2, "1", "r", 24], ["t", 50.1, 2, "2", "r", 24], ["t", 119.1, 8.4, "3", "r", 24], ["t", 139.9, 45, "4", "r", 24], ["t", 89.0, 77.9, "5", "r", 24], ["t", 25.6, 71.5, "6", "r", 24]], "crop": [-26, -18, 196, 226]}],
+    ["The bottom is a hexagon too. Count its vertices. Some are at the back.", {"k": "own", "marks": [["path", "M16 147L29.8 169.6L84.8 176L125.9 159.8L112.1 137.3L57.1 130.9Z", "b"], ["dot", 16, 147, "r"], ["dot", 29.8, 169.6, "r"], ["t", 1, 147, "1", "r", 24], ["t", 20.8, 184.6, "2", "r", 24]], "crop": [-26, -18, 196, 226]}],
+    ["Match them: each top vertex has 1 bottom vertex under it.", {"k": "own", "marks": [["line", 16, 32.2, 16, 147, "r"], ["line", 29.8, 54.7, 29.8, 169.6, "r"], ["dot", 16, 32.2, "r"], ["dot", 29.8, 54.7, "r"], ["dot", 16, 147, "r"], ["dot", 29.8, 169.6, "r"]], "crop": [-26, -18, 196, 226]}],
+    ["So add the top and the bottom. Circle Yes or No.", [{"k": "own", "marks": [["path", "M16 32.2L57.1 16L112.1 22.4L125.9 45L84.8 61.1L29.8 54.7Z", "b"], ["path", "M16 147L29.8 169.6L84.8 176L125.9 159.8L112.1 137.3L57.1 130.9Z", "b"]], "crop": [-26, -18, 196, 226], "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "6 + [] = [] vertices", 34]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many vertices each shape has.",
+  "steps": [
+   "Rectangular prism: 4 on the top and 4 on the bottom.",
+   "Cylinder: the edges are curved. There are no corner points.",
+   "So the rectangular prism has 8 vertices. The cylinder has 0."
+  ],
+  "why": "A vertex is a corner point. A cylinder has none.",
+  "say": [
+   "4 and 4 make 8.",
+   "The rectangular prism has 8 vertices.",
+   "The cylinder has 0 vertices."
+  ],
+  "answer": "The rectangular prism has 8 vertices and the cylinder has 0.",
+  "pic": {
+   "fp": "i4paf6",
+   "make": [
+    ["Hold a box. Put a sticker on each top vertex.", {"k": "own", "marks": [["path", "M74 76L106.4 60L158.2 70L125.8 86Z", "b"], ["dot", 74, 76, "r"], ["dot", 106.4, 60, "r"]], "crop": [20, 0, 190, 233]}],
+    ["Turn the box over. Put a sticker on each bottom vertex.", {"k": "own", "marks": [["path", "M74 200L125.8 210L158.2 194L106.4 184Z", "b"], ["dot", 74, 200, "r"], ["dot", 125.8, 210, "r"]], "crop": [20, 0, 190, 233]}],
+    ["Hold a can. Feel the edges. Look for a corner point.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}]
+   ],
+   "see": [
+    ["Look at A and B. Read their names.", {"k": "own"}],
+    ["A: count the top vertices.", {"k": "own", "marks": [["path", "M74 76L106.4 60L158.2 70L125.8 86Z", "b"], ["dot", 74, 76, "r"], ["dot", 106.4, 60, "r"], ["dot", 158.2, 70, "r"], ["dot", 125.8, 86, "r"], ["t", 58, 76, "1", "r", 24], ["t", 120.8, 50.4, "2", "r", 24], ["t", 174.2, 70, "3", "r", 24], ["t", 143.4, 94.0, "4", "r", 24]]}],
+    ["A: now count the bottom vertices. 1 is at the back.", {"k": "own", "marks": [["path", "M74 200L125.8 210L158.2 194L106.4 184Z", "b"], ["dot", 74, 200, "r"], ["dot", 125.8, 210, "r"], ["t", 58, 200, "5", "r", 24], ["t", 144, 218, "6", "r", 24]]}],
+    ["B: trace the edges. They are curved. Look for a corner point.", {"k": "own", "marks": [["path", "M294 68.4A54 18.4 0 1 1 402 68.4A54 18.4 0 1 1 294 68.4Z", "r"], ["path", "M294 191.4A54 18.4 0 1 1 402 191.4A54 18.4 0 1 1 294 191.4Z", "r"]]}],
+    ["So write how many vertices in each box.", {"k": "own", "marks": [["path", "M70 232H162V296H70Z", "n"], ["path", "M302 232H394V296H302Z", "n"]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: another shape with 0 vertices.",
+  "steps": [
+   "A cone has a point at the top: 1 vertex.",
+   "A cube has 8 vertices.",
+   "A sphere is round all over. It has no corner points.",
+   "So the sphere has 0 vertices. Circle B."
+  ],
+  "why": "No corner points means 0 vertices.",
+  "say": [
+   "A cone has 1 vertex.",
+   "A cube has 8 vertices.",
+   "A sphere has 0 vertices."
+  ],
+  "answer": "B, the sphere, has 0 vertices.",
+  "pic": {
+   "fp": "5e4imf",
+   "make": [
+    ["Hold a can. It has no corner points. It has 0 vertices.", {"k": "gk", "p": [["row", ["sol", "cylinder", "0 vertices"]]]}],
+    ["Hold a cone, a ball and a cube. Look for corner points.", {"k": "own"}],
+    ["Put a sticker on each corner point. Which shape has no stickers?", {"k": "own", "marks": [["dot", 89.2, 52, "r"]], "crop": [-4, -4, 542, 190]}]
+   ],
+   "see": [
+    ["Look at A, B and C.", {"k": "own"}],
+    ["A cylinder has 0 vertices. It has no corner points.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "0 vertices"]]]}]],
+    ["Look at A. Does it come to a point?", {"k": "own", "marks": [["path", "M78.2 54A11 11 0 1 1 100.2 54A11 11 0 1 1 78.2 54Z", "r"]], "crop": [0, -2, 178, 186]}],
+    ["Look at C. Do edges meet at a corner point?", {"k": "own", "marks": [["path", "M443.1 92.9A14 14 0 1 1 471.1 92.9A14 14 0 1 1 443.1 92.9Z", "r"], ["path", "M457.1 122L457.1 92.9L425 85.4", "b"], ["path", "M457.1 92.9L480 79.2", "b"]], "crop": [356, -2, 178, 186]}],
+    ["So look at B too. Circle the shape with no corner points.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: does a cube have more or fewer vertices than a sphere?",
+  "steps": [
+   "A cube has 8 vertices.",
+   "A sphere has 0 vertices. It is round all over.",
+   "Compare 8 and 0. 8 is the bigger number.",
+   "So write more. A cube has more vertices than a sphere."
+  ],
+  "why": "8 is more than 0.",
+  "say": [
+   "A cube has 8 vertices.",
+   "A sphere has 0 vertices.",
+   "8 is more than 0."
+  ],
+  "answer": "A cube has more vertices than a sphere.",
+  "pic": {
+   "fp": "1rxbo4h",
+   "make": [
+    ["Hold a cube. Put a sticker on each corner point.", {"k": "own", "marks": [["dot", 36.5, 42.4, "r"], ["dot", 80.6, 16, "r"]], "crop": [10, -10, 170, 205]}],
+    ["Hold a ball. Look for corner points to put stickers on.", {"k": "gk", "p": [["row", ["sol", "sphere", "sphere"]]]}],
+    ["Compare the 2 numbers. Which shape has more stickers?", [{"k": "own", "h": 230, "crop": [-6, -10, 388, 212]}, {"k": "eq", "rows": ["cube: ? stickers", "sphere: ? stickers"], "size": 32}]]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Read their names.", {"k": "own", "crop": [-6, -10, 388, 212]}],
+    ["Cube: count the top vertices. Then count the bottom.", {"k": "own", "marks": [["path", "M36.5 42.4L80.6 16L151.1 32.5L107.0 58.9Z", "b"], ["dot", 36.5, 42.4, "r"], ["dot", 80.6, 16, "r"], ["dot", 151.1, 32.5, "r"], ["dot", 107.0, 58.9, "r"], ["t", 23.5, 42.4, "1", "r", 24], ["t", 92.3, 8.2, "2", "r", 24], ["t", 164.1, 32.5, "3", "r", 24], ["t", 121.3, 65.4, "4", "r", 24]], "crop": [-6, -10, 388, 212]}],
+    ["Sphere: look all over it. Look for a corner point.", {"k": "own", "marks": [["ring", 214, 8, 136, 136]], "crop": [-6, -10, 388, 212]}],
+    ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
+    ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A cube has [] vertices than a sphere.", 28]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: does a sphere have more or fewer vertices than a cone?",
+  "steps": [
+   "A sphere has 0 vertices. It is round all over.",
+   "A cone has 1 vertex. It is the point at the top.",
+   "Compare 0 and 1. 0 is the smaller number.",
+   "So write fewer. A sphere has fewer vertices than a cone."
+  ],
+  "why": "0 is fewer than 1.",
+  "say": [
+   "A sphere has 0 vertices.",
+   "A cone has 1 vertex.",
+   "0 is fewer than 1."
+  ],
+  "answer": "A sphere has fewer vertices than a cone.",
+  "pic": {
+   "fp": "1rbccuv",
+   "make": [
+    ["Hold a ball. Look for corner points to put stickers on.", {"k": "gk", "p": [["row", ["sol", "sphere", "sphere"]]]}],
+    ["Hold a cone. Put a sticker on each corner point.", {"k": "own", "marks": [["dot", 282, 16, "r"]], "crop": [205, -10, 160, 206]}],
+    ["Compare the 2 numbers. Which shape has more stickers?", [{"k": "own", "h": 230, "crop": [-6, -10, 388, 212]}, {"k": "eq", "rows": ["sphere: ? stickers", "cone: ? stickers"], "size": 32}]]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Read their names.", {"k": "own", "crop": [-6, -10, 388, 212]}],
+    ["Sphere: look all over it. Look for a corner point.", {"k": "own", "marks": [["ring", 26, 8, 136, 136]], "crop": [-6, -10, 388, 212]}],
+    ["Cone: look at the top. Is it a corner point?", {"k": "own", "marks": [["ring", 262, -3, 40, 40]], "crop": [-6, -10, 388, 212]}],
+    ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
+    ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A sphere has [] vertices than a cone.", 28]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: does a cylinder have more or fewer vertices than a cube?",
+  "steps": [
+   "A cylinder has 0 vertices. It has no corner points.",
+   "A cube has 8 vertices.",
+   "Compare 0 and 8. 0 is the smaller number.",
+   "So write fewer. A cylinder has fewer vertices than a cube."
+  ],
+  "why": "0 is fewer than 8.",
+  "say": [
+   "A cylinder has 0 vertices.",
+   "A cube has 8 vertices.",
+   "0 is fewer than 8."
+  ],
+  "answer": "A cylinder has fewer vertices than a cube.",
+  "pic": {
+   "fp": "1nvbro1",
+   "make": [
+    ["Hold a can. Look for corner points to put stickers on.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}],
+    ["Hold a cube. Put a sticker on each corner point.", {"k": "own", "marks": [["dot", 221.5, 50.4, "r"], ["dot", 265.6, 24, "r"]], "crop": [196, -2, 166, 206]}],
+    ["Compare the 2 numbers. Which shape has more stickers?", [{"k": "own", "h": 230, "crop": [-6, -10, 384, 220]}, {"k": "eq", "rows": ["cylinder: ? stickers", "cube: ? stickers"], "size": 32}]]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Read their names.", {"k": "own", "crop": [-6, -10, 384, 220]}],
+    ["Cylinder: trace the edges. They are curved. Look for a corner point.", {"k": "own", "marks": [["path", "M50.0 30.7A43.2 14.7 0 1 1 136.4 30.7A43.2 14.7 0 1 1 50.0 30.7Z", "r"], ["path", "M50.0 129.1A43.2 14.7 0 1 1 136.4 129.1A43.2 14.7 0 1 1 50.0 129.1Z", "r"]], "crop": [-6, -10, 384, 220]}],
+    ["Cube: count the top vertices. Then count the bottom.", {"k": "own", "marks": [["path", "M221.5 50.4L265.6 24L336.1 40.5L292.0 66.9Z", "b"], ["dot", 221.5, 50.4, "r"], ["dot", 265.6, 24, "r"], ["dot", 336.1, 40.5, "r"], ["dot", 292.0, 66.9, "r"], ["t", 208.5, 50.4, "1", "r", 24], ["t", 277.3, 16.2, "2", "r", 24], ["t", 349.1, 40.5, "3", "r", 24], ["t", 306.3, 73.4, "4", "r", 24]], "crop": [-6, -10, 384, 220]}],
+    ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
+    ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A cylinder has [] vertices than a cube.", 28]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the shapes with fewer than 5 vertices.",
+  "steps": [
+   "A has 1 vertex. B has 8 vertices.",
+   "C has 4 vertices. D has 6 vertices.",
+   "Fewer than 5 means 0, 1, 2, 3 or 4.",
+   "So circle A and C."
+  ],
+  "why": "1 and 4 are fewer than 5. 8 and 6 are not.",
+  "say": [
+   "A has 1. C has 4.",
+   "1 and 4 are fewer than 5.",
+   "I circle A and C."
+  ],
+  "answer": "A (1 vertex) and C (4 vertices).",
+  "pic": {
+   "fp": "1gewwoq",
+   "make": [
+    ["Hold each shape. Put a sticker on each vertex.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"]]}],
+    ["Look at B, the cube. Its top has 4 stickers. Turn it over.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"], ["dot", 339.1, 66.5, "r"], ["dot", 295.0, 92.9, "r"]], "crop": [182, -2, 200, 194]}],
+    ["Count the stickers on each shape. Is it fewer than 5?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4", "5", "6", "7", "8"], {"per": 9}]]}]]
+   ],
+   "see": [
+    ["Look at A, B, C and D. Fewer than 5 means 0, 1, 2, 3 or 4.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4", "5", "6", "7", "8"], {"per": 9}]]}]],
+    ["A: look for corner points. Look at the top.", {"k": "own", "marks": [["path", "M82.9 54A11 11 0 1 1 104.9 54A11 11 0 1 1 82.9 54Z", "r"]], "crop": [-6, -2, 200, 194]}],
+    ["B: count the top vertices. Then count the bottom.", {"k": "own", "marks": [["path", "M224.5 76.4L268.6 50L339.1 66.5L295.0 92.9Z", "b"], ["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"], ["dot", 339.1, 66.5, "r"], ["dot", 295.0, 92.9, "r"], ["t", 212.5, 76.4, "1", "r", 26], ["t", 254, 45, "2", "r", 26], ["t", 351.1, 66.5, "3", "r", 26], ["t", 308.2, 98.9, "4", "r", 26]], "crop": [182, -2, 200, 194]}],
+    ["C: count the top, then the bottom. D: count both ends.", {"k": "own", "marks": [["dot", 484.4, 50, "r"], ["dot", 417, 149.2, "r"], ["t", 498.7, 50, "1", "r", 24], ["t", 406.6, 159.6, "2", "r", 24], ["path", "M627.3 102.6L598 144.9L656.6 169.5Z", "b"], ["dot", 627.3, 102.6, "r"], ["dot", 598, 144.9, "r"], ["dot", 656.6, 169.5, "r"], ["t", 613.0, 96.1, "1", "r", 24], ["t", 587.6, 155.3, "2", "r", 24], ["t", 665.7, 181.2, "3", "r", 24]], "crop": [376, -2, 376, 194]}],
+    ["So write the 4 numbers. Circle the shapes with fewer than 5.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]
+   ]
+  }
  }
 }

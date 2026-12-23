@@ -253,5 +253,197 @@
    "50 and 80 do not fit."
   ],
   "answer": "Sara could have QR 6 and 60 dh or QR 6 and 70 dh."
+ },
+ "ido-1": {
+  "goal": "We decide: <, > or = for box A and box B.",
+  "steps": [
+   "Count A: 5 + 1 = 6 and 10 + 5 + 4 = 19. A is QR 6 and 19 dh.",
+   "Count B: 5 + 1 = 6 and 50 + 25 = 75. B is QR 6 and 75 dh.",
+   "Compare the riyals first: 6 and 6 are the same.",
+   "So compare the dirhams: 19 < 75. Write A < B."
+  ],
+  "why": "When the riyals are the same, the dirhams decide.",
+  "say": [
+   "The riyals are the same.",
+   "19 is less than 75.",
+   "A is less than B."
+  ],
+  "answer": "A < B: QR 6 and 19 dh is less than QR 6 and 75 dh.",
+  "pic": {
+   "fp": "1x3ugqb",
+   "make": [
+    ["Make box A with play money: the notes first, then the coins.", {"k": "gk", "p": [["t", "Box A"], ["mon", ["n5", "n1"]], ["mon", ["c10", "c5", "c1", "c1", "c1", "c1"]]]}],
+    ["Make box B: the notes first, then the coins.", {"k": "gk", "p": [["t", "Box B"], ["mon", ["n5", "n1"]], ["mon", ["c50", "c25"]]]}],
+    ["Put the notes away. They are the same. Compare only the coins.", {"k": "gk", "p": [["t", "Coins in A"], ["mon", ["c10", "c5", "c1", "c1", "c1", "c1"]], ["t", "Coins in B"], ["mon", ["c50", "c25"]]]}]
+   ],
+   "see": [
+    ["Count the notes in each box: 5 + 1 = ?", [{"k": "own", "marks": [["path", "M14 50 H274 V124 H14 Z", "y"], ["path", "M496 50 H756 V124 H496 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "?", ""], ["B", "?", ""]], "first": true}]],
+    ["5 + 1 = 6. Both boxes have QR 6. The riyals are the same.", [{"k": "own", "marks": [["path", "M14 50 H274 V124 H14 Z", "y"], ["path", "M496 50 H756 V124 H496 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "6", ""], ["B", "6", ""]], "first": true}]],
+    ["Count the coins in A: 10, 15, 16 ...", [{"k": "own", "marks": [["path", "M276 48 H440 V130 H306 V212 H12 V138 H276 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "6", "?"], ["B", "6", ""]], "first": true}]],
+    ["A has 19 dh.", [{"k": "own", "marks": [["path", "M276 48 H440 V130 H306 V212 H12 V138 H276 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "6", "19"], ["B", "6", ""]], "first": true}]],
+    ["Count the coins in B: 50 + 25 = ?", [{"k": "own", "marks": [["path", "M758 42 H942 V132 H758 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "6", "19"], ["B", "6", "?"]], "first": true}]],
+    ["50 + 25 = 75. B has 75 dh.", [{"k": "own", "marks": [["path", "M758 42 H942 V132 H758 Z", "y"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "6", "19"], ["B", "6", "75"]], "first": true}]],
+    ["The riyals are the same, so look at the dirhams. Mark 19 and 75 on a line.", [{"k": "own", "h": 150, "marks": [["path", "M276 48 H440 V130 H306 V212 H12 V138 H276 Z", "y"], ["path", "M758 42 H942 V132 H758 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 25, 50, 75, 100], "pts": [[19, "A: 19 dh", "r"], [75, "B: 75 dh", "b"]]}]],
+    ["So write <, > or = between the 2 amounts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["cmp", "QR 6 and 19 dh", "QR 6 and 75 dh", 30]]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: which is more money, 4 notes of QR 1 or 10 coins of 25 dh?",
+  "steps": [
+   "A: 4 × 1 = 4. A is QR 4.",
+   "B: 4 coins of 25 dh make 100 dh. This is QR 1.",
+   "8 coins make QR 2. The last 2 coins make 50 dh. B is QR 2 and 50 dh.",
+   "So QR 4 > QR 2 and 50 dh. Circle A."
+  ],
+  "why": "The number of pieces does not tell us which is more. The value does.",
+  "say": [
+   "4 notes are 4 riyals.",
+   "4 coins make 1 riyal.",
+   "I compare the value."
+  ],
+  "answer": "A is more money: QR 4 is more than QR 2 and 50 dh.",
+  "pic": {
+   "fp": "rmo8lr",
+   "make": [
+    ["Put down 4 notes of QR 1. This is A.", {"k": "gk", "p": [["t", "A"], ["mon", ["n1", "n1", "n1", "n1"]]]}],
+    ["Put down 10 coins of 25 dh. This is B.", {"k": "gk", "p": [["t", "B"], ["mon", ["c25", "c25", "c25", "c25", "c25"]], ["mon", ["c25", "c25", "c25", "c25", "c25"]]]}],
+    ["Put 4 coins together: 25, 50, 75, 100. 100 dh is QR 1. Make more groups of 4.", {"k": "gk", "p": [["row", ["mon", ["c25", "c25", "c25", "c25"]], ["t", "100 dh = QR 1"]], ["row", ["mon", ["c25", "c25", "c25", "c25"]], ["t", "100 dh = QR 1"]], ["mon", ["c25", "c25"]]]}],
+    ["Exchange each group of 4 coins for a QR 1 note. Compare B with the 4 notes in A.", {"k": "gk", "p": [["t", "A"], ["mon", ["n1", "n1", "n1", "n1"]], ["t", "B"], ["mon", ["n1", "n1", "c25", "c25"]]]}]
+   ],
+   "see": [
+    ["Count the notes in A: 4 notes of QR 1 make QR 4.", {"k": "own", "marks": [["path", "M12 48 H540 V126 H12 Z", "y"]], "crop": [-4, -6, 1066, 246]}],
+    ["Look at B. Ring 4 coins: 25, 50, 75, 100. 100 dh is QR 1.", {"k": "own", "marks": [["path", "M594 44 H954 V130 H594 Z", "y"]], "crop": [-4, -6, 1066, 246]}],
+    ["Ring 4 more coins. This is QR 1 again. 2 coins are left: 25 + 25 = 50 dh.", {"k": "own", "marks": [["path", "M594 44 H954 V130 H594 Z", "y"], ["path", "M594 132 H954 V218 H594 Z", "y"], ["path", "M956 44 H1044 V218 H956 Z", "r"]], "crop": [-4, -6, 1066, 246]}],
+    ["Draw a bar for A and a bar for B. Each part is QR 1. The short part is 50 dh.", [{"k": "own", "marks": [["path", "M594 44 H954 V130 H594 Z", "y"], ["path", "M594 132 H954 V218 H594 Z", "y"], ["path", "M956 44 H1044 V218 H956 Z", "r"]], "crop": [-4, -6, 1066, 246], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "QR 1", "o"], [1, "QR 1", "o"], [1, "QR 1", "o"], [1, "QR 1", "o"]]}, {"lab": "B", "parts": [[1, "QR 1", "g"], [1, "QR 1", "g"], [0.5, "50 dh", "g"]]}]}]],
+    ["So compare the 2 bars. Circle A or B.", [{"k": "own", "h": 150, "crop": [-4, -6, 1066, 246]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "QR 1", "o"], [1, "QR 1", "o"], [1, "QR 1", "o"], [1, "QR 1", "o"]]}, {"lab": "B", "parts": [[1, "QR 1", "g"], [1, "QR 1", "g"], [0.5, "50 dh", "g"]]}]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the letter for each amount.",
+  "steps": [
+   "QR 4 and 50 dh is halfway from 4 to 5. This is arrow B.",
+   "QR 9 and 30 dh is a little after 9. This is arrow D.",
+   "QR 1 and 99 dh is just before 2. This is arrow A.",
+   "So QR 6 is on the mark for 6: arrow C. The letters in order are B, D, A, C."
+  ],
+  "why": "The riyals tell us which 2 marks to look between. The dirhams tell us how far to go.",
+  "say": [
+   "Find the riyals first.",
+   "Then look at the dirhams.",
+   "50 dirhams is halfway."
+  ],
+  "answer": "QR 4 and 50 dh = B, QR 9 and 30 dh = D, QR 1 and 99 dh = A, QR 6 = C.",
+  "pic": {
+   "fp": "16klfb7",
+   "make": [
+    ["Put tape on the floor. Make a number line from QR 0 to QR 10.", {"k": "line", "lo": 0, "hi": 10, "step": 1}],
+    ["Make QR 4 and 50 dh. Is it more than QR 4? Is it less than QR 5?", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "c50"]]]}],
+    ["Stand between 4 and 5. 50 dh is half of QR 1, so stand halfway.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "half": 4.5}],
+    ["Make QR 1 and 99 dh. 1 more dirham makes QR 2. Where do you stand on the line?", [{"k": "gk", "p": [["mon", ["n1", "c50", "c25", "c10", "c10", "c1", "c1", "c1", "c1"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1}]]
+   ],
+   "see": [
+    ["Look at the line. Each step is QR 1. QR 6 has no dirhams, so it is on a mark.", {"k": "own"}],
+    ["QR 4 and 50 dh is between 4 and 5. 50 dh is half of QR 1. Go halfway.", [{"k": "own", "h": 120, "marks": [["fill", 0, 0, 660, 54, "w"], ["fill", 145.42000000000002, 14, 40, 49, "w"], ["fill", 291.0, 14, 40, 49, "w"], ["fill", 378, 14, 40, 49, "w"], ["fill", 569.4000000000001, 14, 40, 49, "w"], ["fill", 291.0, 60, 20, 8, "w"], ["fill", 569.4000000000001, 60, 20, 8, "w"], ["fill", 145.42000000000002, 60, 20, 8, "w"], ["fill", 378, 60, 20, 8, "w"], ["line", 156, 62, 156, 86, "n"], ["line", 388, 62, 388, 86, "n"], ["fill", 272, 62, 58, 24, "y"]]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "fmt": "d0", "pts": [[4.5, "QR 4 and 50 dh", "r"]]}]],
+    ["QR 9 and 30 dh is between 9 and 10. 30 dh is less than half. It is nearer to 9.", [{"k": "own", "h": 120, "marks": [["fill", 0, 0, 660, 54, "w"], ["fill", 145.42000000000002, 14, 40, 49, "w"], ["fill", 291.0, 14, 40, 49, "w"], ["fill", 378, 14, 40, 49, "w"], ["fill", 569.4000000000001, 14, 40, 49, "w"], ["fill", 291.0, 60, 20, 8, "w"], ["fill", 569.4000000000001, 60, 20, 8, "w"], ["fill", 145.42000000000002, 60, 20, 8, "w"], ["fill", 378, 60, 20, 8, "w"], ["line", 156, 62, 156, 86, "n"], ["line", 388, 62, 388, 86, "n"], ["fill", 562, 62, 58, 24, "y"]]}, {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": [9, 10], "fmt": "d0", "pts": [[9.3, "QR 9 and 30 dh", "r"]]}]],
+    ["QR 1 and 99 dh is between 1 and 2. 99 dh is almost QR 1. It is just before 2.", [{"k": "own", "h": 120, "marks": [["fill", 0, 0, 660, 54, "w"], ["fill", 145.42000000000002, 14, 40, 49, "w"], ["fill", 291.0, 14, 40, 49, "w"], ["fill", 378, 14, 40, 49, "w"], ["fill", 569.4000000000001, 14, 40, 49, "w"], ["fill", 291.0, 60, 20, 8, "w"], ["fill", 569.4000000000001, 60, 20, 8, "w"], ["fill", 145.42000000000002, 60, 20, 8, "w"], ["fill", 378, 60, 20, 8, "w"], ["line", 156, 62, 156, 86, "n"], ["line", 388, 62, 388, 86, "n"], ["fill", 98, 62, 58, 24, "y"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "lab": [1, 2], "fmt": "d0", "pts": [[1.99, "QR 1 and 99 dh", "r"]]}]],
+    ["So find each place on the card's line. Write the letter of the arrow.", [{"k": "own"}, {"k": "cards", "items": ["QR 4 and 50 dh", "QR 9 and 30 dh", "QR 1 and 99 dh", "QR 6"], "w": 2}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "Compare the riyals first. B and D have QR 3. A and C have QR 13.",
+   "B and D: 4 dh < 44 dh. B comes before D.",
+   "A and C: 4 dh < 40 dh. C comes before A.",
+   "So the order is B, D, C, A."
+  ],
+  "why": "Riyals are bigger than dirhams, so we compare riyals first.",
+  "say": [
+   "Compare the riyals first.",
+   "Same riyals? Compare the dirhams.",
+   "4 is less than 40."
+  ],
+  "answer": "B, D, C, A: QR 3 and 4 dh, QR 3 and 44 dh, QR 13 and 4 dh, QR 13 and 40 dh.",
+  "pic": {
+   "fp": "z4t7b1",
+   "make": [
+    ["Make B and D with play money. Both have QR 3.", {"k": "gk", "p": [["t", "B: QR 3 and 4 dh"], ["mon", ["n1", "n1", "n1"]], ["mon", ["c1", "c1", "c1", "c1"]], ["t", "D: QR 3 and 44 dh"], ["mon", ["n1", "n1", "n1"]], ["mon", ["c25", "c10", "c5", "c1", "c1", "c1", "c1"]]]}],
+    ["Make A and C. Both have QR 13.", {"k": "gk", "p": [["t", "A: QR 13 and 40 dh"], ["mon", ["n10", "n1", "n1", "n1"]], ["mon", ["c25", "c10", "c5"]], ["t", "C: QR 13 and 4 dh"], ["mon", ["n10", "n1", "n1", "n1"]], ["mon", ["c1", "c1", "c1", "c1"]]]}],
+    ["Now look only at the coins in B and D. Which has less money? Do the same for A and C.", {"k": "gk", "p": [["col", ["row", ["t", "B"], ["mon", ["c1", "c1", "c1", "c1"]]], ["row", ["t", "D"], ["mon", ["c25", "c10", "c5", "c1", "c1", "c1", "c1"]]], ["row", ["t", "A"], ["mon", ["c25", "c10", "c5"]]], ["row", ["t", "C"], ["mon", ["c1", "c1", "c1", "c1"]]]]]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. Read the riyals first: 13, 3, 13, 3.", {"k": "own", "marks": [["ring", 24, 46, 111, 32], ["ring", 193.3, 46, 111, 32], ["ring", 362.6, 46, 111, 32], ["ring", 531.8, 46, 111, 32]]}],
+    ["Write the amounts in a table. 3 is less than 13. B and D have only QR 3.", [{"k": "own", "h": 120}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "13", "40"], ["B", "3", "4"], ["C", "13", "4"], ["D", "3", "44"]], "first": true, "hc": [1], "ring": [[1, 1], [3, 1]]}]],
+    ["B and D both have QR 3. Compare the dirhams: 4 and 44.", [{"k": "own", "h": 120, "marks": [["ring", 177.3, 78, 143, 32], ["ring", 515.8, 78, 143, 32]]}, {"k": "line", "lo": 0, "hi": 50, "step": 2, "lab": [0, 10, 20, 30, 40, 50], "pts": [[4, "B: 4 dh", "r"], [44, "D: 44 dh", "b"]]}]],
+    ["A and C both have QR 13. Compare the dirhams: 40 and 4.", [{"k": "own", "h": 120, "marks": [["ring", 8, 78, 143, 32], ["ring", 346.6, 78, 143, 32]]}, {"k": "line", "lo": 0, "hi": 50, "step": 2, "lab": [0, 10, 20, 30, 40, 50], "pts": [[4, "C: 4 dh", "r"], [40, "A: 40 dh", "b"]]}]],
+    ["So write the 4 letters. Start with the smallest amount.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: <, > or = for box A and box B.",
+  "steps": [
+   "Count A: QR 10, and 50 + 5 = 55. A is QR 10 and 55 dh.",
+   "Count the notes in B: 5 + 5 = 10. This is QR 10.",
+   "Count the coins in B: 50 + 5 = 55. This is 55 dh.",
+   "So both boxes have QR 10 and 55 dh. Write A = B."
+  ],
+  "why": "2 notes of QR 5 have the same value as 1 note of QR 10.",
+  "say": [
+   "5 and 5 make 10.",
+   "Count the notes, then the coins.",
+   "The boxes have the same value."
+  ],
+  "answer": "A = B: both boxes have QR 10 and 55 dh.",
+  "pic": {
+   "fp": "2058tu",
+   "make": [
+    ["Make box A: 1 note of QR 10, 50 dh and 5 dh.", {"k": "gk", "p": [["t", "Box A"], ["mon", ["n10", "c50", "c5"]]]}],
+    ["Make box B: 2 notes of QR 5, 50 dh and 5 dh.", {"k": "gk", "p": [["t", "Box B"], ["mon", ["n5", "n5", "c50", "c5"]]]}],
+    ["Exchange the 2 notes of QR 5 for 1 note. Which note is it? Then compare B with A.", {"k": "gk", "p": [["t", "Box A"], ["mon", ["n10", "c50", "c5"]], ["t", "Box B"], ["row", ["mon", ["n5", "n5"]], ["t", "="], ["eq", "[?]", 40]]]}]
+   ],
+   "see": [
+    ["Count the notes. A has QR 10. B has 5 + 5 = ?", [{"k": "own", "marks": [["path", "M14 50 H140 V124 H14 Z", "y"], ["path", "M296 50 H554 V124 H296 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", ""], ["B", "?", ""]], "first": true}]],
+    ["5 + 5 = 10. B has QR 10.", [{"k": "own", "marks": [["path", "M14 50 H140 V124 H14 Z", "y"], ["path", "M296 50 H554 V124 H296 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", ""], ["B", "10", ""]], "first": true}]],
+    ["Count the coins in A: 50 + 5 = ?", [{"k": "own", "marks": [["path", "M146 42 H238 V134 H88 V212 H14 V138 H146 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "?"], ["B", "10", ""]], "first": true}]],
+    ["50 + 5 = 55. A has 55 dh.", [{"k": "own", "marks": [["path", "M146 42 H238 V134 H88 V212 H14 V138 H146 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", ""]], "first": true}]],
+    ["Now count the coins in B. Start with the 50.", [{"k": "own", "marks": [["path", "M296 130 H468 V220 H296 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", "?"]], "first": true}]],
+    ["So write the dirhams for B. Then write <, > or =.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", "?"]], "first": true}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the order from greatest to smallest.",
+  "steps": [
+   "Compare the riyals first. 55 > 50, and 50 > 5. D is first, then B.",
+   "A and C both have QR 5. Compare the dirhams.",
+   "50 dh > 5 dh. C comes before A.",
+   "So the order is D, B, C, A."
+  ],
+  "why": "Riyals decide first. Dirhams decide only when the riyals are the same.",
+  "say": [
+   "Compare the riyals first.",
+   "55 is more than 50.",
+   "Same riyals? Compare the dirhams."
+  ],
+  "answer": "D, B, C, A: QR 55 and 5 dh, QR 50 and 50 dh, QR 5 and 50 dh, QR 5 and 5 dh.",
+  "pic": {
+   "fp": "19x5udw",
+   "make": [
+    ["Make B and D with play money. Look at the notes: QR 50 and QR 55.", {"k": "gk", "p": [["t", "B: QR 50 and 50 dh"], ["mon", ["n50", "c50"]], ["t", "D: QR 55 and 5 dh"], ["mon", ["n50", "n5", "c5"]]]}],
+    ["Make A and C. Both have 1 note of QR 5.", {"k": "gk", "p": [["t", "A: QR 5 and 5 dh"], ["mon", ["n5", "c5"]], ["t", "C: QR 5 and 50 dh"], ["mon", ["n5", "c50"]]]}],
+    ["The notes in A and C are the same. Look at the coins. Which coin has more value?", {"k": "gk", "p": [["row", ["t", "A"], ["mon", ["c5"]]], ["row", ["t", "C"], ["mon", ["c50"]]]]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. Read the riyals first: 5, 50, 5, 55.", {"k": "own", "marks": [["ring", 24, 46, 111, 32], ["ring", 193.3, 46, 111, 32], ["ring", 362.6, 46, 111, 32], ["ring", 531.8, 46, 111, 32]]}],
+    ["Write each amount in a table: riyals first, then dirhams.", [{"k": "own", "h": 120}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "5", "5"], ["B", "50", "50"], ["C", "5", "50"], ["D", "55", "5"]], "first": true}]],
+    ["Mark the riyals on a line: 5, 50, 5, 55. Find the greatest.", [{"k": "own", "h": 120, "marks": [["ring", 24, 46, 111, 32], ["ring", 193.3, 46, 111, 32], ["ring", 362.6, 46, 111, 32], ["ring", 531.8, 46, 111, 32]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[5, "A, C: QR 5", "r"], [50, "B", "b"], [55, "D", "g"]]}]],
+    ["A and C both have QR 5. Compare the dirhams: 5 and 50.", [{"k": "own", "h": 120, "marks": [["ring", 8, 78, 143, 32], ["ring", 346.6, 78, 143, 32]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[5, "A: 5 dh", "r"], [50, "C: 50 dh", "b"]]}]],
+    ["So write the 4 letters. Start with the greatest amount.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
+   ]
+  }
  }
 }

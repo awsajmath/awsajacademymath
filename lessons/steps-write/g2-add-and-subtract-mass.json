@@ -295,5 +295,147 @@
    "It is true."
   ],
   "answer": "True, because 1 kg = 1,000 g and 1,000 − 400 = 600."
+ },
+ "warm-1": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Start at 0.",
+   "Each number is 100 g more: 100, 200, 300, 400, 500.",
+   "So the pointer is on 600. The mass is 600 g."
+  ],
+  "why": "The pointer shows the mass. g means grams.",
+  "say": [
+   "Start at 0.",
+   "Count in 100s.",
+   "The mass is 600 g."
+  ],
+  "answer": "The mass is 600 g.",
+  "pic": {
+   "fp": "rc2eou",
+   "see": [
+    ["Look at the dial. Find 0 at the top.", {"k": "own", "marks": [["ring", 114, 66, 32, 32]]}],
+    ["The numbers go up by 100. Count 100, 200, 300 around the dial.", {"k": "own", "marks": [["dot", 192, 69, "b"], ["dot", 230, 121.5, "b"], ["dot", 230, 186.5, "b"]]}],
+    ["So keep counting to the pointer. Write the number and g.", {"k": "own", "marks": [["line", 130, 154, 73.6, 231.7, "r"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "Kilograms: 1 + 2 = 3.",
+   "Grams: 100 + 700. Add the hundreds.",
+   "So 1 kg 100 g + 2 kg 700 g = 3 kg 800 g."
+  ],
+  "why": "Kilograms and grams are different sizes. Add each one apart.",
+  "say": [
+   "Add the kilograms.",
+   "Add the grams.",
+   "The total is 3 kg 800 g."
+  ],
+  "answer": "The total mass is 3 kg 800 g.",
+  "pic": {
+   "fp": "c3v9jk",
+   "make": [
+    ["Take a 1 kg weight and a 100 g weight for the blue book.", {"k": "gk", "p": [["row", ["grp", 1, 0, {"k": "ring", "t": "1 kg"}], ["grp", 1, 0, {"k": "ring", "t": "100 g"}]]]}],
+    ["For the green bag, take 2 weights of 1 kg and 7 weights of 100 g.", {"k": "gk", "p": [["grp", 2, 0, {"k": "ring", "t": "1 kg"}], ["grp", 7, 0, {"k": "ring", "t": "100 g"}]]}],
+    ["Put the kg weights in one pile. Put the g weights in another pile. Count each pile.", {"k": "gk", "p": [["row", ["t", "kg", "n", 26], ["grp", 1, 0, {"k": "ring", "t": "1 kg"}], ["t", "and", "n", 22], ["grp", 2, 0, {"k": "ring", "t": "1 kg"}]], ["row", ["t", "g", "n", 26], ["grp", 1, 0, {"k": "ring", "t": "100 g"}], ["t", "and", "n", 22], ["grp", 7, 0, {"k": "ring", "t": "100 g"}]]]}]
+   ],
+   "see": [
+    ["Look at the labels. One mass is 1 kg 100 g. The other is 2 kg 700 g.", {"k": "own"}],
+    ["Draw a bar with 2 parts. We want the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[1100, "1 kg 100 g", "b"], [2700, "2 kg 700 g", "g"]]}]}]],
+    ["Kilograms go with kilograms: 1 kg and 2 kg. Grams go with grams.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["blue book", "1", "100"], ["green bag", "2", "700"], ["total", "?", "?"]], "hc": [1]}]],
+    ["So add the kg. Then add the g. Write both numbers.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["blue book", "1", "100"], ["green bag", "2", "700"], ["total", "?", "?"]], "hr": [2]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the difference in mass.",
+  "steps": [
+   "The masses are 700 g and 400 g.",
+   "Start at the smaller mass: 400.",
+   "Count on in 100s: 500, 600, 700.",
+   "So 700 − 400 = 300. The difference is 300 g."
+  ],
+  "why": "The difference is the gap between the two masses.",
+  "say": [
+   "Start at 400.",
+   "Count on to 700.",
+   "The difference is 300 g."
+  ],
+  "answer": "The difference in mass is 300 g.",
+  "pic": {
+   "fp": "1tkdudg",
+   "make": [
+    ["Put 700 g on one side of a balance. Put 400 g on the other side.", {"k": "bal", "l": ["700 g"], "r": ["400 g"], "tilt": "l"}],
+    ["Add a 100 g weight to the 400 g side. It is still lighter.", {"k": "bal", "l": ["700 g"], "r": ["400 g", "100 g"], "tilt": "l"}],
+    ["Add more 100 g weights until the balance is level. How many grams did you add?", {"k": "bal", "l": ["700 g"], "r": ["400 g", "?"]}]
+   ],
+   "see": [
+    ["Read the 2 scales. The crayons are 700 g. The chocolates are 400 g.", {"k": "own"}],
+    ["Mark 400 and 700 on a number line. The difference is the gap.", [{"k": "own", "h": 170, "crop": [0, 28, 550, 374], "marks": [["t", 130, 364, "700 g", "b", 38], ["t", 420, 364, "400 g", "g", 38]]}, {"k": "line", "lo": 0, "hi": 900, "step": 100, "pts": [[400, "chocolates", "g"], [700, "crayons", "b"]]}]],
+    ["Start at 400. Jump on 100 to 500.", [{"k": "own", "h": 170, "crop": [0, 28, 550, 374], "marks": [["t", 130, 364, "700 g", "b", 38], ["t", 420, 364, "400 g", "g", 38]]}, {"k": "line", "lo": 0, "hi": 900, "step": 100, "pts": [[400, "", "g"], [700, "", "b"]], "jumps": [[400, 500, "+100"]]}]],
+    ["So keep jumping to 700. Add the jumps. Write the difference.", [{"k": "own", "h": 170, "crop": [0, 28, 550, 374], "marks": [["t", 130, 364, "700 g", "b", 38], ["t", 420, 364, "400 g", "g", 38]]}, {"k": "line", "lo": 0, "hi": 900, "step": 100, "pts": [[400, "", "g"], [700, "", "b"]], "jumps": [[400, 500, "+100"], [400, 700, "?", "b"]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "Both masses are in grams. Add 450 and 300.",
+   "Hundreds: 400 + 300 = 700.",
+   "Then add the 50.",
+   "So 450 + 300 = 750. The total is 750 g."
+  ],
+  "why": "300 is only hundreds, so the 5 tens stay the same.",
+  "say": [
+   "400 + 300 = 700.",
+   "700 + 50 = 750.",
+   "The total is 750 g."
+  ],
+  "answer": "The total mass is 750 g.",
+  "pic": {
+   "fp": "5y2vo7",
+   "make": [
+    ["Build 450: 4 flats and 5 rods. 1 small square is 1 g.", {"k": "gk", "p": [["b10", 4, 5, 0, {"lab": "450 g"}]]}],
+    ["Build 300: 3 flats. Put them under 450.", {"k": "gk", "p": [["b10", 4, 5, 0, {"lab": "450 g"}], ["b10", 3, 0, 0, {"lab": "300 g"}]]}],
+    ["Push the flats together. Count the hundreds, then the tens.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the labels: 450 g and 300 g. We want the total.", {"k": "own"}],
+    ["Start at 450. Jump on 100 to 550.", [{"k": "own", "h": 150, "marks": [["ring", 6, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 700, 800], "jumps": [[450, 550, "+100"]]}]],
+    ["Jump on 100 again, from 550 to 650.", [{"k": "own", "h": 150, "marks": [["ring", 146, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 650, 700, 800], "jumps": [[450, 550, "+100"], [550, 650, "+100"]]}]],
+    ["So draw 1 more jump of 100. Write the total mass.", [{"k": "own", "h": 150, "marks": [["ring", 146, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 650, 700, 800], "jumps": [[450, 550, "+100"], [550, 650, "+100"]], "ring": [650]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "All 3 masses are in kg.",
+   "4 + 2 = 6.",
+   "Add the last bag, 1 kg.",
+   "So 6 + 1 = 7. The total is 7 kg."
+  ],
+  "why": "We add all the parts to find the total.",
+  "say": [
+   "4 + 2 = 6.",
+   "6 + 1 = 7.",
+   "The total is 7 kg."
+  ],
+  "answer": "The total mass is 7 kg.",
+  "pic": {
+   "fp": "1i6exf0",
+   "make": [
+    ["1 counter is 1 kg. Put 4 counters in a line for the rice.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11, "lab": "4 kg"}]]}],
+    ["Put 2 more counters for the 2 kg bag. Count on: 5, 6.", {"k": "gk", "p": [["cu", [[4, "r"], [2, "g"]], {"per": 11, "lab": "4 kg and 2 kg"}]]}],
+    ["There is one more bag: 1 kg. Put 1 more counter. Count them all.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the labels: 4 kg, 2 kg and 1 kg.", {"k": "own"}],
+    ["Draw a bar with 3 parts. We want the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "? kg", "parts": [[4, "4", "o"], [2, "2", "g"], [1, "1", "p"]]}]}]],
+    ["Add two masses first. Start at 4 and jump on 2.", [{"k": "own", "h": 150, "marks": [["ring", 5, 96, 86, 48], ["ring", 115, 96, 86, 48]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4, 6, 8, 10], "jumps": [[4, 6, "+2"]]}]],
+    ["So jump on 1 more for the last bag. Write the total mass.", [{"k": "own", "h": 150, "marks": [["ring", 225, 96, 86, 48]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4, 6, 8, 10], "jumps": [[4, 6, "+2"]], "ring": [6]}]]
+   ]
+  }
  }
 }

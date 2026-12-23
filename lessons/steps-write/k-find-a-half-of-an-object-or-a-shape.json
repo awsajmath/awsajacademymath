@@ -68,7 +68,24 @@
    "makes 2 equal parts.",
    "Up, across or on a slant."
   ],
-  "answer": "Draw 3 lines through the middle: up and down, across and on a slant."
+  "answer": "Draw 3 lines through the middle: up and down, across and on a slant.",
+  "note": "Any line through the middle works. The 3 lines must be different.",
+  "pic": {
+   "fp": "1sbwj5q",
+   "make": [
+    ["Cut out 3 paper circles.", {"k": "own"}],
+    ["Fold circle 1 up and down. The edges match. Open it.", {"k": "own", "marks": [["line", 85, 6, 85, 136, "r"]]}],
+    ["Fold circle 2 across. The edges match. Open it.", {"k": "own", "marks": [["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"]]}],
+    ["Fold circle 3 a new way. Do the edges match?", {"k": "own", "marks": [["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["t", 170, 225, "?", "b", 34]]}]
+   ],
+   "see": [
+    ["Look at the 3 circles. Point to the middle of each.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"]]}],
+    ["Draw a line up and down. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"]]}],
+    ["Draw a line across. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"]]}],
+    ["Look at circle 3. This line misses the middle. Not a half.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 205, 170, 205, 280, "k"]]}],
+    ["So draw a new line in circle 3. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["t", 170, 196, "?", "b", 30]]}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We decide: is the circle cut in half?",
@@ -186,7 +203,23 @@
    "I draw the same half."
   ],
   "answer": "Draw a matching half on the right side of the red line.",
-  "note": "Key gives the new corner as (6, 6) and the guide says it is 2 and a half squares from the line; I could not check either against the picture, so the steps say to count the squares without giving a number."
+  "note": "Key gives the new corner as (6, 6) and the guide says it is 2 and a half squares from the line; I could not check either against the picture, so the steps say to count the squares without giving a number.",
+  "pic": {
+   "fp": "1368ei4",
+   "make": [
+    ["Take the paper. Point to the red line.", {"k": "own"}],
+    ["Fold on the red line. Now you see 1 half.", {"k": "own", "crop": [-4, 2, 156, 258]}],
+    ["Hold it to the window. Trace the half.", {"k": "own", "crop": [-4, 2, 156, 258], "marks": [["path", "M148,46 L148,216 L80,216 Z", "b"]]}],
+    ["Open the paper. Find the line you traced.", {"k": "own", "marks": [["path", "M148,46 L148,216 L80,216 Z", "b"], ["t", 199, 148, "?", "b", 36]]}]
+   ],
+   "see": [
+    ["Look at the blue half. The red line is the fold.", {"k": "own"}],
+    ["Count the squares from the red line to the corner.", {"k": "own", "marks": [["t", 131, 199, "1", "b", 28], ["t", 97, 199, "2", "b", 28], ["dot", 80, 216, "r"]]}],
+    ["Start at the red line. Count the same squares this way.", {"k": "own", "marks": [["t", 131, 199, "1", "b", 28], ["t", 97, 199, "2", "b", 28], ["dot", 80, 216, "r"], ["t", 165, 199, "1", "g", 28], ["t", 199, 199, "?", "g", 28], ["arrow", 152, 232, 212, 232, "g"]]}],
+    ["Put a dot at the top and the bottom of the line.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["dot", 148, 46, "r"], ["dot", 148, 216, "r"]]}],
+    ["So mark the corner. Join it to the top and the bottom.", {"k": "own", "marks": [["dot", 148, 46, "r"], ["dot", 148, 216, "r"], ["t", 199, 148, "?", "b", 36]]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: a line that splits the ball in half.",
@@ -284,7 +317,23 @@
    "The other half matches.",
    "I draw the same half."
   ],
-  "answer": "Draw a matching half on the right side of the red line."
+  "answer": "Draw a matching half on the right side of the red line.",
+  "pic": {
+   "fp": "iw00si",
+   "make": [
+    ["Take the paper. Point to the red line.", {"k": "own"}],
+    ["Fold on the red line. Now you see 1 half.", {"k": "own", "crop": [-4, 2, 156, 258]}],
+    ["Hold it to the window. Trace the half.", {"k": "own", "crop": [-4, 2, 156, 258], "marks": [["path", "M148,46 L148,216 L46,216 L46,114 Z", "b"]]}],
+    ["Open the paper. Find the lines you traced.", {"k": "own", "marks": [["path", "M148,46 L148,216 L46,216 L46,114 Z", "b"], ["t", 199, 148, "?", "b", 36]]}]
+   ],
+   "see": [
+    ["Look at the blue half. The red line is the fold.", {"k": "own"}],
+    ["Count the squares from the red line to the bottom corner.", {"k": "own", "marks": [["t", 131, 199, "1", "b", 28], ["t", 97, 199, "2", "b", 28], ["t", 63, 199, "3", "b", 28], ["dot", 46, 216, "r"]]}],
+    ["Count the squares to the top corner too.", {"k": "own", "marks": [["t", 131, 199, "1", "b", 28], ["t", 97, 199, "2", "b", 28], ["t", 63, 199, "3", "b", 28], ["t", 131, 131, "1", "b", 28], ["t", 97, 131, "2", "b", 28], ["t", 63, 131, "3", "b", 28], ["dot", 46, 216, "r"], ["dot", 46, 114, "r"]]}],
+    ["Count the same squares on the other side.", {"k": "own", "marks": [["t", 131, 199, "1", "b", 28], ["t", 97, 199, "2", "b", 28], ["t", 63, 199, "3", "b", 28], ["t", 131, 131, "1", "b", 28], ["t", 97, 131, "2", "b", 28], ["t", 63, 131, "3", "b", 28], ["dot", 46, 216, "r"], ["dot", 46, 114, "r"], ["t", 165, 199, "1", "g", 28], ["t", 199, 199, "?", "g", 28], ["t", 165, 131, "1", "g", 28], ["t", 199, 131, "?", "g", 28]]}],
+    ["So mark the 2 corners. Join them with straight lines.", {"k": "own", "marks": [["dot", 46, 216, "r"], ["dot", 46, 114, "r"], ["dot", 148, 46, "r"], ["dot", 148, 216, "r"], ["t", 199, 165, "?", "b", 36]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: 3 different ways to show a half.",
@@ -301,7 +350,24 @@
    "makes 2 equal parts.",
    "Up and down, across, corner to corner."
   ],
-  "answer": "For example, draw a line up and down, a line across and a line corner to corner."
+  "answer": "For example, draw a line up and down, a line across and a line corner to corner.",
+  "note": "Other lines through the middle also work.",
+  "pic": {
+   "fp": "1sbwj5q",
+   "make": [
+    ["Cut out 3 paper squares.", {"k": "own"}],
+    ["Fold square 1 up and down. The edges match. Open it.", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"]]}],
+    ["Fold square 2 across. The edges match. Open it.", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"]]}],
+    ["Fold square 3 a new way. Do the edges match?", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"], ["t", 150, 195, "?", "b", 34]]}]
+   ],
+   "see": [
+    ["Look at the 3 squares. Each one needs a different line.", {"k": "own"}],
+    ["Square 1: draw a line up and down the middle.", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"]]}],
+    ["Square 2: draw a line across the middle.", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"]]}],
+    ["Color 1 part. Are the 2 parts the same size?", {"k": "own", "marks": [["fill", 20, 6, 55, 110, "b"], ["fill", 170, 6, 110, 55, "b"], ["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"]]}],
+    ["So draw a new line in square 3. Look at the corners.", {"k": "own", "marks": [["fill", 20, 6, 55, 110, "b"], ["fill", 170, 6, 110, 55, "b"], ["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"], ["dot", 95, 140, "r"], ["dot", 205, 140, "r"], ["dot", 205, 250, "r"], ["dot", 95, 250, "r"], ["t", 150, 195, "?", "b", 34]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Majid's idea true or false, and are the parts equal?",
@@ -365,5 +431,28 @@
    "9 is bigger than 6."
   ],
   "answer": "9 is bigger than 6. Circle 9."
+ },
+ "warm-2": {
+  "goal": "We find: the number after 18 when we count back.",
+  "steps": [
+   "Say 20, 19, 18.",
+   "Each number is 1 less.",
+   "So 1 less than 18 is 17."
+  ],
+  "why": "When we count back, each number is 1 less.",
+  "say": [
+   "20, 19, 18.",
+   "1 less than 18.",
+   "17."
+  ],
+  "answer": "The next number is 17.",
+  "pic": {
+   "fp": "9fkojp",
+   "see": [
+    ["Point to each number. Say 20, 19, 18.", {"k": "own"}],
+    ["Each jump is 1 less. Jump back from 18.", {"k": "own", "crop": [-4, -34, 264, 102], "marks": [["path", "M39 2Q66.0 -26 93 2", "g"], ["path", "M84 -4L93 2L92 -9", "g"], ["t", 66.0, -22, "1 less", "g", 20], ["path", "M101 2Q128.0 -26 155 2", "g"], ["path", "M146 -4L155 2L154 -9", "g"], ["t", 128.0, -22, "1 less", "g", 20], ["path", "M163 2Q190.0 -26 217 2", "g"], ["path", "M208 -4L217 2L216 -9", "g"], ["t", 190.0, -22, "1 less", "g", 20], ["t", 221, 33, "?", "b", 30]]}],
+    ["So say 1 less than 18. Write it.", {"k": "own", "marks": [["t", 221, 33, "?", "b", 30]]}]
+   ]
+  }
  }
 }

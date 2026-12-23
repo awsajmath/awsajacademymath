@@ -283,86 +283,251 @@
   "pic": {
    "fp": "18rbjo7",
    "see": [
-    [
-     "Draw a time line from 3:35 to 4:20. Put the next hour, 4:00, on it.",
-     {
-      "k": "open",
-      "stops": [
-       "3:35",
-       "4:00",
-       "4:20"
-      ],
-      "at": [
-       0,
-       25,
-       45
-      ]
-     }
-    ],
-    [
-     "Jump to 4:00: 25 minutes. Then jump to 4:20: 20 minutes.",
-     {
-      "k": "open",
-      "stops": [
-       "3:35",
-       "4:00",
-       "4:20"
-      ],
-      "at": [
-       0,
-       25,
-       45
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "25 min"
-       ],
-       [
-        1,
-        2,
-        "20 min"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 jumps.",
-     [
-      {
-       "k": "open",
-       "stops": [
-        "3:35",
-        "4:00",
-        "4:20"
-       ],
-       "at": [
-        0,
-        25,
-        45
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "25 min"
-        ],
-        [
-         1,
-         2,
-         "20 min"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "25 + 20 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw a time line from 3:35 to 4:20. Put the next hour, 4:00, on it.", {"k": "open", "stops": ["3:35", "4:00", "4:20"], "at": [0, 25, 45]}],
+    ["Jump to 4:00: 25 minutes. Then jump to 4:20: 20 minutes.", {"k": "open", "stops": ["3:35", "4:00", "4:20"], "at": [0, 25, 45], "jumps": [[0, 1, "25 min"], [1, 2, "20 min"]]}],
+    ["So add the 2 jumps.", [{"k": "open", "stops": ["3:35", "4:00", "4:20"], "at": [0, 25, 45], "jumps": [[0, 1, "25 min"], [1, 2, "20 min"]]}, {"k": "eq", "rows": ["25 + 20 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many sevenths make 1 whole.",
+  "steps": [
+   "Sevenths means 7 equal parts.",
+   "The whole has all of its parts.",
+   "So 1 whole = 7/7."
+  ],
+  "why": "When we take all the equal parts, we have 1 whole.",
+  "say": [
+   "Cut 1 whole into sevenths.",
+   "Take all the parts.",
+   "7 sevenths is 1 whole."
+  ],
+  "answer": "1 whole = 7/7, 7 sevenths.",
+  "pic": {
+   "fp": "ods965",
+   "see": [
+    ["Read it. We need to know how many sevenths make 1 whole.", {"k": "own"}],
+    ["Draw 1 whole. Cut it into sevenths. Sevenths are 7 equal parts.", {"k": "bar", "rows": [{"n": [7, 1, "1/7", "w"], "under": [[0, 6, "1 whole"]]}]}],
+    ["So color all the parts. Write how many sevenths make 1 whole.", [{"k": "bar", "rows": [{"n": [7, 1, "1/7"], "shade": 7, "under": [[0, 6, "1 whole"]]}]}, {"k": "eq", "rows": ["1 = ?/7"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 5/6 + 4/6 and 17/9 − 8/9.",
+  "steps": [
+   "Add the numerators: 5 + 4 = 9. That is 9 sixths.",
+   "6 sixths make 1 whole. Take 1 whole out of 9 sixths.",
+   "In the second one, subtract the numerators: 17 − 8.",
+   "So 5/6 + 4/6 = 9/6 = 1 3/6. 17/9 − 8/9 = 9/9 = 1."
+  ],
+  "why": "The parts stay the same size. When the top is as big as the bottom, we have 1 whole.",
+  "say": [
+   "9 sixths is 1 and 3 sixths.",
+   "9 ninths is 1 whole."
+  ],
+  "answer": "5/6 + 4/6 = 9/6 = 1 3/6 and 17/9 − 8/9 = 9/9 = 1.",
+  "pic": {
+   "fp": "ha1dmx",
+   "make": [
+    ["5/6 + 4/6: take 5 sixths and 4 sixths of a circle.", {"k": "frac", "items": [[5, 6, "5/6", "o"], [4, 6, "4/6", "g"]], "as": "circle"}],
+    ["Move green sixths to fill the first circle. How many green sixths are left?", "="],
+    ["17/9 − 8/9: take 17 ninths. That is 1 full circle and 8 ninths.", {"k": "frac", "items": [[17, 9, "17/9"]], "as": "circle"}],
+    ["Take away 8 ninths. 2 are crossed out. Take away 6 more. What is left?", {"k": "frac", "items": [[17, 9, "17/9"]], "as": "circle", "x": [0, 2]}]
+   ],
+   "see": [
+    ["Read the 2 problems. In the first one, the parts are sixths. In the second one, they are ninths.", {"k": "own"}],
+    ["Draw 5/6 and 4/6. The first bar needs 1 more sixth to be 1 whole. Take it from the green sixths.", {"k": "bar", "rows": [{"parts": [[1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "", "w"]], "under": [[0, 5, "1 whole"]]}, {"parts": [[1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "", "w"], [1.5, "", "w"]]}]}],
+    ["Now draw 17/9 for the other one.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}],
+    ["Take 8/9 away. Cross out ninths. 2 are crossed out. 6 more must go.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}],
+    ["So finish both. Take out the wholes. Write the 2 answers.", [{"k": "bar", "rows": [{"parts": [[1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "1/6", "o"], [1.5, "", "w"]], "under": [[0, 5, "1 whole"]]}, {"parts": [[1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "1/6", "g"], [1.5, "", "w"], [1.5, "", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}, {"k": "eq", "rows": ["5/6 + 4/6 = ?/6 = ?", "17/9 − 8/9 = ?/9 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "Change 2 3/8 to eighths: 8 + 8 + 3 = 19. That is 19/8.",
+   "Take 9 eighths away from 19 eighths.",
+   "So 19/8 − 9/8 = 10/8 = 1 2/8. There are 1 2/8 liters left."
+  ],
+  "why": "In eighths, we can see that there are enough parts to take 9 away.",
+  "say": [
+   "2 and 3 eighths is 19 eighths.",
+   "Take 9 eighths away.",
+   "10 eighths is 1 and 2 eighths."
+  ],
+  "answer": "1 2/8 liters of juice are left.",
+  "pic": {
+   "fp": "1ylqka6",
+   "make": [
+    ["Fill jugs with 2 3/8 liters. 8 eighths is 1 liter.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
+    ["Pour out 9/8 liters. First pour out 8 eighths: 1 full jug.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 0, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
+    ["The last jug has 3 eighths. Pour out 1 eighth more. How much juice will be left?", "="]
+   ],
+   "see": [
+    ["Read the story two times. Point to 2 3/8 and 9/8.", {"k": "own", "marks": [["ring", 170, 1, 92, 96], ["ring", 108, 112, 42, 100]]}],
+    ["Draw 2 3/8 liters in eighths. How many eighths? 8 + 8 + 3 = ?", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 liter"], [8, 15, "1 liter"], [16, 23, "1 liter"]]}]}, {"k": "eq", "rows": ["8 + 8 + 3 = ?"]}]],
+    ["8 + 8 + 3 = 19. 2 3/8 liters is 19 eighths.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 liter"], [8, 15, "1 liter"], [16, 23, "1 liter"]]}]}, {"k": "eq", "rows": ["8 + 8 + 3 = 19"]}]],
+    ["Mona pours out 9 eighths. 8 eighths are crossed out. 1 more must go.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 liter"], [8, 15, "1 liter"], [16, 23, "1 liter"]]}]}],
+    ["So cross out 1 more eighth. Count what is left. Write liters as a mixed number.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 liter"], [8, 15, "1 liter"], [16, 23, "1 liter"]]}]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 4/7 + 2/7 and 8/7 − 3/7.",
+  "steps": [
+   "All the parts are sevenths. The denominator stays 7.",
+   "Add the numerators in the first one: 4 and 2.",
+   "Subtract the numerators in the second one: 3 from 8.",
+   "So 4/7 + 2/7 = 6/7 and 8/7 − 3/7 = 5/7."
+  ],
+  "why": "The parts are the same size. We only count how many parts.",
+  "say": [
+   "The parts are sevenths.",
+   "4 and 2 more: 6 sevenths.",
+   "8 take away 3: 5 sevenths."
+  ],
+  "answer": "4/7 + 2/7 = 6/7 and 8/7 − 3/7 = 5/7.",
+  "pic": {
+   "fp": "g2zepd",
+   "make": [
+    ["4/7 + 2/7: lay 4 sevenths. Take 2 sevenths more. Put them together. How many sevenths?", {"k": "frac", "items": [[4, 7, "4/7", "o"], [2, 7, "2/7", "g"]]}],
+    ["8/7 − 3/7: lay 8 sevenths. They are more than 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}],
+    ["Take 3 sevenths away. 1 is crossed out. Take away 2 more. How many are left?", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Read the 2 problems. All the parts are sevenths. The denominator stays 7.", {"k": "own"}],
+    ["4/7 + 2/7: each mark is 1 seventh. Start at 4/7.", {"k": "line", "lo": 0, "hi": 1.2857142857142856, "step": 0.14285714285714285, "fmt": "f7", "lab": [0.0, 1.0], "jumps": [], "pts": [[0.5714285714285714, "4/7"]]}],
+    ["Go forward 2 sevenths. The first jump of 1/7 is drawn. Make 1 more.", {"k": "line", "lo": 0, "hi": 1.2857142857142856, "step": 0.14285714285714285, "fmt": "f7", "lab": [0.0, 1.0], "jumps": [[0.5714285714285714, 0.7142857142857142, "+ 1/7"]], "pts": [[0.5714285714285714, "4/7"]]}],
+    ["8/7 − 3/7: start at 8/7. Go back 3 sevenths. The first jump is drawn. Make 2 more.", {"k": "line", "lo": 0, "hi": 1.2857142857142856, "step": 0.14285714285714285, "fmt": "f7", "lab": [0.0, 1.0], "jumps": [[1.1428571428571428, 1.0, "− 1/7"]], "pts": [[1.1428571428571428, "8/7"]]}],
+    ["So finish the jumps. Count the sevenths from 0. Write the 2 answers.", [{"k": "line", "lo": 0, "hi": 1.2857142857142856, "step": 0.14285714285714285, "fmt": "f7", "lab": [0.0, 1.0], "jumps": [[0.5714285714285714, 0.7142857142857142, "+ 1/7"]], "pts": [[0.5714285714285714, "4/7"]]}, {"k": "line", "lo": 0, "hi": 1.2857142857142856, "step": 0.14285714285714285, "fmt": "f7", "lab": [0.0, 1.0], "jumps": [[1.1428571428571428, 1.0, "− 1/7"]], "pts": [[1.1428571428571428, "8/7"]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 missing numerators.",
+  "steps": [
+   "The denominators are all 8. Look only at the numerators.",
+   "First: 3 + ? = 13. Count on from 3 to 13.",
+   "Second: 13 − ? = 7. Count back from 13 to 7.",
+   "So the missing numerators are 13 − 3 = 10 and 13 − 7 = 6."
+  ],
+  "why": "All the parts are eighths, so we can find the missing number of parts.",
+  "say": [
+   "3 and 10 more is 13.",
+   "13 take away 6 is 7."
+  ],
+  "answer": "3/8 + 10/8 = 13/8 and 13/8 − 6/8 = 7/8.",
+  "pic": {
+   "fp": "1lggske",
+   "make": [
+    ["3/8 + ?/8 = 13/8: lay 3 eighths. We need 13: 1 whole and 5 more.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 12, "5 more"]]}]}],
+    ["Add green eighths. 5 green ones fill 1 whole. Keep going to 13. How many green ones?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 12, "5 more"]]}]}],
+    ["13/8 − ?/8 = 7/8: lay 13 eighths. Take away until 7 are left. 2 are crossed out. Keep going.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Read the 2 problems. A numerator is missing in each one.", {"k": "own"}],
+    ["3/8 + ?/8 = 13/8: find 3/8 and 13/8 on the line.", {"k": "line", "lo": 0, "hi": 2.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0], "jumps": [], "pts": [[0.375, "3/8"], [1.625, "13/8"]]}],
+    ["Jump from 3/8 to 1. Then jump from 1 to 13/8. Add the 2 jumps.", {"k": "line", "lo": 0, "hi": 2.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0], "jumps": [[0.375, 1.0, "5/8"], [1.0, 1.625, "5/8"]], "pts": [[0.375, "3/8"], [1.625, "13/8"]]}],
+    ["13/8 − ?/8 = 7/8: start at 13/8. Jump back to 1, then to 7/8.", {"k": "line", "lo": 0, "hi": 2.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0], "jumps": [[1.625, 1.0, "5/8"], [1.0, 0.875, "1/8"]], "pts": [[0.875, "7/8"], [1.625, "13/8"]]}],
+    ["So add the jumps on each line. Write the 2 missing numerators.", [{"k": "line", "lo": 0, "hi": 2.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0], "jumps": [[0.375, 1.0, "5/8"], [1.0, 1.625, "5/8"]], "pts": [[0.375, "3/8"], [1.625, "13/8"]]}, {"k": "line", "lo": 0, "hi": 2.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0], "jumps": [[1.625, 1.0, "5/8"], [1.0, 0.875, "1/8"]], "pts": [[0.875, "7/8"], [1.625, "13/8"]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 7/9 + 2/9 + 8/9 and 21/5 − 2/5 − 3/5.",
+  "steps": [
+   "Add the numerators: 7 + 2 + 8 = 17. That is 17 ninths.",
+   "9 ninths make 1 whole. Take 1 whole out of 17 ninths.",
+   "Subtract the numerators: 21 − 2 − 3 = 16. That is 16 fifths.",
+   "5 fifths make 1 whole. Take the full wholes out of 16 fifths.",
+   "So the answers are 17/9 = 1 8/9 and 16/5 = 3 1/5."
+  ],
+  "why": "The parts stay the same size. We take out the full wholes to write a mixed number.",
+  "say": [
+   "17 ninths is 1 and 8 ninths.",
+   "16 fifths is 3 and 1 fifth."
+  ],
+  "answer": "7/9 + 2/9 + 8/9 = 17/9 = 1 8/9 and 21/5 − 2/5 − 3/5 = 16/5 = 3 1/5.",
+  "pic": {
+   "fp": "qoi4pz",
+   "make": [
+    ["7/9 + 2/9 + 8/9: take 7 ninths, 2 ninths and 8 ninths.", {"k": "frac", "items": [[7, 9, "7/9", "o"], [2, 9, "2/9", "g"], [8, 9, "8/9", "p"]], "as": "circle"}],
+    ["Move the 2 green ninths to fill the first circle. How many ninths are in the other circle?", "="],
+    ["21/5 − 2/5 − 3/5: take 21 fifths. They fill 4 circles and 1 fifth more.", {"k": "frac", "items": [[21, 5]], "as": "circle"}],
+    ["Take away 2 fifths and 3 fifths. That is 5 fifths, or 1 full circle. What is left?", "="]
+   ],
+   "see": [
+    ["Read the 2 problems. In the first one, the parts are ninths. In the second one, they are fifths.", {"k": "own"}],
+    ["Draw 7/9, 2/9 and 8/9. The 2 green ninths fit in the orange bar. They make 1 whole.", {"k": "frac", "items": [[7, 9, "7/9", "o"], [2, 9, "2/9", "g"], [8, 9, "8/9", "p"]]}],
+    ["Draw 21/5. There are 21 parts. Each part is 1 fifth.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "1 whole"], [5, 9, "1 whole"], [10, 14, "1 whole"], [15, 19, "1 whole"], [20, 24, "1 whole"]]}]}],
+    ["Cross out 2 fifths. After that, 3 more fifths must go.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "1 whole"], [5, 9, "1 whole"], [10, 14, "1 whole"], [15, 19, "1 whole"], [20, 24, "1 whole"]]}]}],
+    ["So finish both. Take out the wholes. Write 2 mixed numbers.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "1 whole"], [5, 9, "1 whole"], [10, 14, "1 whole"], [15, 19, "1 whole"], [20, 24, "1 whole"]]}]}, {"k": "eq", "rows": ["7/9 + 2/9 + 8/9 = ?/9 = ?", "21/5 − 2/5 − 3/5 = ?/5 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: two pairs of cards with a total of 2.",
+  "steps": [
+   "1 whole is 8 eighths. 2 wholes are 16 eighths.",
+   "We need 2 numerators that make 16.",
+   "Find the card that goes with 9/8. Find the card that goes with 13/8.",
+   "So the pairs are 9/8 + 7/8 = 2 and 13/8 + 3/8 = 2."
+  ],
+  "why": "2 wholes are 16 eighths, so the 2 numerators must make 16.",
+  "say": [
+   "2 is 16 eighths.",
+   "9 and 7 make 16.",
+   "13 and 3 make 16."
+  ],
+  "answer": "9/8 + 7/8 = 16/8 = 2 and 13/8 + 3/8 = 16/8 = 2.",
+  "pic": {
+   "fp": "1yyq45d",
+   "make": [
+    ["Put 2 whole strips on the table. Each whole has 8 eighths. 8 + 8 = ?", {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]], "top": "? eighths"}]}],
+    ["8 + 8 = 16. 2 wholes are 16 eighths.", {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]], "top": "16 eighths"}]}],
+    ["Take the card 9/8. Lay 9 eighths. How many places are empty?", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4, "now": [0]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]],
+    ["Take the card 13/8. Lay 13 eighths. How many places are empty?", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4, "now": [1]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]]
+   ],
+   "see": [
+    ["Read the 4 cards. All of them are eighths. We need 2 cards that make 2.", {"k": "own", "marks": [["path", "M-4 -3 H396 V111 H-4 Z", "o"]], "crop": [-8, -8, 408, 344]}],
+    ["The total is 2. Draw 2 wholes in eighths: 8 + 8 = ?", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4}, {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]], "top": "? eighths"}]}]],
+    ["8 + 8 = 16. The 2 cards must make 16 eighths.", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4}, {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]], "top": "16 eighths"}]}]],
+    ["Color 9 eighths. Count the white parts. Look for a card that fits.", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4, "now": [0]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]],
+    ["Color 13 eighths. Count the white parts. Look for a card that fits.", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4, "now": [1]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]],
+    ["So write each pair of cards that fills the 2 wholes.", [{"k": "cards", "items": ["9/8", "13/8", "7/8", "3/8"], "w": 4}, {"k": "eq", "rows": ["9/8 + ?/8 = 2", "13/8 + ?/8 = 2"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Majid right?",
+  "steps": [
+   "Majid adds the denominators too: 4 + 4 = 8.",
+   "The parts are fourths. They stay fourths: 3 fourths + 3 fourths = 6 fourths.",
+   "6 fourths is more than 1 whole. 6/8 is less than 1 whole.",
+   "So circle No. 3/4 + 3/4 = 6/4 = 1 2/4."
+  ],
+  "why": "The denominator names the size of the parts. Adding does not change the size.",
+  "say": [
+   "Add only the numerators.",
+   "The parts stay fourths.",
+   "6 fourths is 1 and 2 fourths."
+  ],
+  "answer": "No, Majid is not right. 3/4 + 3/4 = 6/4 = 1 2/4.",
+  "pic": {
+   "fp": "l91z99",
+   "make": [
+    ["Lay 3 fourths. Then lay 3 more fourths.", {"k": "frac", "items": [[3, 4, "3/4", "o"], [3, 4, "3/4", "g"]], "as": "circle"}],
+    ["Fill 1 circle with fourths. Put the other fourths in a new circle.", {"k": "frac", "items": [[6, 4, "3/4 + 3/4"]], "as": "circle"}],
+    ["Now lay Majid's answer: 6 eighths. Does it fill 1 circle?", {"k": "frac", "items": [[6, 8, "6/8", "p"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at Majid's sum. Majid adds the denominators too: 4 + 4 = ?", {"k": "own", "marks": [["ring", 112, 89, 46, 42], ["ring", 214, 89, 46, 42]]}],
+    ["4 + 4 = 8. Majid writes 8 as the denominator.", {"k": "own", "marks": [["ring", 112, 89, 46, 42], ["ring", 214, 89, 46, 42], ["ring", 316, 89, 46, 42]]}],
+    ["Look at the bars. Blue is 3/4. Orange is 3/4. All the parts are fourths.", {"k": "own", "crop": [-4, 0, 476, 254], "marks": [["ring", 1, 194, 230, 54], ["ring", 237, 194, 230, 54]]}],
+    ["The parts are still fourths. The first bar is full. They fill more than 1 whole.", {"k": "own", "crop": [-4, 0, 476, 254], "marks": [["ring", 1, 194, 230, 54]]}],
+    ["Draw the 2 bars again. Draw 6/8 under them. Does 6/8 fill 1 whole?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "1 whole"], [4, 7, "1 whole"]]}, {"parts": [[0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "", "w"], [0.5, "", "w"]], "under": [[0, 7, "1 whole"]]}]}],
+    ["So compare the 2 bars. Circle Yes or No.", [{"k": "bar", "rows": [{"parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "1 whole"], [4, 7, "1 whole"]]}, {"parts": [[0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "1/8", "p"], [0.5, "", "w"], [0.5, "", "w"]], "under": [[0, 7, "1 whole"]]}]}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
    ]
   }
  }

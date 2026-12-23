@@ -16,19 +16,28 @@
   "answer": "5 × 4 = 20."
  },
  "warm-1": {
-  "goal": "We find: count in 10s: 30, 40, 50, ?, ?",
+  "goal": "We find: the next 2 numbers when we count in 10s.",
   "steps": [
    "Each number is 10 more.",
-   "50 + 10 = 60.",
-   "60 + 10 = 70.",
-   "So the numbers are 30, 40, 50, 60, 70."
+   "50 is 5 tens. Add 1 ten.",
+   "Then add 1 more ten.",
+   "So 50 + 10 = 60 and 60 + 10 = 70. Write 60, 70."
   ],
-  "why": "Each jump adds 1 ten, so only the tens digit goes up.",
+  "why": "Each jump adds 1 ten. Only the tens digit goes up.",
   "say": [
    "Add 1 ten each time.",
    "30, 40, 50, 60, 70."
   ],
-  "answer": "The numbers are 30, 40, 50, 60, 70."
+  "answer": "The next numbers are 60 and 70.",
+  "pic": {
+   "fp": "1rupcav",
+   "see": [
+    ["Read the numbers: 30, 40, 50. Two boxes are empty.", {"k": "own", "marks": [["ring", 181, 7, 52, 46], ["ring", 239, 7, 52, 46]]}],
+    ["Look at 30 and 40. Then look at 40 and 50. How many more is each number?", [{"k": "own", "h": 110}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["Each number is 1 ten more. We count in 10s.", [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}]],
+    ["So jump 10 two more times. Write the 2 numbers.", [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]], "ask": [60, 70]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: double 6.",

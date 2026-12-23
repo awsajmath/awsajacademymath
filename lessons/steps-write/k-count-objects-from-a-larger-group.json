@@ -205,7 +205,21 @@
    "Stop at 3.",
    "Ring the 3 cars."
   ],
-  "answer": "3 cars are circled. The last number I said was 3."
+  "answer": "3 cars are circled. The last number I said was 3.",
+  "pic": {
+   "fp": "1eyadoc",
+   "make": [
+    ["Put 8 counters in a line. Each counter is 1 car.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Count out 3: 1, 2, 3. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]]]}],
+    ["Point to the counters in the hoop. What was the last number you said?", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]], ["eq", "last number: [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at all the cars.", {"k": "own"}],
+    ["Touch the first car. Say 1.", {"k": "own", "crop": [-8, -8, 690, 150], "marks": [["t", 43, 111, "1", "b", 28]]}],
+    ["Touch the next cars. Stop when you say 3.", {"k": "own", "crop": [-8, -8, 690, 150], "marks": [["t", 43, 111, "1", "b", 28], ["t", 127, 111, "2", "b", 28], ["t", 211, 111, "?", "b", 28]]}],
+    ["So draw 1 ring around the 3 cars. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how to circle 5 apples.",
@@ -238,7 +252,21 @@
    "Stop at 4.",
    "Ring the 4 balls."
   ],
-  "answer": "4 balls are circled. The last number I said was 4."
+  "answer": "4 balls are circled. The last number I said was 4.",
+  "pic": {
+   "fp": "pztg04",
+   "make": [
+    ["Put 7 counters in a line. Each counter is 1 ball.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}],
+    ["Count out 4: 1, 2, 3, 4. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]]]}],
+    ["Point to the counters in the hoop. What was the last number you said?", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]], ["eq", "last number: [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at all the balls.", {"k": "own"}],
+    ["Touch the first ball. Say 1.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]}],
+    ["Touch the next balls. Stop when you say 4.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]}],
+    ["So draw 1 ring around the 4 balls. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how to circle 6 cars.",
@@ -254,15 +282,29 @@
    "Stop at 6.",
    "Ring the 6 cars."
   ],
-  "answer": "6 cars are circled. The last number I said was 6."
+  "answer": "6 cars are circled. The last number I said was 6.",
+  "pic": {
+   "fp": "yn01hk",
+   "make": [
+    ["Put 9 counters in a line. Each counter is 1 car.", {"k": "gk", "p": [["cu", [[9, "r"]], {"per": 11}]]}],
+    ["Count out 6: 1, 2, 3, 4, 5, 6. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 6, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]]]}],
+    ["Point to the counters in the hoop. What was the last number you said?", {"k": "gk", "p": [["row", ["grp", 1, 6, {"k": "ring"}], ["cu", [[3, "r"]], {"per": 11}]], ["eq", "last number: [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at all the cars.", {"k": "own"}],
+    ["Touch the first car. Say 1.", {"k": "own", "crop": [-8, -8, 704, 144], "marks": [["t", 40, 105, "1", "b", 28]]}],
+    ["Touch the next cars. Stop when you say 6.", {"k": "own", "crop": [-8, -8, 704, 144], "marks": [["t", 40, 105, "1", "b", 28], ["t", 116, 105, "2", "b", 28], ["t", 192, 105, "3", "b", 28], ["t", 268, 105, "4", "b", 28], ["t", 344, 105, "5", "b", 28], ["t", 420, 105, "?", "b", 28]]}],
+    ["So draw 1 ring around the 6 cars. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how many apples are not circled.",
   "steps": [
    "Circle 3 apples: 1, 2, 3.",
    "Now look outside the ring.",
-   "Touch each apple outside the ring: 1, 2, 3, 4, 5.",
-   "So 3 apples are circled. 5 are not circled."
+   "Touch each apple outside the ring: 1, 2, 3, 4 ...",
+   "So the last number is 5. 5 apples are not circled."
   ],
   "why": "We count only the apples outside the ring. The last number was 5.",
   "say": [
@@ -270,15 +312,30 @@
    "Count outside the ring.",
    "5 are not circled."
   ],
-  "answer": "3 apples are circled. 5 are not circled."
+  "answer": "3 apples are circled. 5 are not circled.",
+  "pic": {
+   "fp": "uirdd3",
+   "make": [
+    ["Put 8 counters in a line. Each counter is 1 apple.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Count out 3: 1, 2, 3. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]]]}],
+    ["Now touch each counter outside the hoop. How many?", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]], ["eq", "[?] outside", 36]]}]
+   ],
+   "see": [
+    ["Look at all the apples.", {"k": "own"}],
+    ["Touch and count 3 apples: 1, 2, 3. Stop.", {"k": "own", "crop": [-8, -8, 658, 146], "marks": [["t", 41, 107, "1", "b", 28], ["t", 121, 107, "2", "b", 28], ["t", 201, 107, "3", "b", 28]]}],
+    ["Draw 1 ring around the 3 apples.", {"k": "own", "crop": [-8, -8, 658, 146], "marks": [["path", "M25,-3 h192 q14,0 14,14 v58 q0,14 -14,14 h-192 q-14,0 -14,-14 v-58 q0,-14 14,-14 Z", "b"], ["t", 41, 107, "1", "b", 28], ["t", 121, 107, "2", "b", 28], ["t", 201, 107, "3", "b", 28]]}],
+    ["Count the apples outside the ring. Start at 1.", {"k": "own", "crop": [-8, -8, 658, 146], "marks": [["path", "M25,-3 h192 q14,0 14,14 v58 q0,14 -14,14 h-192 q-14,0 -14,-14 v-58 q0,-14 14,-14 Z", "b"], ["t", 281, 107, "1", "r", 28], ["t", 361, 107, "2", "r", 28], ["t", 441, 107, "3", "r", 28], ["t", 521, 107, "4", "r", 28], ["t", 601, 107, "?", "r", 28]]}],
+    ["So write how many apples are not circled.", [{"k": "own", "h": 130, "crop": [-8, -8, 658, 98], "marks": [["path", "M25,-3 h192 q14,0 14,14 v58 q0,14 -14,14 h-192 q-14,0 -14,-14 v-58 q0,-14 14,-14 Z", "b"]]}, {"k": "gk", "p": [["eq", "[?] not circled", 36]]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how many frogs are not circled.",
   "steps": [
    "Circle 2 frogs: 1, 2.",
    "Now look outside the ring.",
-   "Touch each frog outside the ring: 1, 2, 3, 4.",
-   "So 2 frogs are circled. 4 are not circled."
+   "Touch each frog outside the ring: 1, 2, 3 ...",
+   "So the last number is 4. 4 frogs are not circled."
   ],
   "why": "We count only the frogs outside the ring. The last number was 4.",
   "say": [
@@ -286,15 +343,30 @@
    "Count outside the ring.",
    "4 are not circled."
   ],
-  "answer": "2 frogs are circled. 4 are not circled."
+  "answer": "2 frogs are circled. 4 are not circled.",
+  "pic": {
+   "fp": "1ug3dx0",
+   "make": [
+    ["Put 6 counters in a line. Each counter is 1 frog.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}]]}],
+    ["Count out 2: 1, 2. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[4, "r"]], {"per": 11}]]]}],
+    ["Now touch each counter outside the hoop. How many?", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[4, "r"]], {"per": 11}]], ["eq", "[?] outside", 36]]}]
+   ],
+   "see": [
+    ["Look at all the frogs.", {"k": "own"}],
+    ["Touch and count 2 frogs: 1, 2. Stop.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28]]}],
+    ["Draw 1 ring around the 2 frogs.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"], ["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28]]}],
+    ["Count the frogs outside the ring. Start at 1.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"], ["t", 214, 109, "1", "r", 28], ["t", 300, 109, "2", "r", 28], ["t", 386, 109, "3", "r", 28], ["t", 472, 109, "?", "r", 28]]}],
+    ["So write how many frogs are not circled.", [{"k": "own", "h": 130, "crop": [-8, -8, 530, 100], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"]]}, {"k": "gk", "p": [["eq", "[?] not circled", 36]]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: how many balls are not circled.",
   "steps": [
    "Circle 4 balls: 1, 2, 3, 4.",
    "Now look outside the ring.",
-   "Touch each ball outside the ring: 1, 2, 3, 4, 5.",
-   "So 4 balls are circled. 5 are not circled."
+   "Touch each ball outside the ring: 1, 2, 3, 4 ...",
+   "So the last number is 5. 5 balls are not circled."
   ],
   "why": "We count only the balls outside the ring. The last number was 5.",
   "say": [
@@ -302,15 +374,30 @@
    "Count outside the ring.",
    "5 are not circled."
   ],
-  "answer": "4 balls are circled. 5 are not circled."
+  "answer": "4 balls are circled. 5 are not circled.",
+  "pic": {
+   "fp": "1o8tcd1",
+   "make": [
+    ["Put 9 counters in a line. Each counter is 1 ball.", {"k": "gk", "p": [["cu", [[9, "r"]], {"per": 11}]]}],
+    ["Count out 4: 1, 2, 3, 4. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]]]}],
+    ["Now touch each counter outside the hoop. How many?", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[5, "r"]], {"per": 11}]], ["eq", "[?] outside", 36]]}]
+   ],
+   "see": [
+    ["Look at all the balls.", {"k": "own"}],
+    ["Touch and count 4 balls: 1, 2, 3, 4. Stop.", {"k": "own", "crop": [-8, -8, 666, 138], "marks": [["t", 37, 99, "1", "b", 28], ["t", 109, 99, "2", "b", 28], ["t", 181, 99, "3", "b", 28], ["t", 253, 99, "4", "b", 28]]}],
+    ["Draw 1 ring around the 4 balls.", {"k": "own", "crop": [-8, -8, 666, 138], "marks": [["path", "M23,-3 h244 q14,0 14,14 v50 q0,14 -14,14 h-244 q-14,0 -14,-14 v-50 q0,-14 14,-14 Z", "b"], ["t", 37, 99, "1", "b", 28], ["t", 109, 99, "2", "b", 28], ["t", 181, 99, "3", "b", 28], ["t", 253, 99, "4", "b", 28]]}],
+    ["Count the balls outside the ring. Start at 1.", {"k": "own", "crop": [-8, -8, 666, 138], "marks": [["path", "M23,-3 h244 q14,0 14,14 v50 q0,14 -14,14 h-244 q-14,0 -14,-14 v-50 q0,-14 14,-14 Z", "b"], ["t", 325, 99, "1", "r", 28], ["t", 397, 99, "2", "r", 28], ["t", 469, 99, "3", "r", 28], ["t", 541, 99, "4", "r", 28], ["t", 613, 99, "?", "r", 28]]}],
+    ["So write how many balls are not circled.", [{"k": "own", "h": 130, "crop": [-8, -8, 666, 90], "marks": [["path", "M23,-3 h244 q14,0 14,14 v50 q0,14 -14,14 h-244 q-14,0 -14,-14 v-50 q0,-14 14,-14 Z", "b"]]}, {"k": "gk", "p": [["eq", "[?] not circled", 36]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Ebtisam done after circling 1 frog?",
   "steps": [
    "Circle 5 means 5 frogs in one ring.",
    "Count 5 frogs: 1, 2, 3, 4, 5.",
-   "Ebtisam's ring has only 1 frog.",
-   "So circle False. Draw 1 ring around 5 frogs."
+   "Look at Ebtisam's ring. Count inside it: 1.",
+   "So 1 frog is not 5 frogs. Circle False. Draw 1 ring around 5 frogs."
   ],
   "why": "1 frog in the ring is not 5 frogs.",
   "say": [
@@ -318,15 +405,29 @@
    "Count 1 to 5.",
    "Circle False."
   ],
-  "answer": "False. Ebtisam circled only 1 frog. Circle a group of 5 frogs."
+  "answer": "False. Ebtisam circled only 1 frog. Circle a group of 5 frogs.",
+  "pic": {
+   "fp": "zgw0ma",
+   "make": [
+    ["Put 7 counters in a line. Each counter is 1 frog.", {"k": "gk", "p": [["cu", [[7, "g"]], {"per": 11}]]}],
+    ["Do what Ebtisam did. Put 1 counter in a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "ring", "c": ["g"]}], ["cu", [[6, "g"]], {"per": 11}]]]}],
+    ["Now count out 5: 1, 2, 3, 4, 5. Put them in a hoop. Does it look the same?", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "c": ["g"]}], ["cu", [[2, "g"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Ebtisam's red ring.", {"k": "own"}],
+    ["Count the frogs inside the ring: 1.", {"k": "own", "crop": [-8, -8, 590, 158], "marks": [["t", 369, 119, "1", "r", 28]]}],
+    ["Circle 5 means 5 frogs inside. Count 5 frogs. Are they all in the ring?", {"k": "own", "crop": [-8, -8, 590, 158], "marks": [["t", 41, 119, "1", "b", 28], ["t", 123, 119, "2", "b", 28], ["t", 205, 119, "3", "b", 28], ["t", 287, 119, "4", "b", 28], ["t", 369, 119, "5", "b", 28]]}],
+    ["So is Ebtisam done? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Noor right to say \"I have 4 cubes\"?",
   "steps": [
    "Count out 4 means take only 4.",
    "Noor takes all the cubes: 1, 2, 3, 4, 5, 6, 7.",
-   "That is too many.",
-   "So circle False. Noor needs 4 cubes."
+   "Noor did not stop at 4.",
+   "So 7 cubes is too many. Circle False. Noor needs 4 cubes."
   ],
   "why": "Count out 4 means stop at 4, not take the whole group.",
   "say": [
@@ -334,7 +435,22 @@
    "Noor took 7.",
    "Circle False. Noor needs 4."
   ],
-  "answer": "False. Noor has 7 cubes. Noor needs only 4 cubes."
+  "answer": "False. Noor has 7 cubes. Noor needs only 4 cubes.",
+  "pic": {
+   "fp": "1qwmr3j",
+   "make": [
+    ["Put 7 cubes on the table.", {"k": "arr", "r": 1, "c": 7, "as": "cube"}],
+    ["Noor takes all the cubes. Touch and count them.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "hr": [0]}],
+    ["Put them back. Count out 4: 1, 2, 3, 4. Stop.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "on": 4}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Noor's cubes.", {"k": "own"}],
+    ["Noor takes all of them. Count: 1, 2, 3 ...", {"k": "own", "crop": [-6, -6, 490, 116], "marks": [["t", 35, 86, "1", "r", 28], ["t", 103, 86, "2", "r", 28], ["t", 171, 86, "3", "r", 28], ["t", 239, 86, "4", "r", 28], ["t", 307, 86, "5", "r", 28], ["t", 375, 86, "6", "r", 28], ["t", 443, 86, "?", "r", 28]]}],
+    ["Count out 4 means stop at 4. Ring 4 cubes.", {"k": "own", "crop": [-6, -6, 490, 116], "marks": [["ring", -1, -1, 276, 72], ["t", 35, 86, "1", "b", 28], ["t", 103, 86, "2", "b", 28], ["t", 171, 86, "3", "b", 28], ["t", 239, 86, "4", "b", 28]]}],
+    ["Look outside the ring. Did Noor need these cubes?", {"k": "own", "crop": [-6, -6, 490, 116], "marks": [["ring", -1, -1, 276, 72], ["path", "M276,4 h198 v62 h-198 Z", "r"], ["t", 35, 86, "1", "b", 28], ["t", 103, 86, "2", "b", 28], ["t", 171, 86, "3", "b", 28], ["t", 239, 86, "4", "b", 28]]}],
+    ["So circle True or False. Write how many cubes Noor needs.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "Noor needs [?] cubes", 36]]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We decide: which pencil is longer?",
@@ -363,5 +479,29 @@
    "The book is heavier."
   ],
   "answer": "The book is heavier."
+ },
+ "pre-1": {
+  "goal": "We find: the number after 5.",
+  "steps": [
+   "Say 3, 4, 5.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 5.",
+   "So the next number is 6. Write 6."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "3, 4, 5 ...",
+   "1 more than 5.",
+   "The next number is 6."
+  ],
+  "answer": "The next number is 6.",
+  "pic": {
+   "fp": "375yv5",
+   "see": [
+    ["Point to 3, 4, 5. Say them.", {"k": "own", "marks": [["ring", 4, 4, 190, 58]]}],
+    ["Each step is 1 more. Take 1 more step.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
+    ["So say the next number. Write it in the empty box.", {"k": "own", "marks": [["ring", 198, 5, 60, 58]]}]
+   ]
+  }
  }
 }

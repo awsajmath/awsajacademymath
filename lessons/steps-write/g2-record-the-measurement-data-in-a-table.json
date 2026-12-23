@@ -243,5 +243,263 @@
    "65 − 40 = 25."
   ],
   "answer": "65 − 40 = 25."
+ },
+ "ido-0": {
+  "goal": "We find: the length of each object in inches.",
+  "steps": [
+   "Each object starts at 0. Read the mark closest to the other end.",
+   "The pencil ends just after 6. Write 6 in row A.",
+   "The crayon ends just before 3. Write 3 in row B.",
+   "So the eraser is 2 inches. Write 2 in row C. The table shows 6, 3 and 2."
+  ],
+  "why": "We write the closest mark. Each length goes in the row with its own name.",
+  "say": [
+   "Start at 0.",
+   "Read the closest mark.",
+   "Write it in its own row."
+  ],
+  "answer": "The pencil is 6 inches, the crayon is 3 inches, and the eraser is 2 inches.",
+  "pic": {
+   "fp": "30y94d",
+   "make": [
+    ["Put the pencil beside the ruler. Put one end on 0.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 6.1, "pencil"]], "u": "in"}]]}],
+    ["Look at the other end. Which mark is the closest? Say the length.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 6.1, "pencil"]], "u": "in"}]]}],
+    ["Do the same with the crayon. Start at 0 again.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 2.9, "crayon"]], "u": "in"}]]}],
+    ["Do the same with the eraser.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 2.2, "eraser"]], "u": "in"}]]}],
+    ["Write each length beside its own name in the table.", {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A pencil", "?"], ["B crayon", "?"], ["C eraser", "?"]]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. Each object starts at 0.", {"k": "own", "marks": [["path", "M33,163 H55 V193 H33 Z", "o"]]}],
+    ["Look at A, the pencil. Follow the red arrow down. Between which 2 numbers does it end?", {"k": "own", "marks": [["arrow", 324.6, 36, 324.6, 148, "r"]], "crop": [0, 0, 438, 204]}],
+    ["A ends between 6 and 7. Which mark is closer? Say that number.", {"k": "own", "marks": [["arrow", 324.6, 36, 324.6, 148, "r"], ["path", "M307,163 H379 V193 H307 Z", "o"]], "crop": [0, 0, 438, 204]}],
+    ["Now look at B and C. Follow the red arrows. Between which 2 numbers does each one end?", {"k": "own", "marks": [["arrow", 177.4, 76, 177.4, 148, "r"], ["arrow", 145.2, 116, 145.2, 148, "r"]], "crop": [0, 0, 438, 204]}],
+    ["B and C both end between 2 and 3. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 177.4, 76, 177.4, 148, "r"], ["arrow", 145.2, 116, 145.2, 148, "r"], ["path", "M123,163 H195 V193 H123 Z", "o"]], "crop": [0, 0, 438, 204]}],
+    ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 438, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A pencil", "?"], ["B crayon", "?"], ["C eraser", "?"]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the length of each object in centimeters.",
+  "steps": [
+   "Each object starts at 0. Read the mark closest to the other end.",
+   "The ribbon ends just after 8. Write 8 in row A.",
+   "The stick ends just before 5. Write 5 in row B.",
+   "So the glue is 7 cm. Write 7 in row C. The table shows 8, 5 and 7."
+  ],
+  "why": "We write the closest mark. Each length goes in the row with its own name.",
+  "say": [
+   "Start at 0.",
+   "Read the closest mark.",
+   "Write it in its own row."
+  ],
+  "answer": "The ribbon is 8 cm, the stick is 5 cm, and the glue is 7 cm.",
+  "pic": {
+   "fp": "30y94d",
+   "make": [
+    ["Put the ribbon beside the ruler. Put one end on 0.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 8.1, "ribbon"]], "u": "cm"}]]}],
+    ["Look at the other end. Which mark is the closest? Say the length.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 8.1, "ribbon"]], "u": "cm"}]]}],
+    ["Do the same with the stick. Start at 0 again.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 4.9, "stick"]], "u": "cm"}]]}],
+    ["Do the same with the glue.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 7.2, "glue"]], "u": "cm"}]]}],
+    ["Write each length beside its own name in the table.", {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A ribbon", "?"], ["B stick", "?"], ["C glue", "?"]]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. Each object starts at 0.", {"k": "own", "marks": [["path", "M33,163 H55 V193 H33 Z", "o"]]}],
+    ["Look at A, the ribbon. Follow the red arrow down. Between which 2 numbers does it end?", {"k": "own", "marks": [["arrow", 303.2, 36, 303.2, 148, "r"]], "crop": [0, 0, 436, 204]}],
+    ["A ends between 8 and 9. Which mark is closer? Say that number.", {"k": "own", "marks": [["arrow", 303.2, 36, 303.2, 148, "r"], ["path", "M287,163 H345 V193 H287 Z", "o"]], "crop": [0, 0, 436, 204]}],
+    ["Now look at B and C. Follow the red arrows. Between which 2 numbers does each one end?", {"k": "own", "marks": [["arrow", 200.8, 76, 200.8, 148, "r"], ["arrow", 274.4, 116, 274.4, 148, "r"]], "crop": [0, 0, 436, 204]}],
+    ["B ends between 4 and 5. C ends between 7 and 8. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 200.8, 76, 200.8, 148, "r"], ["arrow", 274.4, 116, 274.4, 148, "r"], ["path", "M159,163 H217 V193 H159 Z", "o"], ["path", "M255,163 H313 V193 H255 Z", "g"]], "crop": [0, 0, 436, 204]}],
+    ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 436, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A ribbon", "?"], ["B stick", "?"], ["C glue", "?"]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the length of each object in inches.",
+  "steps": [
+   "Each object starts at 0. Read the mark closest to the other end.",
+   "The straw ends just after 4. Write 4 in row A.",
+   "So the crayon is 3 inches. Write 3 in row B. The table shows 4 and 3."
+  ],
+  "why": "We write the closest mark. Each length goes in the row with its own name.",
+  "say": [
+   "Start at 0.",
+   "Read the closest mark.",
+   "Write it in its own row."
+  ],
+  "answer": "The straw is 4 inches, and the crayon is 3 inches.",
+  "pic": {
+   "fp": "30y94d",
+   "make": [
+    ["Put the straw beside the ruler. Put one end on 0.", {"k": "gk", "p": [["ruler", 5, {"o": [[0, 4.1, "straw"]], "u": "in"}]]}],
+    ["Look at the other end. Which mark is the closest? Say the length.", {"k": "gk", "p": [["ruler", 5, {"o": [[0, 4.1, "straw"]], "u": "in"}]]}],
+    ["Do the same with the crayon. Start at 0 again.", {"k": "gk", "p": [["ruler", 5, {"o": [[0, 2.9, "crayon"]], "u": "in"}]]}],
+    ["Write each length beside its own name in the table.", {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A straw", "?"], ["B crayon", "?"]]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. Each object starts at 0.", {"k": "own", "marks": [["path", "M33,118 H55 V148 H33 Z", "o"]]}],
+    ["Look at A, the straw. Follow the red arrow down. Between which 2 numbers does it end?", {"k": "own", "marks": [["arrow", 232.6, 31, 232.6, 103, "r"]], "crop": [0, 0, 346, 154]}],
+    ["A ends between 4 and 5. Which mark is closer? Say that number.", {"k": "own", "marks": [["arrow", 232.6, 31, 232.6, 103, "r"], ["path", "M215,118 H287 V148 H215 Z", "o"]], "crop": [0, 0, 346, 154]}],
+    ["Now look at B. Follow the red arrow. Between which 2 numbers does it end?", {"k": "own", "marks": [["arrow", 177.4, 71, 177.4, 103, "r"]], "crop": [0, 0, 346, 154]}],
+    ["B ends between 2 and 3. Which mark is closer?", {"k": "own", "marks": [["arrow", 177.4, 71, 177.4, 103, "r"], ["path", "M123,118 H195 V148 H123 Z", "o"]], "crop": [0, 0, 346, 154]}],
+    ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 346, 154], "h": 190}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A straw", "?"], ["B crayon", "?"]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the length of each object in centimeters.",
+  "steps": [
+   "Each object starts at 0. Read the mark closest to the other end.",
+   "The eraser ends just before 4. Write 4 in row A.",
+   "The crayon ends just after 7. Write 7 in row B.",
+   "So the stick is 9 cm. Write 9 in row C. The table shows 4, 7 and 9."
+  ],
+  "why": "We write the closest mark. Each length goes in the row with its own name.",
+  "say": [
+   "Start at 0.",
+   "Read the closest mark.",
+   "Write it in its own row."
+  ],
+  "answer": "The eraser is 4 cm, the crayon is 7 cm, and the stick is 9 cm.",
+  "pic": {
+   "fp": "30y94d",
+   "make": [
+    ["Put the eraser beside the ruler. Put one end on 0.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 3.8, "eraser"]], "u": "cm"}]]}],
+    ["Look at the other end. Which mark is the closest? Say the length.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 3.8, "eraser"]], "u": "cm"}]]}],
+    ["Do the same with the crayon. Start at 0 again.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 7.1, "crayon"]], "u": "cm"}]]}],
+    ["Do the same with the stick.", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 9.2, "stick"]], "u": "cm"}]]}],
+    ["Write each length beside its own name in the table.", {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A eraser", "?"], ["B crayon", "?"], ["C stick", "?"]]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. Each object starts at 0.", {"k": "own", "marks": [["path", "M33,163 H55 V193 H33 Z", "o"]]}],
+    ["Look at A, the eraser. Follow the red arrow down. Between which 2 numbers does it end?", {"k": "own", "marks": [["arrow", 165.6, 36, 165.6, 148, "r"]], "crop": [0, 0, 436, 204]}],
+    ["A ends between 3 and 4. Which mark is closer? Say that number.", {"k": "own", "marks": [["arrow", 165.6, 36, 165.6, 148, "r"], ["path", "M127,163 H185 V193 H127 Z", "o"]], "crop": [0, 0, 436, 204]}],
+    ["Now look at B and C. Follow the red arrows. Between which 2 numbers does each one end?", {"k": "own", "marks": [["arrow", 271.2, 76, 271.2, 148, "r"], ["arrow", 338.4, 116, 338.4, 148, "r"]], "crop": [0, 0, 436, 204]}],
+    ["B ends between 7 and 8. C ends between 9 and 10. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 271.2, 76, 271.2, 148, "r"], ["arrow", 338.4, 116, 338.4, 148, "r"], ["path", "M255,163 H313 V193 H255 Z", "o"], ["path", "M319,163 H377 V193 H319 Z", "g"]], "crop": [0, 0, 436, 204]}],
+    ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 436, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A eraser", "?"], ["B crayon", "?"], ["C stick", "?"]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the longest object in the table.",
+  "steps": [
+   "All the lengths are in inches. We can compare the numbers.",
+   "6 is greater than 3. The pencil is longer than the crayon.",
+   "6 is greater than 2. The pencil is longer than the eraser.",
+   "So the longest object is the pencil. Circle pencil."
+  ],
+  "why": "When the unit is the same, the greatest number is the longest object.",
+  "say": [
+   "Read each length.",
+   "6 is the greatest number.",
+   "The pencil is the longest."
+  ],
+  "answer": "The pencil is the longest object (6 inches).",
+  "pic": {
+   "fp": "1bgyrt3",
+   "make": [
+    ["Cut a paper strip for each length: 6 in, 3 in, 2 in.", {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "crayon", "parts": [[3, "3 in", "b"]]}, {"lab": "eraser", "parts": [[2, "2 in", "g"]]}]}],
+    ["Take 2 strips. Put the left ends together. Which strip is longer?", {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "crayon", "parts": [[3, "3 in", "b"]]}]}],
+    ["Keep the longer strip. Now compare it with the next strip.", {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "eraser", "parts": [[2, "2 in", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Read each object and its length.", {"k": "own"}],
+    ["Compare the pencil and the crayon. Which one is longer?", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,104 H300 V150 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "crayon", "parts": [[3, "3 in", "b"]]}]}]],
+    ["The pencil is longer: 6 in. Keep the pencil.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "crayon", "parts": [[3, "3 in", "b"]]}]}]],
+    ["Now compare the pencil with the eraser.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,154 H300 V200 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "eraser", "parts": [[2, "2 in", "g"]]}]}]],
+    ["So find the longest bar. Circle that object in the table.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[6, "6 in", "o"]]}, {"lab": "crayon", "parts": [[3, "3 in", "b"]]}, {"lab": "eraser", "parts": [[2, "2 in", "g"]]}]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: who has the shortest pencil.",
+  "steps": [
+   "All the lengths are in inches. We can compare the numbers.",
+   "5 is less than 7. Omar’s pencil is shorter than Sara’s and Noor’s.",
+   "4 is less than 5. Ali’s pencil is shorter than Omar’s.",
+   "So the shortest pencil is Ali’s. Circle Ali."
+  ],
+  "why": "When the unit is the same, the smallest number is the shortest pencil.",
+  "say": [
+   "Read each length.",
+   "4 is the smallest number.",
+   "Ali’s pencil is the shortest."
+  ],
+  "answer": "Ali has the shortest pencil (4 inches).",
+  "pic": {
+   "fp": "bqan1n",
+   "make": [
+    ["Cut a paper strip for each length: 5 in, 7 in, 4 in, 7 in.", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Sara", "parts": [[7, "7 in", "b"]]}, {"lab": "Ali", "parts": [[4, "4 in", "g"]]}, {"lab": "Noor", "parts": [[7, "7 in", "p"]]}]}],
+    ["Take 2 strips. Put the left ends together. Which strip is shorter?", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Sara", "parts": [[7, "7 in", "b"]]}]}],
+    ["Keep the shorter strip. Now compare it with the other strips.", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Ali", "parts": [[4, "4 in", "g"]]}, {"lab": "Noor", "parts": [[7, "7 in", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Read each name and its length.", {"k": "own"}],
+    ["Compare Omar’s pencil and Sara’s pencil. Which one is shorter?", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,104 H300 V150 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Sara", "parts": [[7, "7 in", "b"]]}]}]],
+    ["Omar’s pencil is shorter: 5 in. Keep Omar.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Sara", "parts": [[7, "7 in", "b"]]}]}]],
+    ["Now compare Omar with Ali and Noor.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,154 H300 V200 H4 Z", "o"], ["path", "M4,204 H300 V250 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Ali", "parts": [[4, "4 in", "g"]]}, {"lab": "Noor", "parts": [[7, "7 in", "p"]]}]}]],
+    ["So find the shortest bar. Circle that name in the table.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Omar", "parts": [[5, "5 in", "o"]]}, {"lab": "Sara", "parts": [[7, "7 in", "b"]]}, {"lab": "Ali", "parts": [[4, "4 in", "g"]]}, {"lab": "Noor", "parts": [[7, "7 in", "p"]]}]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the longest object in the table.",
+  "steps": [
+   "All the lengths are in centimeters. We can compare the numbers.",
+   "8 is greater than 4. The glue is longer than the eraser.",
+   "10 is greater than 8. The ribbon is longer than the glue.",
+   "So the longest object is the ribbon. Circle ribbon."
+  ],
+  "why": "When the unit is the same, the greatest number is the longest object.",
+  "say": [
+   "Read each length.",
+   "10 is the greatest number.",
+   "The ribbon is the longest."
+  ],
+  "answer": "The ribbon is the longest object (10 cm).",
+  "pic": {
+   "fp": "1bgyrt3",
+   "make": [
+    ["Cut a paper strip for each length: 4 cm, 8 cm, 10 cm.", {"k": "bar", "rows": [{"lab": "eraser", "parts": [[4, "4 cm", "o"]]}, {"lab": "glue", "parts": [[8, "8 cm", "b"]]}, {"lab": "ribbon", "parts": [[10, "10 cm", "g"]]}]}],
+    ["Take 2 strips. Put the left ends together. Which strip is longer?", {"k": "bar", "rows": [{"lab": "eraser", "parts": [[4, "4 cm", "o"]]}, {"lab": "glue", "parts": [[8, "8 cm", "b"]]}]}],
+    ["Keep the longer strip. Now compare it with the next strip.", {"k": "bar", "rows": [{"lab": "glue", "parts": [[8, "8 cm", "b"]]}, {"lab": "ribbon", "parts": [[10, "10 cm", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Read each object and its length.", {"k": "own"}],
+    ["Compare the eraser and the glue. Which one is longer?", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,104 H300 V150 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "eraser", "parts": [[4, "4 cm", "o"]]}, {"lab": "glue", "parts": [[8, "8 cm", "b"]]}]}]],
+    ["The glue is longer: 8 cm. Keep the glue.", [{"k": "own", "marks": [["path", "M4,104 H300 V150 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "eraser", "parts": [[4, "4 cm", "o"]]}, {"lab": "glue", "parts": [[8, "8 cm", "b"]]}]}]],
+    ["Now compare the glue with the ribbon.", [{"k": "own", "marks": [["path", "M4,104 H300 V150 H4 Z", "o"], ["path", "M4,154 H300 V200 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "glue", "parts": [[8, "8 cm", "b"]]}, {"lab": "ribbon", "parts": [[10, "10 cm", "g"]]}]}]],
+    ["So find the longest bar. Circle that object in the table.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "eraser", "parts": [[4, "4 cm", "o"]]}, {"lab": "glue", "parts": [[8, "8 cm", "b"]]}, {"lab": "ribbon", "parts": [[10, "10 cm", "g"]]}]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the shortest object in the table.",
+  "steps": [
+   "All the lengths are in inches. We can compare the numbers.",
+   "3 is less than 6. The key is shorter than the spoon.",
+   "3 is less than 7. The key is shorter than the brush.",
+   "So the shortest object is the key. Circle key."
+  ],
+  "why": "When the unit is the same, the smallest number is the shortest object.",
+  "say": [
+   "Read each length.",
+   "3 is the smallest number.",
+   "The key is the shortest."
+  ],
+  "answer": "The key is the shortest object (3 inches).",
+  "pic": {
+   "fp": "1clg85n",
+   "make": [
+    ["Cut a paper strip for each length: 3 in, 6 in, 7 in.", {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}, {"lab": "brush", "parts": [[7, "7 in", "g"]]}]}],
+    ["Take 2 strips. Put the left ends together. Which strip is shorter?", {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}]}],
+    ["Keep the shorter strip. Now compare it with the next strip.", {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "brush", "parts": [[7, "7 in", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Read each object and its length.", {"k": "own"}],
+    ["Compare the key and the spoon. Which one is shorter?", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,104 H300 V150 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}]}]],
+    ["The key is shorter: 3 in. Keep the key.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}]}]],
+    ["Now compare the key with the brush.", [{"k": "own", "marks": [["path", "M4,54 H300 V100 H4 Z", "o"], ["path", "M4,154 H300 V200 H4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "brush", "parts": [[7, "7 in", "g"]]}]}]],
+    ["So find the shortest bar. Circle that object in the table.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}, {"lab": "brush", "parts": [[7, "7 in", "g"]]}]}]]
+   ]
+  }
  }
 }

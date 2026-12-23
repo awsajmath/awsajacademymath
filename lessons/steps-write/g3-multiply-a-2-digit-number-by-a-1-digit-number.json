@@ -372,5 +372,39 @@
    "138 is not 128. False."
   ],
   "answer": "4 × 25 = 100 is true. 3 × 46 = 128 is false: it is 138."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 8 × 42 = 326 right?",
+  "steps": [
+   "2 × 8 = 16. Write 6 and exchange 1 ten.",
+   "4 tens × 8 = 32 tens.",
+   "Add the exchanged ten: 32 + 1 = 33 tens.",
+   "So 8 × 42 = 336, not 326. Circle Disagree."
+  ],
+  "why": "Amal did not add the exchanged ten.",
+  "say": [
+   "Exchange 10 ones for 1 ten.",
+   "32 tens and 1 more ten.",
+   "Add the exchanged ten."
+  ],
+  "answer": "Disagree. 8 × 42 = 336, because we must add the exchanged ten.",
+  "pic": {
+   "fp": "7iex46",
+   "make": [
+    ["Make 42 with 4 tens and 2 ones. We need 8 groups of 42.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 2}]}],
+    ["Put the ones together: 8 groups of 2. How many ones?", {"k": "grp", "n": 8, "each": 2, "as": "dot"}],
+    ["There are 16 ones. Take the 10 yellow ones. Exchange them for 1 ten.", {"k": "gk", "p": [["cu", [[10, "y"], [6, "r"]], {"per": 10}], ["t", "10 ones = 1 ten"]]}],
+    ["Put the tens together: 8 groups of 4 tens. How many tens?", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "10 10 10 10"}],
+    ["There are 32 tens. Add the 1 exchanged ten. How many tens now?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["32 tens + 1 ten = ? tens"]}]]
+   ],
+   "see": [
+    ["Look at 42 × 8. Amal's answer is 326.", {"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]]}],
+    ["Split 42 into 40 and 2. First, 2 × 8 = ?", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "area", "w": [40, 2], "h": [8], "cells": [["", "?"]]}]],
+    ["2 × 8 = 16. Now 40 × 8 = ?", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "area", "w": [40, 2], "h": [8], "cells": [["?", "16"]]}]],
+    ["40 × 8 = 320. Both parts are ready.", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "area", "w": [40, 2], "h": [8], "cells": [["320", "16"]]}]],
+    ["Add the parts. Is the total the same as Amal's answer?", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "eq", "rows": ["320 + 16 = ?"]}]],
+    ["So circle Agree or Disagree.", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 170}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ]
+  }
  }
 }

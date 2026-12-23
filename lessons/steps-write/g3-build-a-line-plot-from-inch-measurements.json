@@ -212,5 +212,315 @@
    "2 sticks are 1 3/4 inches long."
   ],
   "answer": "2 sticks are 1 3/4 inches long."
+ },
+ "pre-2": {
+  "goal": "We find: the longer length, 2 1/4 inches or 2 3/4 inches.",
+  "steps": [
+   "Both lengths have 2 whole inches.",
+   "Compare the fourths: 1 fourth and 3 fourths.",
+   "3 fourths is more than 1 fourth.",
+   "So 2 3/4 inches is longer. Circle 2 3/4 in."
+  ],
+  "why": "When the whole inches are the same, the fractions tell us which is longer.",
+  "say": [
+   "Both have 2 inches.",
+   "Compare the fourths."
+  ],
+  "answer": "2 3/4 inches is the longer length.",
+  "pic": {
+   "fp": "1xahl1a",
+   "see": [
+    ["Read the 2 lengths. Both have 2 whole inches.", {"k": "own", "marks": [["ring", 7, 42, 37, 56], ["ring", 7, 266, 37, 56]], "crop": [-4, 0, 199, 366]}],
+    ["Draw the 2 lengths as bars. Start at the same place. Look at the fourths.", [{"k": "own", "h": 170, "marks": [["ring", 56, 14, 48, 106], ["ring", 56, 238, 48, 106]]}, {"k": "bar", "rows": [{"lab": "2 1/4", "parts": [[4, "1 in", "o"], [4, "1 in", "o"], [1, "1/4", "o"]]}, {"lab": "2 3/4", "parts": [[4, "1 in", "g"], [4, "1 in", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]]}]}]],
+    ["So compare 1 fourth and 3 fourths. Circle the longer length.", [{"k": "bar", "rows": [{"lab": "2 1/4", "parts": [[4, "1 in", "o"], [4, "1 in", "o"], [1, "1/4", "o"]]}, {"lab": "2 3/4", "parts": [[4, "1 in", "g"], [4, "1 in", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]]}]}, {"k": "cards", "items": ["2 1/4 in", "2 3/4 in"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the length of crayons A, B and C to the nearest half inch.",
+  "steps": [
+   "Each crayon starts at 0. The mark at the other end is the length.",
+   "Crayon A ends at the half mark after 2.",
+   "Crayon B ends at the long mark for 3.",
+   "Crayon C ends at the same mark as crayon A.",
+   "So A is 2 1/2 in, B is 3 in and C is 2 1/2 in."
+  ],
+  "why": "When a crayon starts at 0, the ruler shows its length at the other end.",
+  "say": [
+   "Start at 0.",
+   "Count the whole inches.",
+   "Add a half if you need it."
+  ],
+  "answer": "A is 2 1/2 inches, B is 3 inches and C is 2 1/2 inches.",
+  "pic": {
+   "fp": "n8uyzk",
+   "make": [
+    ["Take an inch ruler. Find the half-inch marks. They are halfway between the inches.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["line", 96.0, 100, 96.0, 126, "r"], ["t", 96.0, 76, "1/2", "r", 30], ["line", 196.0, 100, 196.0, 126, "r"], ["t", 188.0, 76, "1 1/2", "r", 30], ["line", 296.0, 100, 296.0, 126, "r"], ["t", 288.0, 76, "2 1/2", "r", 30], ["line", 396.0, 100, 396.0, 126, "r"], ["t", 388.0, 76, "3 1/2", "r", 30]], "crop": [20, 34, 520, 146]}],
+    ["Put the end of crayon A at 0. Read the mark at its other end.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 250.0, 32, "r"], ["t", 171.0, 102, "A", "n", 26], ["line", 296.0, 76, 296.0, 140, "r"], ["t", 296.0, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}],
+    ["Put crayon B at 0. Is its end at a whole inch or a half inch?", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 300, 32, "r"], ["t", 196, 102, "B", "n", 26], ["line", 346, 76, 346, 140, "r"], ["t", 346, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}],
+    ["Now measure crayon C. Start at 0 again. Read the mark at the end.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 250.0, 32, "r"], ["t", 171.0, 102, "C", "n", 26], ["line", 296.0, 76, 296.0, 140, "r"], ["t", 296.0, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}]
+   ],
+   "see": [
+    ["Look at the left side. All 3 crayons start at 0.", {"k": "own", "marks": [["path", "M35 2H57V178H35Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["The long marks are whole inches. The short marks are half inches.", {"k": "own", "marks": [["arrow", 196, 186, 196, 146, "r"], ["arrow", 96, 186, 96, 146, "r"], ["arrow", 296, 186, 296, 146, "r"], ["arrow", 396, 186, 396, 146, "r"]], "crop": [-6, -6, 540, 192]}],
+    ["Crayon A: follow the red line down. Count whole inches. Is there a half more?", {"k": "own", "marks": [["path", "M285 14H307V178H285Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["Crayon B: follow its line down. Is it on a long mark or a short mark?", {"k": "own", "marks": [["path", "M335 54H357V178H335Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["So do crayon C the same way. Write the 3 lengths.", {"k": "own", "marks": [["ring", -3, 82, 34, 34]], "crop": [-6, -6, 540, 192]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the lengths of A, B and C to the nearest quarter inch.",
+  "steps": [
+   "Each object starts at 0. Each short space is 1/4 inch.",
+   "A ends 1 fourth after 3.",
+   "B ends 3 fourths after 2.",
+   "C ends 2 fourths after 3. 2 fourths is 1 half.",
+   "So A is 3 1/4 in, B is 2 3/4 in and C is 3 1/2 in."
+  ],
+  "why": "Count the whole inches first. Then count the fourths after the last whole inch.",
+  "say": [
+   "Start at 0.",
+   "Count the whole inches.",
+   "Then count the fourths."
+  ],
+  "answer": "A is 3 1/4 inches, B is 2 3/4 inches and C is 3 1/2 inches.",
+  "pic": {
+   "fp": "1g1gsfw",
+   "make": [
+    ["Take an inch ruler. Each inch has 4 equal parts. Each part is 1 fourth.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["line", 71.0, 100, 71.0, 126, "r"], ["t", 71.0, 76, "1/4", "r", 24], ["line", 96.0, 100, 96.0, 126, "r"], ["t", 96.0, 76, "2/4", "r", 24], ["line", 121.0, 100, 121.0, 126, "r"], ["t", 121.0, 76, "3/4", "r", 24]], "crop": [20, 34, 520, 146]}],
+    ["Put the end of the pencil, A, at 0. Read the mark at its other end.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 325.0, 32, "r"], ["t", 208.5, 102, "A", "n", 26], ["line", 371.0, 76, 371.0, 140, "r"], ["t", 371.0, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}],
+    ["Put object B at 0. Count the whole inches. Then count the fourths.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 275.0, 32, "r"], ["t", 183.5, 102, "B", "n", 26], ["line", 321.0, 76, 321.0, 140, "r"], ["t", 321.0, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}],
+    ["Now measure object C. Start at 0 again. Read the mark at the end.", {"k": "own", "marks": [["fill", 0, -10, 542, 135, "w"], ["fill", 46, 86, 350.0, 32, "r"], ["t", 221.0, 102, "C", "n", 26], ["line", 396.0, 76, 396.0, 140, "r"], ["t", 396.0, 58, "?", "r", 36]], "crop": [20, 34, 520, 146]}]
+   ],
+   "see": [
+    ["Look at the left side. All 3 objects start at 0.", {"k": "own", "marks": [["path", "M35 2H57V178H35Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["Look at 1 inch on the ruler. It has 4 equal parts. Each part is 1/4 inch.", {"k": "own", "marks": [["path", "M34 126H158V177H34Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["A: follow the line down. Count the whole inches. Then count the fourths after them.", {"k": "own", "marks": [["path", "M360 14H382V178H360Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["B: follow its line down. How many whole inches? How many fourths more?", {"k": "own", "marks": [["path", "M310 54H332V178H310Z", "b"]], "crop": [-6, -6, 540, 192]}],
+    ["So do C the same way. 2 fourths is the same as 1 half. Write the lengths.", {"k": "own", "marks": [["ring", -3, 82, 34, 34]], "crop": [-6, -6, 540, 192]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: where to draw an X for each leaf.",
+  "steps": [
+   "There are 6 leaves. We need 6 X marks.",
+   "Length 2 is in the list 1 time. Length 3 is there 1 time.",
+   "Length 3 1/2 is in the list 1 time.",
+   "Length 2 1/2 is in the list again and again. Its X marks go up in a column.",
+   "So draw 1 X above 2, 3 X above 2 1/2, 1 X above 3 and 1 X above 3 1/2."
+  ],
+  "why": "Each X is 1 leaf. The same length goes in the same column.",
+  "say": [
+   "One X for each leaf.",
+   "Same length, same column.",
+   "6 leaves, 6 X marks."
+  ],
+  "answer": "2: 1 X. 2 1/2: 3 X. 3: 1 X. 3 1/2: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Make a floor line with tape. Put the numbers 2, 2 1/2, 3, 3 1/2 and 4 under it.", {"k": "own", "crop": [550, 110, 520, 179]}],
+    ["Write each leaf length on a card. Read the first card: 2. Put a cube above 2.", [{"k": "cards", "items": ["2", "2 1/2", "3", "2 1/2", "3 1/2", "2 1/2"], "now": [0], "w": 6}, {"k": "own", "marks": [["fill", 573, 132, 34, 34, "o"]], "crop": [550, 42, 520, 205]}]],
+    ["Read the next cards: 2 1/2 and 3. Put a cube above each number.", [{"k": "cards", "items": ["2", "2 1/2", "3", "2 1/2", "3 1/2", "2 1/2"], "now": [1, 2], "w": 6}, {"k": "own", "marks": [["fill", 573, 132, 34, 34, "o"], ["fill", 683, 132, 34, 34, "o"], ["fill", 793, 132, 34, 34, "o"]], "crop": [550, 42, 520, 205]}]],
+    ["The next card is 2 1/2 again. Put the cube on top. Do the last cards.", [{"k": "cards", "items": ["2", "2 1/2", "3", "2 1/2", "3 1/2", "2 1/2"], "now": [3], "w": 6}, {"k": "own", "marks": [["fill", 573, 132, 34, 34, "o"], ["fill", 683, 132, 34, 34, "o"], ["fill", 793, 132, 34, 34, "o"], ["fill", 683, 96, 34, 34, "o"]], "crop": [550, 42, 520, 205]}]]
+   ],
+   "see": [
+    ["Look at the list. Each number is the length of 1 leaf. Count the leaves.", {"k": "own", "crop": [87.6, 0, 974.4, 289]}],
+    ["Read the first length: 2. Find 2 on the line. Draw an X above it.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["ring", 109.39999999999998, 44, 98, 78]], "crop": [87.6, 0, 974.4, 289]}],
+    ["Cross out 2 in the list. The next length is 2 1/2. Draw an X.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["ring", 211.0, 44, 98, 78]], "crop": [87.6, 0, 974.4, 289]}],
+    ["Cross out 2 1/2. Next is 3. Then 2 1/2 comes again. Put the X on top.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["x", 224.0, 53, 72, 60], ["t", 810, 143, "X", "b", 40], ["x", 325.59999999999997, 53, 72, 60], ["t", 700, 105, "X", "b", 40], ["ring", 109.39999999999998, 129, 98, 78]], "crop": [87.6, 0, 974.4, 289]}],
+    ["So draw an X for each of the last 2 lengths. Check: 6 leaves, 6 X marks.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["x", 224.0, 53, 72, 60], ["t", 810, 143, "X", "b", 40], ["x", 325.59999999999997, 53, 72, 60], ["t", 700, 105, "X", "b", 40], ["x", 122.39999999999998, 138, 72, 60]], "crop": [87.6, 0, 974.4, 289]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: where to draw an X for each ribbon.",
+  "steps": [
+   "There are 6 ribbons. We need 6 X marks.",
+   "Lengths 1, 2 and 2 1/2 are each in the list 1 time.",
+   "Length 1 1/2 is in the list again and again. Its X marks go up in a column.",
+   "So draw 1 X above 1, 3 X above 1 1/2, 1 X above 2 and 1 X above 2 1/2."
+  ],
+  "why": "Each X is 1 ribbon. The same length goes in the same column.",
+  "say": [
+   "One X for each ribbon.",
+   "Same length, same column.",
+   "6 ribbons, 6 X marks."
+  ],
+  "answer": "1: 1 X. 1 1/2: 3 X. 2: 1 X. 2 1/2: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Make a floor line with tape. Put the numbers 1, 1 1/2, 2, 2 1/2 and 3 under it.", {"k": "own", "crop": [590, 110, 560, 179]}],
+    ["Write each ribbon length on a card. Read the first card: 1. Put a cube above 1.", [{"k": "cards", "items": ["1", "1 1/2", "1 1/2", "2", "1 1/2", "2 1/2"], "now": [0], "w": 6}, {"k": "own", "marks": [["fill", 613, 132, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]],
+    ["The next 2 cards are both 1 1/2. Put 2 cubes above 1 1/2, one on top.", [{"k": "cards", "items": ["1", "1 1/2", "1 1/2", "2", "1 1/2", "2 1/2"], "now": [1, 2], "w": 6}, {"k": "own", "marks": [["fill", 613, 132, 34, 34, "o"], ["fill", 733, 132, 34, 34, "o"], ["fill", 733, 96, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]],
+    ["Read the last 3 cards. Put a cube for each one. Count all your cubes.", [{"k": "cards", "items": ["1", "1 1/2", "1 1/2", "2", "1 1/2", "2 1/2"], "now": [3, 4, 5], "w": 6}, {"k": "own", "marks": [["fill", 613, 132, 34, 34, "o"], ["fill", 733, 132, 34, 34, "o"], ["fill", 733, 96, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]]
+   ],
+   "see": [
+    ["Look at the list. Each number is the length of 1 ribbon. Count the ribbons.", {"k": "own", "crop": [107.6, 0, 1034.4, 289]}],
+    ["Read the first length: 1. Find 1 on the line. Draw an X above it.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["ring", 129.39999999999998, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["Cross out 1. The next length is 1 1/2. It is halfway from 1 to 2.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["ring", 231.0, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["The next length is 1 1/2 again. Put the new X on top of the first X.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["ring", 332.59999999999997, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["So draw an X for each of the last 3 lengths. Check: 6 ribbons, 6 X marks.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 345.59999999999997, 53, 72, 60]], "crop": [107.6, 0, 1034.4, 289]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: where to draw an X for each stick.",
+  "steps": [
+   "There are 5 sticks. We need 5 X marks.",
+   "Length 4 is in the list 1 time.",
+   "Lengths 3 and 3 1/2 come again. Put the new X on top of the old X.",
+   "So draw 2 X above 3, 2 X above 3 1/2 and 1 X above 4."
+  ],
+  "why": "Each X is 1 stick. The same length goes in the same column.",
+  "say": [
+   "One X for each stick.",
+   "Same length, same column.",
+   "5 sticks, 5 X marks."
+  ],
+  "answer": "3: 2 X. 3 1/2: 2 X. 4: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Make a floor line with tape. Put the numbers 3, 3 1/2, 4, 4 1/2 and 5 under it.", {"k": "own", "crop": [590, 72, 560, 179]}],
+    ["Write each stick length on a card. Read the first card: 3. Put a cube above 3.", [{"k": "cards", "items": ["3", "3 1/2", "4", "3 1/2", "3"], "now": [0], "w": 6}, {"k": "own", "marks": [["fill", 613, 94, 34, 34, "o"]], "crop": [590, 4, 560, 205]}]],
+    ["The next card is 3 1/2. It is halfway from 3 to 4. Put a cube there.", [{"k": "cards", "items": ["3", "3 1/2", "4", "3 1/2", "3"], "now": [1], "w": 6}, {"k": "own", "marks": [["fill", 613, 94, 34, 34, "o"], ["fill", 733, 94, 34, 34, "o"]], "crop": [590, 4, 560, 205]}]],
+    ["Read the last 3 cards. If a length comes again, put the cube on top.", [{"k": "cards", "items": ["3", "3 1/2", "4", "3 1/2", "3"], "now": [2, 3, 4], "w": 6}, {"k": "own", "marks": [["fill", 613, 94, 34, 34, "o"], ["fill", 733, 94, 34, 34, "o"]], "crop": [590, 4, 560, 205]}]]
+   ],
+   "see": [
+    ["Look at the list. Each number is the length of 1 stick. Count the sticks.", {"k": "own", "crop": [107.6, 0, 1034.4, 251]}],
+    ["Read the first length: 3. Find 3 on the line. Draw an X above it.", {"k": "own", "marks": [["t", 630, 105, "X", "b", 40], ["ring", 129.39999999999998, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 251]}],
+    ["Cross out 3. The next length is 3 1/2. Draw an X above it.", {"k": "own", "marks": [["t", 630, 105, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["ring", 231.0, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 251]}],
+    ["Cross out 3 1/2. The next length is 4. Draw an X above it.", {"k": "own", "marks": [["t", 630, 105, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 870, 105, "X", "b", 40], ["ring", 332.59999999999997, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 251]}],
+    ["So draw an X for the last 2 lengths. If there is an X, put the new X on top.", {"k": "own", "marks": [["t", 630, 105, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 870, 105, "X", "b", 40], ["x", 345.59999999999997, 53, 72, 60]], "crop": [107.6, 0, 1034.4, 251]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: where to draw an X for each key.",
+  "steps": [
+   "There are 6 keys. We need 6 X marks.",
+   "Lengths 1 1/2, 1 3/4 and 2 are each in the list 1 time.",
+   "Length 1 1/4 is in the list again and again. Its X marks go up in a column.",
+   "So draw 3 X above 1 1/4, 1 X above 1 1/2, 1 X above 1 3/4 and 1 X above 2."
+  ],
+  "why": "Each X is 1 key. The same length goes in the same column.",
+  "say": [
+   "One X for each key.",
+   "Same length, same column.",
+   "6 keys, 6 X marks."
+  ],
+  "answer": "1 1/4: 3 X. 1 1/2: 1 X. 1 3/4: 1 X. 2: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Make a floor line with tape from 1 to 2. Mark each fourth. Write the numbers under it.", {"k": "own", "crop": [590, 110, 560, 179]}],
+    ["Write each key length on a card. Read the first card: 1 1/4. Put a cube there.", [{"k": "cards", "items": ["1 1/4", "1 1/2", "1 1/4", "2", "1 3/4", "1 1/4"], "now": [0], "w": 6}, {"k": "own", "marks": [["fill", 733, 132, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]],
+    ["The next card is 1 1/2. Find it on the line. Put a cube above it.", [{"k": "cards", "items": ["1 1/4", "1 1/2", "1 1/4", "2", "1 3/4", "1 1/4"], "now": [1], "w": 6}, {"k": "own", "marks": [["fill", 733, 132, 34, 34, "o"], ["fill", 853, 132, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]],
+    ["Read the last 4 cards. If a length comes again, put the cube on top.", [{"k": "cards", "items": ["1 1/4", "1 1/2", "1 1/4", "2", "1 3/4", "1 1/4"], "now": [2, 3, 4, 5], "w": 6}, {"k": "own", "marks": [["fill", 733, 132, 34, 34, "o"], ["fill", 853, 132, 34, 34, "o"]], "crop": [590, 42, 560, 205]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes up in fourths: 1, 1 1/4, 1 1/2, 1 3/4, 2.", {"k": "own", "marks": [["path", "M592 178H1136V256H592Z", "b"]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["Read the first length: 1 1/4. Draw an X above it.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["ring", 129.39999999999998, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["Cross out 1 1/4. The next length is 1 1/2. Draw an X above it.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["ring", 231.0, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["Next is 1 1/4 again. Put the new X on top of the first X.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["ring", 332.59999999999997, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
+    ["So draw an X for each of the last 3 lengths. Check: 6 keys, 6 X marks.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 345.59999999999997, 53, 72, 60]], "crop": [107.6, 0, 1034.4, 289]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers on the scale and where each X goes.",
+  "steps": [
+   "From 2 to 3 there are 4 equal parts. Each part is 1/4.",
+   "Count in fourths after 2. 2 fourths is the same as 1 half.",
+   "There are 4 leaves. We need 4 X marks. One length comes 2 times.",
+   "So the scale is 2, 2 1/4, 2 1/2, 2 3/4, 3. Draw 2 X above 2 1/4, 1 X above 2 1/2 and 1 X above 2 3/4."
+  ],
+  "why": "A scale goes up in equal steps. Here each step is 1/4.",
+  "say": [
+   "Count in fourths.",
+   "2 fourths is 1 half.",
+   "One X for each leaf."
+  ],
+  "answer": "The scale is 2 1/4, 2 1/2, 2 3/4. 2 1/4: 2 X. 2 1/2: 1 X. 2 3/4: 1 X.",
+  "pic": {
+   "fp": "avm7cd",
+   "make": [
+    ["Make a floor line with tape. Put 2 at one end and 3 at the other end.", {"k": "line", "lo": 2, "hi": 3, "step": 1}],
+    ["Fold a strip as long as 2 to 3 into 4 equal parts. Mark each fold on the line.", [{"k": "bar", "rows": [{"top": "1 inch", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}, {"k": "line", "lo": 2, "hi": 3, "step": 0.25, "lab": [2, 3], "ask": [2.25, 2.5, 2.75]}]],
+    ["Write the 3 missing numbers. Put a counter on the line for each card. The first is done.", [{"k": "cards", "items": ["2 1/4", "2 1/2", "2 1/4", "2 3/4"], "now": [0]}, {"k": "line", "lo": 2, "hi": 3, "step": 0.25, "lab": [2, 3], "ask": [2.25, 2.5, 2.75], "pts": [[2.25, "", "o"]]}]]
+   ],
+   "see": [
+    ["Look at the scale. It goes from 2 to 3. 3 numbers are missing.", {"k": "own", "marks": [["path", "M716 141H784V216H716Z", "y"], ["path", "M836 141H904V216H836Z", "y"], ["path", "M956 141H1024V216H956Z", "y"]], "crop": [149.7, 0, 992.3, 251]}],
+    ["There are 4 equal parts from 2 to 3. Each jump is 1/4.", {"k": "own", "marks": [["path", "M630 126Q690 50 750 126", "r"], ["t", 690, 66, "+ 1/4", "r", 26], ["path", "M750 126Q810 50 870 126", "r"], ["t", 810, 66, "+ 1/4", "r", 26], ["path", "M870 126Q930 50 990 126", "r"], ["t", 930, 66, "+ 1/4", "r", 26], ["path", "M990 126Q1050 50 1110 126", "r"], ["t", 1050, 66, "+ 1/4", "r", 26]], "crop": [594, 0, 552, 251]}],
+    ["Count in fourths after 2. Write a number in each box. 2 fourths is 1 half.", {"k": "own", "marks": [["t", 750, 176, "?", "r", 40], ["t", 870, 176, "?", "r", 40], ["t", 990, 176, "?", "r", 40]], "crop": [594, 0, 552, 251]}],
+    ["Read the first leaf: 2 1/4. It is 1 jump after 2. Draw an X.", {"k": "own", "marks": [["t", 750, 105, "X", "b", 40], ["ring", 180.1, 44, 98, 78]], "crop": [149.7, 0, 992.3, 251]}],
+    ["So do the same for the other 3 leaves. Check: 4 leaves, 4 X marks.", {"k": "own", "marks": [["t", 750, 105, "X", "b", 40], ["x", 193.1, 53, 72, 60]], "crop": [149.7, 0, 992.3, 251]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: are 4 straws 3 inches long?",
+  "steps": [
+   "Each X is 1 straw.",
+   "Find 3 on the scale. Look at the X marks above it.",
+   "Count them. Yusuf says 4.",
+   "So only 3 straws are 3 inches long. Yusuf is not right. Circle No."
+  ],
+  "why": "The number under the line is the length. The X marks show how many straws.",
+  "say": [
+   "Find 3 on the scale.",
+   "Count the X marks above it.",
+   "Each X is 1 straw."
+  ],
+  "answer": "No. 3 straws are 3 inches long, not 4.",
+  "pic": {
+   "fp": "1308zjj",
+   "make": [
+    ["Make a line plot on the floor. Each cube is 1 straw.", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"]], "crop": [0, -8, 560, 280]}],
+    ["Find the number 3 on the line. It means 3 inches.", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"], ["ring", 256, 152, 48, 54]], "crop": [0, -8, 560, 280]}],
+    ["Touch the cubes above 3. Count them. Is it 4 cubes?", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"], ["path", "M252 18H308V136H252Z", "b"]], "crop": [0, -8, 560, 280]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 straw. The numbers show the length.", {"k": "own"}],
+    ["Yusuf talks about straws 3 inches long. Find 3 on the scale.", {"k": "own", "marks": [["ring", 256, 152, 48, 54]]}],
+    ["Look straight up from 3. Touch each X above it and count.", {"k": "own", "marks": [["path", "M250 2H310V124H250Z", "y"]], "crop": [0, -8, 560, 260]}],
+    ["So compare your number with Yusuf's 4. Circle Yes or No.", [{"k": "own", "marks": [["path", "M250 2H310V124H250Z", "y"]], "crop": [0, -8, 560, 260]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many pencils in all, and the most common length.",
+  "steps": [
+   "Each X is 1 pencil. Count every column.",
+   "The columns have 1, 2, 3, 1 and 1 X marks.",
+   "The most common length has the tallest column.",
+   "So 1 + 2 + 3 + 1 + 1 = 8 pencils. The tallest column is above 5: 5 inches."
+  ],
+  "why": "Each X is 1 thing. The tallest column shows the length that comes most.",
+  "say": [
+   "Each X is 1 pencil.",
+   "Count every X.",
+   "Find the tallest column."
+  ],
+  "answer": "1. There are 8 pencils. 2. The most common length is 5 inches.",
+  "pic": {
+   "fp": "1tmsxuy",
+   "make": [
+    ["Make a line plot on the floor. Each cube is 1 pencil.", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 143, 60, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"]], "crop": [0, -8, 560, 280]}],
+    ["Start at 4. Touch each cube and count. Do not miss a column.", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 143, 60, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"], ["arrow", 20, 262, 540, 262, "r"]], "crop": [0, -8, 560, 280]}],
+    ["Look at the towers of cubes. Find the tallest tower. Read the number under it.", {"k": "own", "marks": [["fill", 2, 0, 556, 121, "w"], ["fill", 23, 96, 34, 34, "o"], ["fill", 143, 96, 34, 34, "o"], ["fill", 143, 60, 34, 34, "o"], ["fill", 263, 96, 34, 34, "o"], ["fill", 263, 60, 34, 34, "o"], ["fill", 263, 24, 34, 34, "o"], ["fill", 383, 96, 34, 34, "o"], ["fill", 503, 96, 34, 34, "o"]], "crop": [0, -8, 560, 280]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 pencil.", {"k": "own"}],
+    ["Question 1 asks how many pencils in all. Count every X, column by column.", {"k": "own", "marks": [["arrow", 20, 262, 540, 262, "r"]], "crop": [0, -8, 560, 280]}],
+    ["Question 2 asks for the most common length. Common means it comes many times.", {"k": "own", "marks": [["path", "M14 0H546V128H14Z", "y"]], "crop": [0, -8, 560, 280]}],
+    ["Look at the top of each column. Which column has the most X marks?", {"k": "own", "marks": [["line", 18, 2, 542, 2, "r"]], "crop": [0, -8, 560, 280]}],
+    ["So write the number of X marks. Then write the length under the tallest column.", [{"k": "own"}, {"k": "eq", "rows": ["pencils: ?", "inches: ?"]}]]
+   ]
+  }
  }
 }

@@ -92,103 +92,9 @@
   "pic": {
    "fp": "1e0au3e",
    "see": [
-    [
-     "Start at 0. Go across 2 on the grid.",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       7
-      ],
-      "y": [
-       0,
-       7
-      ],
-      "arrows": [
-       [
-        0,
-        0,
-        2,
-        0,
-        "across"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now go up 6. Put a dot there.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        0,
-        0,
-        2,
-        0,
-        "across"
-       ],
-       [
-        2,
-        0,
-        2,
-        6,
-        "up"
-       ]
-      ],
-      "pts": [
-       [
-        2,
-        6,
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the point in ( ): the across number first, then the up number.",
-     [
-      {
-       "k": "grid",
-       "x": [
-        0,
-        7
-       ],
-       "y": [
-        0,
-        7
-       ],
-       "arrows": [
-        [
-         0,
-         0,
-         2,
-         0,
-         "across"
-        ],
-        [
-         2,
-         0,
-         2,
-         6,
-         "up"
-        ]
-       ],
-       "pts": [
-        [
-         2,
-         6,
-         ""
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "( ? , ? )"
-       ]
-      }
-     ]
-    ]
+    ["Start at 0. Go across 2 on the grid.", {"k": "grid", "x": [0, 7], "y": [0, 7], "arrows": [[0, 0, 2, 0, "across"]]}],
+    ["Now go up 6. Put a dot there.", {"+": 1, "arrows": [[0, 0, 2, 0, "across"], [2, 0, 2, 6, "up"]], "pts": [[2, 6, ""]]}],
+    ["So write the point in ( ): the across number first, then the up number.", [{"k": "grid", "x": [0, 7], "y": [0, 7], "arrows": [[0, 0, 2, 0, "across"], [2, 0, 2, 6, "up"]], "pts": [[2, 6, ""]]}, {"k": "eq", "rows": ["( ? , ? )"]}]]
    ]
   }
  },
@@ -209,103 +115,401 @@
   "pic": {
    "fp": "1f21j71",
    "see": [
-    [
-     "(4, 8) is a point on a grid. From 0, go across first. Across is x.",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       9
-      ],
-      "y": [
-       0,
-       9
-      ],
-      "arrows": [
-       [
-        0,
-        0,
-        4,
-        0,
-        "x"
-       ]
-      ],
-      "pts": [
-       [
-        4,
-        8,
-        "(4, 8)"
-       ]
-      ]
-     }
-    ],
-    [
-     "Then go up to the point. Up is y.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        0,
-        0,
-        4,
-        0,
-        "x"
-       ],
-       [
-        4,
-        0,
-        4,
-        8,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the number that tells how far to go up.",
-     [
-      {
-       "k": "grid",
-       "x": [
-        0,
-        9
-       ],
-       "y": [
-        0,
-        9
-       ],
-       "arrows": [
-        [
-         0,
-         0,
-         4,
-         0,
-         "x"
-        ],
-        [
-         4,
-         0,
-         4,
-         8,
-         "y"
-        ]
-       ],
-       "pts": [
-        [
-         4,
-         8,
-         "(4, 8)"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "y = ?"
-       ]
-      }
-     ]
-    ]
+    ["(4, 8) is a point on a grid. From 0, go across first. Across is x.", {"k": "grid", "x": [0, 9], "y": [0, 9], "arrows": [[0, 0, 4, 0, "x"]], "pts": [[4, 8, "(4, 8)"]]}],
+    ["Then go up to the point. Up is y.", {"+": 1, "arrows": [[0, 0, 4, 0, "x"], [4, 0, 4, 8, "y"]]}],
+    ["So write the number that tells how far to go up.", [{"k": "grid", "x": [0, 9], "y": [0, 9], "arrows": [[0, 0, 4, 0, "x"], [4, 0, 4, 8, "y"]], "pts": [[4, 8, "(4, 8)"]]}, {"k": "eq", "rows": ["y = ?"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: an ordered pair from each column.",
+  "steps": [
+   "Look at one column. The top number is x. The bottom number is y.",
+   "Write x first, then y.",
+   "The first columns give (0, 0) and (1, 2).",
+   "So the pairs are (0, 0), (1, 2), (2, 4), (3, 6) and (4, 8)."
+  ],
+  "why": "Order matters in a pair. x is always first and y is always second.",
+  "say": [
+   "Top first, then bottom.",
+   "x first, y second.",
+   "1 and 2 make (1, 2)."
+  ],
+  "answer": "(0, 0), (1, 2), (2, 4), (3, 6), (4, 8).",
+  "pic": {
+   "fp": "y9m1xs",
+   "make": [
+    ["Write the table on paper. Cut it into cards, one card for each column.", {"k": "tab", "rows": [["x", "0", "1", "2", "3", "4"], ["y", "0", "2", "4", "6", "8"]], "first": true}],
+    ["Pick up one card. Read the top number first. It is x. Put it in the first place.", [{"k": "tab", "rows": [["x", "1"], ["y", "2"]], "first": true, "hr": [0]}, {"k": "eq", "rows": ["( 1 , ? )"], "size": 40}]],
+    ["Now read the bottom number. It is y. Put it in the second place.", [{"k": "tab", "rows": [["x", "1"], ["y", "2"]], "first": true, "hr": [1]}, {"k": "eq", "rows": ["( 1 , 2 )"], "size": 40}]],
+    ["Pick up the next card. Which number goes first? Which goes second?", [{"k": "tab", "rows": [["x", "2"], ["y", "4"]], "first": true}, {"k": "eq", "rows": ["( ? , ? )"], "size": 40}]]
+   ],
+   "see": [
+    ["Look at the table. The top row is x. The bottom row is y. Each column makes 1 pair.", {"k": "own", "marks": [["ring", 26, 54, 130, 116]]}],
+    ["Look only at this column. Go to the top first. That is x. Which number is it?", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["ring", 214, 61, 46, 46], ["t", 200, 248.0, "?", "b", 15]]}],
+    ["x is 1. Write it first. Now go down to y. Which number is second?", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["ring", 214, 117, 46, 46], ["t", 200, 248.0, "1", "b", 26], ["t", 260, 248.0, "?", "r", 15]]}],
+    ["y is 2. Write it second. The pair is (1, 2).", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["t", 200, 248.0, "1", "b", 26], ["t", 260, 248.0, "2", "r", 26]]}],
+    ["So do the same for every other column: top first, then bottom.", {"k": "own", "marks": [["t", 200, 248.0, "1", "b", 26], ["t", 260, 248.0, "2", "r", 26], ["ring", 321, 223.0, 138, 50], ["ring", 1, 285.6, 138, 50], ["ring", 161, 285.6, 138, 50]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what the 5 points show.",
+  "steps": [
+   "Plot each pair: across for x, then up for y.",
+   "Join the points with a ruler.",
+   "Compare y and x: 1 × 2 = 2.",
+   "And 3 × 2 = 6. It works for each pair.",
+   "So the points make a straight line. Each y is 2 times x."
+  ],
+  "why": "x grows by 1 and y grows by 2 every time. The same step each time makes a straight line.",
+  "say": [
+   "Across first, then up.",
+   "The points make a straight line.",
+   "y is 2 times x."
+  ],
+  "answer": "The points make a straight line. Each y is 2 times x.",
+  "pic": {
+   "fp": "ygpo1t",
+   "make": [
+    ["Make a grid on the floor with tape. Put a counter at (0, 0). This is where x and y start.", {"k": "grid", "x": [0, 5], "y": [0, 8], "pts": [[0, 0, "", "r"]]}],
+    ["For (1, 2): walk 1 across, then 2 up. Put a counter there.", {"k": "grid", "x": [0, 5], "y": [0, 8], "pts": [[0, 0, "", "r"], [1, 2, "", "r"]], "arrows": [[0, 0, 1, 0, ""], [1, 0, 1, 2, ""]]}],
+    ["For (2, 4): start at 0 again. Walk 2 across, then 4 up. Put a counter there.", {"k": "grid", "x": [0, 5], "y": [0, 8], "pts": [[0, 0, "", "r"], [1, 2, "", "r"], [2, 4, "", "r"]], "arrows": [[0, 0, 2, 0, ""], [2, 0, 2, 4, ""]]}],
+    ["Put counters for (3, 6) and (4, 8). Lay a long stick along the counters. What do you see?", {"k": "grid", "x": [0, 5], "y": [0, 8], "pts": [[0, 0, "", "r"], [1, 2, "", "r"], [2, 4, "", "r"], [3, 6, "", "r"], [4, 8, "", "r"]]}]
+   ],
+   "see": [
+    ["Look at the grid. x goes across. y goes up. Always start at 0.", {"k": "own", "marks": [["ring", 52, 329, 298, 28], ["ring", -4, 8, 37, 310]]}],
+    ["Put a dot at (0, 0). Now find (1, 2): go 1 across. How many up?", {"k": "own", "marks": [["dot", 35.2, 325.6, "r"], ["arrow", 35.2, 325.6, 65.2, 325.6, "o"]]}],
+    ["Go 2 up. Put a dot at (1, 2).", {"k": "own", "marks": [["dot", 35.2, 325.6, "r"], ["arrow", 35.2, 325.6, 65.2, 325.6, "o"], ["arrow", 65.2, 325.6, 65.2, 265.6, "o"], ["dot", 65.2, 265.6, "r"]]}],
+    ["Plot (2, 4), (3, 6) and (4, 8) the same way: across first, then up.", {"k": "own", "marks": [["dot", 35.2, 325.6, "r"], ["dot", 65.2, 265.6, "r"], ["dot", 95.2, 205.60000000000002, "r"], ["dot", 125.2, 145.60000000000002, "r"], ["dot", 155.2, 85.60000000000002, "r"]]}],
+    ["Now look at the numbers. How can you get y from x every time?", [{"k": "own", "marks": [["dot", 35.2, 325.6, "r"], ["dot", 65.2, 265.6, "r"], ["dot", 95.2, 205.60000000000002, "r"], ["dot", 125.2, 145.60000000000002, "r"], ["dot", 155.2, 85.60000000000002, "r"]], "h": 230}, {"k": "tab", "rows": [["x", "0", "1", "2", "3", "4"], ["y", "0", "2", "4", "6", "8"]], "first": true, "side": [[0, 1, "× ?"]]}]],
+    ["So join the dots with a ruler. Say what shape you get. Then say what y is.", [{"k": "own", "marks": [["dot", 35.2, 325.6, "r"], ["dot", 65.2, 265.6, "r"], ["dot", 95.2, 205.60000000000002, "r"], ["dot", 125.2, 145.60000000000002, "r"], ["dot", 155.2, 85.60000000000002, "r"]], "h": 230}, {"k": "eq", "rows": ["y = ? times x"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: an ordered pair from each column.",
+  "steps": [
+   "Here the x numbers are bigger than the y numbers.",
+   "x is still first. Read the top, then the bottom.",
+   "The first columns give (0, 0) and (2, 1).",
+   "So the pairs are (0, 0), (2, 1), (4, 2), (6, 3) and (8, 4)."
+  ],
+  "why": "The first number is always x, even when it is the bigger number.",
+  "say": [
+   "Top first, then bottom.",
+   "x first, y second.",
+   "2 and 1 make (2, 1)."
+  ],
+  "answer": "(0, 0), (2, 1), (4, 2), (6, 3), (8, 4).",
+  "pic": {
+   "fp": "y9m1xs",
+   "make": [
+    ["Write the table on paper. Cut it into cards, one card for each column.", {"k": "tab", "rows": [["x", "0", "2", "4", "6", "8"], ["y", "0", "1", "2", "3", "4"]], "first": true}],
+    ["Pick up one card. Read the top number first. It is x. Put it in the first place.", [{"k": "tab", "rows": [["x", "2"], ["y", "1"]], "first": true, "hr": [0]}, {"k": "eq", "rows": ["( 2 , ? )"], "size": 40}]],
+    ["Now read the bottom number. It is y. Put it in the second place.", [{"k": "tab", "rows": [["x", "2"], ["y", "1"]], "first": true, "hr": [1]}, {"k": "eq", "rows": ["( 2 , 1 )"], "size": 40}]],
+    ["Pick up the next card. Which number goes first? Which goes second?", [{"k": "tab", "rows": [["x", "4"], ["y", "2"]], "first": true}, {"k": "eq", "rows": ["( ? , ? )"], "size": 40}]]
+   ],
+   "see": [
+    ["Look at the table. The top row is x. The bottom row is y. Each column makes 1 pair.", {"k": "own", "marks": [["ring", 26, 54, 130, 116]]}],
+    ["Look only at this column. Go to the top first. That is x. Which number is it?", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["ring", 214, 61, 46, 46], ["t", 200, 248.0, "?", "b", 15]]}],
+    ["x is 2. Write it first. Now go down to y. Which number is second?", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["ring", 214, 117, 46, 46], ["t", 200, 248.0, "2", "b", 26], ["t", 260, 248.0, "?", "r", 15]]}],
+    ["y is 1. Write it second. The pair is (2, 1).", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["t", 200, 248.0, "2", "b", 26], ["t", 260, 248.0, "1", "r", 26]]}],
+    ["So do the same for every other column: top first, then bottom.", {"k": "own", "marks": [["t", 200, 248.0, "2", "b", 26], ["t", 260, 248.0, "1", "r", 26], ["ring", 1, 223.0, 138, 50], ["ring", 321, 223.0, 138, 50], ["ring", 1, 285.6, 138, 50], ["ring", 161, 285.6, 138, 50]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the 5 pairs and what the points show.",
+  "steps": [
+   "The first columns give (0, 0) and (3, 6).",
+   "The other columns give (6, 12), (9, 18) and (12, 24).",
+   "On the y-axis each square is 2. Go across for x, then up for y.",
+   "Compare y and x: 3 × 2 = 6.",
+   "So join the 5 points. They make a straight line, and each y is 2 times x."
+  ],
+  "why": "Add 6 is 2 times Add 3. Each y is always 2 times its x.",
+  "say": [
+   "x first, y second.",
+   "Each square up is 2.",
+   "y is 2 times x."
+  ],
+  "answer": "(0, 0), (3, 6), (6, 12), (9, 18), (12, 24). They make a straight line: each y is 2 times x.",
+  "pic": {
+   "fp": "958cbh",
+   "make": [
+    ["Point to the y-axis. Count up with your finger: 2, 4, 6, 8. Each square is 2.", {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 432, 14, 32, 320]], "crop": [412, -22, 405, 409]}],
+    ["Put a counter on (0, 0). For (3, 6), go 3 across. How many squares up is 6?", {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["dot", 467.2, 344.8, "r"], ["arrow", 467.2, 344.8, 545.2, 344.8, "o"]], "crop": [412, -22, 405, 409]}],
+    ["6 is 3 squares up, because each square is 2. Put a counter there.", {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["arrow", 467.2, 344.8, 545.2, 344.8, "o"], ["arrow", 545.2, 344.8, 545.2, 266.8, "o"], ["dot", 467.2, 344.8, "r"], ["dot", 545.2, 266.8, "r"]], "crop": [412, -22, 405, 409]}],
+    ["Read the other columns of the table. Where will the next counter go?", [{"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 232, 54, 52, 116]], "crop": [-4, 0, 400, 212], "h": 170}, {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["dot", 467.2, 344.8, "r"], ["dot", 545.2, 266.8, "r"]], "crop": [412, -22, 405, 409], "h": 230}]]
+   ],
+   "see": [
+    ["Look at the table and the grid. x is the top row. y is the bottom row.", {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"]]}],
+    ["Look at this column. Top first, then bottom. What is the pair?", [{"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 180, 54, 52, 116]], "crop": [-4, 0, 400, 212], "h": 190}, {"k": "eq", "rows": ["( ? , ? )"]}]],
+    ["x is 3 and y is 6. The pair is (3, 6).", [{"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 180, 54, 52, 116]], "crop": [-4, 0, 400, 212], "h": 190}, {"k": "eq", "rows": ["( 3 , 6 )"]}]],
+    ["Plot (3, 6). Go 3 across. Then go up to the 6 on the y-axis.", [{"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 180, 54, 52, 116]], "crop": [-4, 0, 400, 212], "h": 170}, {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["arrow", 467.2, 344.8, 545.2, 344.8, "o"], ["arrow", 545.2, 344.8, 545.2, 266.8, "o"], ["dot", 467.2, 344.8, "r"], ["dot", 545.2, 266.8, "r"]], "crop": [412, -22, 405, 409], "h": 250}]],
+    ["Look at the columns again. How can you get y from x every time?", [{"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["arrow", 396, 84, 396, 140, "r"]], "crop": [-4, 0, 408, 212], "h": 190}, {"k": "eq", "rows": ["x × ? = y"]}]],
+    ["So write all the pairs, plot them and join them. Say what you notice.", {"k": "own", "marks": [["fill", 1, 60, 39, 48, "w"], ["t", 21, 84, "x", "b", 24], ["fill", 1, 116, 39, 48, "w"], ["t", 21, 140, "y", "r", 24], ["fill", 366, 326, 24, 24, "w"], ["fill", 22, -20, 28, 24, "w"], ["ring", 54, 220, 130, 48], ["ring", 206, 220, 130, 48], ["ring", 54, 278, 130, 48], ["ring", 206, 278, 130, 48], ["ring", 54, 336, 130, 48], ["dot", 467.2, 344.8, "r"], ["dot", 545.2, 266.8, "r"]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: an ordered pair from each column.",
+  "steps": [
+   "Look at one column. The top is x. The bottom is y.",
+   "Write x first, then y.",
+   "The first columns give (0, 0) and (1, 3).",
+   "So the pairs are (0, 0), (1, 3), (2, 6) and (3, 9)."
+  ],
+  "why": "Each column holds an x and a y that belong together. x is first in the pair.",
+  "say": [
+   "Top first, then bottom.",
+   "x first, y second.",
+   "1 and 3 make (1, 3)."
+  ],
+  "answer": "(0, 0), (1, 3), (2, 6), (3, 9).",
+  "pic": {
+   "fp": "y9m1xs",
+   "make": [
+    ["Make a row of cubes for each y. Add 3 cubes each time. x = 0 has no cubes.", {"k": "bar", "rows": [{"lab": "x = 1", "n": [3, 1, "", "o"]}, {"lab": "x = 2", "n": [6, 1, "", "o"]}, {"lab": "x = 3", "n": [9, 1, "", "o"]}]}],
+    ["Look at the row for x = 1. Say x first. Then count the cubes. That is y.", [{"k": "bar", "rows": [{"lab": "x = 1", "n": [3, 1, "", "o"]}, {"lab": "x = 2", "n": [6, 1, "", "w"]}, {"lab": "x = 3", "n": [9, 1, "", "w"]}]}, {"k": "eq", "rows": ["( 1 , ? )"], "size": 40}]],
+    ["There are 3 cubes. y is 3. Put the number in the second place.", [{"k": "bar", "rows": [{"lab": "x = 1", "n": [3, 1, "", "o"]}, {"lab": "x = 2", "n": [6, 1, "", "w"]}, {"lab": "x = 3", "n": [9, 1, "", "w"]}]}, {"k": "eq", "rows": ["( 1 , 3 )"], "size": 40}]],
+    ["Look at the row for x = 2. Which number goes first? Which goes second?", [{"k": "bar", "rows": [{"lab": "x = 1", "n": [3, 1, "", "w"]}, {"lab": "x = 2", "n": [6, 1, "", "o"]}, {"lab": "x = 3", "n": [9, 1, "", "w"]}]}, {"k": "eq", "rows": ["( ? , ? )"], "size": 40}]]
+   ],
+   "see": [
+    ["Look at the table. The top row is x. The bottom row is y. Each column makes 1 pair.", {"k": "own", "marks": [["ring", 1, 54, 130, 116]]}],
+    ["Look only at this column. Go to the top first. That is x. Which number is it?", {"k": "own", "marks": [["ring", 184, 54, 56, 116], ["ring", 189, 61, 46, 46], ["t", 227, 248.0, "?", "b", 15]]}],
+    ["x is 1. Write it first. Now go down to y. Which number is second?", {"k": "own", "marks": [["ring", 184, 54, 56, 116], ["ring", 189, 117, 46, 46], ["t", 227, 248.0, "1", "b", 26], ["t", 287, 248.0, "?", "r", 15]]}],
+    ["y is 3. Write it second. The pair is (1, 3).", {"k": "own", "marks": [["ring", 184, 54, 56, 116], ["t", 227, 248.0, "1", "b", 26], ["t", 287, 248.0, "3", "r", 26]]}],
+    ["So do the same for every other column: top first, then bottom.", {"k": "own", "marks": [["t", 227, 248.0, "1", "b", 26], ["t", 287, 248.0, "3", "r", 26], ["ring", 28, 223.0, 138, 50], ["ring", 28, 285.6, 138, 50], ["ring", 188, 285.6, 138, 50]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: where the 4 points go.",
+  "steps": [
+   "Put a dot at (0, 0).",
+   "(3, 2): go 3 across, then 2 up.",
+   "(6, 4): go 6 across, then 4 up.",
+   "(9, 6): go 9 across, then 6 up.",
+   "So join the 4 points with a ruler. They make a straight line."
+  ],
+  "why": "x grows by 3 and y grows by 2 every time. The same step each time makes a straight line.",
+  "say": [
+   "Across first, then up.",
+   "Start at 0 each time.",
+   "The points make a straight line."
+  ],
+  "answer": "(0, 0), (3, 2), (6, 4) and (9, 6) make a straight line.",
+  "pic": {
+   "fp": "15snk8h",
+   "make": [
+    ["Make a grid on the floor with tape. Put a counter at (0, 0).", {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[0, 0, "", "r"]]}],
+    ["For (3, 2): walk 3 across, then 2 up. Put a counter there.", {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[0, 0, "", "r"], [3, 2, "", "r"]], "arrows": [[0, 0, 3, 0, ""], [3, 0, 3, 2, ""]]}],
+    ["For (6, 4): start at 0 again. Walk 6 across. How many up?", {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[0, 0, "", "r"], [3, 2, "", "r"]], "arrows": [[0, 0, 6, 0, ""]]}]
+   ],
+   "see": [
+    ["Look at the 4 pairs. The first number is x: go across. The second number is y: go up.", {"k": "own", "marks": [["ring", 386, 90, 100, 196]]}],
+    ["Put a dot at (0, 0). Now look at (3, 2). Go 3 across. How many up?", {"k": "own", "marks": [["ring", 390, 143, 88, 40], ["dot", 35.2, 325.6, "r"], ["arrow", 35.2, 325.6, 125.2, 325.6, "o"]]}],
+    ["Go 2 up. Put a dot at (3, 2).", {"k": "own", "marks": [["ring", 390, 143, 88, 40], ["dot", 35.2, 325.6, "r"], ["arrow", 35.2, 325.6, 125.2, 325.6, "o"], ["arrow", 125.2, 325.6, 125.2, 265.6, "o"], ["dot", 125.2, 265.6, "r"]]}],
+    ["Now (6, 4). Start at 0 again. Which way first? Then which way?", {"k": "own", "marks": [["ring", 390, 191, 88, 40], ["dot", 35.2, 325.6, "r"], ["dot", 125.2, 265.6, "r"]]}],
+    ["So plot (6, 4) and (9, 6). Then join the 4 dots with a ruler.", {"k": "own", "marks": [["ring", 390, 191, 88, 40], ["ring", 390, 239, 88, 40], ["dot", 35.2, 325.6, "r"], ["dot", 125.2, 265.6, "r"]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers and the 3 pairs.",
+  "steps": [
+   "Add 1 for x: 1 + 1 = 2. The x row is 0, 1, 2.",
+   "Add 4 for y: 0 + 4 = 4.",
+   "Add 4 again: 4 + 4 = 8. The y row is 0, 4, 8.",
+   "Go down each column. Write x first, then y.",
+   "So the pairs are (0, 0), (1, 4) and (2, 8)."
+  ],
+  "why": "Each row follows its own rule. Numbers in the same column belong together.",
+  "say": [
+   "x: add 1. y: add 4.",
+   "x first, y second.",
+   "The last pair is (2, 8)."
+  ],
+  "answer": "x: 0, 1, 2. y: 0, 4, 8. The pairs are (0, 0), (1, 4), (2, 8).",
+  "pic": {
+   "fp": "1bb8rwt",
+   "make": [
+    ["y starts at 0 and adds 4 each time. Term 1 has no cubes. Take 4 cubes for term 2.", {"k": "bar", "rows": [{"lab": "term 2", "n": [4, 1, ""]}]}],
+    ["For term 3, make a row of 4 and add 4 more. How many cubes now?", {"k": "bar", "rows": [{"lab": "term 2", "parts": [[1, ""], [1, ""], [1, ""], [1, ""]]}, {"lab": "term 3", "parts": [[1, ""], [1, ""], [1, ""], [1, ""], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[4, 7, "+ 4"]]}]}],
+    ["Put the x number with each row: 0, 1, then add 1 more. x and its cubes make a pair.", [{"k": "cards", "items": [["0", "term 1"], ["1", "term 2"], ["?", "term 3"]]}, {"k": "bar", "rows": [{"lab": "term 2", "n": [4, 1, ""]}, {"lab": "term 3", "n": [8, 1, ""]}]}]]
+   ],
+   "see": [
+    ["Look at the table. x adds 1 each time. y adds 4 each time. Some boxes are empty.", {"k": "own", "marks": []}],
+    ["Start with y. 0 + 4 = ?", {"k": "own", "marks": [["ring", 266, 113, 54, 54], ["t", 293, 140, "?", "r", 28]]}],
+    ["0 + 4 = 4. Write 4 in the box.", {"k": "own", "marks": [["ring", 266, 113, 54, 54], ["t", 293, 140, "4", "r", 28]]}],
+    ["Fill the last column the same way. x: 1 and 1 more. y: 4 and 4 more.", {"k": "own", "marks": [["t", 293, 140, "4", "r", 28], ["t", 349, 84, "?", "b", 28], ["t", 349, 140, "?", "r", 28]]}],
+    ["Now make pairs. Go down a column: top first, then bottom. The first pair is (0, 0).", {"k": "own", "marks": [["ring", 209, 54, 56, 116], ["t", 293, 140, "4", "r", 28], ["t", 349, 84, "?", "b", 28], ["t", 349, 140, "?", "r", 28], ["t", 40, 248, "0", "b", 26], ["t", 100, 248, "0", "r", 26]]}],
+    ["So fill the table and write the other 2 pairs.", {"k": "own", "marks": [["t", 293, 140, "4", "r", 28], ["t", 349, 84, "?", "b", 28], ["t", 349, 140, "?", "r", 28], ["t", 40, 248, "0", "b", 26], ["t", 100, 248, "0", "r", 26], ["ring", 161, 223, 138, 50], ["ring", 321, 223, 138, 50]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: does the 3rd column give (6, 3)?",
+  "steps": [
+   "Find the 3rd column. The top is x: 6.",
+   "The bottom is y. It is not 3.",
+   "The 3 comes from the x row of the 2nd column.",
+   "So circle No. x is 6 and y is 12. The pair is (6, 12)."
+  ],
+  "why": "Both numbers of a pair come from the same column. x is the top number and y is the bottom number.",
+  "say": [
+   "Stay in one column.",
+   "x is 6. y is 12.",
+   "The pair is (6, 12)."
+  ],
+  "answer": "No. In the 3rd column x is 6 and y is 12. The pair is (6, 12).",
+  "pic": {
+   "fp": "wq4tju",
+   "make": [
+    ["Write the table on paper. Cut it into cards, one card for each column.", {"k": "tab", "rows": [["x", "0", "3", "6"], ["y", "0", "6", "12"]], "first": true}],
+    ["Count the cards: 1st, 2nd, 3rd. Pick up the 3rd card.", {"k": "tab", "rows": [["x", "0", "3", "6"], ["y", "0", "6", "12"]], "first": true, "hc": [3]}],
+    ["Read the top number, then the bottom number. Are they the 2 numbers that Nouf says?", [{"k": "tab", "rows": [["x", "6"], ["y", "12"]], "first": true}, {"k": "eq", "rows": [["( 6 , 3 )", "Nouf"]]}]]
+   ],
+   "see": [
+    ["Look at the table. Count the columns from the left: 1st, 2nd, 3rd.", {"k": "own", "marks": [["ring", 136, 0, 150, 23]]}],
+    ["Nouf says the 3rd column gives (6, 3). Find the 3rd column.", [{"k": "own", "marks": [["ring", 240, 54, 56, 116]], "h": 210}, {"k": "eq", "rows": [["( 6 , 3 )", "Nouf"]]}]],
+    ["Look at the top. x is 6. Nouf's first number is 6 too.", [{"k": "own", "marks": [["ring", 240, 54, 56, 116], ["ring", 245, 61, 46, 46]], "h": 210}, {"k": "eq", "rows": [["( 6 , 3 )", "Nouf"]]}]],
+    ["Now look at the bottom. That is y. Is it the same as Nouf's second number?", [{"k": "own", "marks": [["ring", 240, 54, 56, 116], ["ring", 245, 117, 46, 46]], "h": 210}, {"k": "eq", "rows": [["( 6 , 3 )", "Nouf"]]}]],
+    ["Where is Nouf's 3? It is in the 2nd column, at the top. It is not in the 3rd column.", [{"k": "own", "marks": [["ring", 240, 54, 56, 116], ["ring", 187, 58, 50, 52]], "h": 210}, {"k": "eq", "rows": [["( 6 , 3 )", "Nouf"]]}]],
+    ["So circle Yes or No. Then write the pair from the 3rd column.", [{"k": "own", "marks": [["ring", 240, 54, 56, 116]], "h": 210}, {"k": "eq", "rows": ["Yes   or   No", "( ? , ? )"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is (7, 21) on this graph?",
+  "steps": [
+   "Compare y and x: 1 × 3 = 3.",
+   "And 2 × 3 = 6. Each y is 3 times x.",
+   "Test x = 7. We multiply 7 by 3 and look for the y in the pair.",
+   "So 3 × 7 = 21. The pair fits the rule. Circle Yes."
+  ],
+  "why": "Every point on this graph follows the same rule: y is 3 times x. We can test any pair with the rule.",
+  "say": [
+   "Each y is 3 times x.",
+   "3 times 7 is 21.",
+   "(7, 21) is on the graph."
+  ],
+  "answer": "Yes. Each y is 3 times x, and 3 × 7 = 21.",
+  "pic": {
+   "fp": "zek336",
+   "make": [
+    ["Make sticks of 3 cubes. Put 1 stick for x = 1, 2 sticks for x = 2, 3 sticks for x = 3.", {"k": "bar", "rows": [{"lab": "x = 1", "parts": [[3, "3"]]}, {"lab": "x = 2", "parts": [[3, "3"], [3, "3"]]}, {"lab": "x = 3", "parts": [[3, "3"], [3, "3"], [3, "3"]]}]}],
+    ["Look at the rows. x = 2 has 2 sticks. x = 3 has 3 sticks. How many for x = 7?", "="],
+    ["x = 7 has 7 sticks of 3. Build them. How many cubes?", {"k": "bar", "rows": [{"lab": "x = 3", "parts": [[3, "3"], [3, "3"], [3, "3"]]}, {"lab": "x = 7", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Look at the table. x adds 1 and y adds 3. The dots mean it goes on.", {"k": "own", "marks": [["ring", 352, 54, 58, 116]]}],
+    ["Look at 1 and 3. Look at 2 and 6. What do we multiply x by to get y?", [{"k": "own", "marks": [["ring", 184, 54, 56, 116], ["ring", 240, 54, 56, 116]], "h": 200}, {"k": "eq", "rows": ["1 × ? = 3", "2 × ? = 6"]}]],
+    ["1 × 3 = 3 and 2 × 3 = 6. Each y is 3 times x. Check the next column too.", [{"k": "own", "marks": [["ring", 296, 54, 56, 116]], "h": 200}, {"k": "eq", "rows": ["1 × 3 = 3", "2 × 3 = 6"]}]],
+    ["Now test (7, 21). x is 7. Make 7 jumps of 3. Where do you land?", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 3, 6, 9, 12, 15, 18, 24], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"]], "ask": [21]}]],
+    ["So work out 3 × 7. Is it the y in (7, 21)? Circle Yes or No.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["3 × 7 = ?", "Yes   or   No"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 4 pairs and the 2 rules.",
+  "steps": [
+   "Read each dot: across, then up. The first ones are (0, 0) and (2, 3).",
+   "The next dot is 4 across and 6 up: (4, 6).",
+   "The last dot is 6 across and 9 up: (6, 9).",
+   "Look at the x numbers: 0, 2, 4, 6. Look at the y numbers: 0, 3, 6, 9.",
+   "So x adds 2 each time and y adds 3 each time."
+  ],
+  "why": "From dot to dot, x and y always take the same steps. These steps are the rules.",
+  "say": [
+   "Across first, then up.",
+   "x: add 2.",
+   "y: add 3."
+  ],
+  "answer": "(0, 0), (2, 3), (4, 6), (6, 9). x: add 2, y: add 3.",
+  "pic": {
+   "fp": "1nbe7v9",
+   "make": [
+    ["Make a grid on the floor with tape. Put counters on the 4 points from the card.", {"k": "grid", "x": [0, 7], "y": [0, 10], "pts": [[0, 0, "", "r"], [2, 3, "", "r"], [4, 6, "", "r"], [6, 9, "", "r"]]}],
+    ["Stand at 0. Walk across until you are under the next counter. Count your steps.", {"k": "grid", "x": [0, 7], "y": [0, 10], "pts": [[0, 0, "", "r"], [2, 3, "", "r"], [4, 6, "", "r"], [6, 9, "", "r"]], "arrows": [[0, 0, 2, 0, "?"]]}],
+    ["Now walk up to the counter. Count your steps up. You have 2 numbers: across and up.", {"k": "grid", "x": [0, 7], "y": [0, 10], "pts": [[0, 0, "", "r"], [2, 3, "", "r"], [4, 6, "", "r"], [6, 9, "", "r"]], "arrows": [[0, 0, 2, 0, "2"], [2, 0, 2, 3, "?"]]}]
+   ],
+   "see": [
+    ["Look at the 4 dots. The first dot is at (0, 0).", {"k": "own", "marks": [["ring", 16.200000000000003, 306.6, 38, 38]]}],
+    ["Look at the next dot. How far across? How far up?", {"k": "own", "marks": [["ring", 76.2, 216.60000000000002, 38, 38], ["arrow", 35.2, 325.6, 95.2, 325.6, "o"], ["arrow", 95.2, 325.6, 95.2, 235.60000000000002, "o"], ["ring", 395, 126, 131, 46]]}],
+    ["2 across and 3 up. The pair is (2, 3).", {"k": "own", "marks": [["ring", 76.2, 216.60000000000002, 38, 38], ["arrow", 35.2, 325.6, 95.2, 325.6, "o"], ["arrow", 95.2, 325.6, 95.2, 235.60000000000002, "o"], ["t", 431.6, 148.8, "2", "b", 24], ["t", 487.6, 148.8, "3", "r", 24]]}],
+    ["Read the next 2 dots the same way. Always start at 0.", {"k": "own", "marks": [["ring", 136.2, 126.60000000000002, 38, 38], ["ring", 196.2, 36.60000000000002, 38, 38], ["t", 431.6, 148.8, "2", "b", 24], ["t", 487.6, 148.8, "3", "r", 24], ["ring", 395, 184, 131, 46], ["ring", 395, 242, 131, 46]]}],
+    ["Follow the arrows from dot to dot. Blue is the x step. Red is the y step. Count each step.", {"k": "own", "marks": [["arrow", 35.2, 325.6, 95.2, 325.6, "b"], ["arrow", 95.2, 325.6, 95.2, 235.60000000000002, "r"], ["arrow", 95.2, 235.60000000000002, 155.2, 235.60000000000002, "b"], ["arrow", 155.2, 235.60000000000002, 155.2, 145.60000000000002, "r"], ["t", 431.6, 148.8, "2", "b", 24], ["t", 487.6, 148.8, "3", "r", 24]]}],
+    ["So write the last 2 pairs. Then write the rules: what does x add? What does y add?", [{"k": "own", "marks": [["t", 431.6, 148.8, "2", "b", 24], ["t", 487.6, 148.8, "3", "r", 24], ["ring", 395, 184, 131, 46], ["ring", 395, 242, 131, 46]], "h": 270}, {"k": "eq", "rows": ["x: add ?     y: add ?"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the pairs (week, riyals) and the rule.",
+  "steps": [
+   "Write the week first, then the riyals.",
+   "The first pairs are (0, 0), (1, 5) and (2, 10).",
+   "The next pairs are (3, 15) and (4, 20).",
+   "Compare riyals and weeks. Each week is one QR 5 note.",
+   "So each y is 5 times x."
+  ],
+  "why": "Every week adds one QR 5 note. The riyals are always 5 times the weeks.",
+  "say": [
+   "Week first, riyals second.",
+   "4 weeks make 20 riyals.",
+   "y is 5 times x."
+  ],
+  "answer": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
+  "pic": {
+   "fp": "7brhcm",
+   "make": [
+    ["Week 0: no money. Week 1: put down one QR 5 note.", [{"k": "cards", "items": ["week 1"]}, {"k": "money", "items": ["QR 5"]}]],
+    ["Week 2: put down one more QR 5 note. How many riyals now?", [{"k": "cards", "items": ["week 2"]}, {"k": "money", "items": ["QR 5", "QR 5"]}]],
+    ["Two notes of QR 5 make QR 10. The pair is (week 2, QR 10).", [{"k": "cards", "items": [["week 2", "QR 10"]]}, {"k": "money", "items": ["QR 5", "QR 5"]}]],
+    ["Week 4 has 4 notes. How many riyals is that?", [{"k": "cards", "items": ["week 4"]}, {"k": "money", "items": ["QR 5", "QR 5", "QR 5", "QR 5"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 5. Look at the table: x is the week, y is the riyals.", {"k": "own", "marks": [["ring", 14, 54, 152, 116]]}],
+    ["Look at the column for week 2. Which 2 numbers make the pair?", [{"k": "own", "marks": [["ring", 278, 54, 56, 116], ["ring", 321, 223.0, 138, 50]], "h": 270}, {"k": "money", "items": ["QR 5", "QR 5"]}]],
+    ["Week 2 is first. QR 10 is second. The pair is (2, 10).", [{"k": "own", "marks": [["ring", 278, 54, 56, 116], ["t", 360, 248.0, "2", "b", 26], ["t", 420, 248.0, "10", "r", 26]], "h": 270}, {"k": "money", "items": ["QR 5", "QR 5"]}]],
+    ["Now look at y and x. 1 week, 1 note of QR 5. 2 weeks, 2 notes. y is how many times x?", [{"k": "own", "marks": [["ring", 222, 54, 56, 116], ["ring", 278, 54, 56, 116], ["t", 360, 248.0, "2", "b", 26], ["t", 420, 248.0, "10", "r", 26]], "h": 230}, {"k": "eq", "rows": ["1 × ? = 5", "2 × ? = 10"]}]],
+    ["So write the other pairs. Then write how many times x each y is.", {"k": "own", "marks": [["t", 360, 248.0, "2", "b", 26], ["t", 420, 248.0, "10", "r", 26], ["ring", 1, 223.0, 138, 50], ["ring", 161, 223.0, 138, 50], ["ring", 1, 285.6, 138, 50], ["ring", 161, 285.6, 138, 50]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: where the 5 points go, and the next pair.",
+  "steps": [
+   "Plot each pair: across for x, then up for y. Each square up is 2.",
+   "Join the points with a ruler.",
+   "Add 2 to x: 8 + 2 = 10.",
+   "Add 4 to y.",
+   "So 16 + 4 = 20. The next pair is (10, 20). The points make a straight line."
+  ],
+  "why": "x and y take the same steps every time. The next point is on the same straight line.",
+  "say": [
+   "Each square up is 2.",
+   "x: add 2. y: add 4.",
+   "The next pair is (10, 20)."
+  ],
+  "answer": "The points make a straight line. The next pair is (10, 20).",
+  "pic": {
+   "fp": "1rpvov2",
+   "make": [
+    ["Make a grid with tape. On the y-axis write 2, 4, 6, 8. Each square up is 2.", {"k": "own", "marks": [["ring", -3, 8, 37, 290]], "crop": [-4, -24, 368, 362]}],
+    ["Put a counter at (0, 0). For (2, 4), go 2 across. How many squares up is 4?", {"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["arrow", 37.4, 307.2, 93.4, 307.2, "o"]], "crop": [-4, -24, 368, 362]}],
+    ["4 is 2 squares up, because each square is 2. Put a counter there.", {"k": "own", "marks": [["arrow", 37.4, 307.2, 93.4, 307.2, "o"], ["arrow", 93.4, 307.2, 93.4, 251.2, "o"], ["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"]], "crop": [-4, -24, 368, 362]}],
+    ["Put counters for the other 3 pairs. Lay a long stick along them. Where will the next one go?", {"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"]], "crop": [-4, -24, 368, 362]}]
+   ],
+   "see": [
+    ["Look at the y-axis. It counts in 2s: 2, 4, 6, 8. Each square up is 2.", {"k": "own", "marks": [["ring", -3, 8, 37, 290]]}],
+    ["Put a dot at (0, 0). Then plot (2, 4): 2 across, up to 4.", {"k": "own", "marks": [["arrow", 37.4, 307.2, 93.4, 307.2, "o"], ["arrow", 93.4, 307.2, 93.4, 251.2, "o"], ["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"]]}],
+    ["Plot (4, 8), (6, 12) and (8, 16). Go across, then up. Read the y-axis with care.", {"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"]]}],
+    ["Look at the steps between the dots. Each time x adds 2 and y adds 4.", [{"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"]], "crop": [-4, -24, 368, 362], "h": 230}, {"k": "tab", "rows": [["x", "0", "2", "4", "6", "8"], ["y", "0", "4", "8", "12", "16"]], "first": true, "top": [[4, 5, "x + 2, y + 4"]]}]],
+    ["What comes after 8 in the x row? What comes after 16 in the y row?", [{"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"]], "crop": [-4, -24, 368, 362], "h": 230}, {"k": "tab", "rows": [["x", "0", "2", "4", "6", "8", "?"], ["y", "0", "4", "8", "12", "16", "?"]], "first": true, "top": [[5, 6, "x + 2, y + 4"]]}]],
+    ["So join the dots with a ruler. Then write the next pair.", {"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"], ["ring", 188, 348, 138, 50]]}]
    ]
   }
  }

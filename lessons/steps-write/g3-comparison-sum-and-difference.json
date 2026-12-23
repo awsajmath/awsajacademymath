@@ -337,5 +337,129 @@
    "18:00 is 6:00 p.m."
   ],
   "answer": "18:00 is 6:00 p.m."
+ },
+ "wedo-0": {
+  "goal": "We find: how many points Team C scored.",
+  "steps": [
+   "The key says 1 circle is 4 points.",
+   "3 whole circles: 3 × 4 = 12.",
+   "1 fourth of a circle is 1 point.",
+   "So 12 + 1 = 13. Team C scored 13 points."
+  ],
+  "why": "The key tells how much 1 circle is worth. A fourth of 4 points is 1 point.",
+  "say": [
+   "1 circle is 4 points.",
+   "3 circles are 12 points.",
+   "12 and 1 more is 13."
+  ],
+  "answer": "Team C scored 13 points.",
+  "pic": {
+   "fp": "uzde3j",
+   "make": [
+    ["1 circle is 4 points. Put 4 counters in a circle.", {"k": "grp", "n": 1, "each": 4, "names": ["4 points"]}],
+    ["Cut a paper circle into 4 equal parts. 4 parts are 4 points. 1 part is 1 point.", {"k": "frac", "items": [[4, 4, "4 points"], [1, 4, "1 point"]], "as": "circle"}],
+    ["Make Team C: 3 whole circles and 1 small part. Count on in 4s first.", [{"k": "grp", "n": 3, "each": 4, "names": ["4", "8", "12"]}, {"k": "frac", "items": [[1, 4, "?"]], "as": "circle"}]]
+   ],
+   "see": [
+    ["Look at the key. 1 whole circle means 4 points.", {"k": "own", "marks": [["ring", 54, 329, 374, 74]], "crop": [-4, 2, 470, 410]}],
+    ["Find Team C. It has 3 whole circles and 1 part of a circle.", {"k": "own", "marks": [["ring", 6, 168, 450, 76]], "crop": [-4, 2, 470, 410]}],
+    ["Write 4 in each whole circle. Count on in 4s: 4, 8, 12.", {"k": "own", "marks": [["t", 194, 206, "4", "n", 34], ["t", 266, 206, "4", "n", 34], ["t", 338, 206, "4", "n", 34]], "crop": [-4, 2, 470, 410]}],
+    ["Look at the last part. 4 of these parts make 1 whole circle.", [{"k": "own", "marks": [["ring", 402, 170, 46, 46]], "crop": [-4, 160, 470, 92], "h": 120}, {"k": "frac", "items": [[4, 4, "4 points"], [1, 4, "?"]], "as": "circle"}]],
+    ["So add the last part to 12. Write the points for Team C.", {"k": "own", "marks": [["t", 194, 206, "4", "n", 34], ["t", 266, 206, "4", "n", 34], ["t", 338, 206, "4", "n", 34], ["t", 500, 206, "?", "r", 30]], "crop": [-4, 2, 560, 410]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many points the 4 teams scored in all.",
+  "steps": [
+   "Team A is 6. Team B is 6. Team C is 13. Team D is 7.",
+   "6 + 6 = 12.",
+   "13 + 7 = 20.",
+   "So 12 + 20 = 32. The 4 teams scored 32 points."
+  ],
+  "why": "\"In all\" means we join the 4 parts to make 1 total.",
+  "say": [
+   "6 and 6 is 12.",
+   "13 and 7 is 20.",
+   "12 and 20 is 32."
+  ],
+  "answer": "The 4 teams scored 32 points in all.",
+  "pic": {
+   "fp": "1phzthe",
+   "make": [
+    ["Make Teams A and B with counters: 6 and 6.", {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 13, "lab": "Team A"}], ["cu", [[6, "g"]], {"per": 13, "lab": "Team B"}]]]}],
+    ["Make Teams C and D: 13 and 7.", {"k": "gk", "p": [["col", ["cu", [[13, "o"]], {"per": 13, "lab": "Team C"}], ["cu", [[7, "p"]], {"per": 13, "lab": "Team D"}]]]}],
+    ["Put 3 counters from Team C on Team D. Now we have tens and ones to count.", {"k": "gk", "p": [["col", ["cu", [[10, "o"]], {"per": 13, "lab": "Team C"}], ["cu", [[7, "p"], [3, "o"]], {"per": 13, "lab": "Team D"}]]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 4 points. A half circle is 2 points.", {"k": "own", "marks": [["ring", 54, 329, 374, 74]], "crop": [-4, 2, 560, 410]}],
+    ["Write the points for Team A and Team B. Each has 4 and 2 more.", {"k": "own", "marks": [["t", 505, 46, "6", "r", 36], ["t", 505, 126, "6", "r", 36]], "crop": [-4, 2, 560, 410]}],
+    ["Write the points for Team C and Team D. A fourth of a circle is 1 point.", {"k": "own", "marks": [["t", 505, 46, "6", "r", 36], ["t", 505, 126, "6", "r", 36], ["t", 505, 206, "13", "r", 36], ["t", 505, 286, "7", "r", 36]], "crop": [-4, 2, 560, 410]}],
+    ["\"In all\" means the 4 teams together. Add in pairs: 6 + 6 and 13 + 7.", [{"k": "own", "marks": [["t", 550, 46, "6", "r", 36], ["t", 550, 126, "6", "r", 36], ["t", 550, 206, "13", "r", 36], ["t", 550, 286, "7", "r", 36]], "crop": [-4, 2, 620, 410], "h": 170}, {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6", "b"], [6, "6", "g"], [13, "13", "o"], [7, "7", "p"]], "under": [[0, 1, "12"], [2, 3, "20"]]}]}]],
+    ["So add the 2 pairs. Write the total points.", {"k": "own", "marks": [["t", 505, 46, "6", "r", 36], ["t", 505, 126, "6", "r", 36], ["t", 505, 206, "13", "r", 36], ["t", 505, 286, "7", "r", 36]], "crop": [-4, 2, 560, 410]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: did more than half of the children choose banana?",
+  "steps": [
+   "All the children: 12 + 20 + 6 + 8 = 46.",
+   "Half of 46 is 23.",
+   "Banana is 20. 20 is less than 23.",
+   "So circle False. Banana is less than half."
+  ],
+  "why": "Banana is the longest bar, but the longest bar is not always more than half.",
+  "say": [
+   "There are 46 children in all.",
+   "Half of 46 is 23.",
+   "20 is less than 23."
+  ],
+  "answer": "False. There are 46 children, half of 46 is 23, and 20 is less than 23.",
+  "pic": {
+   "fp": "1o58cos",
+   "make": [
+    ["Take counters for all the children: 12, 20, 6 and 8.", {"k": "gk", "p": [["col", ["cu", [[12, "b"]], {"per": 20, "lab": "apple"}], ["cu", [[20, "o"]], {"per": 20, "lab": "banana"}], ["cu", [[6, "g"]], {"per": 20, "lab": "grape"}], ["cu", [[8, "y"]], {"per": 20, "lab": "orange"}]]]}],
+    ["Share all 46 counters into 2 equal groups. Each group is half.", {"k": "grp", "n": 2, "each": 23, "names": ["half", "half"]}],
+    ["Put the 20 banana counters next to one half. Which has more?", {"k": "gk", "p": [["col", ["cu", [[23, "e"]], {"per": 24, "lab": "half: 23"}], ["cu", [[20, "o"]], {"per": 24, "lab": "banana: 20"}]]]}]
+   ],
+   "see": [
+    ["Look at the graph. Read each bar: apple 12, banana 20, grape 6, orange 8.", {"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462]}],
+    ["Add all the children.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "bar", "rows": [{"top": "46 children", "parts": [[12, "12", "b"], [20, "20", "o"], [6, "6", "g"], [8, "8", "y"]]}]}]],
+    ["Cut the bar for all the children into 2 equal parts. Each part is half.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "bar", "rows": [{"top": "46 children", "n": [2, 23, "23", "w"]}]}]],
+    ["Draw the banana bar under it. Is it longer than half?", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30], ["ring", 238, 14, 100, 384]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "bar", "rows": [{"lab": "All", "n": [2, 23, "23", "w"]}, {"lab": "Banana", "parts": [[20, "20", "o"]]}]}]],
+    ["So is banana more than half? Circle True or False. Write why.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: which 2 fruits make 20 together.",
+  "steps": [
+   "Read the bars: apple 12, grape 6, orange 8.",
+   "b) 6 + 8 = 14. This is not 20.",
+   "c) 12 + 6 = 18. This is not 20.",
+   "So a) 12 + 8 = 20. Circle a) apple and orange."
+  ],
+  "why": "\"Together\" means we add the 2 bars. Then we check if the total is 20.",
+  "say": [
+   "Apple is 12.",
+   "Orange is 8.",
+   "12 and 8 is 20."
+  ],
+  "answer": "a) apple and orange: 12 + 8 = 20.",
+  "pic": {
+   "fp": "sy5ozs",
+   "make": [
+    ["Make a row of counters for each fruit.", {"k": "gk", "p": [["col", ["cu", [[12, "b"]], {"per": 21, "lab": "apple"}], ["cu", [[6, "g"]], {"per": 21, "lab": "grape"}], ["cu", [[8, "y"]], {"per": 21, "lab": "orange"}]]]}],
+    ["Make a line of 20 empty places. We want 2 fruits that fill it.", {"k": "gk", "p": [["col", ["cu", [[20, "e"]], {"per": 21, "lab": "20"}]]]}],
+    ["Try c). Put apple and grape on the line. Does it reach 20? Try the other pairs.", {"k": "gk", "p": [["col", ["cu", [[20, "e"]], {"per": 21, "lab": "20"}], ["cu", [[12, "b"], [6, "g"]], {"per": 21, "lab": "c)"}]]]}]
+   ],
+   "see": [
+    ["Look at the graph. Read each bar: apple 12, banana 20, grape 6, orange 8.", {"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462]}],
+    ["Try a). Look at the apple bar and the orange bar. Add 12 and 8.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30], ["ring", 118, 166, 100, 232], ["ring", 478, 242, 100, 156]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "tab", "head": ["Choice", "Add", "Total"], "rows": [["a) apple and orange", "12 + 8", "?"], ["b) grape and orange", "6 + 8", "?"], ["c) apple and grape", "12 + 6", "?"]], "hr": [0]}]],
+    ["Try b). Look at the grape bar and the orange bar. Add 6 and 8.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30], ["ring", 358, 280, 100, 118], ["ring", 478, 242, 100, 156]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "tab", "head": ["Choice", "Add", "Total"], "rows": [["a) apple and orange", "12 + 8", "?"], ["b) grape and orange", "6 + 8", "?"], ["c) apple and grape", "12 + 6", "?"]], "hr": [1]}]],
+    ["Try c). Look at the apple bar and the grape bar. Add 12 and 6.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30], ["ring", 118, 166, 100, 232], ["ring", 358, 280, 100, 118]], "crop": [-4, -6, 616, 462], "h": 170}, {"k": "tab", "head": ["Choice", "Add", "Total"], "rows": [["a) apple and orange", "12 + 8", "?"], ["b) grape and orange", "6 + 8", "?"], ["c) apple and grape", "12 + 6", "?"]], "hr": [2]}]],
+    ["So circle the choice with a total of 20.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462], "h": 200}, {"k": "cards", "items": ["a) apple and orange", "b) grape and orange", "c) apple and grape"]}]]
+   ]
+  }
  }
 }

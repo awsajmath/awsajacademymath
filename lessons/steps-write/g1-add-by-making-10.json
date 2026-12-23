@@ -265,18 +265,31 @@
   "steps": [
    "9 needs 1 to make 10.",
    "5 is 1 and 4. 4 are left.",
-   "10 + 4 = 14.",
-   "Write 1 in the tens. Write 4 in the ones.",
-   "So 9 + 5 = 14."
+   "9 + 1 = 10. Now add the 4.",
+   "So 10 + 4 = 14. Write 1 ten and 4 ones. 9 + 5 = 14."
   ],
   "why": "14 is 1 ten and 4 ones. One digit in each box.",
   "say": [
    "9 needs 1 to make 10.",
    "5 is 1 and 4.",
-   "10 + 4 = 14.",
-   "1 ten and 4 ones."
+   "10 + 4 = 14."
   ],
-  "answer": "9 + 5 = 14."
+  "answer": "9 + 5 = 14.",
+  "pic": {
+   "fp": "1puasor",
+   "make": [
+    ["Put 9 counters on a ten frame. Put 5 on another.", {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 5]]}],
+    ["Move 1 counter to fill the first frame.", {"k": "gk", "p": [["tf", 9, 1], ["tf", 0, 4]]}],
+    ["Exchange the full frame for 1 rod. Count tens and ones.", {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 0, 4]}]]}]
+   ],
+   "see": [
+    ["Read the column: 9 + 5.", {"k": "own", "marks": [["ring", 120, 39, 66, 136]]}],
+    ["Draw 9 on a ten frame. Find the empty square.", [{"k": "own", "marks": [["ring", 122, 41, 62, 62]], "h": 160}, {"k": "gk", "p": [["tf", 9, 0, {"e": 1}]]}]],
+    ["9 needs 1. Split 5 into 1 and 4.", [{"k": "own", "marks": [["ring", 122, 111, 62, 62]], "h": 160}, {"k": "gk", "p": [["pw", "5", ["1", "4"]]]}]],
+    ["Fill the frame with 1. Draw 4 more.", [{"k": "own", "marks": [["ring", 122, 41, 62, 62], ["ring", 122, 111, 62, 62]], "h": 150}, {"k": "gk", "p": [["tf", 9, 1], ["cu", [[4, "b"]], {"per": 11}]]}]],
+    ["So write the ten in T. Write the ones in O.", {"k": "own", "marks": [["ring", 53, 182, 60, 60], ["ring", 123, 182, 60, 60]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: which ones make 13?",

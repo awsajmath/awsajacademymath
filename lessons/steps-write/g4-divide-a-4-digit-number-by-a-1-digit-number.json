@@ -273,216 +273,17 @@
   "pic": {
    "fp": "17nleno",
    "make": [
-    [
-     "Make 8,048 with counters. There are 0 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 8,
-        "T": 4,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Make 4 rows. Share the 8 thousands: 2 in each row.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "T": 4,
-         "O": 8
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "There are 0 hundreds to share. The H column stays empty.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "T": 4,
-         "O": 8
-        }
-       ],
-       "hl": [
-        "H"
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        }
-       ],
-       "hl": [
-        "H"
-       ]
-      }
-     ]
-    ],
-    [
-     "Share the tens: 1 in each row. Share the ones: 2 in each row. Is each row 2,012?",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "Th": 2,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "Th": 2,
-        "T": 1,
-        "O": 2
-       },
-       {
-        "Th": 2,
-        "T": 1,
-        "O": 2
-       }
-      ]
-     }
-    ]
+    ["Make 8,048 with counters. There are 0 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8, "T": 4, "O": 8}]}],
+    ["Make 4 rows. Share the 8 thousands: 2 in each row.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 8}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}, {"Th": 2}]}]],
+    ["There are 0 hundreds to share. The H column stays empty.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 8}], "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}, {"Th": 2}], "hl": ["H"]}]],
+    ["Share the tens: 1 in each row. Share the ones: 2 in each row. Is each row 2,012?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "T": 1, "O": 2}, {"Th": 2, "T": 1, "O": 2}, {"Th": 2, "T": 1, "O": 2}, {"Th": 2, "T": 1, "O": 2}]}]
    ],
    "see": [
-    [
-     "The card says each of the 4 equal parts is 2,012. Let us check.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8,048",
-        "n": [
-         4,
-         1,
-         "2,012 ?",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Split 8,048 by place: 8,000, 40 and 8. The side is 4.",
-     {
-      "k": "area",
-      "w": [
-       8000,
-       40,
-       8
-      ],
-      "h": [
-       4
-      ],
-      "cells": [
-       [
-        "8,000",
-        "40",
-        "8"
-       ]
-      ],
-      "wl": [
-       "?",
-       "?",
-       "?"
-      ]
-     }
-    ],
-    [
-     "8,000 ÷ 4 = 2,000. 40 ÷ 4 = 10. 8 ÷ 4 = 2.",
-     {
-      "+": 1,
-      "wl": [
-       "2,000",
-       "10",
-       "2"
-      ]
-     }
-    ],
-    [
-     "Put the parts in a chart. There are no hundreds. Write 0 there.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "rows": [
-       [
-        "2,000 + 10 + 2",
-        "2,012"
-       ]
-      ],
-      "hl": [
-       "H"
-      ],
-      "ring": [
-       [
-        0,
-        "H"
-       ]
-      ]
-     }
-    ],
-    [
-     "So compare your number with 2,012 on the card. Circle True or False.",
-     {
-      "+": 1,
-      "rows": [
-       [
-        "your number",
-        "2,012"
-       ],
-       [
-        "on the card",
-        "2,012"
-       ]
-      ],
-      "ring": []
-     }
-    ]
+    ["The card says each of the 4 equal parts is 2,012. Let us check.", {"k": "bar", "rows": [{"top": "8,048", "n": [4, 1, "2,012 ?", "o"]}]}],
+    ["Split 8,048 by place: 8,000, 40 and 8. The side is 4.", {"k": "area", "w": [8000, 40, 8], "h": [4], "cells": [["8,000", "40", "8"]], "wl": ["?", "?", "?"]}],
+    ["8,000 ÷ 4 = 2,000. 40 ÷ 4 = 10. 8 ÷ 4 = 2.", {"+": 1, "wl": ["2,000", "10", "2"]}],
+    ["Put the parts in a chart. There are no hundreds. Write 0 there.", {"k": "pv", "cols": "Th H T O", "rows": [["2,000 + 10 + 2", "2,012"]], "hl": ["H"], "ring": [[0, "H"]]}],
+    ["So compare your number with 2,012 on the card. Circle True or False.", {"+": 1, "rows": [["your number", "2,012"], ["on the card", "2,012"]], "ring": []}]
    ]
   }
  },
@@ -521,64 +322,9 @@
   "pic": {
    "fp": "18lm945",
    "see": [
-    [
-     "We know 48 ÷ 4 = 12. Draw 48 in 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "48",
-        "n": [
-         4,
-         12,
-         "12",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "480 is 48 tens. Share 48 tens. Each part is 12 tens.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "48 tens",
-        "n": [
-         4,
-         12,
-         "12 tens",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the number that is the same as 12 tens.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "480",
-        "n": [
-         4,
-         12,
-         "12 tens",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["We know 48 ÷ 4 = 12. Draw 48 in 4 equal parts.", {"k": "bar", "rows": [{"top": "48", "n": [4, 12, "12", "o"]}]}],
+    ["480 is 48 tens. Share 48 tens. Each part is 12 tens.", {"k": "bar", "rows": [{"top": "48 tens", "n": [4, 12, "12 tens", "o"]}]}],
+    ["So write the number that is the same as 12 tens.", {"k": "bar", "rows": [{"top": "480", "n": [4, 12, "12 tens", "o"], "under": [[0, 0, "?"]]}]}]
    ]
   }
  },
@@ -601,200 +347,17 @@
   "pic": {
    "fp": "3kjrc7",
    "make": [
-    [
-     "Make 4,628 with counters: 4 thousands, 6 hundreds, 2 tens and 8 ones.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 6,
-        "T": 2,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Make 2 rows. Share the 4 thousands: 2 thousands in each row.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "H": 6,
-         "T": 2,
-         "O": 8
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2
-        },
-        {
-         "Th": 2
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "Share the 6 hundreds: 3 hundreds in each row.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "T": 2,
-         "O": 8
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2,
-         "H": 3
-        },
-        {
-         "Th": 2,
-         "H": 3
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "Share the 2 tens. Then share the 8 ones. Read one row.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "T": 2,
-         "O": 8
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2,
-         "H": 3
-        },
-        {
-         "Th": 2,
-         "H": 3
-        }
-       ]
-      }
-     ]
-    ]
+    ["Make 4,628 with counters: 4 thousands, 6 hundreds, 2 tens and 8 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 6, "T": 2, "O": 8}]}],
+    ["Make 2 rows. Share the 4 thousands: 2 thousands in each row.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6, "T": 2, "O": 8}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}, {"Th": 2}]}]],
+    ["Share the 6 hundreds: 3 hundreds in each row.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 8}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}, {"Th": 2, "H": 3}]}]],
+    ["Share the 2 tens. Then share the 8 ones. Read one row.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 8}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}, {"Th": 2, "H": 3}]}]]
    ],
    "see": [
-    [
-     "÷ 2 means 2 equal parts. Draw a bar for 4,628. Cut it into 2 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,628",
-        "n": [
-         2,
-         1,
-         "?",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Split 4,628 by place: 4,000, 600, 20 and 8. The side is 2.",
-     {
-      "k": "area",
-      "w": [
-       4000,
-       600,
-       20,
-       8
-      ],
-      "h": [
-       2
-      ],
-      "cells": [
-       [
-        "4,000",
-        "600",
-        "20",
-        "8"
-       ]
-      ],
-      "wl": [
-       "?",
-       "?",
-       "?",
-       "?"
-      ]
-     }
-    ],
-    [
-     "4 thousands ÷ 2 = 2 thousands. 6 hundreds ÷ 2 = 3 hundreds.",
-     {
-      "+": 1,
-      "wl": [
-       "2,000",
-       "300",
-       "?",
-       "?"
-      ],
-      "hi": [
-       [
-        0,
-        0
-       ],
-       [
-        0,
-        1
-       ]
-      ]
-     }
-    ],
-    [
-     "Now divide the 2 tens and the 8 ones by 2.",
-     {
-      "+": 1,
-      "hi": [
-       [
-        0,
-        2
-       ],
-       [
-        0,
-        3
-       ]
-      ]
-     }
-    ],
-    [
-     "So write how many of each place. Put the 4 parts together for one number.",
-     {
-      "+": 1,
-      "hi": []
-     }
-    ]
+    ["÷ 2 means 2 equal parts. Draw a bar for 4,628. Cut it into 2 equal parts.", {"k": "bar", "rows": [{"top": "4,628", "n": [2, 1, "?", "o"]}]}],
+    ["Split 4,628 by place: 4,000, 600, 20 and 8. The side is 2.", {"k": "area", "w": [4000, 600, 20, 8], "h": [2], "cells": [["4,000", "600", "20", "8"]], "wl": ["?", "?", "?", "?"]}],
+    ["4 thousands ÷ 2 = 2 thousands. 6 hundreds ÷ 2 = 3 hundreds.", {"+": 1, "wl": ["2,000", "300", "?", "?"], "hi": [[0, 0], [0, 1]]}],
+    ["Now divide the 2 tens and the 8 ones by 2.", {"+": 1, "hi": [[0, 2], [0, 3]]}],
+    ["So write how many of each place. Put the 4 parts together for one number.", {"+": 1, "hi": []}]
    ]
   }
  },
@@ -816,224 +379,140 @@
   "pic": {
    "fp": "gd57ef",
    "make": [
-    [
-     "Act it out. Put 9 counters in a box. This is 1 box of dates.",
-     {
-      "k": "grp",
-      "n": 1,
-      "each": 9,
-      "as": "dot",
-      "names": "1 box"
-     }
-    ],
-    [
-     "8,532 ÷ 9 = 948, and that is how many boxes there are. Make 948 with counters.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 9,
-        "T": 4,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Make 4 rows for 4 trucks. Share the hundreds: 2 in each row. 1 hundred is left.",
-     [
-      {
-       "k": "pv",
-       "cols": "H T O",
-       "cnt": [
-        {
-         "H": 1,
-         "T": 4,
-         "O": 8
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "H T O",
-       "cnt": [
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "Exchange the 1 hundred for 10 tens. Share the 14 tens. Then share the ones the same way.",
-     [
-      {
-       "k": "pv",
-       "cols": "H T O",
-       "cnt": [
-        {
-         "T": 14,
-         "O": 8
-        }
-       ],
-       "add": {
-        "T": 10
-       }
-      },
-      {
-       "k": "pv",
-       "cols": "H T O",
-       "cnt": [
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        },
-        {
-         "H": 2
-        }
-       ]
-      }
-     ]
-    ]
+    ["Act it out. Put 9 counters in a box. This is 1 box of dates.", {"k": "grp", "n": 1, "each": 9, "as": "dot", "names": "1 box"}],
+    ["8,532 ÷ 9 = 948, and that is how many boxes there are. Make 948 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 4, "O": 8}]}],
+    ["Make 4 rows for 4 trucks. Share the hundreds: 2 in each row. 1 hundred is left.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4, "O": 8}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}]}]],
+    ["Exchange the 1 hundred for 10 tens. Share the 14 tens. Then share the ones the same way.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 14, "O": 8}], "add": {"T": 10}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}]}]]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 8,532 dates, boxes of 9 and 4 trucks.",
-     {
-      "k": "story",
-      "nums": [
-       "8,532 dates",
-       "boxes of 9",
-       "4 trucks"
-      ],
-      "q": "How many boxes go on each truck?"
-     }
-    ],
-    [
-     "First find the boxes. Each box is a part of 9 dates. How many 9s are in 8,532?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8,532 dates",
-        "parts": [
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          50,
-          "more 9s",
-          "o",
-          "d"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Split 8,532 into 8,100, 360 and 72. The 9s are 900 + 40 + 8 = 948 boxes.",
-     {
-      "k": "area",
-      "w": [
-       900,
-       40,
-       8
-      ],
-      "h": [
-       9
-      ],
-      "cells": [
-       [
-        "8,100",
-        "360",
-        "72"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now share the 948 boxes. 4 trucks take the same number. Draw 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "948 boxes",
-        "n": [
-         4,
-         1,
-         "?",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "1 truck"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So divide 948 by 4. Split 948 into 800, 120 and 28 and add the 3 parts.",
-     {
-      "k": "area",
-      "w": [
-       200,
-       30,
-       7
-      ],
-      "h": [
-       4
-      ],
-      "cells": [
-       [
-        "800",
-        "120",
-        "28"
-       ]
-      ],
-      "wl": [
-       "?",
-       "?",
-       "?"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 8,532 dates, boxes of 9 and 4 trucks.", {"k": "story", "nums": ["8,532 dates", "boxes of 9", "4 trucks"], "q": "How many boxes go on each truck?"}],
+    ["First find the boxes. Each box is a part of 9 dates. How many 9s are in 8,532?", {"k": "bar", "rows": [{"top": "8,532 dates", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [50, "more 9s", "o", "d"], [9, "9", "o"]]}]}],
+    ["Split 8,532 into 8,100, 360 and 72. The 9s are 900 + 40 + 8 = 948 boxes.", {"k": "area", "w": [900, 40, 8], "h": [9], "cells": [["8,100", "360", "72"]]}],
+    ["Now share the 948 boxes. 4 trucks take the same number. Draw 4 equal parts.", {"k": "bar", "rows": [{"top": "948 boxes", "n": [4, 1, "?", "g"], "under": [[0, 0, "1 truck"]]}]}],
+    ["So divide 948 by 4. Split 948 into 800, 120 and 28 and add the 3 parts.", {"k": "area", "w": [200, 30, 7], "h": [4], "cells": [["800", "120", "28"]], "wl": ["?", "?", "?"]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the total of the 4 coins.",
+  "steps": [
+   "0.50 + 0.50 = 1.00. That is QR 1.",
+   "0.25 + 0.05 = 0.30.",
+   "So 1.00 + 0.30 = 1.30. The total is QR 1.30."
+  ],
+  "why": "First make 1 whole riyal. Then adding is easy.",
+  "say": [
+   "Two 0.50 coins make QR 1.",
+   "Add 0.30 more."
+  ],
+  "answer": "The total is QR 1.30.",
+  "pic": {
+   "fp": "tq9moc",
+   "see": [
+    ["Read the value of each coin. 0.50 is 50 dirhams.", {"k": "own", "marks": []}],
+    ["Put the two 0.50 coins together. 50 + 50 = ?", {"k": "own", "marks": [["path", "M2,1 L152,1 L152,69 L2,69 Z", "y"], ["t", 77, 85, "?", "n", 20]], "crop": [-2, -3, 300, 103]}],
+    ["50 + 50 = 100 dirhams. That is QR 1.", {"k": "own", "marks": [["path", "M2,1 L152,1 L152,69 L2,69 Z", "y"], ["t", 77, 85, "QR 1", "n", 20]], "crop": [-2, -3, 300, 103]}],
+    ["So start at QR 1. Add 0.25, then 0.05. Write the total.", [{"k": "own", "marks": [["path", "M2,1 L152,1 L152,69 L2,69 Z", "y"], ["t", 77, 85, "QR 1", "n", 20]], "crop": [-2, -3, 300, 103], "h": 130}, {"k": "line", "lo": 1, "hi": 1.4, "step": 0.05, "fmt": "d2", "lab": [1, 1.1, 1.2], "jumps": [[1, 1.25, "0.25"], [1.25, 1.3, "0.05"]], "ask": [1.3]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amal right that we cannot work out 3,150 ÷ 7?",
+  "steps": [
+   "3 thousands is less than 7. Exchange them: 31 hundreds.",
+   "31 ÷ 7 = 4 r 3. Write 4 in the hundreds place.",
+   "Exchange 3 hundreds for 30 tens. Now there are 35 tens.",
+   "35 ÷ 7 = 5. Write 5 in the tens place.",
+   "So the answer is No. 0 ÷ 7 = 0, and 3,150 ÷ 7 = 450."
+  ],
+  "why": "When the first digit is too small, exchange it and look at 2 digits.",
+  "say": [
+   "Exchange 3 thousands for 30 hundreds.",
+   "31 hundreds can go into 7 groups."
+  ],
+  "answer": "No. We can exchange the 3 thousands. 3,150 ÷ 7 = 450.",
+  "pic": {
+   "fp": "1q0c6n6",
+   "make": [
+    ["Make 3,150 with counters. Look at the 3 thousands. Are there enough for 7 groups?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1, "T": 5}]}],
+    ["Exchange the 3 thousands for 30 hundreds. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 31, "T": 5}], "add": {"H": 30}}, {"k": "eq", "rows": ["30 + 1 = ?"]}]],
+    ["Now there are 31 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 31, "T": 5}], "add": {"H": 30}}, {"k": "eq", "rows": ["30 + 1 = 31"]}]],
+    ["Share the 31 hundreds into 7 groups. How many hundreds in each group?", {"k": "grp", "n": 7, "each": 4, "done": 0}],
+    ["Each group gets 4 hundreds. 3 hundreds are left over.", {"k": "grp", "n": 7, "each": 4, "left": 3, "c": "b"}],
+    ["Exchange the 3 hundreds that are left for 30 tens. How many tens now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 35}], "add": {"T": 30}}, {"k": "eq", "rows": ["30 + 5 = ?"]}]],
+    ["Now there are 35 tens. Share them into 7 groups.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 35}], "add": {"T": 30}}, {"k": "eq", "rows": ["30 + 5 = 35"]}]]
+   ],
+   "see": [
+    ["Read what Amal says. The 3 in 3,150 is 3 thousands.", {"k": "own", "marks": [["ring", 515, 86, 50, 48]]}],
+    ["3 thousands and 1 hundred: how many hundreds is that?", [{"k": "own", "marks": [["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}, {"k": "eq", "rows": ["3 thousands + 1 hundred = ? hundreds"], "size": 24}]],
+    ["It is 31 hundreds. Look at 31, not only at 3.", [{"k": "own", "marks": [["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}, {"k": "eq", "rows": ["3 thousands + 1 hundred = 31 hundreds"], "size": 24}]],
+    ["Is 31 more than 7? Yes. Count in 7s. Stop before 31.", {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[31, "31", "r"]]}],
+    ["How many 7s fit in 31? 31 ÷ 7 = ?", {"k": "own", "marks": [["t", 578, 58, "?", "b", 30], ["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}],
+    ["31 ÷ 7 = 4 r 3. Write 4 on top. The 3 left and the 5 make 35 tens.", {"k": "own", "marks": [["t", 578, 58, "4", "b", 30], ["t", 631, 102, "3", "b", 20], ["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}],
+    ["So is Amal right? Circle Yes or No. Then divide 35 tens by 7, and 0 ones by 7.", [{"k": "own", "marks": [["t", 578, 58, "4", "b", 30], ["t", 631, 102, "3", "b", 20], ["t", 630, 58, "?", "b", 30], ["t", 682, 58, "?", "b", 30]], "crop": [444, 0, 290, 142]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: Amir's number.",
+  "steps": [
+   "Amir's number ÷ 6 = 1,045. To go back, multiply by 6.",
+   "5 × 6 = 30 and 40 × 6 = 240.",
+   "1,000 × 6 = 6,000.",
+   "Put the 3 parts together.",
+   "So 6,000 + 240 + 30 = 6,270. Amir's number is 6,270."
+  ],
+  "why": "× 6 undoes ÷ 6. Check: 6,270 ÷ 6 = 1,045.",
+  "say": [
+   "Go back with × 6.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "1,045 × 6 = 6,270. Amir's number is 6,270.",
+  "pic": {
+   "fp": "1lpuplw",
+   "make": [
+    ["Put 6 cups on the table. Put a card 1,045 in each cup. The 6 cups together are Amir's number.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1,045"}],
+    ["Make 1 cup with counters: 1 thousand, 4 tens, 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "T": 4, "O": 5}]}],
+    ["Make it for all 6 cups. Put the counters together. Count each column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "T": 24, "O": 30}]}],
+    ["Exchange 30 ones for 3 tens. Then look at the tens. Can you exchange again?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "T": 27}], "add": {"T": 3}}]
+   ],
+   "see": [
+    ["Look at the card. It has 1,045 and × 6. The story says: Amir's number ÷ 6 = 1,045.", {"k": "own", "marks": []}],
+    ["Draw Amir's number as a bar. Cut it into 6 equal parts. Each part is 1,045.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Number", "top": "?", "n": [6, 1045, "1,045"]}]}]],
+    ["To go back from ÷ 6, do × 6. Put the 6 parts together.", [{"k": "own", "marks": [], "h": 150}, {"k": "mach", "in": "?", "ops": ["÷ 6"], "out": "1,045", "back": ["× 6"]}]],
+    ["Multiply each part of 1,045 by 6. How big is each part?", [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["?", "?", "?"]]}]],
+    ["1,000 × 6 = 6,000. 40 × 6 = 240. 5 × 6 = 30.", [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}]],
+    ["So add the 3 parts. Write Amir's number in the last row.", [{"k": "own", "marks": [["path", "M8,112 L320,112 L320,164 L8,164 Z", "y"]], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the tens digit of 9,306 ÷ 3, and the answer.",
+  "steps": [
+   "Thousands: 9 ÷ 3 = 3. Hundreds: 3 ÷ 3 = 1.",
+   "Tens: there are no tens to share.",
+   "Every place needs a digit, and the ones are 6 ÷ 3 = 2.",
+   "So 0 ÷ 3 = 0. Write 0 in the tens place. 9,306 ÷ 3 = 3,102."
+  ],
+  "why": "Every place needs a digit. Without the 0 the answer would be 312.",
+  "say": [
+   "0 tens shared by 3 is 0.",
+   "Write 0 in the tens place."
+  ],
+  "answer": "In the tens place I write 0. 9,306 ÷ 3 = 3,102.",
+  "pic": {
+   "fp": "1ipeqb4",
+   "make": [
+    ["Make 9,306 with counters. Look at the tens column. It is empty.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 3, "O": 6}]}],
+    ["Share the thousands into 3 rows. Then share the hundreds into 3 rows.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1}, {"Th": 3, "H": 1}, {"Th": 3, "H": 1}]}],
+    ["Now share the tens. How many tens are in each row?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1}, {"Th": 3, "H": 1}, {"Th": 3, "H": 1}], "hl": ["T"]}]
+   ],
+   "see": [
+    ["Look at 9,306 ÷ 3. Find the tens digit of 9,306.", {"k": "own", "marks": [["ring", 162, 86, 48, 48]]}],
+    ["Divide the thousands: 9 ÷ 3 = 3. Divide the hundreds: 3 ÷ 3 = 1. Write them on top.", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30]]}],
+    ["Now the tens. There are 0 tens to share into 3 parts. How many tens are in each part?", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30], ["t", 186, 58, "?", "b", 30], ["ring", 162, 86, 48, 48]]}],
+    ["So write a digit in the tens place. Do not leave it empty. Then divide the 6 ones.", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30], ["t", 186, 58, "?", "b", 30], ["t", 238, 58, "?", "b", 30]]}]
    ]
   }
  }

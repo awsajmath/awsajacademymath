@@ -61,5 +61,553 @@
    "476 + 358 = 834."
   ],
   "answer": "476 + 358 = 834."
+ },
+ "pre-0": {
+  "goal": "We find: 23 hundredths as a fraction.",
+  "steps": [
+   "Hundredths means 100 equal parts in 1 whole. This is the denominator.",
+   "We have 23 of these parts. This is the numerator.",
+   "So 23 hundredths = 23/100."
+  ],
+  "why": "The bottom number tells the size of the parts. The top number tells how many.",
+  "say": [
+   "The whole has 100 parts.",
+   "We have 23 parts.",
+   "23 over 100."
+  ],
+  "answer": "23 hundredths is 23/100.",
+  "pic": {
+   "fp": "f0abgq",
+   "see": [
+    ["Look at the denominator: 100. 1 whole has 100 equal parts. 1 part is 1 hundredth.", {"k": "own", "marks": [["ring", 10, 68, 86, 44]]}],
+    ["Shade 23 parts: 2 columns of 10 and 3 more.", {"k": "sq100", "n": 23, "names": ["23 hundredths"]}],
+    ["So write the shaded parts over all the parts.", [{"k": "sq100", "n": 23}, {"k": "eq", "rows": ["23 hundredths = ?/?"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many hundredths are the same as 1/10.",
+  "steps": [
+   "1 tenth is 1 column of the square.",
+   "Each small square is 1 hundredth. Count the small squares in the column.",
+   "So the column has 10 hundredths. 1/10 = 10/100."
+  ],
+  "why": "1 tenth and 10 hundredths cover the same part of the whole.",
+  "say": [
+   "1 tenth is 1 column.",
+   "1 column has 10 squares.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "1/10 = 10/100.",
+  "pic": {
+   "fp": "hx9jy2",
+   "see": [
+    ["Read it. We need to know how many hundredths make 1/10.", {"k": "own"}],
+    ["The square is 1 whole. Shade 1 of the 10 columns: 1/10. Each small square is 1 hundredth.", {"k": "sq100", "n": 10, "names": ["1/10"]}],
+    ["So count the shaded small squares. Write the numerator.", [{"k": "sq100", "n": 10}, {"k": "eq", "rows": ["1/10 = ?/100"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 3/10 + 4/10.",
+  "steps": [
+   "Both fractions are tenths. The parts are the same size.",
+   "Add only the numerators.",
+   "So 3/10 + 4/10 = 7/10."
+  ],
+  "why": "The size of the parts stays the same, so the denominator stays 10.",
+  "say": [
+   "The parts are tenths.",
+   "3 and 4 make 7.",
+   "It is 7 tenths."
+  ],
+  "answer": "3/10 + 4/10 = 7/10.",
+  "pic": {
+   "fp": "zvuwbi",
+   "see": [
+    ["Read the sum. The 2 denominators are 10. All the parts are tenths.", {"k": "own"}],
+    ["Draw 3/10. Draw 4/10 under it. All the parts are tenths.", {"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"]]}],
+    ["So put all the colored tenths in 1 bar. Write the numerator.", [{"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"], [0, 10, "?"]]}, {"k": "eq", "rows": ["3/10 + 4/10 = ?/10"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: 3/10 + 4/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 3/10 = 30/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 30/100 + 4/100 = 34/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "3 tenths are 30 hundredths.",
+   "30 and 4 make 34.",
+   "It is 34 hundredths."
+  ],
+  "answer": "3/10 + 4/100 = 30/100 + 4/100 = 34/100.",
+  "pic": {
+   "fp": "17cih0t",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 3 rods: 3 tenths. Count the small squares on them by tens. 3 × 10 = ?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "? hundredths"}]]}],
+    ["3 × 10 = 30. 3 tenths are 30 hundredths.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 hundredths"}]]}],
+    ["Take 4 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30 hundredths"}], ["b10", 0, 0, 4, {"lab": "4 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. 1 column is 1 tenth. Blue is 3 columns: 3/10.", {"k": "own", "marks": [["path", "M55 4 H127 V244 H55 Z", "r"]]}],
+    ["1 column has 10 small squares. 3 columns have 3 × 10 = ?", {"k": "own", "marks": [["path", "M55 4 H127 V244 H55 Z", "r"], ["t", 446, 119, "?", "b", 30]]}],
+    ["3 × 10 = 30. 3 columns have 30 small squares. Write 30.", {"k": "own", "marks": [["path", "M55 4 H127 V244 H55 Z", "r"], ["t", 446, 119, "30", "b", 30]]}],
+    ["Orange is 4 small squares: 4/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 127, 4, 24, 96], ["t", 446, 119, "30", "b", 30]]}],
+    ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "30", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 6/10 + 25/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 6/10 = 60/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 60/100 + 25/100 = 85/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "6 tenths are 60 hundredths.",
+   "60 and 25 make 85.",
+   "It is 85 hundredths."
+  ],
+  "answer": "6/10 + 25/100 = 60/100 + 25/100 = 85/100.",
+  "pic": {
+   "fp": "1seulzs",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 6 rods: 6 tenths. Count the small squares on them by tens. 6 × 10 = ?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "? hundredths"}]]}],
+    ["6 × 10 = 60. 6 tenths are 60 hundredths.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60 hundredths"}]]}],
+    ["Take 25 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60 hundredths"}], ["b10", 0, 0, 25, {"lab": "25 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["The square is 1 whole. 1 column is 1 tenth. Shade 6 columns for 6/10.", {"k": "sq100", "n": 60, "names": ["6/10"]}],
+    ["1 column has 10 small squares. 6 columns have 6 × 10 = ?", {"k": "sq100", "n": 60, "names": ["6/10 = ?/100"]}],
+    ["6 × 10 = 60. 6 columns have 60 small squares.", {"k": "sq100", "n": 60, "names": ["6/10 = 60/100"]}],
+    ["Shade 25 small squares on a new big square for 25/100.", {"k": "sq100", "n": [60, 25], "names": ["60/100", "25/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [60, 25], "names": ["60/100", "25/100"]}, {"k": "eq", "rows": ["60/100 + 25/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 4/100 + 7/10.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 7/10 = 70/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 4/100 + 70/100 = 74/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "7 tenths are 70 hundredths.",
+   "4 and 70 make 74.",
+   "It is 74 hundredths."
+  ],
+  "answer": "4/100 + 7/10 = 4/100 + 70/100 = 74/100.",
+  "pic": {
+   "fp": "1spc68h",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 7 rods: 7 tenths. Count the small squares on them by tens. 7 × 10 = ?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "? hundredths"}]]}],
+    ["7 × 10 = 70. 7 tenths are 70 hundredths.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70 hundredths"}]]}],
+    ["Take 4 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70 hundredths"}], ["b10", 0, 0, 4, {"lab": "4 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["Find the tenths in the sum: 7/10. Shade 7 columns.", {"k": "sq100", "n": 70, "names": ["7/10"]}],
+    ["1 column has 10 small squares. 7 columns have 7 × 10 = ?", {"k": "sq100", "n": 70, "names": ["7/10 = ?/100"]}],
+    ["7 × 10 = 70. 7 columns have 70 small squares.", {"k": "sq100", "n": 70, "names": ["7/10 = 70/100"]}],
+    ["Shade 4 small squares on a new big square for 4/100. The order does not change the total.", {"k": "sq100", "n": [70, 4], "names": ["70/100", "4/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [70, 4], "names": ["70/100", "4/100"]}, {"k": "eq", "rows": ["4/100 + 70/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 2/10 + 5/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 2/10 = 20/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 20/100 + 5/100 = 25/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "2 tenths are 20 hundredths.",
+   "20 and 5 make 25.",
+   "It is 25 hundredths."
+  ],
+  "answer": "2/10 + 5/100 = 20/100 + 5/100 = 25/100.",
+  "pic": {
+   "fp": "lzmlot",
+   "make": [
+    ["Take 2 tenths. Take 5 hundredths. Tenths and hundredths are not the same size.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 2}, {"h": 5}]}],
+    ["Exchange each tenth for 10 hundredths. 2 × 10 = ?", [{"k": "pv", "cols": "O . t h", "cnt": [{"t": 2}, {"h": 5}]}, {"k": "eq", "rows": ["2/10 = ?/100"]}]],
+    ["2 × 10 = 20. 2 tenths are 20 hundredths. The value is the same.", [{"k": "pv", "cols": "O . t h", "cnt": [{"h": 20}, {"h": 5}], "add": {"h": 20}}, {"k": "eq", "rows": ["2/10 = 20/100"]}]],
+    ["Now both parts are hundredths. Put them together. How many hundredths are there?", "="]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. 1 column is 1 tenth. Blue is 2 columns: 2/10.", {"k": "own", "marks": [["path", "M55 4 H103 V244 H55 Z", "r"]]}],
+    ["1 column has 10 small squares. 2 columns have 2 × 10 = ?", {"k": "own", "marks": [["path", "M55 4 H103 V244 H55 Z", "r"], ["t", 446, 119, "?", "b", 30]]}],
+    ["2 × 10 = 20. 2 columns have 20 small squares. Write 20.", {"k": "own", "marks": [["path", "M55 4 H103 V244 H55 Z", "r"], ["t", 446, 119, "20", "b", 30]]}],
+    ["Orange is 5 small squares: 5/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 103, 4, 24, 120], ["t", 446, 119, "20", "b", 30]]}],
+    ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "20", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 5/10 + 32/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 5/10 = 50/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 50/100 + 32/100 = 82/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "5 tenths are 50 hundredths.",
+   "50 and 32 make 82.",
+   "It is 82 hundredths."
+  ],
+  "answer": "5/10 + 32/100 = 50/100 + 32/100 = 82/100.",
+  "pic": {
+   "fp": "1xwp4ir",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 5 rods: 5 tenths. Count the small squares on them by tens. 5 × 10 = ?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "? hundredths"}]]}],
+    ["5 × 10 = 50. 5 tenths are 50 hundredths.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 hundredths"}]]}],
+    ["Take 32 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50 hundredths"}], ["b10", 0, 0, 32, {"lab": "32 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["The square is 1 whole. Shade 5 columns for 5/10. This is half of the square.", {"k": "sq100", "n": 50, "names": ["5/10"]}],
+    ["1 column has 10 small squares. 5 columns have 5 × 10 = ?", {"k": "sq100", "n": 50, "names": ["5/10 = ?/100"]}],
+    ["5 × 10 = 50. 5 columns have 50 small squares.", {"k": "sq100", "n": 50, "names": ["5/10 = 50/100"]}],
+    ["Shade 32 small squares on a new big square for 32/100.", {"k": "sq100", "n": [50, 32], "names": ["50/100", "32/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [50, 32], "names": ["50/100", "32/100"]}, {"k": "eq", "rows": ["50/100 + 32/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 9/100 + 1/10.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 1/10 = 10/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 9/100 + 10/100 = 19/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "9 and 10 make 19.",
+   "It is 19 hundredths."
+  ],
+  "answer": "9/100 + 1/10 = 9/100 + 10/100 = 19/100.",
+  "pic": {
+   "fp": "tfn4ka",
+   "make": [
+    ["Take 1 tenth. Take 9 hundredths. Tenths and hundredths are not the same size.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 9}]}],
+    ["Exchange the tenth for 10 hundredths. The value is the same.", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 10}, {"h": 9}], "add": {"h": 10}}],
+    ["Now both parts are hundredths. Put them together. How many hundredths are there?", "="]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["Find the tenth in the sum: 1/10. Shade 1 column.", {"k": "sq100", "n": 10, "names": ["1/10"]}],
+    ["Count the small squares in the column: 10. 1/10 is the same as 10/100.", {"k": "sq100", "n": 10, "names": ["1/10 = 10/100"]}],
+    ["Shade 9 small squares on a new big square for 9/100.", {"k": "sq100", "n": [10, 9], "names": ["10/100", "9/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [10, 9], "names": ["10/100", "9/100"]}, {"k": "eq", "rows": ["9/100 + 10/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Reem right?",
+  "steps": [
+   "Reem adds the denominators: 10 + 100 = 110. No whole here has 110 parts.",
+   "Exchange 3 tenths for 30 hundredths: 3/10 = 30/100.",
+   "7/110 is less than 3/10. The total must be more than 3/10.",
+   "So circle No. 30/100 + 4/100 = 34/100."
+  ],
+  "why": "The denominator tells the size of the parts. We make the parts the same size. We do not add denominators.",
+  "say": [
+   "3 tenths are 30 hundredths.",
+   "30 and 4 make 34.",
+   "It is 34 hundredths."
+  ],
+  "answer": "No, Reem is not right. 3/10 + 4/100 = 30/100 + 4/100 = 34/100.",
+  "pic": {
+   "fp": "1ouvcmy",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 3 rods: 3 tenths. Count the small squares on them by tens. 3 × 10 = ?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "? hundredths"}]]}],
+    ["3 × 10 = 30. 3 tenths are 30 hundredths.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 hundredths"}]]}],
+    ["Take 4 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30 hundredths"}], ["b10", 0, 0, 4, {"lab": "4 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. 1 column is 1 tenth. Blue is 3 columns: 3/10.", {"k": "own", "marks": [["path", "M4 4 H82 V264 H4 Z", "r"]]}],
+    ["1 column has 10 small squares. 3 columns have 3 × 10 = ?", [{"k": "own", "marks": [["path", "M4 4 H82 V264 H4 Z", "r"]]}, {"k": "eq", "rows": ["3/10 = ?/100"]}]],
+    ["3 × 10 = 30. 3 columns have 30 small squares.", [{"k": "own", "marks": [["path", "M4 4 H82 V264 H4 Z", "r"]]}, {"k": "eq", "rows": ["3/10 = 30/100"]}]],
+    ["Orange is 4 small squares: 4/100. The whole still has 100 parts, not 110.", {"k": "own", "marks": [["ring", 82, 4, 26, 104]]}],
+    ["Draw the 2 shaded parts in 1 bar. Draw Reem's answer, 7/110, under it.", [{"k": "own", "h": 160}, {"k": "bar", "rows": [{"parts": [[30, "3/10", "b"], [4, "", "o"], [66, "", "w"]], "top": "1 whole", "under": [[1, 1, "4/100"]]}, {"parts": [[6.363636363636363, "", "p"], [93.63636363636364, "", "w"]], "under": [[0, 0, "7/110"]]}]}]],
+    ["So compare the 2 bars. Are they the same? Circle Yes or No.", [{"k": "bar", "rows": [{"parts": [[30, "3/10", "b"], [4, "", "o"], [66, "", "w"]], "top": "1 whole", "under": [[1, 1, "4/100"]]}, {"parts": [[6.363636363636363, "", "p"], [93.63636363636364, "", "w"]], "under": [[0, 0, "7/110"]]}]}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 1/10 + 6/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 1/10 = 10/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 10/100 + 6/100 = 16/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "10 and 6 make 16.",
+   "It is 16 hundredths."
+  ],
+  "answer": "1/10 + 6/100 = 10/100 + 6/100 = 16/100.",
+  "pic": {
+   "fp": "mqqct",
+   "make": [
+    ["Take 1 tenth. Take 6 hundredths. Tenths and hundredths are not the same size.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 6}]}],
+    ["Exchange the tenth for 10 hundredths. The value is the same.", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 10}, {"h": 6}], "add": {"h": 10}}],
+    ["Now both parts are hundredths. Put them together. How many hundredths are there?", "="]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. 1 column is 1 tenth. Blue is 1 column: 1/10.", {"k": "own", "marks": [["path", "M55 4 H79 V244 H55 Z", "r"]]}],
+    ["The blue column has 10 small squares. 1/10 is the same as 10/100. Write 10.", {"k": "own", "marks": [["path", "M55 4 H79 V244 H55 Z", "r"], ["t", 446, 119, "10", "b", 30]]}],
+    ["Orange is 6 small squares: 6/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 79, 4, 24, 144], ["t", 446, 119, "10", "b", 30]]}],
+    ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "10", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 8/10 + 11/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 8/10 = 80/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 80/100 + 11/100 = 91/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "8 tenths are 80 hundredths.",
+   "80 and 11 make 91.",
+   "It is 91 hundredths."
+  ],
+  "answer": "8/10 + 11/100 = 80/100 + 11/100 = 91/100.",
+  "pic": {
+   "fp": "1hfnapl",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 8 rods: 8 tenths. Count the small squares on them by tens. 8 × 10 = ?", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "? hundredths"}]]}],
+    ["8 × 10 = 80. 8 tenths are 80 hundredths.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80 hundredths"}]]}],
+    ["Take 11 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80 hundredths"}], ["b10", 0, 0, 11, {"lab": "11 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["The square is 1 whole. 1 column is 1 tenth. Shade 8 columns for 8/10.", {"k": "sq100", "n": 80, "names": ["8/10"]}],
+    ["1 column has 10 small squares. 8 columns have 8 × 10 = ?", {"k": "sq100", "n": 80, "names": ["8/10 = ?/100"]}],
+    ["8 × 10 = 80. 8 columns have 80 small squares.", {"k": "sq100", "n": 80, "names": ["8/10 = 80/100"]}],
+    ["Shade 11 small squares on a new big square for 11/100.", {"k": "sq100", "n": [80, 11], "names": ["80/100", "11/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [80, 11], "names": ["80/100", "11/100"]}, {"k": "eq", "rows": ["80/100 + 11/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 3/10 + 2/10 + 7/100.",
+  "steps": [
+   "Add the tenths first: 3/10 + 2/10 = 5/10.",
+   "Exchange the tenths for hundredths: 5/10 = 50/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 50/100 + 7/100 = 57/100."
+  ],
+  "why": "Tenths go with tenths first. Then we make all the parts hundredths.",
+  "say": [
+   "3 and 2 make 5 tenths.",
+   "5 tenths are 50 hundredths.",
+   "50 and 7 make 57."
+  ],
+  "answer": "3/10 + 2/10 + 7/100 = 5/10 + 7/100 = 50/100 + 7/100 = 57/100.",
+  "pic": {
+   "fp": "vquxn9",
+   "make": [
+    ["Take 3 rods: 3 tenths. Take 2 rods more: 2 tenths. 3 + 2 = ?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tenths"}], ["b10", 0, 2, 0, {"lab": "2 tenths"}]]]}],
+    ["3 + 2 = 5 tenths. Count the small squares on them by tens. 5 × 10 = ?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "? hundredths"}]]}],
+    ["5 × 10 = 50. 5 tenths are 50 hundredths.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 hundredths"}]]}],
+    ["Take 7 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50 hundredths"}], ["b10", 0, 0, 7, {"lab": "7 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. 2 fractions are tenths. 1 fraction is hundredths.", {"k": "own"}],
+    ["Shade 3 columns for 3/10. Shade 2 more for 2/10. How many tenths?", {"k": "sq100", "n": 30, "n2": 20, "names": ["3/10 + 2/10 = ?/10"]}],
+    ["3 + 2 = 5. There are 5 tenths: 5/10.", {"k": "sq100", "n": 30, "n2": 20, "names": ["3/10 + 2/10 = 5/10"]}],
+    ["1 column has 10 small squares. 5 columns have 5 × 10 = ?", {"k": "sq100", "n": 50, "names": ["5/10 = ?/100"]}],
+    ["5 × 10 = 50. 5 columns have 50 small squares.", {"k": "sq100", "n": 50, "names": ["5/10 = 50/100"]}],
+    ["Shade 7 small squares on a new big square for 7/100.", {"k": "sq100", "n": [50, 7], "names": ["50/100", "7/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [50, 7], "names": ["50/100", "7/100"]}, {"k": "eq", "rows": ["50/100 + 7/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 4/10 + 3/100.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 4/10 = 40/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 40/100 + 3/100 = 43/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "4 tenths are 40 hundredths.",
+   "40 and 3 make 43.",
+   "It is 43 hundredths."
+  ],
+  "answer": "4/10 + 3/100 = 40/100 + 3/100 = 43/100.",
+  "pic": {
+   "fp": "1specct",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 4 rods: 4 tenths. Count the small squares on them by tens. 4 × 10 = ?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "? hundredths"}]]}],
+    ["4 × 10 = 40. 4 tenths are 40 hundredths.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40 hundredths"}]]}],
+    ["Take 3 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40 hundredths"}], ["b10", 0, 0, 3, {"lab": "3 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["The square is 1 whole. 1 column is 1 tenth. Shade 4 columns for 4/10.", {"k": "sq100", "n": 40, "names": ["4/10"]}],
+    ["1 column has 10 small squares. 4 columns have 4 × 10 = ?", {"k": "sq100", "n": 40, "names": ["4/10 = ?/100"]}],
+    ["4 × 10 = 40. 4 columns have 40 small squares.", {"k": "sq100", "n": 40, "names": ["4/10 = 40/100"]}],
+    ["Shade 3 small squares on a new big square for 3/100.", {"k": "sq100", "n": [40, 3], "names": ["40/100", "3/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [40, 3], "names": ["40/100", "3/100"]}, {"k": "eq", "rows": ["40/100 + 3/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many hundredths are the same as 7/10.",
+  "steps": [
+   "1 tenth is 1 column. It has 10 small squares.",
+   "7 tenths are 7 columns of 10 small squares.",
+   "So 7 × 10 = 70. 7/10 = 70/100."
+  ],
+  "why": "Each tenth is 10 hundredths. The shaded part stays the same size.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "7 tenths are 70 hundredths."
+  ],
+  "answer": "7/10 = 70/100, 7 tenths = 70 hundredths.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["A rod is 1 tenth. A small cube is 1 hundredth. Exchange 1 rod for 10 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 10, {"lab": "10 hundredths"}]]]}],
+    ["Take 7 rods: 7 tenths.", {"k": "gk", "p": [["b10", 0, 7, 0]]}],
+    ["Each rod is 10 hundredths. Count by tens along the 7 rods.", "="]
+   ],
+   "see": [
+    ["Look at the big square. It is 1 whole. 7 of the 10 columns are blue: 7/10.", {"k": "own", "marks": [["path", "M4 4 H158 V224 H4 Z", "r"]]}],
+    ["Look at 1 column. It has 10 small squares. Each small square is 1 hundredth.", {"k": "own", "marks": [["ring", 4, 4, 22, 220]]}],
+    ["So find how many small squares are in 7 columns. Write the number.", {"k": "own", "marks": [["path", "M4 4 H158 V224 H4 Z", "r"], ["ring", 392, 2, 62, 56]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 15/100 + 6/10.",
+  "steps": [
+   "The parts are not the same size: tenths and hundredths.",
+   "Exchange tenths for hundredths: 6/10 = 60/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 15/100 + 60/100 = 75/100."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "6 tenths are 60 hundredths.",
+   "15 and 60 make 75.",
+   "It is 75 hundredths."
+  ],
+  "answer": "15/100 + 6/10 = 15/100 + 60/100 = 75/100.",
+  "pic": {
+   "fp": "zs2c2v",
+   "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 6 rods: 6 tenths. Count the small squares on them by tens. 6 × 10 = ?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "? hundredths"}]]}],
+    ["6 × 10 = 60. 6 tenths are 60 hundredths.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60 hundredths"}]]}],
+    ["Take 15 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60 hundredths"}], ["b10", 0, 0, 15, {"lab": "15 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the sum. One fraction is tenths. The other one is hundredths.", {"k": "own"}],
+    ["Find the tenths in the sum: 6/10. Shade 6 columns.", {"k": "sq100", "n": 60, "names": ["6/10"]}],
+    ["1 column has 10 small squares. 6 columns have 6 × 10 = ?", {"k": "sq100", "n": 60, "names": ["6/10 = ?/100"]}],
+    ["6 × 10 = 60. 6 columns have 60 small squares.", {"k": "sq100", "n": 60, "names": ["6/10 = 60/100"]}],
+    ["Shade 15 small squares on a new big square for 15/100.", {"k": "sq100", "n": [60, 15], "names": ["60/100", "15/100"]}],
+    ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [60, 15], "names": ["60/100", "15/100"]}, {"k": "eq", "rows": ["15/100 + 60/100 = ?/100"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the missing number of hundredths.",
+  "steps": [
+   "Exchange the tenths for hundredths: 3/10 = 30/100.",
+   "The total is 52/100. Now 30 + ? = 52.",
+   "So 52 − 30 = 22. The missing fraction is 22/100."
+  ],
+  "why": "When both parts are hundredths, we can find the missing part. We take the known part from the total.",
+  "say": [
+   "3 tenths are 30 hundredths.",
+   "30 and 22 make 52.",
+   "22 hundredths are missing."
+  ],
+  "answer": "The missing number is 22: 3/10 + 22/100 = 52/100.",
+  "pic": {
+   "fp": "9ziem3",
+   "make": [
+    ["Take 3 rods: 3 tenths. Count the small squares on them: 10, 20, 30.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
+    ["Make the total under it: 52 hundredths. Take 5 rods and 2 small cubes.", {"k": "gk", "p": [["col", ["b10", 0, 3, 0], ["b10", 0, 5, 2]]]}],
+    ["Compare the 2 rows. What must you add to the 3 rods to make 52?", "="]
+   ],
+   "see": [
+    ["Read it. The first fraction is tenths. The missing one is hundredths.", {"k": "own"}],
+    ["Shade 3 columns for 3/10. That is 30 small squares: 30/100.", {"k": "sq100", "n": 30, "names": ["3/10 = 30/100"]}],
+    ["The total is 52/100. Shade 52 small squares on a new big square.", {"k": "sq100", "n": [30, 52], "names": ["3/10 = 30/100", "total: 52/100"]}],
+    ["So find how many more small squares the total has. Write the missing number.", [{"k": "sq100", "n": [30, 52], "names": ["3/10 = 30/100", "total: 52/100"]}, {"k": "eq", "rows": ["30/100 + ?/100 = 52/100"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how much of the book Mona reads in all.",
+  "steps": [
+   "Monday and Tuesday are the 2 parts. Add them: 4/10 + 35/100.",
+   "Exchange tenths for hundredths: 4/10 = 40/100.",
+   "Now both are hundredths. Add only the numerators.",
+   "So 40/100 + 35/100 = 75/100. Mona reads 75/100 of the book."
+  ],
+  "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
+  "say": [
+   "4 tenths are 40 hundredths.",
+   "40 and 35 make 75.",
+   "It is 75 hundredths of the book."
+  ],
+  "answer": "Mona reads 40/100 + 35/100 = 75/100 of the book.",
+  "pic": {
+   "fp": "rdp88i",
+   "make": [
+    ["The flat is the whole book. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "the book"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Monday: take 4 rods. Count the small squares on them by tens. 4 × 10 = ?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "? hundredths"}]]}],
+    ["4 × 10 = 40. 4 tenths are 40 hundredths.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40 hundredths"}]]}],
+    ["Tuesday: take 35 small cubes. Both parts are hundredths now. How many hundredths in all?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40 hundredths"}], ["b10", 0, 0, 35, {"lab": "35 hundredths"}]]]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to 4/10 for Monday and 35/100 for Tuesday.", {"k": "own"}],
+    ["The square is the whole book. Shade 4 columns for Monday: 4/10.", {"k": "sq100", "n": 40, "names": ["4/10"]}],
+    ["1 column has 10 small squares. 4 columns have 4 × 10 = ?", {"k": "sq100", "n": 40, "names": ["4/10 = ?/100"]}],
+    ["4 × 10 = 40. 4 columns have 40 small squares.", {"k": "sq100", "n": 40, "names": ["4/10 = 40/100"]}],
+    ["Shade 35 small squares on a new big square for Tuesday: 35/100.", {"k": "sq100", "n": [40, 35], "names": ["40/100", "35/100"]}],
+    ["So put both parts on 1 big square. Write how much of the book Mona reads.", [{"k": "sq100", "n": [40, 35], "names": ["40/100", "35/100"]}, {"k": "eq", "rows": ["40/100 + 35/100 = ?/100"]}]]
+   ]
+  }
  }
 }

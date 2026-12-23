@@ -302,5 +302,151 @@
    "Equivalent means same value."
   ],
   "answer": "Equivalent means the same value."
+ },
+ "pre-0": {
+  "goal": "We find: the missing fractions on the line in fifths.",
+  "steps": [
+   "5 equal jumps make 1 whole. Each jump is 1/5.",
+   "The first box is 2 jumps from 0.",
+   "The second box is 4 jumps from 0.",
+   "So the missing fractions are 2/5 and 4/5."
+  ],
+  "why": "We count the jumps from 0. Each jump is 1 fifth.",
+  "say": [
+   "Each jump is 1 fifth.",
+   "The first box is 2 fifths.",
+   "The second box is 4 fifths."
+  ],
+  "answer": "The missing fractions are 2/5 and 4/5.",
+  "pic": {
+   "fp": "109zcts",
+   "see": [
+    ["Look at the line from 0 to 1. 5 equal jumps make 1 whole. 1 jump is 1/5.", {"k": "own", "marks": [["path", "M30,4 Q52.0,-28 74,4", "o"], ["path", "M74,4 Q96.0,-28 118,4", "o"], ["path", "M118,4 Q140.0,-28 162,4", "o"], ["path", "M162,4 Q184.0,-28 206,4", "o"], ["path", "M206,4 Q228.0,-28 250,4", "o"]], "crop": [0, -34, 280, 152]}],
+    ["Start at 0. Jump to 1/5. Jump 1 more fifth. How many fifths is it now?", {"k": "own", "marks": [["path", "M30,4 Q52.0,-28 74,4", "o"], ["path", "M74,4 Q96.0,-28 118,4", "r"], ["ring", 89, 39, 58, 68]], "crop": [0, -34, 280, 152]}],
+    ["So count the fifths from 0 to each empty box. Write the 2 fractions.", {"k": "own", "marks": [["ring", 89, 39, 58, 68], ["ring", 177, 39, 58, 68]], "crop": [0, -34, 280, 152]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the divisions between whole numbers, and 1 3/4 in these divisions.",
+  "steps": [
+   "Count the equal jumps from 1 to 2 on the bottom line.",
+   "The number of equal jumps tells the name of the parts.",
+   "1 fourth is as long as 3 small jumps. 3 fourths are 3 × 3 small jumps.",
+   "So there are 12 equal divisions. It counts in twelfths. 1 3/4 = 1 9/12."
+  ],
+  "why": "The 2 fractions are at the same point on the lines. They are equal.",
+  "say": [
+   "12 equal divisions are twelfths.",
+   "1 fourth is 3 twelfths.",
+   "3 fourths is 9 twelfths."
+  ],
+  "answer": "There are 12 equal divisions, so it counts in twelfths. 1 3/4 = 1 9/12.",
+  "pic": {
+   "fp": "1htm8wm",
+   "make": [
+    ["Take 1 whole strip. Fold the next strip into 4 parts. Color 3 parts. This is 1 3/4.", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "", "w"]]}]}],
+    ["Put twelfth pieces under it. 3 twelfths are as long as 1 fourth.", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "", "w"]]}, {"parts": [[12, "1 whole", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [9, "", "w"]]}]}],
+    ["Put down more twelfth pieces until the 2 rows match. How many twelfths do you need?", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "1/4", "o"], [3, "", "w"]]}, {"parts": [[12, "1 whole", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [6, "?", "w", "d"], [3, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the red box. The top line shows 1 3/4. The bottom line has more marks.", {"k": "own"}],
+    ["Look at the bottom line from 1 to 2. Count the equal jumps.", {"k": "own", "marks": [["path", "M36,170 Q46.0,184 56,170", "o"], ["path", "M56,170 Q66.0,184 76,170", "o"], ["path", "M76,170 Q86.0,184 96,170", "o"], ["path", "M96,170 Q106.0,184 116,170", "o"], ["path", "M116,170 Q126.0,184 136,170", "o"], ["path", "M136,170 Q146.0,184 156,170", "o"], ["path", "M156,170 Q166.0,184 176,170", "o"], ["path", "M176,170 Q186.0,184 196,170", "o"], ["path", "M196,170 Q206.0,184 216,170", "o"], ["path", "M216,170 Q226.0,184 236,170", "o"], ["path", "M236,170 Q246.0,184 256,170", "o"], ["path", "M256,170 Q266.0,184 276,170", "o"], ["t", 156, 206, "? jumps", "o", 22]]}],
+    ["1 fourth on the top line is as long as 3 small jumps on the bottom line.", {"k": "own", "marks": [["path", "M36,100 Q66.0,72 96,100", "o"], ["path", "M36,170 Q46.0,184 56,170", "g"], ["path", "M56,170 Q66.0,184 76,170", "g"], ["path", "M76,170 Q86.0,184 96,170", "g"], ["line", 96, 96, 96, 166, "r"]]}],
+    ["So write how many equal divisions and their name. Then count from 1 to the red box.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction equal to 1/4.",
+  "steps": [
+   "Find 1/4 on the top line. Go straight down.",
+   "The bottom line is in eighths. Each jump is 1/8.",
+   "Count the eighths from 0 to this point: 1, 2.",
+   "So 1/4 = 2/8. Circle 2/8."
+  ],
+  "why": "Equal fractions are at the same point when the lines are the same length.",
+  "say": [
+   "Find 1 fourth. Go straight down.",
+   "Count 2 eighths.",
+   "1 fourth equals 2 eighths."
+  ],
+  "answer": "1/4 = 2/8.",
+  "pic": {
+   "fp": "1dqtuce",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. Color 1 part. This is 1/4.", {"k": "bar", "rows": [{"parts": [[2, "1/4", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Fold a strip of the same length into 8 equal parts. Put it under the first strip.", {"k": "bar", "rows": [{"parts": [[2, "1/4", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 eighth. Is it as long as 1/4? Color more eighths until they match.", {"k": "bar", "rows": [{"parts": [[2, "1/4", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"parts": [[1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. They are the same length. Both go from 0 to 1.", {"k": "own"}],
+    ["Find 1/4 on the top line.", {"k": "own", "marks": [["ring", 145, 24, 42, 60]]}],
+    ["Go straight down to the bottom line.", {"k": "own", "marks": [["ring", 145, 24, 42, 60], ["arrow", 166, 92, 166, 134, "r"]]}],
+    ["Now count in eighths from 0. The first jump is 1/8. Go on to the arrow.", {"k": "own", "marks": [["arrow", 166, 92, 166, 134, "r"], ["path", "M36,164 Q68.5,188 101,164", "g"], ["t", 68, 196, "1/8", "g", 22]]}],
+    ["So circle the fraction at the arrow.", [{"k": "own", "marks": [["arrow", 166, 92, 166, 134, "r"]], "h": 230}, {"k": "cards", "items": ["1/8", "2/8", "3/8", "4/8"], "w": 4}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amna right that 2/3 is equivalent to 3/4?",
+  "steps": [
+   "Look at the 2 lines. One line is longer.",
+   "0 and 1 do not line up. We cannot compare the points.",
+   "On lines of the same length, 2/3 and 3/4 are at different points.",
+   "So no, Amna is not right. The lines are not the same length."
+  ],
+  "why": "We can compare fractions only when the wholes are the same size.",
+  "say": [
+   "The lines are not the same length.",
+   "0 and 1 do not line up.",
+   "The 2 fractions are not equal."
+  ],
+  "answer": "No. The lines are not the same length, and 2/3 is not equal to 3/4.",
+  "pic": {
+   "fp": "176hh6t",
+   "make": [
+    ["Look at 2 paper strips like Amna's. One is long and one is short. Is it fair to compare?", {"k": "bar", "rows": [{"lab": "thirds", "n": [3, 160, "", "w"]}, {"lab": "fourths", "n": [4, 80, "", "w"]}]}],
+    ["Take 2 strips of the same length. Fold one into thirds. Fold one into fourths.", {"k": "bar", "rows": [{"lab": "thirds", "n": [3, 160, "", "w"]}, {"lab": "fourths", "n": [4, 120, "", "w"]}]}],
+    ["Color 2/3 and 3/4. Do the colored parts end at the same place?", {"k": "bar", "rows": [{"lab": "2/3", "parts": [[160, "", "o"], [160, "", "o"], [160, "", "w"]]}, {"lab": "3/4", "parts": [[120, "", "g"], [120, "", "g"], [120, "", "g"], [120, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at 2/3 and 3/4. Amna sees them one under the other.", {"k": "own", "marks": [["ring", 330, 43, 40, 64], ["ring", 330, 155, 40, 64]]}],
+    ["Look at 0 and 1 on each line. Do the 0s line up? Do the 1s line up?", {"k": "own", "marks": [["ring", 12, 47, 36, 37], ["ring", 492, 47, 36, 37], ["ring", 92, 159, 36, 37], ["ring", 412, 159, 36, 37]]}],
+    ["Put both fractions on one line from 0 to 1. Now the whole is the same.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.08333333333333333, "lab": [0, 1], "pts": [[0.6666666666666666, "2/3", "o"], [0.75, "3/4", "g"]]}]],
+    ["So circle Yes or No. Then finish the sentence about the length of the lines.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "The lines are not the [?] length.", 30]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 3 1/3 equivalent to 6 2/6?",
+  "steps": [
+   "1/3 and 2/6 are the same amount. The whole numbers are not the same.",
+   "3 1/3 is just after 3 on the number line.",
+   "6 2/6 is just after 6 on the number line.",
+   "So no. They are at different points. 3 1/3 = 3 2/6."
+  ],
+  "why": "Equivalent numbers are at the same point on the number line.",
+  "say": [
+   "3 and 1 third is after 3.",
+   "6 and 2 sixths is after 6.",
+   "They are different points."
+  ],
+  "answer": "No. 3 1/3 is near 3 and 6 2/6 is near 6. They are different points.",
+  "pic": {
+   "fp": "11iihw2",
+   "make": [
+    ["Make 3 1/3 with paper strips: 3 whole strips and 1 third of a strip.", {"k": "bar", "rows": [{"lab": "3 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "o"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}]}],
+    ["Make 6 2/6 under it: 6 whole strips and 2 sixths of a strip.", {"k": "bar", "rows": [{"lab": "3 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "o"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}, {"lab": "6 2/6", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [0.16666666666666666, "", "g"], [0.16666666666666666, "", "g"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"]]}]}],
+    ["Compare the 2 rows. Is it the same amount?", [{"k": "bar", "rows": [{"lab": "3 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "o"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}, {"lab": "6 2/6", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [0.16666666666666666, "", "g"], [0.16666666666666666, "", "g"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"], [0.16666666666666666, "", "w"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "see": [
+    ["Look at the 2 numbers. First look at the whole numbers, 3 and 6.", {"k": "own", "marks": [["ring", 6, 34, 32, 44], ["ring", 191, 34, 32, 44]]}],
+    ["Look at the fractions. 1/3 and 2/6 are the same amount of 1 whole.", [{"k": "own", "marks": [["ring", 50, 8, 40, 100], ["ring", 235, 8, 40, 100]], "h": 140}, {"k": "frac", "items": [[1, 3, "1/3"], [2, 6, "2/6"]]}]],
+    ["Mark 3 1/3 on a number line. It is just after 3.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 7, "step": 0.3333333333333333, "lab": 1, "pts": [[3.3333333333333335, "3 1/3", "o"]]}]],
+    ["Mark 6 2/6 on the same line. It is just after 6. Is it the same point?", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 7, "step": 0.3333333333333333, "lab": 1, "pts": [[3.3333333333333335, "3 1/3", "o"], [6.333333333333333, "6 2/6", "g"]]}]],
+    ["So circle Yes or No. Use the number line to say why.", [{"k": "line", "lo": 0, "hi": 7, "step": 0.3333333333333333, "lab": 1, "pts": [[3.3333333333333335, "3 1/3", "o"], [6.333333333333333, "6 2/6", "g"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

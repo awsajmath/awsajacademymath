@@ -344,5 +344,156 @@
    "500, 900 and 1,000."
   ],
   "answer": "Mona says 500, 900 and 1,000."
+ },
+ "wedo-1": {
+  "goal": "We decide: which picture shows 100, A or B?",
+  "steps": [
+   "100 is 10 tens.",
+   "B has 9 rods. 9 tens is 90.",
+   "Count the rods in A: 10 rods.",
+   "So A is 10 tens = 100. Circle A."
+  ],
+  "why": "10 tens make 100. 9 tens is one ten too few.",
+  "say": [
+   "10 tens make 100.",
+   "B has only 9 tens.",
+   "A shows 100."
+  ],
+  "answer": "A shows 100. B is 9 tens = 90.",
+  "pic": {
+   "fp": "1n20dlp",
+   "make": [
+    ["Take a hundred flat. It has 100 small squares.", {"k": "sq100", "n": 0, "names": ["100 squares"]}],
+    ["Lay the rods from A on one flat. Lay the rods from B on one flat.", {"k": "sq100", "n": [100, 90], "names": ["A", "B"]}],
+    ["Look at the 2 flats. Which rods cover all the squares?", {"k": "sq100", "n": [100, 90], "names": ["A", "B"]}]
+   ],
+   "see": [
+    ["Look at A and B. Each rod is 1 ten.", {"k": "own"}],
+    ["Count the rods in A in tens. Make 1 jump for each rod.", [{"k": "own", "h": 150, "crop": [0, 0, 164, 95]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}]],
+    ["Count the rods in B in tens. Make 1 jump for each rod.", [{"k": "own", "h": 150, "crop": [0, 95, 164, 95]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"]]}]],
+    ["So circle the letter of the rods that make 100.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many pencils are in 4 boxes.",
+  "steps": [
+   "Each box has 100 pencils.",
+   "There are 4 boxes. That is 4 hundreds.",
+   "Count in 100s: 100, 200, 300, and 100 more.",
+   "So 4 hundreds = 400. There are 400 pencils."
+  ],
+  "why": "Count hundreds like ones: 1 hundred, 2 hundreds, 3 hundreds.",
+  "say": [
+   "There are 4 boxes.",
+   "Count in hundreds.",
+   "There are 4 hundred pencils."
+  ],
+  "answer": "There are 400 pencils.",
+  "pic": {
+   "fp": "pzjt4f",
+   "make": [
+    ["Take 1 hundred flat for 1 box. It is 100 pencils.", {"k": "gk", "p": [["b10", 1, 0, 0]]}],
+    ["Take 1 flat for each box. Put out 4 flats.", {"k": "gk", "p": [["b10", 4, 0, 0]]}],
+    ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 4, 0, 0]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the boxes. Each box has 100 pencils.", {"k": "own"}],
+    ["Look at the picture. Touch each box. Count the boxes.", {"k": "own", "marks": [["t", 43, -14, "1", "r", 26], ["t", 133, -14, "2", "r", 26], ["t", 223, -14, "3", "r", 26], ["t", 313, -14, "4", "r", 26]], "crop": [0, -32, 356, 100]}],
+    ["Make 1 jump of 100 for each box: 4 jumps.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 500, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"]], "ask": [400]}]],
+    ["So write the number where the last jump lands.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 500, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"]], "ask": [400]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many balloons are in 6 bags.",
+  "steps": [
+   "Each bag has 100 balloons.",
+   "There are 6 bags. That is 6 hundreds.",
+   "Count in 100s: 100, 200, 300, 400, 500, and 100 more.",
+   "So 6 hundreds = 600. There are 600 balloons."
+  ],
+  "why": "Count hundreds like ones: 1 hundred, 2 hundreds, 3 hundreds.",
+  "say": [
+   "There are 6 bags.",
+   "Count in hundreds.",
+   "There are 6 hundred balloons."
+  ],
+  "answer": "There are 600 balloons.",
+  "pic": {
+   "fp": "1jd7uzk",
+   "make": [
+    ["Take 1 hundred flat for 1 bag. It is 100 balloons.", {"k": "gk", "p": [["b10", 1, 0, 0]]}],
+    ["Take 1 flat for each bag. Put out 6 flats.", {"k": "gk", "p": [["b10", 6, 0, 0]]}],
+    ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 6, 0, 0]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bags. Each bag has 100 balloons.", {"k": "own"}],
+    ["Look at the picture. Touch each bag. Count the bags.", {"k": "own", "marks": [["t", 16, 16, "1", "r", 15], ["t", 106, 16, "2", "r", 15], ["t", 196, 16, "3", "r", 15], ["t", 16, 88, "4", "r", 15], ["t", 106, 88, "5", "r", 15], ["t", 196, 88, "6", "r", 15]]}],
+    ["Make 1 jump of 100 for each bag: 6 jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 700, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"]], "ask": [600]}]],
+    ["So write the number where the last jump lands.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 700, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"]], "ask": [600]}]]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many counters Aisha has now.",
+  "steps": [
+   "5 bags of 100 is 5 hundreds = 500.",
+   "2 more bags of 100 is 2 hundreds = 200.",
+   "Put them together: 500 + 200.",
+   "So 500 + 200 = 700. Aisha has 700 counters."
+  ],
+  "why": "Add hundreds like ones. 5 + 2 = 7, and 5 hundreds + 2 hundreds = 7 hundreds.",
+  "say": [
+   "5 hundreds and 2 hundreds.",
+   "That is 7 hundreds.",
+   "Aisha has 700 counters."
+  ],
+  "answer": "Aisha has 700 counters now.",
+  "pic": {
+   "fp": "1xo77n7",
+   "make": [
+    ["Take 1 hundred flat for each bag. Put out 5 flats.", {"k": "gk", "p": [["b10", 5, 0, 0]]}],
+    ["Aisha gets 2 more bags. Put out 2 more flats.", {"k": "gk", "p": [["b10", 5, 0, 0, {"a": [2, 0, 0]}]]}],
+    ["Touch each flat. Count all the hundreds.", {"k": "gk", "p": [["b10", 5, 0, 0, {"a": [2, 0, 0]}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to the 5 blue bags. Point to the 2 more bags.", {"k": "own"}],
+    ["Draw a bar for the 5 bags. Each part is 100.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 H445 V67 H1 Z", "r"]]}, {"k": "bar", "rows": [{"parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]], "under": [[0, 4, "5 hundreds"]]}]}]],
+    ["Join 2 more parts of 100. The whole bar is what Aisha has now.", [{"k": "own", "h": 150, "marks": [["path", "M1,83 H175 V149 H1 Z", "r"]]}, {"k": "bar", "rows": [{"parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "o"], [100, "100", "o"]], "top": "?", "under": [[0, 4, "5 hundreds"], [5, 6, "2 hundreds"]]}]}]],
+    ["Start at 500. Make 2 jumps of 100.", [{"k": "own", "h": 150, "marks": [["path", "M1,83 H175 V149 H1 Z", "r"]]}, {"k": "line", "lo": 0, "hi": 800, "step": 100, "jumps": [[500, 600, "100"], [600, 700, "100"]], "ask": [700]}]],
+    ["So write how many counters Aisha has now.", "="]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many more bags Amir needs.",
+  "steps": [
+   "Amir needs 700. Amir has 400.",
+   "Count on in 100s: 500, 600, 700.",
+   "Each 100 is 1 more bag. Count the hundreds.",
+   "So 400 + 300 = 700. Amir needs 3 more bags."
+  ],
+  "why": "The missing part is 3 hundreds. Each bag is 1 hundred.",
+  "say": [
+   "Amir has 4 hundreds.",
+   "Amir needs 7 hundreds.",
+   "3 more bags."
+  ],
+  "answer": "Amir needs 3 more bags.",
+  "pic": {
+   "fp": "s9p6d6",
+   "make": [
+    ["Take 1 hundred flat for each 100 counters. Amir has 400. Put out 4 flats.", {"k": "gk", "p": [["b10", 4, 0, 0]]}],
+    ["Amir needs 700. That is 7 hundreds. Make 7 places and fill 4.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "100", "done": 4}],
+    ["Point to each empty place. Each one needs 1 bag of 100.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "100", "done": 4, "ring": [4, 5, 6]}]
+   ],
+   "see": [
+    ["Read the story two times. Amir has 400 counters: 4 bags of 100. Amir needs 700.", {"k": "own"}],
+    ["Draw a bar for 700. Amir has 400. Find the missing part.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"parts": [[400, "400", "b"], [300, "?", "w"]], "top": "700"}]}]],
+    ["Start at 400. Jump in 100s until you land on 700. Each jump is 1 bag.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 800, "step": 100, "jumps": [[400, 500, "100"], [500, 600, "100"], [600, 700, "100"]], "ring": [400, 700]}]],
+    ["So count the jumps. Write how many more bags Amir needs.", "="]
+   ]
+  }
  }
 }

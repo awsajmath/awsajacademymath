@@ -112,20 +112,36 @@
  "ido-0": {
   "goal": "We find: 2 + 3, 3 + 2, 5 − 2 and 5 − 3.",
   "steps": [
-   "2 red and 3 green make 5 in total.",
+   "The parts are 2 red and 3 green.",
    "Add: 2 + 3 = 5 and 3 + 2 = 5.",
-   "Cover the 2 red: 3 are left. 5 − 2 = 3.",
-   "Cover the 3 green: 2 are left. 5 − 3 = 2.",
-   "So 2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2."
+   "Cover the 2 red. 5 − 2 = 3.",
+   "Cover the 3 green. Count the red.",
+   "So 2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3 and 5 − 3 = 2."
   ],
-  "why": "2 and 3 make 5, so taking away one part leaves the other.",
+  "why": "2 and 3 make 5. Take away one part, and the other part is left.",
   "say": [
    "2 parts make the whole.",
    "2 + 3 = 5.",
    "5 − 2 = 3.",
    "5 − 3 = 2."
   ],
-  "answer": "2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2."
+  "answer": "2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2.",
+  "pic": {
+   "fp": "p53dvp",
+   "make": [
+    ["Put 2 red and 3 green counters in the whole.", {"k": "own", "marks": [["fill", 26, 150, 68, 54, "w"], ["fill", 170, 140, 72, 76, "w"], ["fill", 104, 24, 58, 42, "w"], ["dot", 122, 34, "r"], ["dot", 144, 34, "r"], ["dot", 112, 58, "g"], ["dot", 133, 58, "g"], ["dot", 154, 58, "g"]]}],
+    ["Move them to the parts: 2 red, 3 green.", {"k": "own", "marks": [["fill", 26, 150, 68, 54, "w"], ["fill", 170, 140, 72, 76, "w"], ["fill", 104, 24, 58, 42, "w"], ["dot", 48, 177, "r"], ["dot", 72, 177, "r"], ["dot", 194, 164, "g"], ["dot", 218, 164, "g"], ["dot", 206, 190, "g"]]}],
+    ["Push the parts together. Say 2 + 3. Say 3 + 2.", [{"k": "own", "h": 240, "marks": [["fill", 26, 150, 68, 54, "w"], ["fill", 170, 140, 72, 76, "w"], ["fill", 104, 24, 58, 42, "w"], ["dot", 122, 34, "r"], ["dot", 144, 34, "r"], ["dot", 112, 58, "g"], ["dot", 133, 58, "g"], ["dot", 154, 58, "g"]]}, {"k": "gk", "p": [["row", ["eq", "{r:2} + {g:3}", 34], ["eq", "{g:3} + {r:2}", 34]]]}]],
+    ["Now cover the red part with paper. What is left?", [{"k": "own", "h": 240, "marks": [["fill", 26, 150, 68, 54, "w"], ["fill", 170, 140, 72, 76, "w"], ["fill", 104, 24, 58, 42, "w"], ["dot", 48, 177, "r"], ["dot", 72, 177, "r"], ["dot", 194, 164, "g"], ["dot", 218, 164, "g"], ["dot", 206, 190, "g"], ["fill", 3, 121, 114, 114, "w"], ["path", "M3,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "5 − {r:2} = [?]", 40]]}]]
+   ],
+   "see": [
+    ["Point to the red balloons. Point to the green balloons.", {"k": "own"}],
+    ["Add the parts: 2 + 3. Then switch: 3 + 2.", [{"k": "own", "h": 200, "marks": [["fill", 106.402, 21.820000000000004, 53.196, 48.35999999999999, "w"], ["t", 133, 46, "?", "b", 30]]}, {"k": "gk", "p": [["row", ["eq", "{r:2} + {g:3} = [?]", 34], ["eq", "{g:3} + {r:2} = [?]", 34]]]}]],
+    ["Start with 5. Cover the 2 red. Count what is left.", [{"k": "own", "h": 200, "marks": [["fill", 3, 121, 114, 114, "w"], ["path", "M3,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "5 − {r:2} = [?]", 40]]}]],
+    ["Start with 5. Cover the 3 green. Count what is left.", [{"k": "own", "h": 200, "marks": [["fill", 149, 121, 114, 114, "w"], ["path", "M149,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "5 − {g:3} = [?]", 40]]}]],
+    ["So write the 4 facts.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["eq", "2 + 3 = [?]", 34], ["eq", "5 − 2 = [?]", 34]], ["row", ["eq", "3 + 2 = [?]", 34], ["eq", "5 − 3 = [?]", 34]]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: all 8 facts. The whole is 9. The parts are 5 and 4.",
@@ -146,123 +162,217 @@
   "answer": "The 8 facts are 5 + 4 = 9, 4 + 5 = 9, 9 = 5 + 4, 9 = 4 + 5, 9 − 5 = 4, 9 − 4 = 5, 4 = 9 − 5, 5 = 9 − 4."
  },
  "wedo-0": {
-  "goal": "We find: 3 + 7 = ? and 10 − 3 = ?",
+  "goal": "We find: 3 + 7 and 10 − 3.",
   "steps": [
-   "The whole is at the bottom: 10.",
-   "The parts are 3 and 7.",
+   "The parts are 3 and 7. The whole is at the bottom.",
    "Add the parts: 3 + 7 = 10.",
-   "Take away 3 from 10: 7 are left.",
+   "Start with 10. Take away the part 3.",
    "So 3 + 7 = 10 and 10 − 3 = 7."
   ],
-  "why": "3 and 7 make 10, so 10 take away 3 leaves 7.",
+  "why": "3 and 7 make 10. Take away 3 from 10, and 7 is left.",
   "say": [
    "The whole can be at the bottom.",
    "3 + 7 = 10.",
    "10 − 3 = 7."
   ],
-  "answer": "3 + 7 = 10 and 10 − 3 = 7."
+  "answer": "3 + 7 = 10 and 10 − 3 = 7.",
+  "pic": {
+   "fp": "p7w6da",
+   "make": [
+    ["Take 3 red and 7 blue counters. These are the parts.", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}],
+    ["Push them together. This is the whole.", {"k": "gk", "p": [["tf", 3, 7], ["eq", "{r:3} + {b:7} = [?]", 40]]}],
+    ["Now take the 3 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"x": 3, "per": 11}], ["cu", [[7, "b"]], {"per": 11}]], ["eq", "10 − {r:3} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the parts at the top. Find the whole at the bottom.", {"k": "own", "marks": [["path", "M4,38 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0", "r"], ["path", "M96,38 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0", "b"]]}],
+    ["Put the parts together: 3 + 7.", [{"k": "own", "h": 170, "marks": [["path", "M4,38 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0", "r"], ["path", "M96,38 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0", "b"], ["fill", 61.56, 106.0, 44.88, 40.8, "w"], ["t", 84, 126.4, "?", "b", 26]]}, {"k": "gk", "p": [["tf", 3, 7], ["eq", "{r:3} + {b:7} = [?]", 40]]}]],
+    ["Start with the whole, 10. Take away the part 3.", [{"k": "own", "h": 170, "marks": [["x", 14.200000000000003, 14.200000000000003, 47.599999999999994, 47.599999999999994], ["fill", 107.56, 17.6, 44.88, 40.8, "w"], ["t", 130, 38, "?", "b", 26]]}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"x": 3, "per": 11}], ["cu", [[7, "b"]], {"per": 11}]], ["eq", "10 − {r:3} = [?]", 40]]}]],
+    ["So finish the 2 facts.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "3 + 7 = [?]", 40], ["eq", "10 − 3 = [?]", 40]]}]]
+   ]
+  }
  },
  "wedo-2": {
-  "goal": "We find: 4 red and 3 yellow. The 2 subtract facts.",
+  "goal": "We find: 7 − 4 and 7 − 3.",
   "steps": [
    "The whole is 7. The parts are 4 and 3.",
-   "Cover the 4 red: 3 are left. 7 − 4 = 3.",
-   "Cover the 3 yellow: 4 are left. 7 − 3 = 4.",
+   "Cover the 4 red. 7 − 4 = 3.",
+   "Cover the 3 yellow. Count the red.",
    "So 7 − 4 = 3 and 7 − 3 = 4."
   ],
-  "why": "4 and 3 make 7, so taking away one part leaves the other.",
+  "why": "Take away one part, and the other part is left.",
   "say": [
-   "I cover a part.",
-   "The other part is left.",
+   "The whole is first.",
    "7 − 4 = 3.",
    "7 − 3 = 4."
   ],
-  "answer": "7 − 4 = 3 and 7 − 3 = 4."
+  "answer": "7 − 4 = 3 and 7 − 3 = 4.",
+  "pic": {
+   "fp": "l0bfx1",
+   "make": [
+    ["Put 4 red and 3 yellow counters.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[3, "y"]], {"per": 11}]]]}],
+    ["Take the 4 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"x": 4, "per": 11}], ["cu", [[3, "y"]], {"per": 11}]], ["eq", "7 − {r:4} = [?]", 40]]}],
+    ["Put them back. Take the 3 yellow away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[3, "y"]], {"x": 3, "per": 11}]], ["eq", "7 − 3 = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole, 7. Point to the red part and the yellow part.", {"k": "own", "marks": [["path", "M92.7,46 a40.3,40.3 0 1,0 80.6,0 a40.3,40.3 0 1,0 -80.6,0", "g"], ["path", "M4,177.6 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0", "r"], ["path", "M150,177.6 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0", "y"]]}],
+    ["Start with 7. Cover the 4 red. Count what is left.", [{"k": "own", "h": 200, "marks": [["fill", 3, 121, 114, 114, "w"], ["path", "M3,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "7 − {r:4} = [?]", 40]]}]],
+    ["Start with 7. Cover the 3 yellow. Count what is left.", [{"k": "own", "h": 200, "marks": [["fill", 149, 121, 114, 114, "w"], ["path", "M149,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "7 − 3 = [?]", 40]]}]],
+    ["So write the 2 subtract facts.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "7 − 4 = [?]", 40], ["eq", "7 − 3 = [?]", 40]]}]]
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: 2 + 1 = ? and 1 + 2 = ?",
+  "goal": "We find: 2 + 1 and 1 + 2.",
   "steps": [
    "The parts are 2 and 1.",
-   "Count on 1 from 2: 3. The whole is 3.",
-   "Switch the parts: 1 + 2. The whole stays 3.",
+   "Start at 2. Count on 1.",
+   "Switch the parts. The whole stays the same.",
    "So 2 + 1 = 3 and 1 + 2 = 3."
   ],
-  "why": "2 and 1 make 3, in any order.",
+  "why": "The parts can switch. The whole does not change.",
   "say": [
-   "The parts change places.",
-   "The whole stays 3.",
    "2 + 1 = 3.",
-   "1 + 2 = 3."
+   "1 + 2 = 3.",
+   "The whole is the same."
   ],
-  "answer": "2 + 1 = 3 and 1 + 2 = 3."
+  "answer": "2 + 1 = 3 and 1 + 2 = 3.",
+  "pic": {
+   "fp": "g25fez",
+   "make": [
+    ["Put 2 red counters and 1 blue counter.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "b"]], {"per": 11}]]}],
+    ["Count them all. This is the whole.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "b"]], {"per": 11}], ["eq", "{r:2} + {b:1} = [?]", 40]]}],
+    ["Switch the parts. Did the whole change?", {"k": "gk", "p": [["cu", [[1, "b"], [2, "r"]], {"per": 11}], ["eq", "{b:1} + {r:2} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole. Point to the 2 parts.", {"k": "own", "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"]]}],
+    ["Add the parts: 2 + 1. Count the counters.", [{"k": "own", "h": 170, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"], ["fill", 53.519999999999996, 15.2, 36.96, 33.6, "w"], ["t", 72, 32, "?", "b", 30]]}, {"k": "gk", "p": [["cu", [[2, "r"], [1, "b"]], {"per": 11}], ["eq", "{r:2} + {b:1} = [?]", 40]]}]],
+    ["Switch the parts: 1 + 2. Count again.", [{"k": "own", "h": 170, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"], ["fill", 53.519999999999996, 15.2, 36.96, 33.6, "w"], ["t", 72, 32, "?", "b", 30]]}, {"k": "gk", "p": [["cu", [[1, "b"], [2, "r"]], {"per": 11}], ["eq", "{b:1} + {r:2} = [?]", 40]]}]],
+    ["So finish the 2 add facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "2 + 1 = [?]", 40], ["eq", "1 + 2 = [?]", 40]]}]]
+   ]
+  }
  },
  "youdo-1": {
-  "goal": "We find: 8 − 6 = ? and 8 − 2 = ?",
+  "goal": "We find: 8 − 6 and 8 − 2.",
   "steps": [
    "The whole is 8. The parts are 6 and 2.",
-   "Take away 6 from 8: 2 are left.",
-   "Take away 2 from 8: 6 are left.",
+   "Take away 6 from 8. 8 − 6 = 2.",
+   "Now take away 2 from 8. Count what is left.",
    "So 8 − 6 = 2 and 8 − 2 = 6."
   ],
-  "why": "6 and 2 make 8, so taking away one part leaves the other.",
+  "why": "Take away one part, and the other part is left.",
   "say": [
-   "The whole goes first.",
-   "I take away a part.",
+   "The whole is 8.",
    "8 − 6 = 2.",
    "8 − 2 = 6."
   ],
-  "answer": "8 − 6 = 2 and 8 − 2 = 6."
+  "answer": "8 − 6 = 2 and 8 − 2 = 6.",
+  "pic": {
+   "fp": "5jf0yd",
+   "make": [
+    ["Put 6 red and 2 blue counters. This is 8.", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[2, "b"]], {"per": 11}]]]}],
+    ["Take the 6 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"x": 6, "per": 11}], ["cu", [[2, "b"]], {"per": 11}]], ["eq", "8 − {r:6} = [?]", 40]]}],
+    ["Put them back. Take the 2 blue away. What is left?", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[2, "b"]], {"x": 2, "per": 11}]], ["eq", "8 − {b:2} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole, 8. Point to the parts.", {"k": "own", "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"]]}],
+    ["Start with 8. Take away the part 6.", [{"k": "own", "h": 170, "marks": [["x", 12.400000000000002, 85.2, 39.199999999999996, 39.199999999999996], ["fill", 93.52, 88.0, 36.96, 33.6, "w"], ["t", 112, 104.8, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"x": 6, "per": 11}], ["cu", [[2, "b"]], {"per": 11}]], ["eq", "8 − {r:6} = [?]", 40]]}]],
+    ["Start with 8. Take away the part 2.", [{"k": "own", "h": 170, "marks": [["x", 92.4, 85.2, 39.199999999999996, 39.199999999999996], ["fill", 13.52, 88.0, 36.96, 33.6, "w"], ["t", 32, 104.8, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[2, "b"]], {"x": 2, "per": 11}]], ["eq", "8 − {b:2} = [?]", 40]]}]],
+    ["So finish the 2 subtract facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "8 − 6 = [?]", 40], ["eq", "8 − 2 = [?]", 40]]}]]
+   ]
+  }
  },
  "youdo-2": {
-  "goal": "We find: 3 sheep and 5 cows. 3 + 5 = ? and 8 − 3 = ?",
+  "goal": "We find: 3 + 5 and 8 − 3.",
   "steps": [
-   "Count the sheep: 3.",
-   "Count the cows: 5.",
-   "Count on from 3: 4, 5, 6, 7, 8. The whole is 8.",
-   "Take away the 3 sheep: 5 cows are left.",
+   "The parts are 3 sheep and 5 cows.",
+   "Add the parts: 3 + 5 = 8. The whole is 8.",
+   "Take away the 3 sheep. Count the cows.",
    "So 3 + 5 = 8 and 8 − 3 = 5."
   ],
-  "why": "3 sheep and 5 cows make 8 animals, so 8 take away 3 leaves 5.",
+  "why": "The whole is all the animals. Take away the sheep, and the cows are left.",
   "say": [
-   "Sheep and cows are the parts.",
+   "3 sheep and 5 cows.",
    "3 + 5 = 8.",
    "8 − 3 = 5."
   ],
-  "answer": "3 + 5 = 8 and 8 − 3 = 5."
+  "answer": "3 + 5 = 8 and 8 − 3 = 5.",
+  "pic": {
+   "fp": "1kydo1v",
+   "make": [
+    ["Put 3 green counters for the sheep.", {"k": "gk", "p": [["col", ["cu", [[3, "g"]], {"per": 11}]]]}],
+    ["Put 5 blue counters for the cows.", {"k": "gk", "p": [["col", ["cu", [[3, "g"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}],
+    ["Push them together. Count all the animals.", {"k": "gk", "p": [["cu", [[3, "g"], [5, "b"]], {"per": 11}], ["eq", "{g:3} + {b:5} = [?]", 40]]}],
+    ["Take the 3 sheep away. What is left?", {"k": "gk", "p": [["col", ["cu", [[3, "g"]], {"x": 3, "per": 11}], ["cu", [[5, "b"]], {"per": 11}]], ["eq", "8 − {g:3} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to each sheep. Point to each cow. Count.", {"k": "own"}],
+    ["Put the sheep and the cows together: 3 + 5.", [{"k": "own", "h": 170, "marks": [["path", "M2,2 h394 v64 h-394 Z", "g"], ["path", "M2,74 h394 v64 h-394 Z", "b"]]}, {"k": "gk", "p": [["cu", [[3, "g"], [5, "b"]], {"per": 11}], ["eq", "{g:3} + {b:5} = [?]", 40]]}]],
+    ["Start with 8 animals. Take away the 3 sheep.", [{"k": "own", "h": 170, "marks": [["path", "M2,74 h394 v64 h-394 Z", "b"], ["x", 131, 18, 32, 32], ["x", 183, 18, 32, 32], ["x", 235, 18, 32, 32]]}, {"k": "gk", "p": [["col", ["cu", [[3, "g"]], {"x": 3, "per": 11}], ["cu", [[5, "b"]], {"per": 11}]], ["eq", "8 − {g:3} = [?]", 40]]}]],
+    ["So finish the 2 facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "3 + 5 = [?]", 40], ["eq", "8 − 3 = [?]", 40]]}]]
+   ]
+  }
  },
  "youdo-3": {
-  "goal": "We find: ? = 2 + 7 and ? = 9 − 2",
+  "goal": "We find: ? = 2 + 7 and ? = 9 − 2.",
   "steps": [
-   "The whole is 9. The parts are 2 and 7.",
-   "The parts make the whole: 9 = 2 + 7.",
-   "Take away 2 from 9: 7 are left. 7 = 9 − 2.",
+   "The parts are 2 and 7.",
+   "Put the parts together: 9 = 2 + 7.",
+   "Start with 9. Take away 2.",
    "So 9 = 2 + 7 and 7 = 9 − 2."
   ],
-  "why": "2 and 7 make 9, so 9 take away 2 leaves 7.",
+  "why": "Both sides of = are the same number. The answer can be first.",
   "say": [
-   "The whole can go first.",
-   "9 = 2 + 7.",
-   "7 = 9 − 2."
+   "9 is equal to 2 plus 7.",
+   "7 is equal to 9 minus 2."
   ],
-  "answer": "9 = 2 + 7 and 7 = 9 − 2."
+  "answer": "9 = 2 + 7 and 7 = 9 − 2.",
+  "pic": {
+   "fp": "2wz8q7",
+   "make": [
+    ["Put 2 red and 7 blue counters. These are the parts.", {"k": "gk", "p": [["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}],
+    ["Push them together. Say the whole first.", {"k": "gk", "p": [["cu", [[2, "r"], [7, "b"]], {"per": 11}], ["eq", "[?] = {r:2} + {b:7}", 40]]}],
+    ["Take the 2 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[2, "r"]], {"x": 2, "per": 11}], ["cu", [[7, "b"]], {"per": 11}]], ["eq", "[?] = 9 − {r:2}", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole. Point to the 2 parts.", {"k": "own", "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"]]}],
+    ["Put 2 and 7 together. The whole goes first.", [{"k": "own", "h": 170, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"], ["fill", 53.519999999999996, 15.2, 36.96, 33.6, "w"], ["t", 72, 32, "?", "b", 30]]}, {"k": "gk", "p": [["cu", [[2, "r"], [7, "b"]], {"per": 11}], ["eq", "[?] = {r:2} + {b:7}", 40]]}]],
+    ["Start with 9. Take away the part 2.", [{"k": "own", "h": 170, "marks": [["x", 12.400000000000002, 85.2, 39.199999999999996, 39.199999999999996], ["fill", 93.52, 88.0, 36.96, 33.6, "w"], ["t", 112, 104.8, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[2, "r"]], {"x": 2, "per": 11}], ["cu", [[7, "b"]], {"per": 11}]], ["eq", "[?] = 9 − {r:2}", 40]]}]],
+    ["So write the first number in each fact.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "[?] = 2 + 7", 40], ["eq", "[?] = 9 − 2", 40]]}]]
+   ]
+  }
  },
  "youdo-4": {
-  "goal": "We find: the 4 subtract facts for 9, 6 and 3.",
+  "goal": "We find: 4 subtract facts for 9, 6 and 3.",
   "steps": [
    "The whole is 9. The parts are 6 and 3.",
-   "Take away 6 from 9: 3 are left. 9 − 6 = 3.",
-   "Take away 3 from 9: 6 are left. 9 − 3 = 6.",
-   "Turn them around: 3 = 9 − 6 and 6 = 9 − 3.",
-   "So 9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3."
+   "Take away 6: 9 − 6 = 3. Turn it around: 3 = 9 − 6.",
+   "Take away 3 from 9. Count what is left.",
+   "So 9 − 6 = 3, 3 = 9 − 6, 9 − 3 = 6 and 6 = 9 − 3."
   ],
-  "why": "6 and 3 make 9, so taking away one part leaves the other.",
+  "why": "Take away one part, and the other part is left. Each fact can turn around.",
   "say": [
    "The whole is 9.",
-   "I take away a part.",
    "9 − 6 = 3.",
-   "9 − 3 = 6."
+   "9 − 3 = 6.",
+   "6 = 9 − 3."
   ],
-  "answer": "9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3."
+  "answer": "9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3.",
+  "pic": {
+   "fp": "1eoljqq",
+   "make": [
+    ["Put 6 red and 3 blue counters. This is 9.", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]]}],
+    ["Take the 6 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"x": 6, "per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["eq", "9 − {r:6} = [?]", 40]]}],
+    ["Put them back. Take the 3 blue away. What is left?", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"x": 3, "per": 11}]], ["eq", "9 − {b:3} = [?]", 40]]}],
+    ["Say each fact again. Say the answer first.", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["eq", "[?] = 9 − {r:6}", 40], ["eq", "[?] = 9 − {b:3}", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole on the left. Point to the parts.", {"k": "own", "marks": [["path", "M4,97 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"], ["path", "M180,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "r"], ["path", "M180,150 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "b"]]}],
+    ["Start with 9. Take away the part 6.", [{"k": "own", "h": 170, "marks": [["x", 192.0, 16.0, 56.0, 56.0], ["fill", 193.6, 126.0, 52.800000000000004, 48.0, "w"], ["t", 220, 150, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"x": 6, "per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["eq", "9 − {r:6} = [?]", 40]]}]],
+    ["Start with 9. Take away the part 3.", [{"k": "own", "h": 170, "marks": [["x", 192.0, 122.0, 56.0, 56.0], ["fill", 193.6, 20.0, 52.800000000000004, 48.0, "w"], ["t", 220, 44, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"x": 3, "per": 11}]], ["eq", "9 − {b:3} = [?]", 40]]}]],
+    ["Turn each fact around. Now the answer is first.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["eq", "9 − {r:6} = [?]", 34], ["eq", "[?] = 9 − {r:6}", 34]], ["row", ["eq", "9 − {b:3} = [?]", 34], ["eq", "[?] = 9 − {b:3}", 34]]]}]],
+    ["So write the 4 subtract facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["eq", "9 − 6 = []", 34], ["eq", "[] = 9 − 6", 34]], ["row", ["eq", "9 − 3 = []", 34], ["eq", "[] = 9 − 3", 34]]]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: Jassim wrote 1 − 6 = 5. Is Jassim right?",
@@ -278,43 +388,87 @@
    "Jassim is not right.",
    "6 − 1 = 5."
   ],
-  "answer": "No. The right fact is 6 − 1 = 5."
+  "answer": "No. The right fact is 6 − 1 = 5.",
+  "pic": {
+   "fp": "48drd3",
+   "make": [
+    ["Try Jassim's fact. Put 1 counter.", {"k": "gk", "p": [["cu", [[1, "r"]], {"per": 11}], ["eq", "1 − 6", 40]]}],
+    ["Can you take 6 away?", {"k": "gk", "p": [["cu", [[1, "r"], [5, "e"]], {"per": 11}], ["eq", "1 − 6", 40]]}],
+    ["Now start with 6 counters. Take 1 away.", {"k": "gk", "p": [["cu", [[5, "b"], [1, "r"]], {"x": 1, "per": 11}], ["eq", "6 − 1 = [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole, 6. Point to the parts.", {"k": "own", "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"]]}],
+    ["Look at Jassim's fact. 1 is first. Is 1 the whole?", [{"k": "own", "h": 190, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"]]}, {"k": "gk", "p": [["eq", "{r:1} − 6 = 5", 40]]}]],
+    ["Start with the whole. Take away the part 1.", [{"k": "own", "h": 170, "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["x", 12.400000000000002, 85.2, 39.199999999999996, 39.199999999999996]]}, {"k": "gk", "p": [["cu", [[5, "b"], [1, "r"]], {"x": 1, "per": 11}], ["eq", "[?] − [?] = [?]", 40]]}]],
+    ["So circle Yes or No. Write the right fact.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[] − [] = []", 40]]}]]
+   ]
+  }
  },
  "youdo-6": {
-  "goal": "We find: 2 subtract facts from the cards 4, 6, 10.",
+  "goal": "We find: 2 subtract facts with 4, 6 and 10.",
   "steps": [
    "The biggest card is the whole: 10.",
    "The parts are 4 and 6.",
-   "Take away 4 from 10: 6 are left.",
-   "Take away 6 from 10: 4 are left.",
+   "Take away 4 from 10. 10 − 4 = 6.",
+   "Now take away 6 from 10. Count what is left.",
    "So 10 − 4 = 6 and 10 − 6 = 4."
   ],
-  "why": "4 and 6 make 10, so taking away one part leaves the other.",
+  "why": "The whole goes first. Take away one part, and the other part is left.",
   "say": [
-   "The biggest card is the whole.",
+   "The biggest number is the whole.",
    "10 − 4 = 6.",
    "10 − 6 = 4."
   ],
-  "answer": "10 − 4 = 6 and 10 − 6 = 4."
+  "answer": "10 − 4 = 6 and 10 − 6 = 4.",
+  "pic": {
+   "fp": "1l3topc",
+   "make": [
+    ["Put out the cards 4, 6 and 10.", {"k": "cards", "items": ["4", "6", "10"]}],
+    ["10 is the biggest. Put 4 red and 6 blue counters.", [{"k": "cards", "items": ["4", "6", "10"], "now": [2]}, {"k": "gk", "p": [["tf", 4, 6]]}]],
+    ["Take the 4 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"x": 4, "per": 11}], ["cu", [[6, "b"]], {"per": 11}]], ["eq", "10 − {r:4} = [?]", 40]]}],
+    ["Put them back. Take the 6 blue away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"x": 6, "per": 11}]], ["eq", "10 − {b:6} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Read the 3 cards. Which number is the biggest?", {"k": "own"}],
+    ["10 is the whole. 4 and 6 are the parts.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"]]}, {"k": "gk", "p": [["pw", "10", ["4", "6"]]]}]],
+    ["Start with 10. Take away the part 4.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"], ["path", "M3,3 h60 v76 h-60 Z", "r"], ["fill", 84, 16, 42, 50, "w"], ["t", 105, 41, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"x": 4, "per": 11}], ["cu", [[6, "b"]], {"per": 11}]], ["eq", "10 − {r:4} = [?]", 40]]}]],
+    ["Start with 10. Take away the part 6.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"], ["path", "M75,3 h60 v76 h-60 Z", "b"], ["fill", 12, 16, 42, 50, "w"], ["t", 33, 41, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"x": 6, "per": 11}]], ["eq", "10 − {b:6} = [?]", 40]]}]],
+    ["So write the 2 subtract facts.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "10 − [] = []", 40], ["eq", "10 − [] = []", 40]]}]]
+   ]
+  }
  },
  "youdo-7": {
-  "goal": "We find: all 8 facts. 1 T-shirt has spots. 3 do not.",
+  "goal": "We find: all 8 facts for 1, 3 and 4.",
   "steps": [
-   "Spots: 1. Plain: 3. The whole is 4.",
+   "The parts are 1 and 3. The whole is 4.",
    "Add: 1 + 3 = 4 and 3 + 1 = 4.",
-   "Whole first: 4 = 1 + 3 and 4 = 3 + 1.",
    "Take away: 4 − 1 = 3 and 4 − 3 = 1.",
-   "Turn them around: 3 = 4 − 1 and 1 = 4 − 3.",
-   "So the 8 facts are 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3."
+   "Turn the add facts around: 4 = 1 + 3 and 4 = 3 + 1.",
+   "So turn the subtract facts around too: 3 = 4 − 1 and 1 = 4 − 3. Now there are 8 facts."
   ],
-  "why": "1 and 3 make 4, so 4 facts add the parts and 4 take one away.",
+  "why": "1 and 3 make 4. We can add the parts, or take one part away.",
   "say": [
-   "1 model makes 8 facts.",
-   "4 add, 4 subtract.",
-   "1 + 3 = 4.",
-   "4 − 3 = 1."
+   "4 add facts.",
+   "4 subtract facts.",
+   "8 facts in all."
   ],
-  "answer": "The 8 facts are 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3."
+  "answer": "1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3.",
+  "pic": {
+   "fp": "19t6e37",
+   "make": [
+    ["Put 1 red counter for spots. Put 3 blue counters for no spots.", {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]]}],
+    ["Push them together. Say 1 + 3. Say 3 + 1.", {"k": "gk", "p": [["cu", [[1, "r"], [3, "b"]], {"per": 11}], ["row", ["eq", "{r:1} + {b:3} = [?]", 34], ["eq", "{b:3} + {r:1} = [?]", 34]]]}],
+    ["Take the 1 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"x": 1, "per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["eq", "4 − {r:1} = [?]", 40]]}],
+    ["Put it back. Take the 3 blue away. What is left?", {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"x": 3, "per": 11}]], ["eq", "4 − {b:3} = [?]", 40]]}]
+   ],
+   "see": [
+    ["Count the T-shirt with spots. Count the plain T-shirts.", {"k": "own"}],
+    ["Put the T-shirts together. Add 1 + 3. Then switch.", [{"k": "own", "h": 170, "marks": [["path", "M2,2 h282 v64 h-282 Z", "r"], ["path", "M2,74 h282 v64 h-282 Z", "b"]]}, {"k": "gk", "p": [["row", ["eq", "{r:1} + {b:3} = [?]", 34], ["eq", "{b:3} + {r:1} = [?]", 34]]]}]],
+    ["Start with 4. Cover the T-shirt with spots.", [{"k": "own", "h": 170, "marks": [["fill", 110, 8, 60, 52, "w"], ["path", "M110,8 h60 v52 h-60 Z", "b"], ["path", "M2,74 h282 v64 h-282 Z", "b"]]}, {"k": "gk", "p": [["eq", "4 − {r:1} = [?]", 40]]}]],
+    ["Start with 4. Cover the 3 plain T-shirts.", [{"k": "own", "h": 170, "marks": [["fill", 110, 80, 160, 52, "w"], ["path", "M110,80 h160 v52 h-160 Z", "b"], ["path", "M2,2 h282 v64 h-282 Z", "r"]]}, {"k": "gk", "p": [["eq", "4 − {b:3} = [?]", 40]]}]],
+    ["So write the 4 facts. Then turn each fact around.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["eq", "1 + 3 = []", 34], ["eq", "[] = 1 + 3", 34]], ["row", ["eq", "3 + 1 = []", 34], ["eq", "[] = 3 + 1", 34]], ["row", ["eq", "4 − 1 = []", 34], ["eq", "[] = 4 − 1", 34]], ["row", ["eq", "4 − 3 = []", 34], ["eq", "[] = 4 − 3", 34]]]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the subtract facts. The whole is 7. The parts are 2 and 5.",
@@ -331,5 +485,99 @@
    "7 − 5 = 2."
   ],
   "answer": "7 − 2 = 5 and 7 − 5 = 2."
+ },
+ "wedo-1": {
+  "goal": "We find: the right fact. 5 = 1 + ?",
+  "steps": [
+   "Khawla put 4 first. But 4 is not the whole.",
+   "The whole is 5. Write 5 first.",
+   "One part is 1. Find the other part.",
+   "So the other part is 4. 5 = 1 + 4."
+  ],
+  "why": "The whole is as big as the 2 parts together.",
+  "say": [
+   "The whole is 5.",
+   "The parts are 1 and 4.",
+   "5 = 1 + 4."
+  ],
+  "answer": "5 = 1 + 4.",
+  "pic": {
+   "fp": "1w666v6",
+   "make": [
+    ["Make 1 + 5. Put 1 red and 5 blue counters.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "b"]], {"per": 11}], ["eq", "{r:1} + {b:5}", 40]]}],
+    ["Khawla says this is 4. Count. Is it 4?", {"k": "gk", "p": [["cu", [[1, "r"], [5, "b"]], {"per": 11}], ["eq", "4 = {r:1} + {b:5}", 40]]}],
+    ["Now take only 5 counters. This is the whole.", {"k": "gk", "p": [["cu", [[5, "y"]], {"per": 11}], ["eq", "5 = [?] + [?]", 40]]}],
+    ["Turn 1 counter red. This is one part. Count the other part.", {"k": "gk", "p": [["cu", [[1, "r"], [4, "y"]], {"per": 11}], ["eq", "5 = {r:1} + [?]", 40]]}]
+   ],
+   "see": [
+    ["Point to the top circle. This is the whole.", {"k": "own", "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"]]}],
+    ["Look at Khawla's fact. 4 is first. Is 4 the whole?", [{"k": "own", "h": 190, "marks": [["path", "M4,148 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "r"]]}, {"k": "gk", "p": [["eq", "{r:4} = 1 + 5", 40]]}]],
+    ["Write the whole first. The whole is 5.", [{"k": "own", "h": 190, "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"]]}, {"k": "gk", "p": [["eq", "{g:5} = [?] + [?]", 40]]}]],
+    ["One part is 1. Look for the other part.", [{"k": "own", "h": 190, "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"], ["path", "M108,148 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "b"]]}, {"k": "gk", "p": [["eq", "{g:5} = {b:1} + [?]", 40]]}]],
+    ["So write the other part in the box.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "5 = 1 + []", 40]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: are there 4 more facts for 1, 8 and 9?",
+  "steps": [
+   "Joud has 1 + 8 = 9, 8 + 1 = 9, 9 − 1 = 8 and 9 − 8 = 1.",
+   "Turn the add facts around: 9 = 1 + 8 and 9 = 8 + 1.",
+   "Turn the subtract facts around: 8 = 9 − 1 and 1 = 9 − 8.",
+   "So there are 4 more facts. Circle True."
+  ],
+  "why": "Each fact can be turned around the = sign.",
+  "say": [
+   "Joud has 4 facts.",
+   "Turn each fact around.",
+   "There are 4 more facts."
+  ],
+  "answer": "True. The 4 more facts are 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1 and 1 = 9 − 8.",
+  "pic": {
+   "fp": "1bmrzj7",
+   "make": [
+    ["Make 4 cards for Joud's 4 facts.", {"k": "cards", "items": ["1 + 8 = 9", "8 + 1 = 9", "9 − 1 = 8", "9 − 8 = 1"], "w": 2}],
+    ["Pick 1 card. Turn it around: 9 goes first.", {"k": "cards", "items": ["1 + 8 = 9", "9 = 1 + 8"], "w": 2, "now": [1]}],
+    ["Turn each card around. How many new cards?", {"k": "cards", "items": ["1 + 8 = 9", "9 = 1 + 8", "8 + 1 = 9", "?", "9 − 1 = 8", "?", "9 − 8 = 1", "?"], "w": 2}]
+   ],
+   "see": [
+    ["Point to the whole, 9. Point to the parts, 1 and 8.", {"k": "own", "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"], ["path", "M4,148 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "b"], ["path", "M108,148 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "b"]]}],
+    ["Read Joud's 4 facts. Each answer is last.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["1 + 8 = 9", "8 + 1 = 9", "9 − 1 = 8", "9 − 8 = 1"], "w": 2}]],
+    ["Turn the first fact around. Now the whole is first.", [{"k": "own", "h": 170, "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"]]}, {"k": "cards", "items": ["1 + 8 = 9", "9 = 1 + 8"], "w": 2, "now": [1]}]],
+    ["Turn the other 3 facts around. Count the new facts.", {"k": "cards", "items": ["1 + 8 = 9", "9 = 1 + 8", "8 + 1 = 9", "?", "9 − 1 = 8", "?", "9 − 8 = 1", "?"], "w": 2}],
+    ["So circle True or False. Are there 4 more?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "There are 4 more facts.", "k", 30], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 3 − 8 = 5 true or false?",
+  "steps": [
+   "8 − 3 = 5 starts with the whole, 8.",
+   "3 − 8 starts with a part, 3.",
+   "We cannot take 8 away from 3 counters.",
+   "So 3 − 8 = 5 is false. Circle False."
+  ],
+  "why": "In a subtract fact, the whole goes first. The numbers cannot switch.",
+  "say": [
+   "8 is the whole.",
+   "The whole goes first.",
+   "3 − 8 = 5 is false."
+  ],
+  "answer": "False. The whole, 8, must come first. 8 − 3 = 5.",
+  "pic": {
+   "fp": "11w62up",
+   "make": [
+    ["Start with 8 counters. Take 3 away.", {"k": "gk", "p": [["cu", [[5, "b"], [3, "r"]], {"x": 3, "per": 11}], ["eq", "8 − 3 = 5", 40]]}],
+    ["Now start with 3 counters.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["eq", "3 − 8", 40]]}],
+    ["Try to take 8 away. Do you have 8?", {"k": "gk", "p": [["cu", [[3, "r"], [5, "e"]], {"per": 11}], ["eq", "3 − 8", 40]]}]
+   ],
+   "see": [
+    ["Point to the whole, 8. Point to the parts.", {"k": "own", "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["path", "M84,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "b"]]}],
+    ["Look at 8 − 3. It starts with the whole.", [{"k": "own", "h": 170, "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["x", 12.400000000000002, 85.2, 39.199999999999996, 39.199999999999996]]}, {"k": "gk", "p": [["cu", [[5, "b"], [3, "r"]], {"x": 3, "per": 11}], ["eq", "{g:8} − 3 = 5", 40]]}]],
+    ["Look at 3 − 8. What number is first?", [{"k": "own", "h": 170, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"]]}, {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["eq", "{r:3} − 8 = 5", 40]]}]],
+    ["Only 3 counters. Can you take 8 away?", [{"k": "own", "h": 170, "marks": [["path", "M4,104.8 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"]]}, {"k": "gk", "p": [["cu", [[3, "r"], [5, "e"]], {"per": 11}], ["eq", "{r:3} − 8 = 5", 40]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "3 − 8 = 5", 40], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

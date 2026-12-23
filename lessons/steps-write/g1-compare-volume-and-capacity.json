@@ -212,7 +212,21 @@
    "The water is halfway up.",
    "The glass is half full."
   ],
-  "answer": "The glass is half full."
+  "answer": "The glass is half full.",
+  "pic": {
+   "fp": "nx8kvs",
+   "make": [
+    ["Fill a glass to the top. It is full.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 18, 88, 122, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "full", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Put an empty glass next to it. It has no water.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 18, 88, 122, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "full", "n", 24], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "empty", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Pour water in one more glass, like the card. Is it full? Is it empty?", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 18, 88, 122, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "full", "n", 24], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "empty", "n", 24], ["fill", 341, 75, 88, 65, "b"], ["path", "M340 10V140H430V10", "n"], ["t", 385.0, 164, "?", "n", 24]], "crop": [0, -8, 460, 196]}]
+   ],
+   "see": [
+    ["Point to the top of the glass.", {"k": "own", "marks": [["arrow", -34, 10, 6, 10, "r"]], "crop": [-40, -10, 230, 230]}],
+    ["Point to the bottom of the glass.", {"k": "own", "marks": [["arrow", -34, 10, 6, 10, "r"], ["arrow", -34, 204, 6, 204, "r"]], "crop": [-40, -10, 230, 230]}],
+    ["Point to the water line. Is it at the top or the bottom?", {"k": "own", "marks": [["arrow", -34, 10, 6, 10, "r"], ["arrow", -34, 204, 6, 204, "r"], ["line", 4, 111, 142, 111, "r"]], "crop": [-40, -10, 230, 230]}],
+    ["So circle the words for this glass.", [{"k": "own", "marks": [["line", 4, 111, 142, 111, "r"]], "crop": [-40, -10, 230, 230]}, {"k": "cards", "items": ["full", "half full", "empty"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We decide: which glass is nearly empty?",
@@ -227,23 +241,51 @@
    "Nearly empty means a little water.",
    "B is nearly empty."
   ],
-  "answer": "B is nearly empty."
+  "answer": "B is nearly empty.",
+  "pic": {
+   "fp": "f31grl",
+   "make": [
+    ["Pour water nearly to the top. This glass is nearly full.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 32, 88, 108, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "nearly full", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Put an empty glass next to it. It has no water.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 32, 88, 108, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "nearly full", "n", 24], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "empty", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Nearly empty is just a little water. Pour a little in one more glass.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 32, 88, 108, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "nearly full", "n", 24], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "empty", "n", 24], ["fill", 341, 128, 88, 12, "b"], ["path", "M340 10V140H430V10", "n"], ["t", 385.0, 164, "nearly empty", "n", 24]], "crop": [0, -8, 500, 196]}]
+   ],
+   "see": [
+    ["Look at A. Is there a lot of water or a little?", {"k": "own", "marks": [["path", "M6 1H114V158H6Z", "b"]], "crop": [-4, -6, 430, 210]}],
+    ["Look at B. Is there a lot of water or a little?", {"k": "own", "marks": [["path", "M156 1H264V158H156Z", "b"]], "crop": [-4, -6, 430, 210]}],
+    ["Look at C. Is there any water?", {"k": "own", "marks": [["path", "M306 1H414V158H306Z", "b"]], "crop": [-4, -6, 430, 210]}],
+    ["So circle the glass with just a little water.", [{"k": "own", "crop": [-4, -6, 430, 210]}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: how can Dhiyab check?",
   "steps": [
    "The bottle and the pot are different shapes.",
-   "Looking is not enough.",
-   "Pour the water from one into the other. Does it fill or spill?",
+   "The bottle is thin and the pot is wide.",
+   "Looking again is not enough.",
    "So circle pour one into the other."
   ],
-  "why": "Different shapes: pour one into the other to check.",
+  "why": "Different shapes can trick our eyes. Pouring shows which has more.",
   "say": [
-   "Different shapes:",
-   "looking is not enough.",
+   "The shapes are different.",
+   "Looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Dhiyab can pour one into the other."
+  "answer": "Dhiyab can pour one into the other.",
+  "pic": {
+   "fp": "1e84f4m",
+   "make": [
+    ["Put out a tall bottle and a wide pot. Put water in both.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 22, 114, 76, 74, "b"], ["path", "M48 10V37Q20 46 20 64V190H100V64Q100 46 72 37V10", "n"], ["t", 60, 214, "bottle", "n", 22], ["fill", 151, 140, 148, 50, "b"], ["path", "M150 80V190H300V80", "n"], ["t", 225.0, 214, "pot", "n", 24]], "crop": [0, 0, 500, 240]}],
+    ["Look at the water. Can you be sure which has more?", "="],
+    ["Put an empty pot next to them. How can it help you check?", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 22, 114, 76, 74, "b"], ["path", "M48 10V37Q20 46 20 64V190H100V64Q100 46 72 37V10", "n"], ["t", 60, 214, "bottle", "n", 22], ["fill", 151, 140, 148, 50, "b"], ["path", "M150 80V190H300V80", "n"], ["t", 225.0, 214, "pot", "n", 24], ["path", "M340 80V190H490V80", "n"], ["t", 415.0, 214, "empty pot", "n", 24]], "crop": [0, 0, 500, 240]}]
+   ],
+   "see": [
+    ["Read what Dhiyab says.", [{"k": "own"}, {"k": "cards", "items": ["The tall bottle has more water than the pot."]}]],
+    ["Look at the shapes. Bottle A is thin. Pot B is wide.", {"k": "own", "marks": [["arrow", 30, 200, 88, 200, "r"], ["arrow", 160, 200, 298, 200, "r"]]}],
+    ["The water in A is higher, but A is thin.", {"k": "own", "marks": [["line", 8, 114.4, 100, 114.4, "r"], ["line", 150, 138, 308, 138, "r"]]}],
+    ["So can Dhiyab just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour one into the other", "look again"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We decide: which glass is empty?",
@@ -304,23 +346,51 @@
    "higher water is more volume."
   ],
   "answer": "A < B is true. A = C is true.",
-  "note": "The guide's teaching point is cut off; the water lines are only in the picture. Both verdicts are from the key."
+  "note": "The guide's teaching point is cut off; the water lines are only in the picture. Both verdicts are from the key.",
+  "pic": {
+   "fp": "e7v5pm",
+   "make": [
+    ["Take 3 glasses, all the same. Pour water in A.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 92, 88, 48, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "A", "n", 24], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "B", "n", 24], ["path", "M340 10V140H430V10", "n"], ["t", 385.0, 164, "C", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Pour water in B, like the card. Compare A and B.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 92, 88, 48, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "A", "n", 24], ["fill", 186, 43, 88, 97, "b"], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "B", "n", 24], ["path", "M340 10V140H430V10", "n"], ["t", 385.0, 164, "C", "n", 24]], "crop": [0, -8, 460, 196]}],
+    ["Pour water in C, like the card. Compare A and C.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 31, 92, 88, 48, "b"], ["path", "M30 10V140H120V10", "n"], ["t", 75.0, 164, "A", "n", 24], ["fill", 186, 43, 88, 97, "b"], ["path", "M185 10V140H275V10", "n"], ["t", 230.0, 164, "B", "n", 24], ["fill", 341, 92, 88, 48, "b"], ["path", "M340 10V140H430V10", "n"], ["t", 385.0, 164, "C", "n", 24]], "crop": [0, -8, 460, 196]}]
+   ],
+   "see": [
+    ["Draw a line at the water in A. Go across to B and C.", {"k": "own", "marks": [["line", 4, 96.4, 414, 96.4, "r"]], "crop": [-4, -6, 430, 210]}],
+    ["A < B means A has less water than B. Is this right?", [{"k": "own", "marks": [["line", 4, 96.4, 414, 96.4, "r"], ["path", "M6 3H114V158H6Z", "b"], ["path", "M156 3H264V158H156Z", "b"]], "crop": [-4, -6, 430, 210]}, {"k": "eq", "rows": ["A < B"]}]],
+    ["A = C means A and C have the same. Is this right?", [{"k": "own", "marks": [["line", 4, 96.4, 414, 96.4, "r"], ["path", "M6 3H114V158H6Z", "b"], ["path", "M306 3H414V158H306Z", "b"]], "crop": [-4, -6, 430, 210]}, {"k": "eq", "rows": ["A = C"]}]],
+    ["So circle True or False for each.", [{"k": "own", "marks": [["line", 4, 96.4, 414, 96.4, "r"]], "crop": [-4, -6, 430, 210]}, {"k": "tab", "rows": [["A < B", "True", "False"], ["A = C", "True", "False"]]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: how can Asma check?",
   "steps": [
-   "The tall glass and the wide glass are different shapes.",
+   "The glasses are different shapes.",
+   "A is taller, but B is wider.",
    "Looking at which is taller is not enough.",
-   "Fill one. Pour it into the other. Does it spill?",
    "So circle pour one into the other."
   ],
-  "why": "Different shapes: pour one into the other to check.",
+  "why": "Different shapes can trick our eyes. Pouring shows which holds more.",
   "say": [
-   "Different shapes:",
-   "looking is not enough.",
+   "The shapes are different.",
+   "Looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Asma can pour one into the other."
+  "answer": "Asma can pour one into the other.",
+  "pic": {
+   "fp": "1971jhr",
+   "make": [
+    ["Fill a tall glass and a wide glass to the top.", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 21, 18, 58, 182, "b"], ["path", "M20 10V200H80V10", "n"], ["t", 50.0, 224, "tall", "n", 24], ["fill", 121, 108, 148, 92, "b"], ["path", "M120 100V200H270V100", "n"], ["t", 195.0, 224, "wide", "n", 24]], "crop": [0, 0, 480, 240]}],
+    ["Look at the glasses. Can you be sure which holds more?", "="],
+    ["Put an empty wide glass next to them. How can it help you check?", {"k": "own", "marks": [["fill", -300, -300, 1200, 1200, "w"], ["fill", 21, 18, 58, 182, "b"], ["path", "M20 10V200H80V10", "n"], ["t", 50.0, 224, "tall", "n", 24], ["fill", 121, 108, 148, 92, "b"], ["path", "M120 100V200H270V100", "n"], ["t", 195.0, 224, "wide", "n", 24], ["path", "M310 100V200H460V100", "n"], ["t", 385.0, 224, "empty", "n", 24]], "crop": [0, 0, 480, 240]}]
+   ],
+   "see": [
+    ["Read what Asma says.", [{"k": "own"}, {"k": "cards", "items": ["The tall glass holds more."]}]],
+    ["Look how high. A is taller than B.", {"k": "own", "marks": [["arrow", 96, 200, 96, 12, "r"], ["arrow", 292, 200, 292, 102, "r"]]}],
+    ["Look how wide. B is wider than A.", {"k": "own", "marks": [["arrow", 16, 212, 72, 212, "r"], ["arrow", 136, 212, 282, 212, "r"]]}],
+    ["So can Asma just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour one into the other", "look at which is taller"]}]]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: is 7 greater than or less than 4.",
@@ -337,5 +407,53 @@
    "7 > 4."
   ],
   "answer": "7 is greater than 4: 7 > 4."
+ },
+ "warm-3": {
+  "goal": "We find: the shape with 4 equal parts.",
+  "steps": [
+   "Equal parts are the same size.",
+   "B has 3 parts. They are not the same size.",
+   "A has 4 parts. They are the same size.",
+   "So circle A."
+  ],
+  "why": "Equal parts are all the same size.",
+  "say": [
+   "A has 4 parts.",
+   "They are the same size.",
+   "A has 4 equal parts."
+  ],
+  "answer": "A has 4 equal parts.",
+  "pic": {
+   "fp": "qynawk",
+   "see": [
+    ["Count the parts in A. Are they the same size?", {"k": "own", "marks": [["path", "M4 0H162V78H4Z", "b"]], "crop": [-6, -6, 366, 130]}],
+    ["Count the parts in B. Are they the same size?", {"k": "own", "marks": [["path", "M192 0H350V78H192Z", "b"]], "crop": [-6, -6, 366, 130]}],
+    ["So circle the shape with 4 equal parts.", [{"k": "own", "crop": [-6, -6, 366, 130]}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: which glass is full.",
+  "steps": [
+   "Full means the water is at the top. No more can go in.",
+   "B has no water.",
+   "A has water up to the top.",
+   "So A is full. Circle A."
+  ],
+  "why": "A full glass has no room for more water.",
+  "say": [
+   "The water is at the top.",
+   "No more can go in.",
+   "A is full."
+  ],
+  "answer": "A is full.",
+  "pic": {
+   "fp": "b12bs3",
+   "see": [
+    ["Full means the water is at the top. Point to the top.", {"k": "own", "marks": [["arrow", -22, 10, 10, 10, "r"], ["arrow", 112, 10, 142, 10, "r"]], "crop": [-28, -10, 272, 184]}],
+    ["Look at A. Look at B. Where is the water?", {"k": "own", "marks": [["path", "M6 3H94V129H6Z", "b"], ["path", "M138 3H226V129H138Z", "b"]], "crop": [-28, -10, 272, 184]}],
+    ["So circle the full glass.", [{"k": "own", "crop": [-28, -10, 272, 184]}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
  }
 }

@@ -334,5 +334,126 @@
    "Then add the numerators."
   ],
   "answer": "4/5 = 16/20; 5/4 = 25/20; 16/20 + 25/20 = 41/20 = 2 1/20"
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1/4 + 1/3 = 2/7 right?",
+  "steps": [
+   "Bilal added the tops and the bottoms. Fourths and thirds are different sizes.",
+   "4 and 3 both go into 12. 1/4 = 3/12 and 1/3 = 4/12.",
+   "So 3/12 + 4/12 = 7/12, not 2/7. Circle No."
+  ],
+  "why": "We can add only parts of the same size. First make both fractions twelfths.",
+  "say": [
+   "Fourths and thirds are different sizes.",
+   "Make them all twelfths.",
+   "The sum is 7 twelfths."
+  ],
+  "answer": "No, Bilal is not right. 1/4 + 1/3 = 3/12 + 4/12 = 7/12.",
+  "pic": {
+   "fp": "1q6pdrl",
+   "make": [
+    ["Put a 1/4 strip and a 1/3 strip end to end.", {"k": "bar", "rows": [{"parts": [[3, "1/4", "o"], [4, "1/3", "g"], [5, "", "w"]], "lab": "1/4 + 1/3"}]}],
+    ["Put Bilal's 2/7 under them. Is it the same length?", {"k": "bar", "rows": [{"parts": [[3, "1/4", "o"], [4, "1/3", "g"], [5, "", "w"]], "lab": "1/4 + 1/3"}, {"parts": [[3.4285714285714284, "2/7", "p"], [8.571428571428571, "", "w"]], "lab": "Bilal"}]}],
+    ["Now put twelfths under 1/4 and 1/3. How many twelfths fit under both?", {"k": "bar", "rows": [{"parts": [[3, "1/4", "o"], [4, "1/3", "g"], [5, "", "w"]], "lab": "1/4 + 1/3"}, {"lab": "twelfths", "n": [12, 1, "", "w"]}]}]
+   ],
+   "see": [
+    ["Look at the boxes. 1/4 and 1/3 must both change to twelfths before we add.", {"k": "own"}],
+    ["Draw a bar for 1/4 and a bar for 1/3. Cut both bars into 12 equal parts.", {"k": "frac", "items": [[1, 4, "?/12", "o", 3], [1, 3, "?/12", "g", 4]]}],
+    ["Count the colored parts: 1/4 = 3/12 and 1/3 = 4/12.", {"k": "frac", "items": [[1, 4, "3/12", "o", 3], [1, 3, "4/12", "g", 4]]}],
+    ["Put them in one bar. Compare with Bilal's 2/7.", {"k": "bar", "rows": [{"parts": [[3, "3/12", "o"], [4, "4/12", "g"], [5, "", "w"]], "lab": "1/4 + 1/3", "under": [[0, 1, "? twelfths"]]}, {"parts": [[3.4285714285714284, "2/7", "p"], [8.571428571428571, "", "w"]], "lab": "Bilal"}]}],
+    ["So add the twelfths. Then circle Yes or No.", [{"k": "eq", "rows": ["3/12 + 4/12 = ?/12"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: both answers, and if they are equal.",
+  "steps": [
+   "Rashid: 3/12 + 10/12 = 13/12 = 1 1/12.",
+   "Eman: 6/24 + 20/24 = 26/24 = 1 2/24.",
+   "Make Eman's answer simple: 2/24 = 1/12.",
+   "So Eman's answer is 1 1/12 too. Circle Yes."
+  ],
+  "why": "12 and 24 are both multiples of 4 and 6. 12 is the smallest, so its numbers are easier.",
+  "say": [
+   "Rashid has 13 twelfths.",
+   "Eman has 26 twenty-fourths.",
+   "They are the same amount."
+  ],
+  "answer": "Yes, they are equal. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12.",
+  "pic": {
+   "fp": "1mdir8m",
+   "make": [
+    ["Rashid: put 3 twelfths and 10 twelfths end to end. Put 1 whole strip over them.", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "w"]]}, {"parts": [[3, "3/12", "o"], [10, "10/12", "g"]], "lab": "Rashid"}]}],
+    ["Eman: put 6 pieces of 1/24 and 20 pieces of 1/24 end to end.", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "w"]]}, {"parts": [[3, "3/12", "o"], [10, "10/12", "g"]], "lab": "Rashid"}, {"parts": [[3, "6/24", "o"], [10, "20/24", "g"]], "lab": "Eman"}]}],
+    ["Look past the 1 whole strip. How much more does each one have?", {"k": "bar", "rows": [{"parts": [[12, "1 whole", "w"]]}, {"parts": [[3, "3/12", "o"], [10, "10/12", "g"]], "lab": "Rashid", "under": [[0, 1, "1 whole and ?"]]}, {"parts": [[3, "6/24", "o"], [10, "20/24", "g"]], "lab": "Eman", "under": [[0, 1, "1 whole and ?"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 rows. Rashid uses twelfths. Eman uses twenty-fourths.", {"k": "own"}],
+    ["Rashid cuts the 2 bars into 12 parts. Eman cuts the same bars into 24 parts.", [{"k": "frac", "items": [[1, 4, "3/12", "o", 3], [5, 6, "10/12", "g", 2]]}, {"k": "frac", "items": [[1, 4, "6/24", "o", 6], [5, 6, "20/24", "g", 4]]}]],
+    ["Jump the parts on 2 lines. Rashid is on top. Eman is under.", [{"k": "line", "lo": 0, "hi": 1.25, "step": 0.08333333333333333, "fmt": "f12", "lab": [0, 1], "jumps": [[0, 0.25, "3/12"], [0.25, 1.0833333333333333, "10/12"]]}, {"k": "line", "lo": 0, "hi": 1.25, "step": 0.041666666666666664, "fmt": "f24", "lab": [0, 1], "jumps": [[0, 0.25, "6/24"], [0.25, 1.0833333333333333, "20/24"]]}]],
+    ["Look past 1. 12 twelfths make 1. 24 twenty-fourths make 1. What is left?", [{"k": "line", "lo": 0, "hi": 1.25, "step": 0.08333333333333333, "fmt": "f12", "lab": [0, 1], "jumps": [[0, 0.25, "3/12"], [0.25, 1.0833333333333333, "10/12"]], "ring": [1]}, {"k": "line", "lo": 0, "hi": 1.25, "step": 0.041666666666666664, "fmt": "f24", "lab": [0, 1], "jumps": [[0, 0.25, "6/24"], [0.25, 1.0833333333333333, "20/24"]], "ring": [1]}]],
+    ["So write both answers. Compare them. Circle Yes or No.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 1/5 + 1/2.",
+  "steps": [
+   "5 and 2 both go into 10.",
+   "1/5 = 2/10 and 1/2 = 5/10.",
+   "So 2/10 + 5/10 = 7/10. Circle 7/10."
+  ],
+  "why": "Fifths and halves are different sizes. Tenths make all the parts the same size.",
+  "say": [
+   "1 fifth is 2 tenths.",
+   "1 half is 5 tenths.",
+   "That is 7 tenths."
+  ],
+  "answer": "1/5 + 1/2 = 7/10.",
+  "pic": {
+   "fp": "1owqt0b",
+   "make": [
+    ["Put a 1/5 strip and a 1/2 strip end to end.", {"k": "bar", "rows": [{"parts": [[2, "1/5", "o"], [5, "1/2", "g"], [3, "", "w"]], "lab": "1/5 + 1/2"}]}],
+    ["Put tenths under them. How many tenths fit under 1/5? Under 1/2?", {"k": "bar", "rows": [{"parts": [[2, "1/5", "o"], [5, "1/2", "g"], [3, "", "w"]], "lab": "1/5 + 1/2"}, {"lab": "tenths", "n": [10, 1, "", "w"]}]}]
+   ],
+   "see": [
+    ["Look at the bottom numbers, 5 and 2. The parts are not the same size.", {"k": "own"}],
+    ["Draw a bar for 1/5 and a bar for 1/2. Cut both bars into 10 equal parts.", {"k": "frac", "items": [[1, 5, "?/10", "o", 2], [1, 2, "?/10", "g", 5]]}],
+    ["Count the colored parts: 1/5 = 2/10 and 1/2 = 5/10.", {"k": "frac", "items": [[1, 5, "2/10", "o", 2], [1, 2, "5/10", "g", 5]]}],
+    ["The answer must be more than 1/2. Compare 1/2 with 2/7 and 2/10.", {"k": "frac", "items": [[1, 2, "1/2", "g"], [2, 7, "2/7", "p"], [2, 10, "2/10", "p"]]}],
+    ["So add the tenths: 2/10 + 5/10. Circle the answer.", {"k": "cards", "items": ["2/7", "7/10", "2/10"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how full the tank is now.",
+  "steps": [
+   "Change to twelfths: 5/6 = 10/12, 1/4 = 3/12 and 1/3 = 4/12.",
+   "Take away the water Saad uses: 10/12 − 3/12 = 7/12.",
+   "Add the new water.",
+   "So 7/12 + 4/12 = 11/12. The tank is 11/12 full."
+  ],
+  "why": "All the parts must be the same size before we add or take away. Here they are twelfths.",
+  "say": [
+   "Start with 10 twelfths.",
+   "Take away 3. Then add 4.",
+   "The tank is 11 twelfths full."
+  ],
+  "answer": "The tank is 11/12 full now.",
+  "pic": {
+   "fp": "xy8m6b",
+   "make": [
+    ["Take a paper strip for the tank. Fold it into 12 parts. Color 10 parts: 5/6.", {"k": "bar", "rows": [{"lab": "tank", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "5/6"]]}]}],
+    ["Saad uses 1/4 of the tank. That is 3 of the 12 parts. Cross out 3.", {"k": "bar", "rows": [{"lab": "tank", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[7, 9, "1/4"]]}]}],
+    ["Saad adds 1/3 of the tank. Cut a strip of 4 parts. Put it on the empty parts. Count.", {"k": "bar", "rows": [{"lab": "tank", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "add", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 3, "1/3"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the tank. It is 5/6 full. How full is it at the end?", [{"k": "jug", "jugs": [{"max": 6, "step": 1, "lab": 6, "lev": 5, "t": "5/6 full"}]}, {"k": "own", "h": 90}]],
+    ["Draw a bar for the tank. Color 5/6. Cut it into 12 parts: 10 are colored.", [{"k": "jug", "jugs": [{"max": 12, "step": 1, "lab": 12, "lev": 10, "t": "tank"}]}, {"k": "frac", "items": [[5, 6, "10/12", "o", 2]]}]],
+    ["Saad uses 1/4. That is 3/12. Cross out 3 parts.", [{"k": "jug", "jugs": [{"max": 12, "step": 1, "lab": 12, "lev": 10, "t": "tank"}]}, {"k": "frac", "items": [[10, 12, "10/12", "o"]], "x": [0, 3]}]],
+    ["7/12 is left. Saad adds 1/3. That is 4/12.", [{"k": "jug", "jugs": [{"max": 12, "step": 1, "lab": 12, "lev": 7, "t": "tank"}]}, {"k": "bar", "rows": [{"parts": [[7, "7/12", "o"], [5, "", "w"]], "lab": "tank"}, {"parts": [[4, "4/12", "g"]], "lab": "add"}]}]],
+    ["So put the two parts together. Write how full the tank is.", [{"k": "bar", "rows": [{"parts": [[7, "7/12", "o"], [5, "", "w"]], "lab": "tank"}, {"parts": [[4, "4/12", "g"]], "lab": "add"}]}, {"k": "eq", "rows": ["7/12 + 4/12 = ?"]}]]
+   ]
+  }
  }
 }

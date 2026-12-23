@@ -46,35 +46,50 @@
   "answer": "The 3 coins make 30 dirhams."
  },
  "warm-3": {
-  "goal": "We find: the missing number in 40, 50, 60, ?",
+  "goal": "We find: the missing number when we count in 10s.",
   "steps": [
+   "Read 40, 50, 60.",
    "Each number is 10 more.",
-   "60 + 10 = 70.",
-   "So the missing number is 70."
+   "Add 10 to 60.",
+   "So 60 + 10 = 70. The missing number is 70."
   ],
-  "why": "70 is 10 more than 60.",
+  "why": "Counting in 10s adds 10 each time.",
   "say": [
    "Each number is 10 more.",
-   "60 + 10 = 70.",
-   "The missing number is 70."
+   "60 and 10 more is 70."
   ],
-  "answer": "The missing number is 70."
+  "answer": "The missing number is 70.",
+  "pic": {
+   "fp": "1htndet",
+   "see": [
+    ["Point to each number. Read: 40, 50, 60.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17]], "crop": [0, -42, 288, 112]}],
+    ["So jump 10 more. Write the missing number.", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17], ["path", "M184.0 2Q214.0 -24 244.0 2", "r"], ["t", 214.0, -23, "+10", "r", 17], ["t", 249.0, 36, "?", "o", 24]], "crop": [0, -42, 288, 112]}]
+   ]
+  }
  },
  "pre-0": {
-  "goal": "We find: the missing number in 5, 10, 15, ?, 25.",
+  "goal": "We find: the missing number when we count in 5s.",
   "steps": [
+   "Read 5, 10, 15.",
    "Each number is 5 more.",
-   "15 + 5 = 20.",
-   "Check: 20 + 5 = 25. It fits.",
-   "So the missing number is 20."
+   "Add 5 to 15. Check that 5 more is 25.",
+   "So 15 + 5 = 20. The missing number is 20."
   ],
-  "why": "20 is 5 more than 15 and 5 less than 25.",
+  "why": "Counting in 5s adds 5 each time.",
   "say": [
    "Each number is 5 more.",
-   "15 + 5 = 20.",
-   "5, 10, 15, 20, 25."
+   "15 and 5 more is 20."
   ],
-  "answer": "The missing number is 20."
+  "answer": "The missing number is 20.",
+  "pic": {
+   "fp": "t8je47",
+   "see": [
+    ["Point to each number. Read: 5, 10, 15.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+5", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+5", "r", 17]], "crop": [0, -42, 358, 112]}],
+    ["So jump 5 more. Write the missing number.", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+5", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+5", "r", 17], ["path", "M184.0 2Q214.0 -24 244.0 2", "r"], ["t", 214.0, -23, "+5", "r", 17], ["t", 249.0, 36, "?", "o", 24]], "crop": [0, -42, 358, 112]}]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: 4 × 5 = ?",
@@ -93,19 +108,28 @@
   "answer": "4 × 5 = 20."
  },
  "pre-2": {
-  "goal": "We find: how many groups of 5?",
+  "goal": "We find: how many groups of 5.",
   "steps": [
-   "Each plate has 5.",
-   "Count the plates: 1, 2, 3.",
-   "So there are 3 groups of 5."
+   "Look at one plate. It has 5 counters.",
+   "Each plate is 1 group of 5.",
+   "Touch each plate and count.",
+   "So 1, 2, 3. There are 3 groups of 5."
   ],
-  "why": "There are 3 plates, with 5 on each plate.",
+  "why": "Each plate is 1 group. We count the plates.",
   "say": [
    "Each plate has 5.",
-   "Count the plates: 1, 2, 3.",
+   "1, 2, 3 plates.",
    "There are 3 groups of 5."
   ],
-  "answer": "There are 3 groups of 5."
+  "answer": "There are 3 groups of 5.",
+  "pic": {
+   "fp": "1fta5h8",
+   "see": [
+    ["Look at one plate. Count the counters: 1, 2, 3, 4, 5.", {"k": "own", "marks": [["ring", 1, 1, 87, 87]], "crop": [-4, -4, 287, 97]}],
+    ["Each plate is 1 group of 5. Touch each plate and count.", {"k": "own", "marks": [["t", 44.5, 106, "1", "b", 24], ["t", 139.5, 106, "?", "o", 22], ["t", 234.5, 106, "?", "o", 22]], "crop": [-4, -4, 287, 128]}],
+    ["So write how many plates. That is how many groups of 5.", [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: 15 ÷ 5 = ? We make groups of 5.",

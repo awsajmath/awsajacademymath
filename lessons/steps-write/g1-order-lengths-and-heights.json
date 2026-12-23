@@ -261,7 +261,25 @@
    "The crayon starts at 3."
   ],
   "answer": "No. The crayon is 6 cm, and the pencil is 7 cm.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "lfhrj",
+   "make": [
+    ["Put a paper crayon on the ruler, from 3 to 9.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [3, 9, "crayon"]}],
+    ["Move it to start at 0. Where will it end?", {"k": "rule", "hi": 10, "unit": "cm", "obj": [3, 9, "crayon"], "mark": [[0, "start"]]}],
+    ["It ends at 6. The crayon is 6 cm.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "crayon"], "mark": [[6, "6 cm"]]}],
+    ["Put the pencil at 0 too. Which is longer?", [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "pencil"]}]]
+   ],
+   "see": [
+    ["Read what Dawood says. Look at the crayon and the pencil.", {"k": "own"}],
+    ["Look at the start of the crayon. Is it at 0?", {"k": "own", "marks": [["ring", 182, 68, 36, 34]], "crop": [-14, -52, 650, 282]}],
+    ["It starts at 3. Count the jumps from 3 to 9.", {"k": "own", "marks": [["ring", 182, 68, 36, 34], ["ring", 530, 68, 36, 34], ["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"]], "crop": [-14, -52, 650, 282]}],
+    ["There are 6 jumps. The crayon is 6 cm.", {"k": "own", "marks": [["ring", 182, 68, 36, 34], ["ring", 530, 68, 36, 34], ["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26]], "crop": [-14, -52, 650, 282]}],
+    ["The pencil starts at 0. How long is it?", {"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["ring", 8, 176, 36, 36]], "crop": [-14, -52, 650, 282]}],
+    ["It ends at 7. The pencil is 7 cm.", {"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["ring", 8, 176, 36, 36], ["ring", 414, 176, 36, 36], ["t", 520, 136, "7 cm", "b", 26]], "crop": [-14, -52, 650, 282]}],
+    ["So is the crayon the longest? Circle Yes or No.", [{"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["t", 520, 136, "7 cm", "b", 26]], "crop": [-14, -52, 650, 282], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the buildings in order, tallest first.",
@@ -356,5 +374,31 @@
    "2, 4, 6, 8, 10."
   ],
   "answer": "The missing number is 10."
+ },
+ "warm-3": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "There are 2 equal parts.",
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "So 1 half is shaded. Circle yes."
+  ],
+  "why": "1 of the 2 equal parts is shaded. That is one half.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "One half is shaded."
+  ],
+  "answer": "Yes, 1 half is shaded.",
+  "pic": {
+   "fp": "1pacnc0",
+   "see": [
+    ["Look at the circle. How many equal parts?", {"k": "own"}],
+    ["2 equal parts. They are halves.", {"k": "own", "marks": [["t", 82, 56, "1", "n", 40], ["t", 30, 56, "2", "n", 40]]}],
+    ["How many parts are shaded?", {"k": "own", "marks": [["path", "M56 56L56 4A52 52 0 0 1 56 108Z", "r"]]}],
+    ["1 part is shaded.", {"k": "own", "marks": [["path", "M56 56L56 4A52 52 0 0 1 56 108Z", "r"], ["t", 82, 56, "1", "n", 40]]}],
+    ["So circle yes or no.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
  }
 }

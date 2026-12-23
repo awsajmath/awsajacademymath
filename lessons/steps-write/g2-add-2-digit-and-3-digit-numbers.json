@@ -293,5 +293,199 @@
    "The total is QR 807."
   ],
   "answer": "They cost QR 807 altogether."
+ },
+ "ido-1": {
+  "goal": "We find: how much Sara and Ali save altogether.",
+  "steps": [
+   "Ones: 5 + 7 = 12. Write 2. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 8 + 1 = 9.",
+   "Hundreds: 1.",
+   "So 105 + 87 = 192. They save QR 192 altogether."
+  ],
+  "why": "We put both amounts together. 10 ones make 1 new ten.",
+  "say": [
+   "Ones first.",
+   "5 + 7 = 12 ones.",
+   "105 + 87 = 192."
+  ],
+  "answer": "Sara and Ali save QR 192 altogether.",
+  "pic": {
+   "fp": "m90jj2",
+   "make": [
+    ["Build QR 105 with counters. Build QR 87 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "O": 5}, {"T": 8, "O": 7}]}],
+    ["Push the ones together. 5 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = ?"]}]],
+    ["5 + 7 = 12. There are 12 ones.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = 12"]}]],
+    ["Take 10 ones away. Exchange them for 1 ten. Which column does the new ten go in?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Point to 105 and 87.", {"k": "own", "marks": [["ring", 44, 36, 156, 48], ["ring", 98, 90, 102, 48], ["fill", 110, 194, 22, 18, "w"]]}],
+    ["Draw a bar. One part is 105 for Sara. One part is 87 for Ali. Find the total.", [{"k": "gk", "p": [["row", ["mon", ["n100", "n5"], {"lab": "Sara QR 105"}], ["mon", ["n50", "n10", "n10", "n10", "n5", "n1", "n1"], {"lab": "Ali QR 87"}]]]}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[105, "Sara 105", "b"], [87, "Ali 87", "o"]]}]}]],
+    ["Add the ones first: 5 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["fill", 110, 194, 22, 18, "w"], ["t", 175, 168, "?", "b", 26]]}],
+    ["5 + 7 = 12. Write 2 ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "2", "b", 26], ["fill", 110, 194, 22, 18, "w"]]}],
+    ["Exchange 10 ones for 1 ten. The small 1 is the new ten.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["ring", 108, 192, 26, 26]]}],
+    ["So add the tens and the new ten. Then write the hundreds.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is 341 + 52 = 861 right?",
+  "steps": [
+   "Dalal put 52 in the hundreds and tens. That is the mistake.",
+   "52 is 5 tens and 2 ones.",
+   "Ones: 1 + 2 = 3. Tens: 4 + 5 = 9. Hundreds: 3.",
+   "So circle No. 341 + 52 = 393."
+  ],
+  "why": "Ones go under ones. Tens go under tens.",
+  "say": [
+   "Line up the digits.",
+   "52 is 5 tens and 2 ones.",
+   "341 + 52 = 393."
+  ],
+  "answer": "No, Dalal is not right. 341 + 52 = 393.",
+  "pic": {
+   "fp": "1av178h",
+   "make": [
+    ["Build 341 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}]}],
+    ["Build 52 under it: 5 tens and 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}],
+    ["Look at the hundreds. Does 52 have a hundreds counter?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}], "hl": ["H"]}],
+    ["Push the tens together. Push the ones together. Is it the same as 861?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}, {"k": "cards", "items": [["861", "Dalal's answer"]]}]]
+   ],
+   "see": [
+    ["Look at Dalal's work. Dalal put the 5 under H and the 2 under T.", {"k": "own", "marks": [["ring", 44, 91, 100, 46]]}],
+    ["52 is 5 tens and 2 ones. It has no hundreds.", [{"k": "own", "h": 170, "marks": [["ring", 44, 91, 100, 46]]}, {"k": "gk", "p": [["b10", 0, 5, 2, {"lab": "52"}]]}]],
+    ["Write 52 in the right place: 5 under T, 2 under O.", [{"k": "own", "h": 170, "marks": [["ring", 44, 91, 100, 46]]}, {"k": "col", "op": "+", "rows": ["341", "52"], "ans": "?", "heads": true}]],
+    ["So circle Yes or No. Then add the columns and write the right total.", [{"k": "col", "op": "+", "rows": ["341", "52"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 754 + 66, and how many exchanges.",
+  "steps": [
+   "Ones: 4 + 6 = 10. Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 5 + 6 + 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 1 = 8.",
+   "So 754 + 66 = 820. There are 2 exchanges."
+  ],
+  "why": "We exchange each time a column has 10 or more.",
+  "say": [
+   "10 ones make 1 ten.",
+   "10 tens make 1 hundred.",
+   "I exchanged 2 times."
+  ],
+  "answer": "754 + 66 = 820. There are 2 exchanges.",
+  "pic": {
+   "fp": "166r58i",
+   "make": [
+    ["Build 754 with counters. Build 66 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 5, "O": 4}, {"T": 6, "O": 6}]}],
+    ["Push the counters together. Look at the ones: 4 + 6 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 11, "O": 10}]}, {"k": "eq", "rows": ["4 + 6 = ?"]}]],
+    ["4 + 6 = 10. Exchange 10 ones for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 11, "O": 10}], "gone": {"O": 10}}, {"k": "eq", "rows": ["4 + 6 = 10"]}]],
+    ["Put the new ten with the other tens. Are there 10 tens or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 12}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Look at the columns. Start with the ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104]]}],
+    ["Ones: 4 + 6 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "?", "b", 26]]}],
+    ["4 + 6 = 10. Write 0. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["ring", 150, 35, 50, 104]]}],
+    ["Tens: add 5, 6 and the new 1. Do they make 10 or more?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26], ["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20]]}],
+    ["So finish the tens and the hundreds. Write how many times you exchanged.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 572 + 45.",
+  "steps": [
+   "Ones: 2 + 5 = 7.",
+   "Tens: 7 + 4 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 and the new 1.",
+   "So 5 + 1 = 6 hundreds. 572 + 45 = 617."
+  ],
+  "why": "10 tens make 1 hundred, so the hundreds go up by 1.",
+  "say": [
+   "Ones: 7.",
+   "7 + 4 = 11 tens.",
+   "572 + 45 = 617."
+  ],
+  "answer": "572 + 45 = 617.",
+  "pic": {
+   "fp": "i7oir5",
+   "make": [
+    ["Build 572 with counters. Build 45 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 7, "O": 2}, {"T": 4, "O": 5}]}],
+    ["Push the ones together. Push the tens together. How many tens now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 11, "O": 7}]}, {"k": "eq", "rows": ["7 tens + 4 tens = ? tens"]}]],
+    ["7 tens and 4 tens make 11 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 11, "O": 7}]}, {"k": "eq", "rows": ["7 tens + 4 tens = 11 tens"]}]],
+    ["Exchange 10 tens for 1 hundred. Which column does the new hundred go in?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 11, "O": 7}], "gone": {"T": 10}}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]
+   ],
+   "see": [
+    ["Look at the ones first: 2 + 5 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "?", "b", 26]]}],
+    ["2 + 5 = 7. Write 7 ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "7", "b", 26]]}],
+    ["Now look at the tens: 7 + 4 = ?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["t", 175, 168, "7", "b", 26], ["t", 121, 168, "?", "b", 26]]}],
+    ["7 + 4 = 11. Write 1 ten.", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["t", 175, 168, "7", "b", 26], ["t", 121, 168, "1", "b", 26]]}],
+    ["Exchange the other 10 tens for 1 hundred. Write a small 1 under H.", {"k": "own", "marks": [["t", 175, 168, "7", "b", 26], ["t", 121, 168, "1", "b", 26], ["t", 67, 208, "1", "r", 20]]}],
+    ["So add the hundreds and the new hundred. Write the total.", {"k": "own", "marks": [["ring", 42, 35, 50, 50], ["ring", 54, 195, 26, 26], ["t", 175, 168, "7", "b", 26], ["t", 121, 168, "1", "b", 26], ["t", 67, 208, "1", "r", 20], ["t", 67, 168, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a number that needs exactly 1 exchange.",
+  "steps": [
+   "Ones: 1 + 3 = 4, 1 + 5 = 6, 1 + 8 = 9. No exchange.",
+   "The 1 exchange must be in the tens.",
+   "Tens: 4 + 3 = 7 and 4 + 5 = 9. These are too small.",
+   "So use 8 tens: 4 + 8 = 12. 241 + 83 = 324 works."
+  ],
+  "why": "We exchange only when a column has 10 or more.",
+  "say": [
+   "The ones do not make 10.",
+   "4 + 8 = 12 tens.",
+   "That is 1 exchange."
+  ],
+  "answer": "241 + 83 = 324 has exactly 1 exchange. 241 + 85 = 326 works too.",
+  "pic": {
+   "fp": "tmpcce",
+   "make": [
+    ["Take the digit cards 3, 5 and 8.", {"k": "own"}],
+    ["Build 241 with counters. Try 35: build it under 241.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 1}, {"T": 3, "O": 5}]}],
+    ["4 tens and 3 tens make 7 tens. 1 and 5 make 6 ones. There is no exchange.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7, "O": 6}]}],
+    ["Try a new tens card. You need 10 tens or more. Which card works?", [{"k": "pv", "cols": "H T O", "rows": ["241", "??"], "hl": ["T"]}, {"k": "own"}]]
+   ],
+   "see": [
+    ["Read the 3 cards. Ones: 241 has 1 one. No card makes 10 ones with it.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["tf", 1, 3], ["tf", 1, 5], ["tf", 1, 8]]]}]],
+    ["The exchange must be in the tens. Put 3 tens with 4 tens: 7 tens.", [{"k": "own", "h": 120, "marks": [["ring", 5, 5, 60, 60]]}, {"k": "gk", "p": [["row", ["tf", 4, 3], ["t", "4 tens + 3 tens", "n", 22]]]}]],
+    ["Put 5 tens with 4 tens: 9 tens. This is still less than 10 tens.", [{"k": "own", "h": 120, "marks": [["ring", 81, 5, 60, 60]]}, {"k": "gk", "p": [["row", ["tf", 4, 5], ["t", "4 tens + 5 tens", "n", 22]]]}]],
+    ["So choose a tens card that makes 10 tens or more. Then choose a ones card.", [{"k": "own"}, {"k": "eq", "rows": ["241 + ? = ?"]}]]
+   ]
+  },
+  "note": "Two answers are right: 83 (324) and 85 (326)."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: the number and 9 make 16. 16 − 9 = 7.",
+   "Write 6. Exchange 10 ones for 1 ten.",
+   "Tens: 5, the missing digit and 1 make 10. 10 − 5 − 1 = 4.",
+   "Hundreds: 3 + 1 = 4.",
+   "So the missing digits are 7 and 4. 357 + 49 = 406."
+  ],
+  "why": "16 ones make 1 new ten. 10 tens make 1 new hundred.",
+  "say": [
+   "7 + 9 = 16.",
+   "5 + 4 + 1 = 10.",
+   "357 + 49 = 406."
+  ],
+  "answer": "The missing digits are 7 and 4: 357 + 49 = 406.",
+  "pic": {
+   "fp": "15axtk7",
+   "make": [
+    ["Put out 9 cubes for the 9 ones. The total has 6 ones, but 9 is more than 6.", [{"k": "own", "marks": [["ring", 150, 89, 50, 106]]}, {"k": "gk", "p": [["b10", 0, 0, 9, {"lab": "9"}]]}]],
+    ["We need 16 ones: 1 ten and 6 ones. Add cubes to the 9 until you have 16.", {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"lab": "9"}], ["t", "+ ? =", "n", 30], ["b10", 0, 1, 6, {"lab": "16"}]]]}],
+    ["Exchange 10 ones for 1 ten. Put it with the 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 6}], "add": {"T": 1}}],
+    ["We need 10 tens to make a new hundred. How many more tens do you need?", [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]
+   ],
+   "see": [
+    ["Look at the ones. A number and 9 end in 6.", {"k": "own", "marks": [["ring", 150, 35, 50, 160]]}],
+    ["Count on from 9 to 16. How big is the jump?", [{"k": "own", "h": 170, "marks": [["ring", 150, 35, 50, 160]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 9, 16, 20], "jumps": [[9, 16, "?"]]}]],
+    ["16 ones is 1 ten and 6 ones. Write a small 1 under T for the new ten.", {"k": "own", "marks": [["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}],
+    ["Tens: 5, the missing number and 1 make 10 tens.", [{"k": "own", "h": 170, "marks": [["ring", 96, 35, 50, 160], ["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}, {"k": "bar", "rows": [{"top": "10 tens", "parts": [[5, "5", "b"], [4, "?", "w"], [1, "1", "g"]]}]}]],
+    ["So write the two missing digits. Check: 3 hundreds and 1 more make 4.", {"k": "own", "marks": [["t", 175, 60, "?", "r", 26], ["t", 121, 114, "?", "r", 26], ["t", 121, 212, "1", "r", 20], ["t", 67, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}]
+   ]
+  }
  }
 }

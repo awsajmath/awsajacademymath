@@ -36,56 +36,9 @@
   "pic": {
    "fp": "dhh2xd",
    "see": [
-    [
-     "Put 18 dots in rows of 4. Then try rows of 5. Is the last row full?",
-     [
-      {
-       "k": "arr",
-       "r": 5,
-       "c": 4,
-       "on": 18,
-       "side": "4s"
-      },
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 5,
-       "on": 18,
-       "side": "5s"
-      }
-     ]
-    ],
-    [
-     "Try rows of 6. Then try rows of 9. Is the last row full?",
-     [
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 6,
-       "on": 18,
-       "side": "6s"
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 9,
-       "on": 18,
-       "side": "9s"
-      }
-     ]
-    ],
-    [
-     "So circle the numbers that make full rows.",
-     {
-      "k": "cards",
-      "items": [
-       "4",
-       "6",
-       "9",
-       "5"
-      ]
-     }
-    ]
+    ["Put 18 dots in rows of 4. Then try rows of 5. Is the last row full?", [{"k": "arr", "r": 5, "c": 4, "on": 18, "side": "4s"}, {"k": "arr", "r": 4, "c": 5, "on": 18, "side": "5s"}]],
+    ["Try rows of 6. Then try rows of 9. Is the last row full?", [{"k": "arr", "r": 3, "c": 6, "on": 18, "side": "6s"}, {"k": "arr", "r": 2, "c": 9, "on": 18, "side": "9s"}]],
+    ["So circle the numbers that make full rows.", {"k": "cards", "items": ["4", "6", "9", "5"]}]
    ]
   }
  },
@@ -134,75 +87,9 @@
   "pic": {
    "fp": "3rx5rg",
    "see": [
-    [
-     "Mark 5,993 on a line. Find the nearest thousand.",
-     {
-      "k": "line",
-      "lo": 5000,
-      "hi": 7000,
-      "step": 100,
-      "lab": 1000,
-      "pts": [
-       [
-        5993,
-        "5,993"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 4,011 on a line. Find the nearest thousand.",
-     {
-      "k": "line",
-      "lo": 3000,
-      "hi": 5000,
-      "step": 100,
-      "lab": 1000,
-      "pts": [
-       [
-        4011,
-        "4,011"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 nearest thousands. Write the estimate.",
-     [
-      {
-       "k": "line",
-       "lo": 5000,
-       "hi": 7000,
-       "step": 100,
-       "lab": 1000,
-       "ring": [
-        6000
-       ],
-       "pts": [
-        [
-         5993,
-         "5,993"
-        ]
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 3000,
-       "hi": 5000,
-       "step": 100,
-       "lab": 1000,
-       "ring": [
-        4000
-       ],
-       "pts": [
-        [
-         4011,
-         "4,011"
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Mark 5,993 on a line. Find the nearest thousand.", {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]}],
+    ["Mark 4,011 on a line. Find the nearest thousand.", {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]}],
+    ["So add the 2 nearest thousands. Write the estimate.", [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}]]
    ]
   }
  },
@@ -222,52 +109,9 @@
   "pic": {
    "fp": "e6afve",
    "see": [
-    [
-     "Start at 2:40. Count on to the next hour, 3:00. That is 20 minutes.",
-     {
-      "k": "line",
-      "lo": 160,
-      "hi": 190,
-      "step": 5,
-      "lab": [
-       160,
-       180
-      ],
-      "fmt": "t",
-      "jumps": [
-       [
-        160,
-        180,
-        "20 min"
-       ]
-      ]
-     }
-    ],
-    [
-     "25 minutes is 20 minutes and 5 more. Count on 5 more minutes.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        160,
-        180,
-        "20 min"
-       ],
-       [
-        180,
-        185,
-        "5"
-       ]
-      ],
-      "ask": [
-       185
-      ]
-     }
-    ],
-    [
-     "So write the time 5 minutes after 3:00.",
-     "="
-    ]
+    ["Start at 2:40. Count on to the next hour, 3:00. That is 20 minutes.", {"k": "line", "lo": 160, "hi": 190, "step": 5, "lab": [160, 180], "fmt": "t", "jumps": [[160, 180, "20 min"]]}],
+    ["25 minutes is 20 minutes and 5 more. Count on 5 more minutes.", {"+": 1, "jumps": [[160, 180, "20 min"], [180, 185, "5"]], "ask": [185]}],
+    ["So write the time 5 minutes after 3:00.", "="]
    ]
   }
  },
@@ -289,161 +133,16 @@
   "pic": {
    "fp": "113v7fv",
    "make": [
-    [
-     "Cut a paper strip for the whole, 9,895. Write 9,895 on it.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          9895,
-          "9,895",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the strip into the 2 parts: 5,485 and 4,410. Together they make the whole.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5485,
-          "5,485",
-          "o"
-         ],
-         [
-          4410,
-          "4,410",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Make 9,895 with counters. Take away 4,410. Count what is left.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 9,
-        "H": 8,
-        "T": 9,
-        "O": 5
-       }
-      ],
-      "gone": {
-       "Th": 4,
-       "H": 4,
-       "T": 1
-      }
-     }
-    ]
+    ["Cut a paper strip for the whole, 9,895. Write 9,895 on it.", {"k": "bar", "rows": [{"parts": [[9895, "9,895", "y"]]}]}],
+    ["Cut the strip into the 2 parts: 5,485 and 4,410. Together they make the whole.", {"k": "bar", "rows": [{"parts": [[5485, "5,485", "o"], [4410, "4,410", "g"]]}]}],
+    ["Make 9,895 with counters. Take away 4,410. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 8, "T": 9, "O": 5}], "gone": {"Th": 4, "H": 4, "T": 1}}]
    ],
    "see": [
-    [
-     "Draw a bar for the addition. The parts are 5,485 and 4,410. The whole is 9,895.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "9,895",
-        "parts": [
-         [
-          5485,
-          "5,485",
-          "o"
-         ],
-         [
-          4410,
-          "4,410",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "To check, take one part away from the whole. Cross out 4,410.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "9,895",
-        "parts": [
-         [
-          5485,
-          "5,485",
-          "o"
-         ],
-         [
-          4410,
-          "4,410",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The other part must be left. We do not know yet if it is right.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "9,895",
-        "parts": [
-         [
-          5485,
-          "?",
-          "o"
-         ],
-         [
-          4410,
-          "4,410",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Subtract in columns, ones first. Every top digit is big enough.",
-     {
-      "k": "col",
-      "op": "−",
-      "rows": [
-       "9,895",
-       "4,410"
-      ],
-      "ans": "?",
-      "heads": true
-     }
-    ],
-    [
-     "So write the answer. Is it the same as the other part, 5,485?",
-     {
-      "k": "eq",
-      "rows": [
-       "9,895 − 4,410 = ?",
-       "5,485 + 4,410 = 9,895"
-      ]
-     }
-    ]
+    ["Draw a bar for the addition. The parts are 5,485 and 4,410. The whole is 9,895.", {"k": "bar", "rows": [{"top": "9,895", "parts": [[5485, "5,485", "o"], [4410, "4,410", "g"]]}]}],
+    ["To check, take one part away from the whole. Cross out 4,410.", {"k": "bar", "rows": [{"top": "9,895", "parts": [[5485, "5,485", "o"], [4410, "4,410", "g", "x"]]}]}],
+    ["The other part must be left. We do not know yet if it is right.", {"k": "bar", "rows": [{"top": "9,895", "parts": [[5485, "?", "o"], [4410, "4,410", "g", "x"]]}]}],
+    ["Subtract in columns, ones first. Every top digit is big enough.", {"k": "col", "op": "−", "rows": ["9,895", "4,410"], "ans": "?", "heads": true}],
+    ["So write the answer. Is it the same as the other part, 5,485?", {"k": "eq", "rows": ["9,895 − 4,410 = ?", "5,485 + 4,410 = 9,895"]}]
    ]
   }
  },
@@ -465,163 +164,15 @@
   "pic": {
    "fp": "9mp9sr",
    "make": [
-    [
-     "Cut a paper strip for the whole: 1,039. Cut it into the parts 320 and 719.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o"
-         ],
-         [
-          719,
-          "719",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cover the part 719. Which part can you still see?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o"
-         ],
-         [
-          719,
-          "719",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Uncover it. Now cover the part 320. Which part can you still see?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o",
-          "x"
-         ],
-         [
-          719,
-          "719",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for the whole: 1,039. Cut it into the parts 320 and 719.", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o"], [719, "719", "g"]]}]}],
+    ["Cover the part 719. Which part can you still see?", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o"], [719, "719", "g", "x"]]}]}],
+    ["Uncover it. Now cover the part 320. Which part can you still see?", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o", "x"], [719, "719", "g"]]}]}]
    ],
    "see": [
-    [
-     "Draw a bar for 320 + 719 = 1,039. Find the whole. Find the 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o"
-         ],
-         [
-          719,
-          "719",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "A subtraction check starts with the whole. Take one part away: 719. The part 320 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o"
-         ],
-         [
-          719,
-          "719",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Start with the whole again. Take the other part away: 320. The part 719 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1,039",
-        "parts": [
-         [
-          320,
-          "320",
-          "o",
-          "x"
-         ],
-         [
-          719,
-          "719",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the 2 subtractions that start with the whole.",
-     {
-      "k": "cards",
-      "items": [
-       "1,039 − 719",
-       "320 − 1,039",
-       "719 − 320",
-       "1,039 − 320"
-      ],
-      "w": 2
-     }
-    ]
+    ["Draw a bar for 320 + 719 = 1,039. Find the whole. Find the 2 parts.", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o"], [719, "719", "g"]]}]}],
+    ["A subtraction check starts with the whole. Take one part away: 719. The part 320 is left.", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o"], [719, "719", "g", "x"]]}]}],
+    ["Start with the whole again. Take the other part away: 320. The part 719 is left.", {"k": "bar", "rows": [{"top": "1,039", "parts": [[320, "320", "o", "x"], [719, "719", "g"]]}]}],
+    ["So circle the 2 subtractions that start with the whole.", {"k": "cards", "items": ["1,039 − 719", "320 − 1,039", "719 − 320", "1,039 − 320"], "w": 2}]
    ]
   }
  },
@@ -643,164 +194,15 @@
   "pic": {
    "fp": "1d5dklz",
    "make": [
-    [
-     "Cut a paper strip for the whole: 4,096.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4096,
-          "4,096",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut 2,356 off. The part 1,740 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "",
-        "parts": [
-         [
-          1740,
-          "1,740",
-          "o"
-         ],
-         [
-          2356,
-          "2,356",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 2 parts back together. They make the whole again.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,096",
-        "parts": [
-         [
-          1740,
-          "1,740",
-          "o"
-         ],
-         [
-          2356,
-          "2,356",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for the whole: 4,096.", {"k": "bar", "rows": [{"parts": [[4096, "4,096", "y"]]}]}],
+    ["Cut 2,356 off. The part 1,740 is left.", {"k": "bar", "rows": [{"top": "", "parts": [[1740, "1,740", "o"], [2356, "2,356", "g"]]}]}],
+    ["Put the 2 parts back together. They make the whole again.", {"k": "bar", "rows": [{"top": "4,096", "parts": [[1740, "1,740", "o"], [2356, "2,356", "g"]]}]}]
    ],
    "see": [
-    [
-     "4,096 − 2,356 = 1,740. We start with the whole, 4,096. Cross out 2,356.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,096",
-        "parts": [
-         [
-          1740,
-          "1,740",
-          "o"
-         ],
-         [
-          2356,
-          "2,356",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "To check, put the part back. Now both parts are there.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,096",
-        "parts": [
-         [
-          1740,
-          "1,740",
-          "o"
-         ],
-         [
-          2356,
-          "2,356",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at each addition. Does it add the 2 parts, or does it add the whole?",
-     {
-      "k": "cards",
-      "items": [
-       "4,096 + 2,356",
-       "1,740 + 2,356",
-       "4,096 + 1,740"
-      ],
-      "w": 2
-     }
-    ],
-    [
-     "So circle the addition that puts the 2 parts together.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "4,096",
-         "parts": [
-          [
-           1740,
-           "1,740",
-           "o"
-          ],
-          [
-           2356,
-           "2,356",
-           "g"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "4,096 + 2,356",
-        "1,740 + 2,356",
-        "4,096 + 1,740"
-       ],
-       "w": 2
-      }
-     ]
-    ]
+    ["4,096 − 2,356 = 1,740. We start with the whole, 4,096. Cross out 2,356.", {"k": "bar", "rows": [{"top": "4,096", "parts": [[1740, "1,740", "o"], [2356, "2,356", "g", "x"]]}]}],
+    ["To check, put the part back. Now both parts are there.", {"k": "bar", "rows": [{"top": "4,096", "parts": [[1740, "1,740", "o"], [2356, "2,356", "g"]]}]}],
+    ["Look at each addition. Does it add the 2 parts, or does it add the whole?", {"k": "cards", "items": ["4,096 + 2,356", "1,740 + 2,356", "4,096 + 1,740"], "w": 2}],
+    ["So circle the addition that puts the 2 parts together.", [{"k": "bar", "rows": [{"top": "4,096", "parts": [[1740, "1,740", "o"], [2356, "2,356", "g"]]}]}, {"k": "cards", "items": ["4,096 + 2,356", "1,740 + 2,356", "4,096 + 1,740"], "w": 2}]]
    ]
   }
  },
@@ -822,139 +224,15 @@
   "pic": {
    "fp": "gttcw3",
    "make": [
-    [
-     "Make 4,072 and 763 with counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "T": 7,
-        "O": 2
-       },
-       {
-        "H": 7,
-        "T": 6,
-        "O": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Put them together, ones first. There are 13 tens.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 7,
-        "T": 13,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange 10 tens for 1 hundred. Now read the total from the chart.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 8,
-        "T": 3,
-        "O": 5
-       }
-      ],
-      "add": {
-       "H": 1
-      }
-     }
-    ]
+    ["Make 4,072 and 763 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 7, "O": 2}, {"H": 7, "T": 6, "O": 3}]}],
+    ["Put them together, ones first. There are 13 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 13, "O": 5}]}],
+    ["Exchange 10 tens for 1 hundred. Now read the total from the chart.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 3, "O": 5}], "add": {"H": 1}}]
    ],
    "see": [
-    [
-     "Draw a bar. The parts are 4,072 and 763. We do not know the whole.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          4072,
-          "4,072",
-          "o"
-         ],
-         [
-          763,
-          "763",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Line up the ones. 763 has no thousands.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "4,072",
-       "763"
-      ],
-      "ans": "?",
-      "heads": true
-     }
-    ],
-    [
-     "Ones: 2 + 3 = 5. Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "4,072",
-       "763"
-      ],
-      "ans": "__35",
-      "heads": true,
-      "carry": {
-       "2": "1"
-      },
-      "hi": [
-       2
-      ]
-     }
-    ],
-    [
-     "So finish the hundreds and thousands. Then check: whole − 763 must be 4,072.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          4072,
-          "4,072",
-          "o"
-         ],
-         [
-          763,
-          "763",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a bar. The parts are 4,072 and 763. We do not know the whole.", {"k": "bar", "rows": [{"top": "?", "parts": [[4072, "4,072", "o"], [763, "763", "g"]]}]}],
+    ["Line up the ones. 763 has no thousands.", {"k": "col", "op": "+", "rows": ["4,072", "763"], "ans": "?", "heads": true}],
+    ["Ones: 2 + 3 = 5. Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["4,072", "763"], "ans": "__35", "heads": true, "carry": {"2": "1"}, "hi": [2]}],
+    ["So finish the hundreds and thousands. Then check: whole − 763 must be 4,072.", {"k": "bar", "rows": [{"top": "?", "parts": [[4072, "4,072", "o"], [763, "763", "g", "x"]]}]}]
    ]
   }
  },
@@ -975,159 +253,15 @@
   "pic": {
    "fp": "1cwt49t",
    "make": [
-    [
-     "Cut a paper strip for the whole: 8,711.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          8711,
-          "8,711",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut 1,053 off. The part 7,658 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "",
-        "parts": [
-         [
-          7658,
-          "7,658",
-          "o"
-         ],
-         [
-          1053,
-          "1,053",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 2 parts back together. What do they make?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          7658,
-          "7,658",
-          "o"
-         ],
-         [
-          1053,
-          "1,053",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for the whole: 8,711.", {"k": "bar", "rows": [{"parts": [[8711, "8,711", "y"]]}]}],
+    ["Cut 1,053 off. The part 7,658 is left.", {"k": "bar", "rows": [{"top": "", "parts": [[7658, "7,658", "o"], [1053, "1,053", "g"]]}]}],
+    ["Put the 2 parts back together. What do they make?", {"k": "bar", "rows": [{"top": "?", "parts": [[7658, "7,658", "o"], [1053, "1,053", "g"]]}]}]
    ],
    "see": [
-    [
-     "8,711 − 1,053 = 7,658. We start with the whole, 8,711. Cross out 1,053.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8,711",
-        "parts": [
-         [
-          7658,
-          "7,658",
-          "o"
-         ],
-         [
-          1053,
-          "1,053",
-          "g",
-          "x"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "To check, put 1,053 back. Now both parts are there.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8,711",
-        "parts": [
-         [
-          7658,
-          "7,658",
-          "o"
-         ],
-         [
-          1053,
-          "1,053",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "An addition check goes: part + part = whole. One part is written for us.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "whole",
-         "parts": [
-          [
-           7658,
-           "part",
-           "o"
-          ],
-          [
-           1053,
-           "1,053",
-           "g"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "part + 1,053 = whole"
-       ],
-       "size": 32
-      }
-     ]
-    ],
-    [
-     "So write the other part first. Write the whole after the equals sign.",
-     {
-      "k": "eq",
-      "rows": [
-       "? + 1,053 = ?"
-      ]
-     }
-    ]
+    ["8,711 − 1,053 = 7,658. We start with the whole, 8,711. Cross out 1,053.", {"k": "bar", "rows": [{"top": "8,711", "parts": [[7658, "7,658", "o"], [1053, "1,053", "g", "x"]]}]}],
+    ["To check, put 1,053 back. Now both parts are there.", {"k": "bar", "rows": [{"top": "8,711", "parts": [[7658, "7,658", "o"], [1053, "1,053", "g"]]}]}],
+    ["An addition check goes: part + part = whole. One part is written for us.", [{"k": "bar", "rows": [{"top": "whole", "parts": [[7658, "part", "o"], [1053, "1,053", "g"]]}]}, {"k": "eq", "rows": ["part + 1,053 = whole"], "size": 32}]],
+    ["So write the other part first. Write the whole after the equals sign.", {"k": "eq", "rows": ["? + 1,053 = ?"]}]
    ]
   }
  },
@@ -1148,197 +282,310 @@
   "pic": {
    "fp": "186xhhi",
    "make": [
-    [
-     "Cut one strip for 2,450 and one strip for 3,600. These are the 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2450,
-          "2,450",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          3600,
-          "3,600",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the strips end to end. The long strip is the number we started with.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          2450,
-          "2,450",
-          "o"
-         ],
-         [
-          3600,
-          "3,600",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Make both parts with counters: 2,450 and 3,600.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 4,
-        "T": 5
-       },
-       {
-        "Th": 3,
-        "H": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Put them together. There are 10 hundreds. Exchange them for 1 thousand.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 5,
-         "H": 10,
-         "T": 5
-        }
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 6,
-         "T": 5
-        }
-       ],
-       "add": {
-        "Th": 1
-       }
-      }
-     ]
-    ]
+    ["Cut one strip for 2,450 and one strip for 3,600. These are the 2 parts.", {"k": "bar", "rows": [{"parts": [[2450, "2,450", "o"]]}, {"parts": [[3600, "3,600", "g"]]}]}],
+    ["Put the strips end to end. The long strip is the number we started with.", {"k": "bar", "rows": [{"top": "?", "parts": [[2450, "2,450", "o"], [3600, "3,600", "g"]]}]}],
+    ["Make both parts with counters: 2,450 and 3,600.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4, "T": 5}, {"Th": 3, "H": 6}]}],
+    ["Put them together. There are 10 hundreds. Exchange them for 1 thousand.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 10, "T": 5}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "T": 5}], "add": {"Th": 1}}]]
    ],
    "see": [
-    [
-     "We start with a number we do not know. It is the whole.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          6050,
-          "",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Take 2,450 away. 3,600 is left. Those are the 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          2450,
-          "2,450",
-          "o",
-          "x"
-         ],
-         [
-          3600,
-          "3,600",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put 2,450 back. The whole is both parts together.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          2450,
-          "2,450",
-          "o"
-         ],
-         [
-          3600,
-          "3,600",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add the parts. 4 hundreds + 6 hundreds = 10 hundreds. Exchange them for 1 thousand.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "2,450",
-       "3,600"
-      ],
-      "ans": "_050",
-      "heads": true,
-      "carry": {
-       "3": "1"
-      },
-      "hi": [
-       3
-      ]
-     }
-    ],
-    [
-     "So finish the thousands. Write the missing number.",
-     {
-      "k": "eq",
-      "rows": [
-       "? − 2,450 = 3,600"
-      ]
-     }
-    ]
+    ["We start with a number we do not know. It is the whole.", {"k": "bar", "rows": [{"top": "?", "parts": [[6050, "", "w"]]}]}],
+    ["Take 2,450 away. 3,600 is left. Those are the 2 parts.", {"k": "bar", "rows": [{"top": "?", "parts": [[2450, "2,450", "o", "x"], [3600, "3,600", "g"]]}]}],
+    ["Put 2,450 back. The whole is both parts together.", {"k": "bar", "rows": [{"top": "?", "parts": [[2450, "2,450", "o"], [3600, "3,600", "g"]]}]}],
+    ["Add the parts. 4 hundreds + 6 hundreds = 10 hundreds. Exchange them for 1 thousand.", {"k": "col", "op": "+", "rows": ["2,450", "3,600"], "ans": "_050", "heads": true, "carry": {"3": "1"}, "hi": [3]}],
+    ["So finish the thousands. Write the missing number.", {"k": "eq", "rows": ["? − 2,450 = 3,600"]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the number that goes with 500 to make 800.",
+  "steps": [
+   "The whole is 800. One part is 500.",
+   "Whole − part = the other part.",
+   "So 800 − 500 = 300. The missing number is 300."
+  ],
+  "why": "Subtracting undoes adding. Take away the part we know.",
+  "say": [
+   "The whole is 800.",
+   "Take away 500.",
+   "300 is left."
+  ],
+  "answer": "800 = 500 + 300. The missing number is 300.",
+  "pic": {
+   "fp": "13ee4ss",
+   "see": [
+    ["Look at the picture. The whole is 800. One part is 500.", {"k": "own", "marks": [["path", "M104,2 A42,42 0 1 0 104.1,2", "r"]]}],
+    ["Draw a bar for 800. Mark the part 500. The gap is the missing part.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[800, "800", "n"]]}, {"lab": "Parts", "parts": [[500, "500", "b"], [300, "?", "w", "d"]]}]}]],
+    ["So take 500 away from 800. Write the missing part in the empty circle.", [{"k": "own", "marks": [["path", "M164,102 A42,42 0 1 0 164.1,102", "r"]]}, {"k": "eq", "rows": ["800 − 500 = ?"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the other 3 facts in the fact family.",
+  "steps": [
+   "Parts in the other order: 6,834 + 2,417 = 9,251.",
+   "Whole − orange part: 9,251 − 6,834 = 2,417.",
+   "Whole − blue part: 9,251 − 2,417 = 6,834.",
+   "So the 3 missing numbers are 9,251, 2,417 and 6,834."
+  ],
+  "why": "One bar shows 4 facts. The parts add to the whole. The whole take away one part is the other part.",
+  "say": [
+   "Part and part make the whole.",
+   "Take away one part.",
+   "The other part is left."
+  ],
+  "answer": "6,834 + 2,417 = 9,251. 9,251 − 6,834 = 2,417. 9,251 − 2,417 = 6,834.",
+  "pic": {
+   "fp": "we1p2c",
+   "make": [
+    ["Take a blue strip for 2,417 and an orange strip for 6,834. Put them end to end.", {"k": "bar", "rows": [{"lab": "Parts", "parts": [[2417, "2,417", "b"], [6834, "6,834", "o"]]}]}],
+    ["Put a long strip above them. This is the whole, 9,251.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9251, "9,251", "n"]]}, {"lab": "Parts", "parts": [[2417, "2,417", "b"], [6834, "6,834", "o"]]}]}],
+    ["Turn the 2 parts around. Is the whole still the same length?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9251, "9,251", "n"]]}, {"lab": "Parts", "parts": [[6834, "6,834", "o"], [2417, "2,417", "b"]]}]}],
+    ["Take the orange strip away. Which part is left?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9251, "9,251", "n"]]}, {"lab": "Parts", "parts": [[6834, "6,834", "o", "x"], [2417, "?", "b"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 9,251. The 2 parts are under it.", {"k": "own", "marks": [["path", "M6,4 H486 V60 H6 Z", "r"]]}],
+    ["Add the orange part first, then the blue part. The whole does not change.", [{"k": "own", "marks": [["path", "M6,64 H486 V120 H6 Z", "r"]]}, {"k": "eq", "rows": ["6,834 + 2,417 = ?"]}]],
+    ["Take away the orange part. Look at the part that is still there.", [{"k": "own", "marks": [["x", 131.4, 64, 354.6, 56]]}, {"k": "eq", "rows": ["9,251 − 6,834 = ?"]}]],
+    ["Now take away the blue part. Look at the part that is still there.", [{"k": "own", "marks": [["x", 6, 64, 125.4, 56]]}, {"k": "eq", "rows": ["9,251 − 2,417 = ?"]}]],
+    ["So use the bar to write the 3 missing numbers.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["6,834 + 2,417 = ?", "9,251 − 6,834 = ?", "9,251 − 2,417 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the addition that is the inverse of 7,125 − 1,641 = 5,484.",
+  "steps": [
+   "The whole is 7,125. The parts are 1,641 and 5,484.",
+   "The inverse adds the 2 parts to get back the whole.",
+   "7,125 + 1,641 and 5,484 + 7,125 add the whole. They are too big.",
+   "So circle 1,641 + 5,484. It makes 7,125."
+  ],
+  "why": "Adding undoes subtracting. Put the part back and we have the whole again.",
+  "say": [
+   "Find the whole.",
+   "Add the 2 parts.",
+   "We are back at the whole."
+  ],
+  "answer": "The inverse is 1,641 + 5,484 = 7,125.",
+  "pic": {
+   "fp": "1oemkwz",
+   "make": [
+    ["Take a long paper strip. It is the whole, 7,125.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[7125, "7,125", "n"]]}]}],
+    ["Cut off 1,641. How long is the other piece? 7,125 − 1,641 = ?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[1641, "1,641", "b"], [5484, "?", "o"]]}]}],
+    ["7,125 − 1,641 = 5,484. The other piece is 5,484.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[1641, "1,641", "b"], [5484, "5,484", "o"]]}]}],
+    ["Undo the subtraction. Which 2 pieces go together to make 7,125 again?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[7125, "7,125", "n"]]}, {"lab": "Piece", "parts": [[1641, "1,641", "b"]]}, {"lab": "Piece", "parts": [[5484, "5,484", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the picture. The whole is on top. The 2 parts are under it.", {"k": "own", "marks": [["path", "M120,2 A50,50 0 1 0 120.1,2", "r"]]}],
+    ["The subtraction starts with the whole. It takes away one part.", [{"k": "own", "marks": [["path", "M120,2 A50,50 0 1 0 120.1,2", "r"], ["x", 10, 130, 84, 84]], "h": 150}, {"k": "eq", "rows": ["7,125 − 1,641 = 5,484"]}]],
+    ["Check 7,125 + 1,641 and 5,484 + 7,125. Are they as long as the whole, 7,125?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[7125, "7,125", "n"]]}, {"lab": "Card 1", "parts": [[7125, "7,125", "n"], [1641, "1,641", "b"]]}, {"lab": "Card 2", "parts": [[5484, "5,484", "o"], [7125, "7,125", "n"]]}]}]],
+    ["So find the addition that puts the parts back together. Circle one card.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["7,125 + 1,641", "5,484 + 7,125", "1,641 + 5,484"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the missing part of 8,050.",
+  "steps": [
+   "Take away the blue part: 8,050 − 2,777 = 5,273.",
+   "Then take the orange part, 3,188, away from 5,273.",
+   "So 5,273 − 3,188 = 2,085. The missing part is 2,085."
+  ],
+  "why": "Take each part we know from the whole. The missing part is left.",
+  "say": [
+   "Take away the first part.",
+   "Take away the second part.",
+   "The missing part is left."
+  ],
+  "answer": "8,050 − 2,777 = 5,273. 5,273 − 3,188 = 2,085. The missing part is 2,085.",
+  "pic": {
+   "fp": "1tih83p",
+   "make": [
+    ["Take a long strip for the whole, 8,050.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[8050, "8,050", "n"]]}]}],
+    ["Put a blue strip under it for 2,777. The rest is not covered yet.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[8050, "8,050", "n"]]}, {"lab": "Parts", "parts": [[2777, "2,777", "b"], [5273, "?", "w", "d"]]}]}],
+    ["Put an orange strip next to it for 3,188. Look at the gap that is left.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[8050, "8,050", "n"]]}, {"lab": "Parts", "parts": [[2777, "2,777", "b"], [3188, "3,188", "o"], [2085, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 8,050. It has 3 parts. One part is missing.", {"k": "own", "marks": [["path", "M421,64 H566 V120 H421 Z", "r"]]}],
+    ["Take away the blue part first. Write what is left.", [{"k": "own", "marks": [["x", 6, 64, 193.2, 56]], "h": 120}, {"k": "col", "op": "−", "rows": ["8,050", "2,777"], "ans": "?"}]],
+    ["Now take away the orange part too. Start with the number you just found.", [{"k": "own", "marks": [["x", 6, 64, 193.2, 56], ["x", 199.2, 64, 221.8, 56]], "h": 120}, {"k": "eq", "rows": ["8,050 − 2,777 = ?", "? − 3,188 = ?"]}]],
+    ["So write the 2 missing numbers. To check, add the 3 parts. They must make 8,050.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2,777 + 3,188 + ? = 8,050"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: why Tamim's total is wrong, and the correct total.",
+  "steps": [
+   "Use the inverse: 3,253 − 1,903 = 1,350.",
+   "The other part is 2,350, not 1,350. Tamim is wrong.",
+   "Add again. 3 hundreds + 9 hundreds = 12 hundreds. That is 1 thousand and 2 hundreds.",
+   "So 2,350 + 1,903 = 4,253. The correct total is 4,253."
+  ],
+  "why": "Take one part from the whole. If the other part does not come back, the total is wrong.",
+  "say": [
+   "Subtract to check.",
+   "The part does not come back.",
+   "Add again."
+  ],
+  "answer": "3,253 − 1,903 = 1,350, not 2,350. The correct total is 4,253.",
+  "pic": {
+   "fp": "1839br3",
+   "make": [
+    ["Build 2,350 with counters. Build 1,903 under it.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3, "T": 5, "O": 0}, {"Th": 1, "H": 9, "T": 0, "O": 3}]}],
+    ["Put all the counters together. Count the hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 12, "T": 5, "O": 3}], "hl": ["H"]}, {"k": "eq", "rows": ["3 hundreds + 9 hundreds = ?"]}]],
+    ["There are 12 hundreds: 3 + 9 = 12.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 12, "T": 5, "O": 3}], "hl": ["H"]}, {"k": "eq", "rows": ["3 hundreds + 9 hundreds = 12 hundreds"]}]],
+    ["Build Tamim's number, 3,253, under yours. Which counters are missing?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 12, "T": 5, "O": 3}, {"Th": 3, "H": 2, "T": 5, "O": 3}]}]
+   ],
+   "see": [
+    ["Look at Tamim's bar. The whole is 3,253. The parts are 2,350 and 1,903.", {"k": "own", "marks": [["path", "M6,4 H406 V60 H6 Z", "r"]]}],
+    ["Use the inverse. Take 1,903 away from 3,253. The part 2,350 must be left. Is it?", [{"k": "own", "marks": [["x", 227, 64, 179, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["3,253", "1,903"], "ans": "?"}]],
+    ["Draw the bars with their true lengths. Tamim's whole is shorter than the 2 parts.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Tamim", "parts": [[3253, "3,253", "n"]]}, {"lab": "Parts", "parts": [[2350, "2,350", "b"], [1903, "1,903", "o"]]}]}]],
+    ["So write what is left. Then add 2,350 and 1,903 again. Write the correct total.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3,253 − 1,903 = ?", "2,350 + 1,903 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: Dana's number.",
+  "steps": [
+   "Dana's number − 1,210 = 1,210. Dana's number is the whole.",
+   "To undo subtract, add the 2 parts.",
+   "So 1,210 + 1,210 = 2,420. Dana's number is 2,420."
+  ],
+  "why": "Adding undoes subtracting. Put the part back to get the whole.",
+  "say": [
+   "Dana took away 1,210.",
+   "Put it back.",
+   "Add the 2 parts."
+  ],
+  "answer": "Dana's number is 2,420.",
+  "pic": {
+   "fp": "1qo8mor",
+   "make": [
+    ["Build 1,210 with counters. Dana has this at the end.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 1, "O": 0}]}],
+    ["Dana took away 1,210. Put it back under the first counters. Start with 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 1, "O": 0}, {"Th": 1, "H": 0, "T": 0, "O": 0}]}],
+    ["Put back 2 hundreds. The ten is still missing. Put it back too. Count each column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 1, "O": 0}, {"Th": 1, "H": 2, "T": 0, "O": 0}]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to 1,210 and 1,210 in the picture.", {"k": "own", "marks": [["path", "M50,117 A48,48 0 1 0 50.1,117", "r"], ["path", "M182,117 A48,48 0 1 0 182.1,117", "r"]]}],
+    ["Dana's number is the whole. Dana takes away 1,210, and 1,210 is left.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Dana", "parts": [[1210, "1,210", "b", "x"], [1210, "1,210", "o"]], "top": "?"}]}]],
+    ["Undo the subtraction. Put the part back. Add the 2 parts.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["1,210", "1,210"], "ans": "?"}]],
+    ["So write Dana's number in the top circle. Check: subtract 1,210. Do you get 1,210?", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]]}, {"k": "eq", "rows": ["? − 1,210 = 1,210"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: Ahmed's number.",
+  "steps": [
+   "Ahmed's number + 4,550 = 7,460. The whole is 7,460.",
+   "To undo add, subtract the part we know.",
+   "So 7,460 − 4,550 = 2,910. Ahmed's number is 2,910."
+  ],
+  "why": "Subtracting undoes adding. Take away the part that was added.",
+  "say": [
+   "Ahmed added 4,550.",
+   "Take it away again.",
+   "Ahmed's number is left."
+  ],
+  "answer": "Ahmed's number is 2,910.",
+  "pic": {
+   "fp": "1h6us1n",
+   "make": [
+    ["Build 7,460 with counters. Ahmed has this at the end.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 6, "O": 0}]}],
+    ["Ahmed added 4,550. Take it away again. Start with 4 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 6, "O": 0}], "gone": {"Th": 4}}],
+    ["We need to take 5 hundreds. There are only 4. Exchange 1 thousand for 10 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 14, "T": 6, "O": 0}], "add": {"H": 10}}],
+    ["Now take 5 hundreds away. Then take 5 tens away. Read what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 14, "T": 6, "O": 0}], "gone": {"H": 5}}]
+   ],
+   "see": [
+    ["Read the story two times. Point to 4,550 and 7,460 in the picture.", {"k": "own", "marks": [["ring", 236, 70, 96, 44], ["ring", 150, 10, 112, 44]]}],
+    ["Ahmed's number and 4,550 make 7,460. Ahmed's number is the missing part.", {"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"]]}],
+    ["Undo the addition. Take 4,550 away from the whole.", [{"k": "own", "marks": [["x", 162, 64, 244, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["7,460", "4,550"], "ans": "?"}]],
+    ["So write Ahmed's number in the empty box. Check: add 4,550. Do you get 7,460?", [{"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"]]}, {"k": "eq", "rows": ["? + 4,550 = 7,460"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers in the fact family.",
+  "steps": [
+   "Part + part = whole: 1,800 + 1,200 = 3,000.",
+   "Whole − part = the other part: 3,000 − 1,200 = 1,800.",
+   "So the missing numbers are 3,000 and 1,800."
+  ],
+  "why": "Adding and subtracting are inverses. The same 3 numbers make both facts.",
+  "say": [
+   "Part and part make the whole.",
+   "Take away one part.",
+   "The other part is left."
+  ],
+  "answer": "1,800 + 1,200 = 3,000. 3,000 − 1,200 = 1,800.",
+  "pic": {
+   "fp": "14fanrm",
+   "make": [
+    ["Build 1,800 with counters. Build 1,200 under it.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 8, "T": 0, "O": 0}, {"Th": 1, "H": 2, "T": 0, "O": 0}]}],
+    ["Put them together. Count the hundreds. How many thousands can 10 hundreds make?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 10, "T": 0, "O": 0}]}],
+    ["Now take 1,200 away again. Take 1 thousand first, then 2 hundreds. What is left?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 10, "T": 0, "O": 0}], "gone": {"Th": 1}}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is on top. The 2 parts are under it.", {"k": "own", "marks": [["path", "M6,4 H386 V60 H6 Z", "r"]]}],
+    ["Put the 2 parts together. They make the whole.", [{"k": "own", "marks": [["path", "M6,64 H386 V120 H6 Z", "r"]]}, {"k": "eq", "rows": ["1,800 + 1,200 = ?"]}]],
+    ["Take away the blue part, 1,200. Look at the part that is still there.", [{"k": "own", "marks": [["x", 6, 64, 152, 56]]}, {"k": "eq", "rows": ["3,000 − 1,200 = ?"]}]],
+    ["So write the whole in the first fact. Write the other part in the second fact.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["1,800 + 1,200 = ?", "3,000 − 1,200 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part of 6,000.",
+  "steps": [
+   "The whole is 6,000. One part is 2,500.",
+   "From 2,500 to 3,000 is 500. From 3,000 to 6,000 is 3,000.",
+   "So 6,000 − 2,500 = 3,500. The missing part is 3,500."
+  ],
+  "why": "Whole − part = the other part. We can count up from the part to the whole.",
+  "say": [
+   "The whole is 6,000.",
+   "Count up from 2,500.",
+   "The jumps make the missing part."
+  ],
+  "answer": "The missing part is 3,500.",
+  "pic": {
+   "fp": "k5xjts",
+   "make": [
+    ["Build 6,000: take 6 thousands counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 0, "T": 0, "O": 0}]}],
+    ["Take 2,500 away. Start with 2 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 0, "T": 0, "O": 0}], "gone": {"Th": 2}}],
+    ["We need to take 5 hundreds. Exchange 1 thousand for 10 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 10, "T": 0, "O": 0}], "add": {"H": 10}}],
+    ["Now take 5 hundreds away. Start with 1. Read what is left at the end.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 10, "T": 0, "O": 0}], "gone": {"H": 1}}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 6,000. One part is 2,500. Find the other part.", {"k": "own", "marks": [["path", "M172.7,64 H406 V120 H172.7 Z", "r"]]}],
+    ["Start at the blue part, 2,500. Jump 500 to 3,000.", [{"k": "own", "marks": [["ring", 42, 68, 96, 48]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"]]}]],
+    ["Jump from 3,000 to the whole, 6,000. How long is this jump?", [{"k": "own", "marks": [["ring", 150, 10, 112, 44]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"], [3000, 6000, "?"]]}]],
+    ["So add the 2 jumps. Write the missing part in the empty box.", [{"k": "own", "marks": [["path", "M172.7,64 H406 V120 H172.7 Z", "r"]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"], [3000, 6000, "3,000"]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing part of 9,000.",
+  "steps": [
+   "Add the parts we know: 1,250 + 4,600 = 5,850.",
+   "Whole − these parts = the missing part.",
+   "So 9,000 − 5,850 = 3,150. The missing part is 3,150."
+  ],
+  "why": "The 3 parts make the whole. Take away the parts we know, and the missing part is left.",
+  "say": [
+   "Add the 2 parts we know.",
+   "Take them from the whole.",
+   "The missing part is left."
+  ],
+  "answer": "The missing part is 3,150. 1,250 + 3,150 + 4,600 = 9,000.",
+  "pic": {
+   "fp": "k5xjts",
+   "make": [
+    ["Take a long strip for the whole, 9,000.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}]}],
+    ["Put the blue strip, 1,250, and the green strip, 4,600, end to end under it.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}, {"lab": "Parts", "parts": [[1250, "1,250", "b"], [4600, "4,600", "g"]]}]}],
+    ["Put an orange strip in the gap. How long must it be?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}, {"lab": "Parts", "parts": [[1250, "1,250", "b"], [4600, "4,600", "g"], [3150, "?", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 9,000. We know 2 parts. One part is missing.", {"k": "own", "marks": [["path", "M129.1,64 H276.8 V120 H129.1 Z", "r"]]}],
+    ["Join the 2 parts we know. Add them.", [{"k": "own", "marks": [["ring", 20, 70, 96, 44], ["ring", 334, 70, 96, 44]], "h": 120}, {"k": "col", "op": "+", "rows": ["1,250", "4,600"], "ans": "?"}]],
+    ["The 2 parts make 5,850. Draw them as one strip. The gap is the missing part.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}, {"lab": "Parts", "parts": [[5850, "5,850", "y"], [3150, "?", "o", "d"]]}]}]],
+    ["So take 5,850 away from 9,000. Write the missing part in the empty box.", [{"k": "own", "marks": [["path", "M129.1,64 H276.8 V120 H129.1 Z", "r"]]}, {"k": "eq", "rows": ["9,000 − 5,850 = ?"]}]]
    ]
   }
  }

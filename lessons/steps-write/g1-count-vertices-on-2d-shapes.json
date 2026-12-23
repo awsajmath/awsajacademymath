@@ -56,17 +56,32 @@
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "Look at Mo's dots.",
-   "Check: is there a dot on every vertex?",
-   "Count the dots. Stop at your first dot: 5.",
-   "So it has 5 vertices."
+   "Check: there is a dot on every vertex.",
+   "Start at the top dot. Count each dot once.",
+   "So count 1, 2, 3, 4, 5. It has 5 vertices."
   ],
-  "why": "Mo has one dot on each vertex, and there are 5 dots.",
+  "why": "Mo has one dot on each vertex. No vertex is missed.",
   "say": [
-   "A dot on each vertex",
-   "so I count it once.",
+   "A vertex is where 2 sides meet.",
+   "I count each dot once.",
    "It has 5 vertices."
   ],
-  "answer": "It has 5 vertices."
+  "answer": "It has 5 vertices.",
+  "pic": {
+   "fp": "1fi7xbd",
+   "make": [
+    ["Make Mo's shape with straws.", {"k": "own", "marks": [["fill", -10, -10, 210, 200, "w"], ["path", "M109.8 24.1L162.2 79.8", "o"], ["path", "M164.0 92.1L127.2 148.5", "b"], ["path", "M114.9 152.9L39.2 136.9", "g"], ["path", "M29.7 127.8L19.2 61.3", "p"], ["path", "M25.7 50.8L96.3 21.2", "p"]], "crop": [-20, -24, 226, 220]}],
+    ["A vertex is where 2 straws meet. Put a counter there.", {"k": "own", "marks": [["fill", -10, -10, 210, 200, "w"], ["path", "M109.8 24.1L162.2 79.8", "o"], ["path", "M164.0 92.1L127.2 148.5", "b"], ["path", "M114.9 152.9L39.2 136.9", "g"], ["path", "M29.7 127.8L19.2 61.3", "p"], ["path", "M25.7 50.8L96.3 21.2", "p"], ["dot", 104.0, 18.0, "r"], ["t", 107.3, 2.3, "1", "r", 26]], "crop": [-20, -24, 226, 220]}],
+    ["Put a counter on each vertex. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -10, -10, 210, 200, "w"], ["path", "M109.8 24.1L162.2 79.8", "o"], ["path", "M164.0 92.1L127.2 148.5", "b"], ["path", "M114.9 152.9L39.2 136.9", "g"], ["path", "M29.7 127.8L19.2 61.3", "p"], ["path", "M25.7 50.8L96.3 21.2", "p"], ["dot", 104.0, 18.0, "r"], ["dot", 168.0, 85.9, "r"], ["t", 107.3, 2.3, "1", "r", 26], ["t", 184.0, 85.2, "2", "r", 26]], "crop": [-20, -24, 226, 220]}]
+   ],
+   "see": [
+    ["Look at the shape. Point to Mo's dots.", {"k": "own", "crop": [-20, -24, 226, 220]}],
+    ["A vertex is where 2 sides meet. Look at this one.", {"k": "own", "marks": [["path", "M56.7 37.8L104.0 18.0L139.2 55.3", "b"], ["path", "M91 18A13 13 0 1 1 117 18A13 13 0 1 1 91 18Z", "r"]], "crop": [-20, -24, 226, 220]}],
+    ["Go around. Is there a dot on every vertex?", {"k": "own", "marks": [["arrow", 131, 28, 178, 76, "b"]], "crop": [-20, -24, 226, 220]}],
+    ["Start at the top. Count the dots: 1, 2, ...", {"k": "own", "marks": [["t", 104, -7, "1", "r", 30], ["t", 188, 82, "2", "r", 30]], "crop": [-20, -24, 226, 220]}],
+    ["So count all the dots. Write the number.", [{"k": "own", "marks": [["t", 104, -7, "1", "r", 30], ["t", 188, 82, "2", "r", 30]], "crop": [-20, -24, 226, 220], "h": 290}, {"k": "eq", "rows": ["It has _ vertices."], "size": 34}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: how many sides the rectangle has.",
@@ -102,53 +117,96 @@
   "steps": [
    "Circle one vertex to start.",
    "Circle each place where 2 sides meet.",
-   "Check the dents at each end. They are vertices too.",
-   "Count the circles: 6.",
-   "So it has 6 vertices."
+   "Check the 2 dents. They are vertices too.",
+   "So count the circles: 1, 2, 3, 4, 5, 6. It has 6 vertices."
   ],
-  "why": "2 sides meet at 6 places, and the dents at the ends count too.",
+  "why": "2 sides meet at a dent, so a dent is a vertex too.",
   "say": [
+   "2 sides meet at a vertex.",
    "A dent is a vertex too.",
-   "2 sides meet there.",
    "It has 6 vertices."
   ],
-  "answer": "It has 6 vertices."
+  "answer": "It has 6 vertices.",
+  "pic": {
+   "fp": "8tugq9",
+   "make": [
+    ["Make the shape with straws.", {"k": "own", "marks": [["fill", -10, -10, 130, 190, "w"], ["path", "M20.9 20.0L47.6 37.7", "o"], ["path", "M53.4 37.7L80.1 20.0", "b"], ["path", "M83.0 29.7L83.0 136.3", "g"], ["path", "M80.1 146.0L53.4 128.3", "p"], ["path", "M47.6 128.3L20.9 146.0", "o"], ["path", "M18.0 136.3L18.0 29.7", "b"]], "crop": [-24, -20, 149, 206]}],
+    ["Put a counter where 2 straws meet.", {"k": "own", "marks": [["fill", -10, -10, 130, 190, "w"], ["path", "M20.9 20.0L47.6 37.7", "o"], ["path", "M53.4 37.7L80.1 20.0", "b"], ["path", "M83.0 29.7L83.0 136.3", "g"], ["path", "M80.1 146.0L53.4 128.3", "p"], ["path", "M47.6 128.3L20.9 146.0", "o"], ["path", "M18.0 136.3L18.0 29.7", "b"], ["dot", 18.0, 18.0, "r"], ["t", 10.8, 3.7, "1", "r", 26]], "crop": [-24, -20, 149, 206]}],
+    ["Look at the dent. 2 straws meet here too. Put a counter.", {"k": "own", "marks": [["fill", -10, -10, 130, 190, "w"], ["path", "M20.9 20.0L47.6 37.7", "o"], ["path", "M53.4 37.7L80.1 20.0", "b"], ["path", "M83.0 29.7L83.0 136.3", "g"], ["path", "M80.1 146.0L53.4 128.3", "p"], ["path", "M47.6 128.3L20.9 146.0", "o"], ["path", "M18.0 136.3L18.0 29.7", "b"], ["dot", 18.0, 18.0, "r"], ["dot", 50.5, 39.7, "r"], ["t", 10.8, 3.7, "1", "r", 28], ["t", 50.5, 23.7, "2", "r", 28]], "crop": [-24, -20, 149, 206]}],
+    ["Go all the way around. Count the counters.", {"k": "own", "marks": [["fill", -10, -10, 130, 190, "w"], ["path", "M20.9 20.0L47.6 37.7", "o"], ["path", "M53.4 37.7L80.1 20.0", "b"], ["path", "M83.0 29.7L83.0 136.3", "g"], ["path", "M80.1 146.0L53.4 128.3", "p"], ["path", "M47.6 128.3L20.9 146.0", "o"], ["path", "M18.0 136.3L18.0 29.7", "b"], ["dot", 18.0, 18.0, "r"], ["dot", 50.5, 39.7, "r"], ["dot", 83.0, 18.0, "r"], ["t", 10.8, 3.7, "1", "r", 28], ["t", 50.5, 23.7, "2", "r", 28], ["t", 90.2, 3.7, "3", "r", 28]], "crop": [-24, -20, 149, 206]}]
+   ],
+   "see": [
+    ["Look at the shape. Trace the edge.", {"k": "own", "crop": [-24, -20, 149, 206]}],
+    ["A vertex is where 2 sides meet. Circle this one.", {"k": "own", "marks": [["path", "M18.0 89.5L18.0 18.0L35.9 29.9", "b"], ["path", "M10.0 18.0A8 8 0 1 1 26.0 18.0A8 8 0 1 1 10.0 18.0Z", "r"]], "crop": [-24, -20, 149, 206]}],
+    ["Look at the dent. 2 sides meet here. It is a vertex too.", {"k": "own", "marks": [["path", "M32.6 27.8L50.5 39.7L68.4 27.8", "b"], ["path", "M10.0 18.0A8 8 0 1 1 26.0 18.0A8 8 0 1 1 10.0 18.0Z", "r"], ["path", "M42.5 39.7A8 8 0 1 1 58.5 39.7A8 8 0 1 1 42.5 39.7Z", "r"]], "crop": [-24, -20, 149, 206]}],
+    ["Find the other dent. Circle each vertex.", {"k": "own", "marks": [["path", "M10.0 18.0A8 8 0 1 1 26.0 18.0A8 8 0 1 1 10.0 18.0Z", "r"], ["path", "M42.5 39.7A8 8 0 1 1 58.5 39.7A8 8 0 1 1 42.5 39.7Z", "r"], ["ring", 36, 112, 29, 29]], "crop": [-24, -20, 149, 206]}],
+    ["So circle every vertex. Count the circles. Write the number.", [{"k": "own", "marks": [["path", "M10.0 18.0A8 8 0 1 1 26.0 18.0A8 8 0 1 1 10.0 18.0Z", "r"], ["path", "M42.5 39.7A8 8 0 1 1 58.5 39.7A8 8 0 1 1 42.5 39.7Z", "r"]], "crop": [-24, -20, 149, 206], "h": 290}, {"k": "eq", "rows": ["It has _ vertices."], "size": 34}]]
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We find: the sides and the vertices of each shape, and what we notice.",
+  "goal": "We find: the sides and vertices of each shape. Then we compare.",
   "steps": [
-   "Triangle: count the sides: 3.",
-   "Triangle: count the vertices: 3.",
-   "Square: count the sides: 4.",
-   "Square: count the vertices: 4.",
-   "So the numbers are the same: 3 and 3, 4 and 4."
+   "Triangle: 3 sides and 3 vertices.",
+   "Square: 4 sides and 4 vertices.",
+   "Compare the 2 numbers for each shape.",
+   "So 3 and 3, 4 and 4: the numbers are the same."
   ],
-  "why": "Each side ends at a vertex, so sides and vertices match: 3 and 3, 4 and 4.",
+  "why": "Each side ends at a vertex, and the next side starts there.",
   "say": [
-   "Each side ends at a vertex.",
    "Triangle: 3 sides, 3 vertices.",
    "Square: 4 sides, 4 vertices.",
-   "They are the same."
+   "The numbers are the same."
   ],
-  "answer": "The numbers are the same: the triangle has 3 sides and 3 vertices, and the square has 4 and 4."
+  "answer": "The numbers are the same: triangle 3 and 3, square 4 and 4.",
+  "pic": {
+   "fp": "1lmxbbk",
+   "make": [
+    ["Make the triangle and the square with straws.", {"k": "own", "marks": [["fill", -4, -4, 320, 322, "w"], ["path", "M53.8 47.2L88.2 106.8", "o"], ["path", "M84.4 113.4L15.6 113.4", "b"], ["path", "M11.8 106.8L46.2 47.2", "g"], ["path", "M145.6 27.0L214.4 27.0", "o"], ["path", "M222.0 34.6L222.0 103.4", "b"], ["path", "M214.4 111.0L145.6 111.0", "g"], ["path", "M138.0 103.4L138.0 34.6", "p"]], "crop": [-14, 12, 260, 126]}],
+    ["Put red counters on the straws. The straws are the sides.", {"k": "own", "marks": [["fill", -4, -4, 320, 322, "w"], ["path", "M53.8 47.2L88.2 106.8", "o"], ["path", "M84.4 113.4L15.6 113.4", "b"], ["path", "M11.8 106.8L46.2 47.2", "g"], ["dot", 71.0, 77.0, "r"], ["t", 82.3, 70.5, "1", "r", 26], ["dot", 50.0, 113.4, "r"], ["t", 50.0, 126.4, "2", "r", 26], ["path", "M145.6 27.0L214.4 27.0", "o"], ["path", "M222.0 34.6L222.0 103.4", "b"], ["path", "M214.4 111.0L145.6 111.0", "g"], ["path", "M138.0 103.4L138.0 34.6", "p"], ["dot", 180.0, 27.0, "r"], ["t", 180.0, 14.0, "1", "r", 26], ["dot", 222.0, 69.0, "r"], ["t", 235.0, 69.0, "2", "r", 26]], "crop": [-14, 2, 270, 136]}],
+    ["Put green counters where 2 straws meet. These are the vertices.", {"k": "own", "marks": [["fill", -4, -4, 320, 322, "w"], ["path", "M53.8 47.2L88.2 106.8", "o"], ["path", "M84.4 113.4L15.6 113.4", "b"], ["path", "M11.8 106.8L46.2 47.2", "g"], ["dot", 50.0, 40.6, "g"], ["dot", 92.0, 113.4, "g"], ["t", 50.0, 27.6, "1", "g", 26], ["t", 103.3, 119.9, "2", "g", 26], ["path", "M145.6 27.0L214.4 27.0", "o"], ["path", "M222.0 34.6L222.0 103.4", "b"], ["path", "M214.4 111.0L145.6 111.0", "g"], ["path", "M138.0 103.4L138.0 34.6", "p"], ["dot", 138.0, 27.0, "g"], ["dot", 222.0, 27.0, "g"], ["t", 128.8, 17.8, "1", "g", 26], ["t", 231.2, 17.8, "2", "g", 26]], "crop": [-14, 8, 270, 132]}],
+    ["Count the red counters. Count the green counters. Compare.", [{"k": "own", "marks": [["fill", -4, -4, 320, 322, "w"], ["path", "M53.8 47.2L88.2 106.8", "o"], ["path", "M84.4 113.4L15.6 113.4", "b"], ["path", "M11.8 106.8L46.2 47.2", "g"], ["dot", 71.0, 77.0, "r"], ["t", 82.3, 70.5, "1", "r", 26], ["dot", 50.0, 113.4, "r"], ["t", 50, 132, "2", "r", 26], ["dot", 50.0, 40.6, "g"], ["path", "M145.6 27.0L214.4 27.0", "o"], ["path", "M222.0 34.6L222.0 103.4", "b"], ["path", "M214.4 111.0L145.6 111.0", "g"], ["path", "M138.0 103.4L138.0 34.6", "p"], ["dot", 180.0, 27.0, "r"], ["t", 180.0, 14.0, "1", "r", 26], ["dot", 222.0, 69.0, "r"], ["t", 235.0, 69.0, "2", "r", 26], ["dot", 138.0, 27.0, "g"], ["dot", 92, 113.4, "g"], ["dot", 222, 27, "g"]], "crop": [-14, 2, 270, 144], "h": 230}, {"k": "eq", "rows": ["? sides, ? vertices"], "size": 32}]]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Read the words: sides, vertices.", {"k": "own"}],
+    ["Triangle: trace each side and count. Write the number.", {"k": "own", "marks": [["line", 50.0, 40.6, 92.0, 113.4, "r"], ["line", 92.0, 113.4, 8.0, 113.4, "r"], ["t", 83.1, 70.0, "1", "r", 24], ["t", 50.0, 127.4, "2", "r", 24], ["dot", 50.0, 40.6, "n"], ["path", "M103 3H175V75H103Z", "n"]], "crop": [-6, -6, 318, 326]}],
+    ["Triangle: put a dot where 2 sides meet. Count. Write.", {"k": "own", "marks": [["dot", 50.0, 40.6, "g"], ["dot", 92.0, 113.4, "g"], ["t", 50.0, 26.6, "1", "g", 24], ["t", 76, 129, "2", "g", 24], ["path", "M103 79H189V151H103Z", "n"]], "crop": [-6, -6, 318, 326]}],
+    ["Do the same for the square: sides first, then vertices.", {"k": "own", "marks": [["line", 8.0, 195.0, 92.0, 195.0, "r"], ["t", 50.0, 182.0, "1", "r", 24], ["dot", 92.0, 279.0, "g"], ["t", 76, 295, "1", "g", 24], ["path", "M103 163H175V235H103Z", "n"], ["path", "M103 239H189V311H103Z", "n"]], "crop": [-6, -6, 318, 326]}],
+    ["So compare the 2 numbers for each shape. Finish the sentence.", [{"k": "own", "h": 280}, {"k": "eq", "rows": ["The numbers are the _ ."], "size": 34}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Dawood right that it has 5 vertices?",
   "steps": [
-   "Look at Dawood's red rings on the 5 points.",
-   "Find the inside vertices with no ring.",
-   "Count them: 5 more.",
-   "5 outside and 5 inside is 10.",
-   "So Dawood is not right. Circle No. It has 10 vertices."
+   "Look at the red rings. Dawood has 5 outside vertices.",
+   "Find the inside vertices. They have no ring.",
+   "Count the inside vertices: 5 more.",
+   "So 5 + 5 = 10. Dawood is not right. Circle No. It has 10 vertices."
   ],
-  "why": "2 sides meet at the 5 points and at 5 inside corners, so the star has 10 vertices.",
+  "why": "2 sides meet at each inside corner too. Those are vertices.",
   "say": [
-   "A star has inside",
-   "and outside vertices.",
-   "5 and 5 is 10.",
-   "I circle No."
+   "5 vertices are outside.",
+   "5 vertices are inside.",
+   "5 and 5 make 10."
   ],
-  "answer": "No, Dawood is not right: the star has 10 vertices."
+  "answer": "No. The star has 10 vertices, not 5.",
+  "pic": {
+   "fp": "qzqtyp",
+   "make": [
+    ["Make the star with straws.", {"k": "own", "marks": [["fill", -14, -14, 280, 270, "w"], ["path", "M126.6 24.1L155.1 73.2", "o"], ["path", "M165.6 80.8L221.1 92.8", "b"], ["path", "M223.3 99.6L185.4 141.9", "g"], ["path", "M181.4 154.2L187.2 210.6", "p"], ["path", "M181.4 214.8L129.5 192.0", "o"], ["path", "M116.5 192.0L64.6 214.8", "b"], ["path", "M58.8 210.6L64.5 154.2", "g"], ["path", "M60.5 141.9L22.7 99.6", "p"], ["path", "M24.9 92.8L80.4 80.8", "o"], ["path", "M90.9 73.2L119.4 24.1", "b"]], "crop": [-14, -26, 274, 276]}],
+    ["Put a counter on each outside point. Dawood did this.", {"k": "own", "marks": [["fill", -14, -14, 280, 270, "w"], ["path", "M126.6 24.1L155.1 73.2", "o"], ["path", "M165.6 80.8L221.1 92.8", "b"], ["path", "M223.3 99.6L185.4 141.9", "g"], ["path", "M181.4 154.2L187.2 210.6", "p"], ["path", "M181.4 214.8L129.5 192.0", "o"], ["path", "M116.5 192.0L64.6 214.8", "b"], ["path", "M58.8 210.6L64.5 154.2", "g"], ["path", "M60.5 141.9L22.7 99.6", "p"], ["path", "M24.9 92.8L80.4 80.8", "o"], ["path", "M90.9 73.2L119.4 24.1", "b"], ["dot", 123.0, 18.0, "r"], ["dot", 228.0, 94.3, "r"], ["dot", 187.9, 217.7, "r"], ["dot", 58.1, 217.7, "r"], ["dot", 18.0, 94.3, "r"], ["t", 123.0, -2.0, "1", "r", 26], ["t", 247.0, 88.1, "2", "r", 26], ["t", 199.7, 233.9, "3", "r", 26], ["t", 46.3, 233.9, "4", "r", 26], ["t", -1.0, 88.1, "5", "r", 26]], "crop": [-14, -26, 274, 276]}],
+    ["Look at an inside corner. 2 straws meet here too. Put a counter.", {"k": "own", "marks": [["fill", -14, -14, 280, 270, "w"], ["path", "M126.6 24.1L155.1 73.2", "o"], ["path", "M165.6 80.8L221.1 92.8", "b"], ["path", "M223.3 99.6L185.4 141.9", "g"], ["path", "M181.4 154.2L187.2 210.6", "p"], ["path", "M181.4 214.8L129.5 192.0", "o"], ["path", "M116.5 192.0L64.6 214.8", "b"], ["path", "M58.8 210.6L64.5 154.2", "g"], ["path", "M60.5 141.9L22.7 99.6", "p"], ["path", "M24.9 92.8L80.4 80.8", "o"], ["path", "M90.9 73.2L119.4 24.1", "b"], ["dot", 123.0, 18.0, "r"], ["dot", 228.0, 94.3, "r"], ["dot", 187.9, 217.7, "r"], ["dot", 58.1, 217.7, "r"], ["dot", 18.0, 94.3, "r"], ["dot", 158.7, 79.3, "b"]], "crop": [-14, -26, 274, 276]}],
+    ["Put a counter on every inside corner. Count all the counters.", {"k": "own", "marks": [["fill", -14, -14, 280, 270, "w"], ["path", "M126.6 24.1L155.1 73.2", "o"], ["path", "M165.6 80.8L221.1 92.8", "b"], ["path", "M223.3 99.6L185.4 141.9", "g"], ["path", "M181.4 154.2L187.2 210.6", "p"], ["path", "M181.4 214.8L129.5 192.0", "o"], ["path", "M116.5 192.0L64.6 214.8", "b"], ["path", "M58.8 210.6L64.5 154.2", "g"], ["path", "M60.5 141.9L22.7 99.6", "p"], ["path", "M24.9 92.8L80.4 80.8", "o"], ["path", "M90.9 73.2L119.4 24.1", "b"], ["dot", 123.0, 18.0, "r"], ["dot", 228.0, 94.3, "r"], ["dot", 187.9, 217.7, "r"], ["dot", 58.1, 217.7, "r"], ["dot", 18.0, 94.3, "r"], ["dot", 158.7, 79.3, "b"], ["dot", 180.7, 147.2, "b"]], "crop": [-14, -26, 274, 276]}]
+   ],
+   "see": [
+    ["Read what Dawood says. Look at the 5 red rings.", [{"k": "own", "h": 290}, {"k": "eq", "rows": ["“It has 5 vertices.”"], "size": 30}]],
+    ["A vertex is where 2 sides meet. Look at this point.", {"k": "own", "marks": [["path", "M105 48.6L123 18L140.9 48.6", "b"]], "crop": [-14, -26, 274, 276]}],
+    ["Look at this inside corner. Do 2 sides meet? Is there a ring?", {"k": "own", "marks": [["path", "M140.9 48.6L158.7 79.3L193 86.8", "b"], ["arrow", 196, 40, 167, 72, "g"]], "crop": [-14, -26, 274, 276]}],
+    ["Find the other inside corners. Count them: 1, 2, ...", {"k": "own", "marks": [["dot", 158.7, 79.3, "b"], ["dot", 180.7, 147.2, "b"], ["t", 172, 66, "1", "b", 28], ["t", 200, 151, "2", "b", 28]], "crop": [-14, -26, 274, 276]}],
+    ["So count the rings and the inside corners. Then circle Yes or No.", [{"k": "own", "marks": [["dot", 158.7, 79.3, "b"], ["dot", 180.7, 147.2, "b"]], "crop": [-14, -26, 274, 276], "h": 250}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "It has [] vertices.", 32]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: what a shape with 4 vertices could be.",
@@ -188,33 +246,63 @@
   "goal": "We find: the number of vertices and the name.",
   "steps": [
    "Find where 2 sides meet. Circle it.",
-   "Circle each vertex. Count: 4.",
-   "It has 4 equal sides. Turned, it is still a square.",
-   "So a square has 4 vertices."
+   "Go around. Circle each vertex once.",
+   "The sides are the same length. The corners are square corners.",
+   "So it has 4 vertices. A square has 4 vertices."
   ],
-  "why": "It is a turned square, and 2 sides meet at 4 places.",
+  "why": "A turned square is still a square. 2 sides meet at each vertex.",
   "say": [
-   "Turned, a square",
-   "is still a square.",
+   "2 sides meet at a vertex.",
+   "Turned, a square is still a square.",
    "A square has 4 vertices."
   ],
-  "answer": "A square has 4 vertices."
+  "answer": "A square has 4 vertices.",
+  "pic": {
+   "fp": "n5j7nl",
+   "make": [
+    ["Make the shape with straws.", {"k": "own", "marks": [["fill", -20, -20, 206, 206, "w"], ["path", "M88.8 23.9L142.2 77.2", "o"], ["path", "M142.2 88.8L88.8 142.2", "b"], ["path", "M77.2 142.2L23.9 88.8", "g"], ["path", "M23.9 77.2L77.2 23.9", "p"]], "crop": [-28, -28, 222, 222]}],
+    ["Put a counter where 2 straws meet. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -20, -20, 206, 206, "w"], ["path", "M88.8 23.9L142.2 77.2", "o"], ["path", "M142.2 88.8L88.8 142.2", "b"], ["path", "M77.2 142.2L23.9 88.8", "g"], ["path", "M23.9 77.2L77.2 23.9", "p"], ["dot", 83.0, 18.0, "r"], ["dot", 148.0, 83.0, "r"], ["t", 83.0, 1.0, "1", "r", 26], ["t", 165.0, 83.0, "2", "r", 26]], "crop": [-28, -28, 222, 222]}],
+    ["Go all the way around. How many counters do you need?", [{"k": "own", "marks": [["fill", -20, -20, 206, 206, "w"], ["path", "M88.8 23.9L142.2 77.2", "o"], ["path", "M142.2 88.8L88.8 142.2", "b"], ["path", "M77.2 142.2L23.9 88.8", "g"], ["path", "M23.9 77.2L77.2 23.9", "p"], ["dot", 83.0, 18.0, "r"], ["dot", 148.0, 83.0, "r"], ["t", 83.0, 1.0, "1", "r", 26], ["t", 165.0, 83.0, "2", "r", 26]], "crop": [-28, -28, 222, 222], "h": 300}, {"k": "eq", "rows": ["? counters"], "size": 34}]]
+   ],
+   "see": [
+    ["Look at the shape. A vertex is where 2 sides meet.", {"k": "own", "crop": [-28, -28, 222, 222]}],
+    ["Find one vertex. Trace the 2 sides. Circle the vertex.", {"k": "own", "marks": [["path", "M47.2 53.8L83.0 18.0L118.8 53.8", "b"], ["path", "M75.0 18.0A8 8 0 1 1 91.0 18.0A8 8 0 1 1 75.0 18.0Z", "r"]], "crop": [-28, -28, 222, 222]}],
+    ["Go around. Circle each vertex and count: 1, 2, ...", {"k": "own", "marks": [["path", "M75.0 18.0A8 8 0 1 1 91.0 18.0A8 8 0 1 1 75.0 18.0Z", "r"], ["path", "M140.0 83.0A8 8 0 1 1 156.0 83.0A8 8 0 1 1 140.0 83.0Z", "r"], ["t", 83.0, -1.0, "1", "r", 28], ["t", 167.0, 83.0, "2", "r", 28]], "crop": [-28, -28, 222, 222]}],
+    ["Turn the page a little. Which of these shapes is it?", [{"k": "own", "crop": [-28, -28, 222, 222], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}]],
+    ["So write the name. Then write how many vertices.", [{"k": "own", "crop": [-28, -28, 222, 222], "h": 230}, {"k": "eq", "rows": ["A _ has _ vertices."], "size": 34}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the number of vertices and the name.",
   "steps": [
    "Find where 2 sides meet. Circle it.",
-   "Circle each vertex. Count: 6.",
-   "6 vertices means 6 sides: a hexagon.",
-   "So a hexagon has 6 vertices."
+   "Go around. Circle each vertex once.",
+   "Use the number to find the name.",
+   "So it has 6 vertices. A hexagon has 6 vertices."
   ],
-  "why": "It has 6 vertices and 6 sides, so it is a hexagon.",
+  "why": "6 sides meet at 6 vertices. That is a hexagon.",
   "say": [
-   "A vertex is",
-   "where 2 sides meet.",
+   "2 sides meet at a vertex.",
+   "I count each vertex once.",
    "A hexagon has 6 vertices."
   ],
-  "answer": "A hexagon has 6 vertices."
+  "answer": "A hexagon has 6 vertices.",
+  "pic": {
+   "fp": "n5j7nl",
+   "make": [
+    ["Make the shape with straws.", {"k": "own", "marks": [["fill", -20, -20, 190, 206, "w"], ["path", "M79.4 20.9L125.5 47.6", "o"], ["path", "M130.6 56.4L130.6 109.7", "b"], ["path", "M125.5 118.4L79.4 145.1", "g"], ["path", "M69.2 145.1L23.1 118.4", "p"], ["path", "M18.0 109.7L18.0 56.4", "o"], ["path", "M23.1 47.6L69.2 20.9", "b"]], "crop": [-28, -28, 205, 222]}],
+    ["Put a counter where 2 straws meet. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -20, -20, 190, 206, "w"], ["path", "M79.4 20.9L125.5 47.6", "o"], ["path", "M130.6 56.4L130.6 109.7", "b"], ["path", "M125.5 118.4L79.4 145.1", "g"], ["path", "M69.2 145.1L23.1 118.4", "p"], ["path", "M18.0 109.7L18.0 56.4", "o"], ["path", "M23.1 47.6L69.2 20.9", "b"], ["dot", 74.3, 18.0, "r"], ["dot", 130.6, 50.5, "r"], ["t", 74.3, 1.0, "1", "r", 26], ["t", 145.3, 42.0, "2", "r", 26]], "crop": [-28, -28, 205, 222]}],
+    ["Go all the way around. How many counters do you need?", [{"k": "own", "marks": [["fill", -20, -20, 190, 206, "w"], ["path", "M79.4 20.9L125.5 47.6", "o"], ["path", "M130.6 56.4L130.6 109.7", "b"], ["path", "M125.5 118.4L79.4 145.1", "g"], ["path", "M69.2 145.1L23.1 118.4", "p"], ["path", "M18.0 109.7L18.0 56.4", "o"], ["path", "M23.1 47.6L69.2 20.9", "b"], ["dot", 74.3, 18.0, "r"], ["dot", 130.6, 50.5, "r"], ["t", 74.3, 1.0, "1", "r", 26], ["t", 145.3, 42.0, "2", "r", 26]], "crop": [-28, -28, 205, 222], "h": 300}, {"k": "eq", "rows": ["? counters"], "size": 34}]]
+   ],
+   "see": [
+    ["Look at the shape. A vertex is where 2 sides meet.", {"k": "own", "crop": [-28, -28, 205, 222]}],
+    ["Find one vertex. Trace the 2 sides. Circle the vertex.", {"k": "own", "marks": [["path", "M43.3 35.9L74.3 18.0L105.3 35.9", "b"], ["path", "M66.3 18.0A8 8 0 1 1 82.3 18.0A8 8 0 1 1 66.3 18.0Z", "r"]], "crop": [-28, -28, 205, 222]}],
+    ["Go around. Circle each vertex and count: 1, 2, ...", {"k": "own", "marks": [["path", "M66.3 18.0A8 8 0 1 1 82.3 18.0A8 8 0 1 1 66.3 18.0Z", "r"], ["path", "M122.6 50.5A8 8 0 1 1 138.6 50.5A8 8 0 1 1 122.6 50.5Z", "r"], ["t", 74.3, -1.0, "1", "r", 28], ["t", 147.1, 41.0, "2", "r", 28]], "crop": [-28, -28, 205, 222]}],
+    ["Look at these names. Which shape has the same number of vertices?", [{"k": "own", "crop": [-28, -28, 205, 222], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}]],
+    ["So write the name. Then write how many vertices.", [{"k": "own", "crop": [-28, -28, 205, 222], "h": 230}, {"k": "eq", "rows": ["A _ has _ vertices."], "size": 34}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: how many vertices the star has.",
@@ -291,21 +379,35 @@
  "youdo-7": {
   "goal": "We find: how many vertices term 4 will have.",
   "steps": [
-   "A square has 4 vertices. A triangle has 3.",
-   "Term 1, a square: 4.",
+   "Term 1 has 4 vertices.",
    "Term 2: 4 + 3 = 7.",
    "Term 3: 7 + 4 = 11.",
-   "Term 4 adds a triangle: 11 + 3 = 14.",
-   "So term 4 will have 14 vertices."
+   "The next shape is a triangle. It has 3 vertices.",
+   "So 11 + 3 = 14. Term 4 will have 14 vertices."
   ],
-  "why": "Term 4 is square, triangle, square, triangle: 4 + 3 + 4 + 3 = 14.",
+  "why": "Each term has 1 more shape. We add the vertices of the new shape.",
   "say": [
-   "Add the vertices",
-   "of each shape.",
-   "4, 7, 11.",
-   "11 + 3 = 14."
+   "A square adds 4.",
+   "A triangle adds 3.",
+   "11 and 3 make 14."
   ],
-  "answer": "The terms have 4, 7 and 11 vertices, so term 4 will have 14 vertices."
+  "answer": "The terms have 4, 7 and 11 vertices. Term 4 will have 14 vertices.",
+  "pic": {
+   "fp": "98c5bv",
+   "make": [
+    ["Make term 1: 1 paper square. Put a counter on each vertex.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}]]]}],
+    ["This is term 2. Add a paper triangle. Put counters on it.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}]]]}],
+    ["This is term 3. Add a paper square. Put counters on it.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}], ["sh", "square", {"z": 92, "c": "g", "v": 1}]]]}],
+    ["Which shape comes next? Add it. Count all the counters.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}], ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["eq", "[?]", 56]]]}]
+   ],
+   "see": [
+    ["Look at the pattern. Name the shapes in each term.", {"k": "own", "crop": [-8, -4, 424, 174]}],
+    ["Term 1 is a square. Count its vertices: 4.", {"k": "own", "marks": [["dot", 14, 44, "r"], ["dot", 60, 44, "r"], ["dot", 60, 90, "r"], ["dot", 14, 90, "r"], ["t", 37, 132, "4", "b", 24]], "crop": [-8, -4, 424, 174]}],
+    ["Term 2 has a triangle too. It has 3 more vertices.", {"k": "own", "marks": [["dot", 154, 90, "r"], ["dot", 200, 90, "r"], ["dot", 177, 44, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "4 + 3", "b", 24]], "crop": [-8, -4, 424, 174]}],
+    ["Term 3 has a square too. It has 4 more vertices.", {"k": "own", "marks": [["dot", 348, 44, "r"], ["dot", 394, 44, "r"], ["dot", 394, 90, "r"], ["dot", 348, 90, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "7 + 4", "b", 24]], "crop": [-8, -4, 424, 174]}],
+    ["So find the next shape. Add its vertices to the number for term 3.", [{"k": "own", "marks": [["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "7 + 4", "b", 24]], "crop": [-8, -4, 424, 174]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p"}], ["sh", "square", {"z": 80, "c": "g"}], ["eq", "[?]", 52]]]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 + 8 = ?",
@@ -339,5 +441,72 @@
    "70 − 30 = 40."
   ],
   "answer": "70 − 30 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: the next 2 numbers after 77.",
+  "steps": [
+   "Read 76, 77. Each number is 1 more.",
+   "The tens stay 7. The ones go up by 1.",
+   "So the next numbers are 78 and 79."
+  ],
+  "why": "Counting on adds 1 each time.",
+  "say": [
+   "1 more than 77 is 78.",
+   "1 more than 78 is 79."
+  ],
+  "answer": "76, 77, 78, 79.",
+  "pic": {
+   "fp": "1ay8c6e",
+   "see": [
+    ["Look at the boxes. Read 76, 77.", {"k": "own", "crop": [0, -54, 272, 122]}],
+    ["From 76 to 77 is 1 more.", {"k": "own", "marks": [["path", "M41 0Q70.0 -40 99 0", "r"], ["t", 70.0, -34, "+1", "r", 28]], "crop": [0, -54, 272, 122]}],
+    ["So jump 1 more, two times. Write the numbers.", {"k": "own", "marks": [["path", "M41 0Q70.0 -40 99 0", "r"], ["t", 70.0, -34, "+1", "r", 28], ["path", "M107 0Q136.0 -40 165 0", "r"], ["t", 136.0, -34, "+1", "r", 28], ["path", "M173 0Q202.0 -40 231 0", "r"], ["t", 202.0, -34, "+1", "r", 28]], "crop": [0, -54, 272, 122]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 47 = ? + 7",
+  "steps": [
+   "47 has 4 tens and 7 ones.",
+   "The 7 ones are the cubes. Count the rods: 4 tens.",
+   "So 4 tens is 40. 47 = 40 + 7."
+  ],
+  "why": "47 is made of tens and ones.",
+  "say": [
+   "47 is 4 tens and 7 ones.",
+   "4 tens is 40."
+  ],
+  "answer": "47 = 40 + 7.",
+  "pic": {
+   "fp": "1eng14o",
+   "see": [
+    ["Look at the rods and the cubes. They show 47.", {"k": "own", "crop": [-10, -34, 180, 220]}],
+    ["The red cubes are the 7. Point to them.", [{"k": "own", "marks": [["path", "M105 82H155V179H105Z", "b"], ["t", 130, 68, "7", "b", 30]], "crop": [-10, -34, 180, 220], "h": 290}, {"k": "eq", "rows": ["47 = ? + 7"]}]],
+    ["So count the rods in 10s. Write the missing number.", [{"k": "own", "marks": [["path", "M0 -1H98V179H0Z", "r"], ["t", 12, -14, "10", "r", 22], ["t", 36, -14, "20", "r", 22], ["t", 66, -14, "...", "r", 26]], "crop": [-10, -34, 180, 220], "h": 290}, {"k": "eq", "rows": ["47 = ? + 7"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is the red line a side?",
+  "steps": [
+   "A side is a straight edge of the shape.",
+   "The red line is straight. It is on the edge.",
+   "So the red line is a side. Circle Yes."
+  ],
+  "why": "A side is a straight edge of a shape.",
+  "say": [
+   "The red line is straight.",
+   "It is on the edge.",
+   "It is a side."
+  ],
+  "answer": "Yes. The red line is a side.",
+  "pic": {
+   "fp": "1h3geo7",
+   "see": [
+    ["Look at the square. Find the red line.", {"k": "own", "crop": [-6, -6, 138, 138]}],
+    ["The blue lines are straight edges. They are sides.", {"k": "own", "marks": [["line", 18, 108, 18, 18, "b"], ["line", 18, 18, 108, 18, "b"], ["line", 108, 18, 108, 108, "b"]], "crop": [-6, -6, 138, 138]}],
+    ["So is the red line a straight edge too? Circle Yes or No.", [{"k": "own", "crop": [-6, -6, 138, 138], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

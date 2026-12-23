@@ -24943,7 +24943,7 @@
     em(e, lab, z) { z = z || 84; const w = Math.max(z * 1.2, lab ? gkWd(lab, 24) : 0); return { w, h: z * 1.15 + (lab ? 32 : 0), s: `<text x="${w / 2}" y="${z * .58}" font-size="${z}" text-anchor="middle" dominant-baseline="central">${e}</text>` + (lab ? gkT(w / 2, z * 1.15 + 14, lab, 24) : '') }; }
   };
   function gkBlock(b) { const f = GK_B[b[0]]; if (!f) throw new Error('gk block ' + b[0]); return f(...b.slice(1).map(v => v && typeof v === 'object' ? JSON.parse(JSON.stringify(v)) : v)); }
-  function gkPic(p) { if (!Array.isArray(p[0])) p = [p]; const B = p.map(gkBlock), g = 20, H = B.reduce((q, b) => q + b.h + g, -g), W = Math.max(...B.map(b => b.w)), VW = Math.max(430, W + 16), VH = Math.max(210, H + 16); let y = (VH - H) / 2, s = defs; B.forEach(b => { s += gkAt(b, (VW - b.w) / 2, y); y += b.h + g; }); return svg(Math.round(VW), Math.round(VH), s); }
+  function gkPic(p, tight) { if (!Array.isArray(p[0])) p = [p]; const B = p.map(gkBlock), g = 20, H = B.reduce((q, b) => q + b.h + g, -g), W = Math.max(...B.map(b => b.w)), VW = Math.max(430, W + 16), VH = Math.max(tight ? 40 : 210, H + 16); let y = (VH - H) / 2, s = defs; B.forEach(b => { s += gkAt(b, (VW - b.w) / 2, y); y += b.h + g; }); return svg(Math.round(VW), Math.round(VH), s); }
   const gkKey = s => { let h = 5381; for (const ch of String(s).replace(/[^\p{L}\p{N}+−×÷=<>]/gu, '')) h = ((h * 33) ^ ch.codePointAt(0)) >>> 0; return h.toString(36); };
   function gkOut(make, see) { const go = L => { let last = null; return (L || []).map(q => { const p = q[1] === '=' ? last : q[1]; last = p; return { text: q[0], pic: p ? () => gkPic(p) : undefined }; }); }; return { type: 'gaps-k-g3', make: go(make), see: go(see) }; }
   /* ---- the problem's words with its boxes kept as □ (the topic tag, stars, number badge and pictures left out) */
@@ -25948,18 +25948,35 @@
   /* story: the story's numbers to circle: nums ["QR 60", "2/3"] one ringed chip each; q: the question sentence under them */
   GH.story = { keys: 'nums q', draw(o) { let s = '', x = 0; const w = o.nums.map(v => Math.max(76, ghW(v, 32) + (/\d\/\d/.test(v) ? 76 : 44))), tw = w.reduce((a, b) => a + b, 0) + (w.length - 1) * 16, k = Math.min(1, 624 / tw); x = (640 - tw * k) / 2; o.nums.forEach((v, i) => { s += `<ellipse cx="${x + w[i] * k / 2}" cy="50" rx="${w[i] * k / 2}" ry="40" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4"/>` + ghT(x + w[i] * k / 2, 51, v, { size: 32, max: w[i] * k - (/\d\/\d/.test(v) ? 50 : 26) }); x += (w[i] + 16) * k; }); let H = 98; if (o.q) { const L = []; let c = ''; o.q.split(' ').forEach(v => { if (ghW(c + ' ' + v, 25) > 610) { L.push(c); c = v; } else c = (c + ' ' + v).trim(); }); L.push(c); L.forEach((l, i) => { s += ghT(320, 126 + i * 36, l, { size: 25, w: 600 }); }); H = 116 + L.length * 36; } return [H, s]; } };
 
+  /* own: the card's own picture, big, with marks drawn over it, so a step can point at a part of it. n: which picture of the card (0 the first); crop: [x, y, w, h] a part of it;
+     marks, in the picture's own viewBox units: ["ring", x, y, w, h] a gold ring round a part, ["fill", x, y, w, h, color], ["dot", x, y, color], ["t", x, y, "words", color, size], ["line" | "arrow", x1, y1, x2, y2, color], ["x", x, y, w, h] crossed out, ["path", "M..", color] an outline to trace.
+     h: the tallest it may be (150: a small one that stays above a working picture).
+     The drawing itself is never changed, so it always shows the problem's own numbers. */
+  let ghEl = null;   // the problem being read (type gaps-g4-g5 below)
+  GH.own = { keys: 'n crop marks h', draw(o) { const L = ghEl ? [...ghEl.querySelectorAll('svg')].filter(v => !(v.parentElement && v.parentElement.closest('svg')) && !v.closest('.answer, .kd, button')) : [], v = L[o.n || 0]; if (!v) ghErr('own: the card has no picture ' + (o.n || 0));
+    const vb = o.crop || (v.getAttribute('viewBox') || `0 0 ${parseFloat(v.getAttribute('width')) || 640} ${parseFloat(v.getAttribute('height')) || 400}`).trim().split(/[\s,]+/).map(Number), k = Math.min(624 / vb[2], (o.h || 380) / vb[3]), W = vb[2] * k, H = vb[3] * k, u = 1 / k; let m = '';   // u: one unit of the 640 sheet
+    (o.marks || []).forEach(q => { const [t, a, b, c, d, e] = q; if (t === 'ring') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" rx="${Math.min(c, d) / 3}" fill="none" stroke="${GOLD}" stroke-width="${5 * u}"/>`;
+      else if (t === 'fill') m += `<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${ghf(e, 'y')}" fill-opacity="${e === 'w' ? 1 : .6}"/>`; else if (t === 'dot') m += `<circle cx="${a}" cy="${b}" r="${9 * u}" fill="${ghe(c || 'r')}"/>`;
+      else if (t === 't') m += `<g transform="translate(${a} ${b}) scale(${u})" stroke="#fff" stroke-width="6" paint-order="stroke">${ghL(0, 0, c, { size: e || 25, fill: ghe(d || 'k') })}</g>`; else if (t === 'line') m += `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${ghe(e || 'r')}" stroke-width="${5 * u}" stroke-linecap="round"/>`;
+      else if (t === 'arrow') m += `<g transform="translate(${a} ${b}) scale(${u})">${ghArr(0, 0, (c - a) * k, (d - b) * k, e ? ghe(e) : GOLD, 5)}</g>`; else if (t === 'x') m += `<path d="M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}" stroke="#B4530A" stroke-width="${5 * u}" stroke-linecap="round"/>`;
+      else if (t === 'path') m += `<path d="${a}" fill="none" stroke="${ghe(b || 'r')}" stroke-width="${6 * u}" stroke-linejoin="round"/>`; else ghErr('own mark ' + t); });
+    return [H + 8, `<svg x="${(640 - W) / 2}" y="4" width="${W}" height="${H}" viewBox="${vb.join(' ')}">${v.innerHTML}${m}</svg>`]; } };
+
+  /* gk: the K to Grade 3 picture blocks (gkPic above) in a spec: p: [["tf", 8, 5]], or a list of blocks one under the other */
+  GH.gk = { keys: 'p', draw(o) { const q = gkPic(o.p, 1), b = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(q), k = Math.min(640 / b[1], 400 / b[2], 1.5), W = b[1] * k, H = b[2] * k; return [H, q.replace(/^<svg[^>]*>/, `<svg x="${(640 - W) / 2}" y="0" width="${W}" height="${H}" viewBox="0 0 ${b[1]} ${b[2]}">`)]; } };
+
   function ghPic(spec) {   // a spec (or a list, drawn one under the other) as one svg
     let y = 0, body = ''; [].concat(spec).forEach(o => { const K = GH[o.k]; if (!K) ghErr('no kind ' + o.k); const [h, s] = K.draw(o); if (!(h > 0) || /NaN|undefined|Infinity/.test(s)) ghErr(o.k + ' did not draw'); body += y ? `<g transform="translate(0 ${y})">${s}</g>` : s; y += h + 14; }); return svg(640, Math.ceil(y - 14), body); }
   function ghSteps(L) { let prev = null; return (L || []).map(([text, sp]) => { let s = sp; if (s && !Array.isArray(s) && s['+']) { if (!prev || Array.isArray(prev)) ghErr('+ needs one picture before'); s = Object.assign({}, prev, s); delete s['+']; } if (s === '=') s = prev; if (s) prev = s; return { text, pic: s ? () => ghPic(s) : undefined }; }); }
   const ghFp = t => { let h = 5381; for (const c of String(t).toLowerCase().replace(/[^a-z0-9]/g, '')) h = (h * 33 + c.charCodeAt(0)) % 4294967291; return h.toString(36); };
   // the lesson's entries: the same file the Write it steps come from (probsteps.js), read once
   let ghData = window.AWSAJ_STEPS_WRITE || null;
-  (function () { if (ghData || !/^G[45]$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
+  (function () { if (ghData || !/^(K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
-  window.AwsajGaps = { pic: ghPic, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve() };
-  T.push({ id: 'gaps-g4-g5', match(t) {
-    if (!ghData) return null; const f = ghFp(t);
+  window.AwsajGaps = { pic: ghPic, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; } };
+  T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
+    if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
     for (const q in ghData) { const p = ghData[q] && ghData[q].pic; if (p && p.fp === f) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghSteps(p.see) }; }
     return null;
   } });

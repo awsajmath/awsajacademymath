@@ -296,5 +296,119 @@
    "5, 20 and 10."
   ],
   "answer": "5, 20 and 10. Double 5 = 10. Halve 20 = 10. Double 10 = 20."
+ },
+ "pre-2": {
+  "goal": "We decide: are the 2 parts equal?",
+  "steps": [
+   "Count the first part. It has 4.",
+   "Count the other part. It has 3.",
+   "Equal parts have the same number.",
+   "So 4 and 3 are not the same. No, the parts are not equal."
+  ],
+  "why": "Equal means the same number in each part. 1 counter has no partner.",
+  "say": [
+   "One part has 4.",
+   "One part has 3.",
+   "They are not equal."
+  ],
+  "answer": "No. 4 and 3 are not equal.",
+  "pic": {
+   "fp": "1njbmyx",
+   "see": [
+    ["Look at the 2 parts. Count each part: 4 counters and 3 counters.", {"k": "own", "marks": [["t", 154, 22, "4", "b", 26], ["t", 154, 70, "3", "b", 26]], "crop": [0, 0, 172, 92]}],
+    ["Match them. Draw a line from each top counter to a counter under it.", {"k": "own", "marks": [["line", 24, 34, 24, 58, "r"], ["line", 54, 34, 54, 58, "r"], ["line", 84, 34, 84, 58, "r"]]}],
+    ["So look: does every counter have a partner? Circle Yes or No.", [{"k": "own", "marks": [["line", 24, 34, 24, 58, "r"], ["line", 54, 34, 54, 58, "r"], ["line", 84, 34, 84, 58, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which picture shows doubling, A or B?",
+  "steps": [
+   "Doubling means the same amount again.",
+   "A and B start with 3 red counters.",
+   "A adds 3 more. B adds 2 more.",
+   "So 3 + 3 = 6 is double 3. Circle A."
+  ],
+  "why": "To double 3, we add another 3. Adding 2 is not doubling.",
+  "say": [
+   "Double is the same again.",
+   "3 and 3 more is 6.",
+   "A shows doubling."
+  ],
+  "answer": "A shows doubling: 3 and 3 more is 6. B only adds 2.",
+  "pic": {
+   "fp": "7ezh18",
+   "make": [
+    ["Put down 3 red counters. We want to double 3.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11, "lab": "3 red"}]]}],
+    ["Double means the same again. Put 1 yellow counter under each red counter.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "y"]], {"per": 11}]]}],
+    ["Now add only 2 yellow counters. Does each red counter have a partner?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "y"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at picture A and picture B. The arrow shows what changes.", {"k": "own"}],
+    ["Look at the start. A has 3 red. B has 3 red.", {"k": "own", "marks": [["path", "M41,1 h162 v68 h-162 Z", "b"], ["path", "M41,89 h162 v68 h-162 Z", "b"]]}],
+    ["Look after the arrow. The yellow counters are new. Count the yellow in A and in B.", {"k": "own", "marks": [["path", "M289,1 h162 v68 h-162 Z", "o"], ["path", "M289,89 h162 v68 h-162 Z", "o"], ["t", 486, 35, "+3", "o", 26], ["t", 486, 123, "+2", "o", 26]], "crop": [0, -2, 520, 162]}],
+    ["So find the picture that adds the same again as the red. Circle A or B.", [{"k": "own", "marks": [["t", 486, 35, "+3", "o", 26], ["t", 486, 123, "+2", "o", 26]], "crop": [0, -2, 520, 162]}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: is half of 18 equal to 16?",
+  "steps": [
+   "Half means 2 equal parts.",
+   "16 and 2 make 18, but 16 and 2 are not equal. Majid took away 2.",
+   "Half of 10 is 5. Half of 8 is 4.",
+   "So half of 18 is 5 + 4 = 9. Circle No."
+  ],
+  "why": "To find half, we share into 2 equal groups. We do not take away 2.",
+  "say": [
+   "Half is 2 equal groups.",
+   "9 and 9 make 18.",
+   "Half of 18 is 9."
+  ],
+  "answer": "No. Majid took away 2. Half of 18 is 9.",
+  "pic": {
+   "fp": "10rpl0k",
+   "make": [
+    ["Count out 18 counters. Fill one ten frame. Put 8 in the other.", {"k": "gk", "p": [["tf", 10, 8]]}],
+    ["Take 2 cups. Put 1 counter in each cup. Do it again. Always give both cups the same.", {"k": "gk", "p": [["grp", 2, 2, {"lab": ["cup 1", "cup 2"]}], ["cu", [[14, "r"]], {"lab": "14 to share"}]]}],
+    ["Share them all. Count 1 cup. Are there 16 in it?", {"k": "gk", "p": [["grp", 2, 1, {"lab": ["cup 1", "cup 2"], "t": "?"}], ["t", "Majid says 16", "p", 26]]}]
+   ],
+   "see": [
+    ["Read Majid's words. Look at the 18 counters.", {"k": "own"}],
+    ["Try 16. If one part is 16, only 2 are left for the other part. Are the parts equal?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "18", "parts": [[16, "16", "p"], [2, "2", "o"]]}]}]],
+    ["Cut the 10 into 2 equal parts: 5 and 5. Cut the 8 into 2 equal parts: 4 and 4.", {"k": "own", "marks": [["line", 0, 97, 166, 97, "b"], ["line", 67, 136, 67, 208, "g"], ["t", 186, 81, "5", "b", 24], ["t", 186, 113, "5", "b", 24], ["t", 34, 222, "4", "g", 24], ["t", 116, 222, "4", "g", 24]], "crop": [-4, 0, 310, 238]}],
+    ["So put a 5 and a 4 together. Write half of 18. Is Majid correct?", [{"k": "own", "marks": [["line", 0, 97, 166, 97, "b"], ["line", 67, 136, 67, 208, "g"], ["t", 186, 81, "5", "b", 24], ["t", 186, 113, "5", "b", 24], ["t", 34, 222, "4", "g", 24], ["t", 116, 222, "4", "g", 24], ["t", 254, 150, "5 + 4", "o", 26], ["t", 254, 186, "?", "r", 28]], "crop": [-4, 0, 310, 238]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Saad's number 2?",
+  "steps": [
+   "Half of Saad's number is 4.",
+   "Half of 2 is 1, not 4. Joud halved 4, but the 4 is already a half.",
+   "The whole number is 2 halves. Double 4.",
+   "So 4 + 4 = 8. Saad's number is 8. Circle No."
+  ],
+  "why": "Doubling goes back from the half to the whole.",
+  "say": [
+   "Half is 4.",
+   "Double 4 is 8.",
+   "Saad's number is 8."
+  ],
+  "answer": "No. Joud halved 4. Double 4 is 8, and Saad's number is 8.",
+  "pic": {
+   "fp": "18rdgct",
+   "make": [
+    ["Put 4 counters in a cup. This is half of Saad's number.", {"k": "gk", "p": [["grp", 1, 4, {"lab": ["half"]}]]}],
+    ["The other half is the same. Put 4 in another cup. How many in all?", {"k": "gk", "p": [["row", ["grp", 1, 4, {"lab": ["half"]}], ["grp", 1, 1, {"t": "+ 4", "lab": ["the other half"]}]]]}],
+    ["Now try Joud's number, 2. Share 2 counters into 2 cups. Are there 4 in each cup?", {"k": "gk", "p": [["grp", 2, 1, {"lab": ["cup 1", "cup 2"]}]]}]
+   ],
+   "see": [
+    ["Read Saad's words. Then read Joud's words.", {"k": "own"}],
+    ["Saad says half is 4. Draw a bar for Saad's number. One half is 4.", [{"k": "own", "marks": [["ring", 0, 0, 206, 52]], "crop": [-4, -4, 214, 120]}, {"k": "bar", "rows": [{"top": "Saad's number: ?", "parts": [[4, "4", "b"], [4, "?", "w"]]}]}]],
+    ["Joud says 2. Half of 2 is 1. Look: is this the same as Saad's half?", [{"k": "own", "marks": [["ring", 0, 60, 206, 52]], "crop": [-4, -4, 214, 120]}, {"k": "bar", "rows": [{"lab": "Saad's half", "parts": [[4, "4", "b"]]}, {"lab": "half of 2", "parts": [[1, "1", "o"]]}]}]],
+    ["So put 2 halves of 4 together. Write Saad's number. Is Joud correct?", [{"k": "bar", "rows": [{"lab": "Saad", "top": "Saad's number: ?", "parts": [[4, "4", "b"], [4, "4", "b"]]}, {"lab": "Joud says", "parts": [[2, "2", "o"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

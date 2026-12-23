@@ -175,34 +175,68 @@
   "goal": "We find: the money with the greater value.",
   "steps": [
    "Read the units: QR 5 and 50 dh.",
-   "QR 1 is 100 dirhams, so QR 5 is 500 dirhams.",
-   "500 is more than 50.",
-   "So circle QR 5. 5 riyals is 500 dirhams."
+   "1 riyal is 100 dirhams.",
+   "Count 5 riyals in 100s: 100, 200, 300, 400, 500.",
+   "Compare 500 dirhams and 50 dirhams.",
+   "So 500 is more than 50. Circle QR 5. 5 riyals is 500 dirhams."
   ],
-  "why": "A riyal is 100 dirhams, so QR 5 is much more than 50 dh.",
+  "why": "A riyal is 100 dirhams. QR 5 is much more than 50 dh.",
   "say": [
    "QR 5 is 500 dirhams.",
    "500 is more than 50.",
    "Circle QR 5."
   ],
-  "answer": "Circle QR 5. 5 riyals is 500 dirhams."
+  "answer": "Circle QR 5. 5 riyals is 500 dirhams.",
+  "pic": {
+   "fp": "1n6o6pt",
+   "make": [
+    ["Take a QR 5 note. Take a 50 dh coin.", {"k": "gk", "p": [["mon", ["n5", "c50"]]]}],
+    ["Exchange the QR 5 note for 5 notes of QR 1. The value is the same.", [{"k": "gk", "p": [["mon", ["n5"]]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1"]]]}]],
+    ["Each QR 1 note is 100 dirhams. Count in 100s: 100, 200, ...", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1"]], ["trk", ["100", "200", "?", "?", "?"], {}]]}],
+    ["Put the 50 dh coin beside the notes. Which has the greater value?", [{"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1"]]]}, {"k": "gk", "p": [["mon", ["c50"]]]}]]
+   ],
+   "see": [
+    ["Look at the card. Read the value of each one: QR 5 and 50 dh.", {"k": "own", "crop": [-4, -6, 190, 82]}],
+    ["Look at the note. 1 riyal is 100 dirhams. How many dirhams is QR 5?", [{"k": "own", "marks": [["ring", 2, 6, 100, 58]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 5", "top": "? dh", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"]]}]}]],
+    ["Count in 100s: 100, 200, 300, 400, 500. QR 5 is 500 dirhams.", [{"k": "own", "marks": [["ring", 2, 6, 100, 58]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 5", "top": "500 dh", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"]]}]}]],
+    ["Now look at the coin. Draw a bar for 50 dirhams.", [{"k": "own", "marks": [["ring", 109, 0, 70, 70]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 5", "top": "500 dh", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"]]}, {"lab": "50 dh", "parts": [[50, "50", "g"]]}]}]],
+    ["So look at the 2 bars. The longer bar is the greater value. Circle that money.", [{"k": "own", "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 5", "top": "500 dh", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"]]}, {"lab": "50 dh", "parts": [[50, "50", "g"]]}]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: who has more money.",
   "steps": [
-   "Count Mo: 50, 100, 150. Mo has 150 dirhams.",
-   "Count Joud: 10, 20, 30, 35, 40, 45. Joud has 45 dirhams.",
-   "150 is more than 45.",
-   "So circle Mo. Mo has 150 dirhams."
+   "Count Mo's coins in 50s: 50, 100, 150.",
+   "Count Joud's coins: 10, 20, 30, 35, 40, 45.",
+   "Compare 150 dirhams and 45 dirhams.",
+   "So 150 is more than 45. Circle Mo. Mo has 150 dirhams."
   ],
-  "why": "150 dirhams is more than 45 dirhams.",
+  "why": "We compare the dirhams, not the number of coins.",
   "say": [
    "Mo has 150.",
    "Joud has 45.",
    "Circle Mo."
   ],
-  "answer": "Circle Mo. Mo has 150 dirhams.",
-  "note": "The coins are only in the picture; the guide gives the counts."
+  "answer": "Circle Mo. Mo has 150 dirhams. Joud has 45 dirhams.",
+  "pic": {
+   "fp": "1hxs1cj",
+   "make": [
+    ["Take Mo's coins: 3 coins of 50 dh. Count in 50s: 50, 100, ...", {"k": "gk", "p": [["mon", ["c50", "c50", "c50"], {"lab": "Mo: ? dh"}]]}],
+    ["50 + 50 + 50 = 150. Mo has 150 dirhams. Show it with base 10.", {"k": "gk", "p": [["mon", ["c50", "c50", "c50"], {"lab": "Mo: 150 dh"}], ["b10", 1, 5, 0]]}],
+    ["Take Joud's coins. Count the 10s first. Then count on in 5s.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c5", "c5", "c5"], {"lab": "Joud: ? dh"}]]}],
+    ["The count ends at 45. Joud has 45 dirhams. Show it with base 10.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c5", "c5", "c5"], {"lab": "Joud: 45 dh"}], ["b10", 0, 4, 5]]}],
+    ["Put Mo's blocks beside Joud's blocks. Which blocks show more?", {"k": "gk", "p": [["row", ["b10", 1, 5, 0, {"lab": "Mo"}], ["b10", 0, 4, 5, {"lab": "Joud"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the coins. Mo has 3 coins. Joud has 6 coins.", {"k": "own", "crop": [20, -4, 490, 196]}],
+    ["Count Mo's money in 50s: 50, 100, ... What is the last number?", {"k": "own", "marks": [["path", "M92,0 h232 v93 h-232 Z", "g"], ["t", 128, 80, "50", "b", 20], ["t", 206, 80, "100", "b", 20], ["t", 284, 79, "?", "r", 15]], "crop": [20, -4, 490, 196]}],
+    ["Mo has 150 dirhams.", {"k": "own", "marks": [["path", "M92,0 h232 v93 h-232 Z", "g"], ["t", 128, 80, "50", "b", 20], ["t", 206, 80, "100", "b", 20], ["t", 284, 80, "150", "b", 20]], "crop": [20, -4, 490, 196]}],
+    ["Now count Joud's money. Say 10, 20, 30. Then count on in 5s.", {"k": "own", "marks": [["path", "M92,96 h408 v92 h-408 Z", "g"], ["t", 128, 80, "50", "b", 20], ["t", 206, 80, "100", "b", 20], ["t", 284, 80, "150", "b", 20], ["t", 124, 172, "10", "b", 20], ["t", 194, 172, "20", "b", 20], ["t", 264, 172, "30", "b", 20], ["t", 333, 171, "?", "r", 15], ["t", 401, 171, "?", "r", 15], ["t", 469, 171, "?", "r", 15]], "crop": [20, -4, 490, 196]}],
+    ["30, 35, 40, 45. Joud has 45 dirhams.", {"k": "own", "marks": [["path", "M92,96 h408 v92 h-408 Z", "g"], ["t", 128, 80, "50", "b", 20], ["t", 206, 80, "100", "b", 20], ["t", 284, 80, "150", "b", 20], ["t", 124, 172, "10", "b", 20], ["t", 194, 172, "20", "b", 20], ["t", 264, 172, "30", "b", 20], ["t", 333, 172, "35", "b", 20], ["t", 401, 172, "40", "b", 20], ["t", 469, 172, "45", "b", 20]], "crop": [20, -4, 490, 196]}],
+    ["So look at the 2 bars. Circle who has more money.", [{"k": "own", "marks": [["t", 128, 80, "50", "b", 20], ["t", 206, 80, "100", "b", 20], ["t", 284, 80, "150", "b", 20], ["t", 124, 172, "10", "b", 20], ["t", 194, 172, "20", "b", 20], ["t", 264, 172, "30", "b", 20], ["t", 333, 172, "35", "b", 20], ["t", 401, 172, "40", "b", 20], ["t", 469, 172, "45", "b", 20]], "crop": [20, -4, 490, 196], "h": 170}, {"k": "bar", "rows": [{"lab": "Mo", "parts": [[50, "50", "o"], [50, "50", "o"], [50, "50", "o"]]}, {"lab": "Joud", "parts": [[45, "45", "g"]]}]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 2 coins that make 75 dirhams.",
@@ -224,17 +258,33 @@
   "goal": "We find: the money with the greater value.",
   "steps": [
    "Read the units: QR 1 and 50 dh.",
-   "QR 1 is 100 dirhams.",
-   "100 is more than 50.",
-   "So circle QR 1. It is 100 dirhams."
+   "1 riyal is 100 dirhams.",
+   "Compare 100 dirhams and 50 dirhams.",
+   "So 100 is more than 50. Circle QR 1. It is 100 dirhams."
   ],
-  "why": "A riyal is 100 dirhams, more than 50 dirhams.",
+  "why": "A riyal is 100 dirhams. That is more than 50 dirhams.",
   "say": [
    "QR 1 is 100 dirhams.",
    "100 is more than 50.",
    "Circle QR 1."
   ],
-  "answer": "Circle QR 1. It is 100 dirhams."
+  "answer": "Circle QR 1. It is 100 dirhams.",
+  "pic": {
+   "fp": "1n3uigt",
+   "make": [
+    ["Take a QR 1 note. 1 riyal is 100 dirhams.", {"k": "gk", "p": [["mon", ["n1"]]]}],
+    ["Take 50 dh coins to make 1 riyal. Try 2 coins. 50 + 50 = ?", [{"k": "gk", "p": [["mon", ["n1"]]]}, {"k": "gk", "p": [["mon", ["c50", "c50"]]]}]],
+    ["50 + 50 = 100. QR 1 is the same as 2 coins of 50 dh.", [{"k": "gk", "p": [["mon", ["n1"]]]}, {"k": "gk", "p": [["mon", ["c50", "c50"], {"lab": "50 + 50 = 100"}]]}]],
+    ["Now put 1 coin of 50 dh beside the note. Which has the greater value?", {"k": "gk", "p": [["mon", ["n1", "c50"]]]}]
+   ],
+   "see": [
+    ["Look at the card. Read the value of each one: QR 1 and 50 dh.", {"k": "own", "crop": [-4, -6, 190, 82]}],
+    ["Look at the note. How many dirhams are in 1 riyal?", [{"k": "own", "marks": [["ring", 2, 6, 100, 58]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 1", "parts": [[100, "? dh", "o"]]}]}]],
+    ["1 riyal is 100 dirhams.", [{"k": "own", "marks": [["ring", 2, 6, 100, 58]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 1", "parts": [[100, "100 dh", "o"]]}]}]],
+    ["Now look at the coin. Draw a bar for 50 dirhams.", [{"k": "own", "marks": [["ring", 109, 0, 70, 70]], "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 1", "parts": [[100, "100 dh", "o"]]}, {"lab": "50 dh", "parts": [[50, "50 dh", "g"]]}]}]],
+    ["So look at the 2 bars. The longer bar is the greater value. Circle that money.", [{"k": "own", "crop": [-4, -6, 190, 82], "h": 150}, {"k": "bar", "rows": [{"lab": "QR 1", "parts": [[100, "100 dh", "o"]]}, {"lab": "50 dh", "parts": [[50, "50 dh", "g"]]}]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how much money in all.",
@@ -272,44 +322,78 @@
  "youdo-5": {
   "goal": "We find: the set that shows 2 riyals and 35 dirhams.",
   "steps": [
-   "Check A: 2 riyals. Coins 25 + 10 = 35. Yes.",
-   "Check B: only 1 riyal. No.",
-   "Check C: coins 25 + 5 = 30. No.",
-   "So circle A."
+   "Check C: 2 riyals. 25 + 5 = 30. C has 30 dirhams, not 35.",
+   "Check B: 25 + 10 = 35. B has only 1 riyal, not 2.",
+   "Check A: count the riyals and add the coins.",
+   "So A has 2 riyals and 25 + 10 = 35 dirhams. Circle A."
   ],
-  "why": "Only A has 2 riyal notes and 35 dirhams in coins.",
+  "why": "We need the right riyals and the right dirhams.",
   "say": [
-   "A: 2 riyals, 35 dirhams.",
-   "B and C do not.",
-   "Circle A."
+   "Count the riyals.",
+   "Then add the dirhams.",
+   "A: 2 riyals, 35 dirhams."
   ],
   "answer": "Circle A.",
-  "note": "The money is only in the picture; the guide checks A, B and C."
+  "pic": {
+   "fp": "116a45v",
+   "make": [
+    ["We need 2 riyals and 35 dirhams. Take 2 notes of QR 1.", {"k": "gk", "p": [["mon", ["n1", "n1"]]]}],
+    ["Take a 25 dh coin. How much more do you need to make 35 dirhams?", [{"k": "gk", "p": [["mon", ["n1", "n1"]]]}, {"k": "gk", "p": [["mon", ["c25"], {"q": 1, "lab": "25 + ? = 35"}]]}]],
+    ["25 + 10 = 35. You need a 10 dh coin.", [{"k": "gk", "p": [["mon", ["n1", "n1"]]]}, {"k": "gk", "p": [["mon", ["c25", "c10"], {"lab": "25 + 10 = 35"}]]}]],
+    ["Put your money beside A, B and C. Which one is the same?", [{"k": "gk", "p": [["mon", ["n1", "n1", "c25", "c10"]]]}, {"k": "own", "h": 100}]]
+   ],
+   "see": [
+    ["Look at A, B and C. We need 2 riyals and 35 dirhams.", [{"k": "own", "crop": [0, -4, 664, 118]}, {"k": "own", "crop": [682, -4, 664, 118]}]],
+    ["Start with C. Count the riyals. Then add the coins. 25 + 5 = ?", [{"k": "own", "crop": [682, -4, 360, 118], "h": 200}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "", ""], ["B", "", ""], ["C", "?", "?"]], "first": true, "hr": [2]}]],
+    ["25 + 5 = 30. C has 2 riyals and 30 dirhams.", [{"k": "own", "crop": [682, -4, 360, 118], "h": 200}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "", ""], ["B", "", ""], ["C", "2", "30"]], "first": true, "hr": [2]}]],
+    ["Look at B. How many riyals? 25 + 10 = ?", [{"k": "own", "crop": [394, -4, 264, 118], "h": 200}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "", ""], ["B", "?", "?"], ["C", "2", "30"]], "first": true, "hr": [1]}]],
+    ["25 + 10 = 35. B has 1 riyal and 35 dirhams.", [{"k": "own", "crop": [394, -4, 264, 118], "h": 200}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "", ""], ["B", "1", "35"], ["C", "2", "30"]], "first": true, "hr": [1]}]],
+    ["Look at A. Count the riyals. Then add the coins.", [{"k": "own", "crop": [0, -4, 364, 118], "h": 200}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "?", "?"], ["B", "1", "35"], ["C", "2", "30"]], "first": true, "hr": [0]}]],
+    ["So find the set with 2 riyals and 35 dirhams. Circle A, B or C.", [{"k": "own"}, {"k": "tab", "head": ["", "riyals", "dirhams"], "rows": [["A", "?", "?"], ["B", "1", "35"], ["C", "2", "30"]], "first": true}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: are 6 coins more money than 3 coins?",
   "steps": [
-   "Count the 6 coins: they make 6 dirhams.",
-   "Count the 3 coins: they make 75 dirhams.",
-   "75 is more than 6.",
-   "So circle No. 6 coins is 6 dirhams and 3 coins is 75 dirhams."
+   "6 coins of 1 dh: count in 1s to the last coin.",
+   "Now 2 coins of 25 dh: 25 + 25 = 50.",
+   "Count on 25 more for the last coin.",
+   "Compare the dirhams, not the number of coins.",
+   "So 6 coins is 6 dirhams and 50 + 25 = 75 dirhams. Circle No."
   ],
-  "why": "We add the values, not count the coins.",
+  "why": "We add the values. We do not count the coins.",
   "say": [
    "6 coins: 6 dirhams.",
    "3 coins: 75 dirhams.",
    "Luay is not right."
   ],
   "answer": "No. 6 coins is 6 dirhams. 3 coins is 75 dirhams.",
-  "note": "The coins are only in the picture; the key gives 6 and 75 dirhams."
+  "pic": {
+   "fp": "xitya",
+   "make": [
+    ["Take 6 coins of 1 dh. Count in 1s: 1, 2, ...", {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1"], {"lab": "6 coins: ? dh"}]]}],
+    ["Take 3 coins of 25 dh. Look at 2 coins first. 25 + 25 = ?", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "25 + 25 = ?"}], ["mon", ["c25"]]]}],
+    ["25 + 25 = 50. Now count on 25 more for the last coin.", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "50"}], ["mon", ["c25"], {"lab": "25 more"}]]}],
+    ["Look at the 2 groups of coins. Which group can buy more?", [{"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1"]]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c25"]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 rows of coins. Read the value of the coins in each row.", {"k": "own", "crop": [0, 0, 514, 190]}],
+    ["Look at the 6 coins. Each coin is 1 dirham. Count: 1, 2, ...", {"k": "own", "marks": [["path", "M131,5 h376 v86 h-376 Z", "g"], ["t", 159, 75, "1", "b", 20], ["t", 223, 75, "2", "b", 20], ["t", 479, 74, "?", "r", 15]], "crop": [0, 0, 514, 190]}],
+    ["Look at the 3 coins. Each coin is 25 dirhams. 25 + 25 = ?", {"k": "own", "marks": [["path", "M130,94 h216 v92 h-216 Z", "g"], ["t", 159, 75, "1", "b", 20], ["t", 223, 75, "2", "b", 20], ["t", 479, 74, "?", "r", 15], ["t", 164, 171, "25", "b", 20], ["t", 238, 170, "?", "r", 15]], "crop": [0, 0, 514, 190]}],
+    ["25 + 25 = 50. Then count on 25 more for the last coin.", {"k": "own", "marks": [["path", "M130,94 h216 v92 h-216 Z", "g"], ["t", 159, 75, "1", "b", 20], ["t", 223, 75, "2", "b", 20], ["t", 479, 74, "?", "r", 15], ["t", 164, 171, "25", "b", 20], ["t", 238, 171, "50", "b", 20], ["t", 312, 170, "?", "r", 15]], "crop": [0, 0, 514, 190]}],
+    ["Draw a bar for each row. Each part is 1 coin. Look at the lengths.", [{"k": "own", "marks": [["t", 159, 75, "1", "b", 20], ["t", 223, 75, "2", "b", 20], ["t", 479, 74, "?", "r", 15], ["t", 164, 171, "25", "b", 20], ["t", 238, 171, "50", "b", 20], ["t", 312, 170, "?", "r", 15]], "crop": [0, 0, 514, 190], "h": 170}, {"k": "bar", "rows": [{"lab": "6 coins", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "3 coins", "parts": [[25, "25", "g"], [25, "25", "g"], [25, "25", "g"]]}]}]],
+    ["So write how many dirhams are in each row. Then circle Yes or No.", [{"k": "own", "marks": [["t", 159, 75, "1", "b", 20], ["t", 223, 75, "2", "b", 20], ["t", 479, 74, "?", "r", 15], ["t", 164, 171, "25", "b", 20], ["t", 238, 171, "50", "b", 20], ["t", 312, 170, "?", "r", 15]], "crop": [0, 0, 514, 190], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: can you make 1 riyal with coins?",
   "steps": [
    "1 riyal is 100 dirhams.",
-   "Count 25 dh coins: 25, 50, 75, 100.",
-   "4 coins of 25 dh make 100 dirhams.",
-   "So circle True. 4 coins of 25 dh make 1 riyal."
+   "25 + 25 = 50.",
+   "50 + 25 = 75.",
+   "So 75 + 25 = 100. 4 coins of 25 dh make 1 riyal. Circle True."
   ],
   "why": "100 dirhams is 1 riyal, and coins can add to 100.",
   "say": [
@@ -317,7 +401,23 @@
    "25, 50, 75, 100.",
    "It is true."
   ],
-  "answer": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal."
+  "answer": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",
+  "pic": {
+   "fp": "1oto4jl",
+   "make": [
+    ["Take a QR 1 note. 1 riyal is 100 dirhams.", {"k": "gk", "p": [["mon", ["n1"]]]}],
+    ["Take 2 coins of 25 dh. 25 + 25 = ?", [{"k": "gk", "p": [["mon", ["n1"]]]}, {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "25 + 25 = ?"}]]}]],
+    ["25 + 25 = 50. Take more 25 dh coins. Try to make 100 dirhams.", [{"k": "gk", "p": [["mon", ["n1"]]]}, {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "50", "q": 1}]]}]],
+    ["Look at your 4 coins. Can you exchange them for the QR 1 note?", [{"k": "gk", "p": [["mon", ["n1"]]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"], {"lab": "? dh"}]]}]]
+   ],
+   "see": [
+    ["Look at the 4 coins. Each coin is 25 dirhams.", {"k": "own", "crop": [0, -2, 294, 106]}],
+    ["1 riyal is 100 dirhams. Count the coins. 25 + 25 = ?", {"k": "own", "marks": [["t", 36, 85, "25", "b", 22], ["t", 110, 85, "?", "r", 22]], "crop": [0, -2, 294, 106]}],
+    ["25 + 25 = 50. Add the next coin. 50 + 25 = ?", {"k": "own", "marks": [["t", 36, 85, "25", "b", 22], ["t", 110, 85, "50", "b", 22], ["t", 184, 85, "?", "r", 22]], "crop": [0, -2, 294, 106]}],
+    ["50 + 25 = 75. There is 1 more coin.", {"k": "own", "marks": [["t", 36, 85, "25", "b", 22], ["t", 110, 85, "50", "b", 22], ["t", 184, 85, "75", "b", 22]], "crop": [0, -2, 294, 106]}],
+    ["So add the last coin. Is it 100 dirhams? Circle True or False.", [{"k": "own", "marks": [["t", 36, 85, "25", "b", 22], ["t", 110, 85, "50", "b", 22], ["t", 184, 85, "75", "b", 22], ["t", 258, 85, "?", "r", 22]], "crop": [0, -2, 294, 106], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 2 = ?",
@@ -351,5 +451,51 @@
    "75 + 25 = 100."
   ],
   "answer": "75 + 25 = 100."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the coin.",
+  "steps": [
+   "Find the number on the coin.",
+   "Read the letters. The letters dh mean dirhams.",
+   "So the value of the coin is 25 dirhams."
+  ],
+  "why": "The number on a coin tells its value.",
+  "say": [
+   "Read the number.",
+   "dh means dirhams.",
+   "25 dirhams."
+  ],
+  "answer": "The value of the coin is 25 dirhams.",
+  "pic": {
+   "fp": "97awvh",
+   "see": [
+    ["Look at the coin. Find the number.", {"k": "own", "marks": [["ring", 18, 20, 36, 24]]}],
+    ["Find the letters under the number. The letters dh mean dirhams.", {"k": "own", "marks": [["ring", 24, 42, 24, 14]]}],
+    ["So write the number on the coin. Then write the word dirhams.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["_ dirhams"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the coin with the greater value.",
+  "steps": [
+   "Read each coin: 5 dirhams and 50 dirhams.",
+   "5 is 5 ones. 50 is 5 tens.",
+   "So 50 is more than 5. Circle the 50 dh coin."
+  ],
+  "why": "5 tens is more than 5 ones.",
+  "say": [
+   "Read the number on each coin.",
+   "50 is more than 5.",
+   "Circle 50 dh."
+  ],
+  "answer": "Circle the 50 dh coin.",
+  "pic": {
+   "fp": "x72kmd",
+   "see": [
+    ["Look at the 2 coins. Read the number on each coin.", {"k": "own"}],
+    ["Draw 1 bar for each coin. Start the bars at the same place.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "", "o"]]}, {"lab": "50 dh", "parts": [[50, "", "g"]]}]}]],
+    ["So look at the 2 bars. The longer bar is the greater value. Circle that coin.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "", "o"]]}, {"lab": "50 dh", "parts": [[50, "", "g"]]}]}]]
+   ]
+  }
  }
 }

@@ -303,5 +303,157 @@
    "45 minutes."
   ],
   "answer": "From 3:15 to 4:00 is 45 minutes."
+ },
+ "wedo-2": {
+  "goal": "We decide: is B to A 3 squares right and 2 squares up?",
+  "steps": [
+   "Start at B and look at A. A is to the left of B, and it is down.",
+   "3 right and 2 up from B goes away from A.",
+   "We need the opposite directions.",
+   "So B to A is 3 squares left and 2 squares down. Circle False."
+  ],
+  "why": "The way back has the same numbers but the opposite directions.",
+  "say": [
+   "Right becomes left.",
+   "Up becomes down.",
+   "The numbers stay the same."
+  ],
+  "answer": "False. B to A is 3 squares left and 2 squares down.",
+  "pic": {
+   "fp": "1u70vyu",
+   "make": [
+    ["Put a counter on B. We want to go back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "b"], [5, 3, "B", "b"]], "arrows": []}],
+    ["Slide it Esraa's way: 3 squares right, then 2 squares up. Are you at A?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "b"], [5, 3, "B", "b"]], "arrows": [[5, 3, 8, 3, "3"], [8, 3, 8, 5, "2"]]}],
+    ["Put the counter back on B. Now slide it across to be over A. Which way do you go?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "b"], [5, 3, "B", "b"]], "arrows": [[5, 3, 4, 3, "?"]]}]
+   ],
+   "see": [
+    ["Look at A and B. A to B is 3 squares right and 2 squares up.", {"k": "own", "marks": [["arrow", 157.8, 258.4, 272.8, 258.4, "g"], ["arrow", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["t", 162.8, 278.4, "1", "g", 24], ["t", 206.8, 278.4, "2", "g", 24], ["t", 250.8, 278.4, "3", "g", 24], ["t", 290.8, 236.39999999999998, "1", "g", 24], ["t", 290.8, 192.39999999999998, "2", "g", 24]]}],
+    ["Now we start at B and go to A.", {"k": "own", "marks": [["ring", 250.8, 134.39999999999998, 56, 60], ["ring", 118.80000000000001, 222.39999999999998, 56, 60]]}],
+    ["Esraa says 3 right and 2 up. Start at B and follow this. Where do you stop?", {"k": "own", "marks": [["arrow", 289.8, 170.39999999999998, 404.8, 170.39999999999998, "r"], ["arrow", 404.8, 170.39999999999998, 404.8, 82.39999999999998, "r"], ["t", 294.8, 190.39999999999998, "1", "r", 24], ["t", 338.8, 190.39999999999998, "2", "r", 24], ["t", 382.8, 190.39999999999998, "3", "r", 24], ["t", 386.8, 148.39999999999998, "1", "r", 24], ["t", 386.8, 104.39999999999998, "2", "r", 24]]}],
+    ["So does Esraa's way end at A? Circle True or False.", [{"k": "own", "marks": [["arrow", 289.8, 170.39999999999998, 404.8, 170.39999999999998, "r"], ["arrow", 404.8, 170.39999999999998, 404.8, 82.39999999999998, "r"]], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the translation from X to Y.",
+  "steps": [
+   "Start at X. Go right to get under Y.",
+   "Count the squares across: 1, 2, 3, 4.",
+   "Then count the squares up: 1, 2.",
+   "So X to Y is 4 right and 2 up. Circle a)."
+  ],
+  "why": "Go across first, then up. Count the squares, not the dots.",
+  "say": [
+   "Across first, then up.",
+   "Count the squares.",
+   "4 right and 2 up."
+  ],
+  "answer": "a) X to Y is 4 squares right and 2 squares up.",
+  "pic": {
+   "fp": "13sr8by",
+   "make": [
+    ["Put a counter on X. We want to slide it to Y.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "X", "b"], [5, 3, "Y", "b"]], "arrows": []}],
+    ["Slide it across, 1 square at a time. Stop under Y. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "X", "b"], [5, 3, "Y", "b"]], "arrows": [[1, 1, 5, 1, "?"]]}],
+    ["Now slide it up to Y. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "X", "b"], [5, 3, "Y", "b"]], "arrows": [[1, 1, 5, 1, ""], [5, 1, 5, 3, "?"]]}]
+   ],
+   "see": [
+    ["Look at X and Y. We go from X to Y.", {"k": "own", "marks": [["ring", 74.8, 222.39999999999998, 56, 60], ["ring", 250.8, 134.39999999999998, 56, 60]]}],
+    ["Go across first. Is it left or right? Count the squares until you are under Y.", {"k": "own", "marks": [["arrow", 113.8, 258.4, 272.8, 258.4, "r"], ["t", 118.8, 278.4, "1", "r", 24], ["t", 162.8, 278.4, "2", "r", 24], ["t", 206.8, 278.4, "3", "r", 24], ["t", 250.8, 288.4, "?", "r", 24]]}],
+    ["Then go up to Y. Count the squares.", {"k": "own", "marks": [["arrow", 113.8, 258.4, 272.8, 258.4, "r"], ["arrow", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["t", 118.8, 278.4, "1", "r", 24], ["t", 162.8, 278.4, "2", "r", 24], ["t", 206.8, 278.4, "3", "r", 24], ["t", 250.8, 288.4, "?", "r", 24], ["t", 290.8, 236.39999999999998, "1", "g", 24], ["t", 304.8, 192.39999999999998, "?", "g", 24]]}],
+    ["So find the same moves in the list. Circle a), b), c) or d).", [{"k": "own", "marks": [["arrow", 113.8, 258.4, 272.8, 258.4, "r"], ["arrow", 272.8, 258.4, 272.8, 170.39999999999998, "g"]], "h": 230}, {"k": "cards", "items": ["a) 4 right and 2 up", "b) 2 right and 4 up", "c) 4 left and 2 up", "d) 5 right and 3 up"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the moves from X to Y and from Y to X.",
+  "steps": [
+   "X to Y: count the squares right.",
+   "Then count the squares up to Y.",
+   "Y to X is the way back. Use the opposite directions.",
+   "So X to Y is 2 right, 3 up. Y to X is 2 left, 3 down."
+  ],
+  "why": "The way back has the same numbers but the opposite directions.",
+  "say": [
+   "2 right and 3 up.",
+   "Now go back.",
+   "2 left and 3 down."
+  ],
+  "answer": "X to Y: 2 right, 3 up. Y to X: 2 left, 3 down.",
+  "pic": {
+   "fp": "5i89s2",
+   "make": [
+    ["Put a counter on X. Slide it right until it is under Y. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "X", "b"], [4, 4, "Y", "b"]], "arrows": [[2, 1, 4, 1, "?"]]}],
+    ["Slide it up to Y. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "X", "b"], [4, 4, "Y", "b"]], "arrows": [[2, 1, 4, 1, ""], [4, 1, 4, 4, "?"]]}],
+    ["Now slide it back from Y to X. Go left, then down. Count again.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "X", "b"], [4, 4, "Y", "b"]], "arrows": [[4, 4, 2, 4, "?"], [2, 4, 2, 1, "?"]]}]
+   ],
+   "see": [
+    ["Look at X and Y. First we go from X to Y.", {"k": "own", "marks": [["ring", 118.80000000000001, 222.39999999999998, 56, 60], ["ring", 206.8, 90.39999999999998, 56, 60]]}],
+    ["X to Y: go right, then up. Count the squares.", {"k": "own", "marks": [["arrow", 157.8, 258.4, 228.8, 258.4, "r"], ["arrow", 228.8, 258.4, 228.8, 126.39999999999998, "r"], ["t", 162.8, 278.4, "1", "r", 24], ["t", 206.8, 288.4, "?", "r", 24], ["t", 246.8, 236.39999999999998, "1", "r", 24], ["t", 246.8, 192.39999999999998, "2", "r", 24], ["t", 260.8, 148.39999999999998, "?", "r", 24]]}],
+    ["Y to X: start at Y. Go left, then down. Count the squares.", {"k": "own", "marks": [["arrow", 211.8, 126.39999999999998, 140.8, 126.39999999999998, "g"], ["arrow", 140.8, 126.39999999999998, 140.8, 258.4, "g"], ["t", 206.8, 106.39999999999998, "1", "g", 24], ["t", 162.8, 96.39999999999998, "?", "g", 24], ["t", 122.80000000000001, 148.39999999999998, "1", "g", 24], ["t", 122.80000000000001, 192.39999999999998, "2", "g", 24], ["t", 108.80000000000001, 236.39999999999998, "?", "g", 24]]}],
+    ["So write the 2 numbers for X to Y, then the 2 numbers for Y to X.", [{"k": "own", "marks": [["arrow", 157.8, 258.4, 228.8, 258.4, "r"], ["arrow", 228.8, 258.4, 228.8, 126.39999999999998, "r"], ["arrow", 211.8, 126.39999999999998, 140.8, 126.39999999999998, "g"], ["arrow", 140.8, 126.39999999999998, 140.8, 258.4, "g"]], "h": 250}, {"k": "eq", "rows": ["X to Y: ? right, ? up", "Y to X: ? left, ? down"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the true sentences.",
+  "steps": [
+   "A to B is 3 squares right. True.",
+   "B to C is 3 squares up. True.",
+   "A to C is 3 right and 3 up. True.",
+   "C to A is 3 left and 3 down, not right. False.",
+   "So circle the first 3 sentences."
+  ],
+  "why": "Start at the first letter. Follow the moves and see where you stop.",
+  "say": [
+   "Start at the first letter.",
+   "Count the squares.",
+   "C to A goes left."
+  ],
+  "answer": "The first 3 sentences are true. C to A is 3 left and 3 down.",
+  "pic": {
+   "fp": "liw38l",
+   "make": [
+    ["Put a counter on A. Slide it to B. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "A", "b"], [4, 2, "B", "b"], [4, 5, "C", "b"]], "arrows": [[1, 2, 4, 2, "?"]]}],
+    ["Now slide it from B to C. Count the squares.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "A", "b"], [4, 2, "B", "b"], [4, 5, "C", "b"]], "arrows": [[4, 2, 4, 5, "?"]]}],
+    ["Put the counter on C. Slide it back across to be over A. Which way do you go?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "A", "b"], [4, 2, "B", "b"], [4, 5, "C", "b"]], "arrows": [[4, 5, 3, 5, "?"]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. Check \"A to B: 3 right\". Count the squares.", {"k": "own", "marks": [["arrow", 113.8, 214.39999999999998, 228.8, 214.39999999999998, "r"], ["t", 118.8, 234.39999999999998, "1", "r", 24], ["t", 162.8, 234.39999999999998, "2", "r", 24], ["t", 206.8, 234.39999999999998, "3", "r", 24]]}],
+    ["Check \"B to C: 3 up\". Count the squares.", {"k": "own", "marks": [["arrow", 228.8, 214.39999999999998, 228.8, 82.39999999999998, "r"], ["t", 210.8, 192.39999999999998, "1", "r", 24], ["t", 210.8, 148.39999999999998, "2", "r", 24], ["t", 210.8, 104.39999999999998, "3", "r", 24]]}],
+    ["Check \"A to C: 3 right and 3 up\". Start at A. Do you stop at C?", {"k": "own", "marks": [["arrow", 113.8, 214.39999999999998, 228.8, 214.39999999999998, "r"], ["arrow", 228.8, 214.39999999999998, 228.8, 82.39999999999998, "r"], ["t", 118.8, 234.39999999999998, "1", "r", 24], ["t", 162.8, 234.39999999999998, "2", "r", 24], ["t", 206.8, 234.39999999999998, "3", "r", 24], ["t", 210.8, 192.39999999999998, "1", "r", 24], ["t", 210.8, 148.39999999999998, "2", "r", 24], ["t", 210.8, 104.39999999999998, "3", "r", 24]]}],
+    ["Check \"C to A: 3 right and 3 down\". Start at C. Do you stop at A?", {"k": "own", "marks": [["arrow", 245.8, 82.39999999999998, 360.8, 82.39999999999998, "g"], ["arrow", 360.8, 82.39999999999998, 360.8, 214.39999999999998, "g"], ["t", 250.8, 102.39999999999998, "1", "g", 24], ["t", 294.8, 102.39999999999998, "2", "g", 24], ["t", 338.8, 102.39999999999998, "3", "g", 24], ["t", 378.8, 104.39999999999998, "1", "g", 24], ["t", 378.8, 148.39999999999998, "2", "g", 24], ["t", 378.8, 192.39999999999998, "3", "g", 24]]}],
+    ["So circle each sentence that stops at the correct letter.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["A to B: 3 right", "B to C: 3 up", "A to C: 3 right and 3 up", "C to A: 3 right and 3 down"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the translation and the new triangle.",
+  "steps": [
+   "M is at (2, 1). It goes to (5, 3).",
+   "Count across from 2 to 5. Count up from 1 to 3.",
+   "Move the other 2 corners in the same way.",
+   "So the move is 3 squares right and 2 squares up. Join (5, 3), (7, 3) and (6, 5)."
+  ],
+  "why": "Every corner makes the same move, so the triangle keeps its size and shape.",
+  "say": [
+   "3 right and 2 up.",
+   "Every corner moves the same.",
+   "Join the new corners."
+  ],
+  "answer": "3 squares right and 2 squares up. The new corners are (5, 3), (7, 3) and (6, 5).",
+  "pic": {
+   "fp": "m4e7bd",
+   "make": [
+    ["Cut out a paper triangle. Put it on the grid. Mark corner M.", {"k": "grid", "x": [0, 8], "y": [0, 6], "polys": [{"p": [[2, 1], [4, 1], [3, 3]], "c": "b"}], "pts": [[2, 1, "M", "n"]]}],
+    ["Put a counter on (5, 3): 5 across and 3 up. M must go there.", {"k": "grid", "x": [0, 8], "y": [0, 6], "polys": [{"p": [[2, 1], [4, 1], [3, 3]], "c": "b"}], "pts": [[2, 1, "M", "n"], [5, 3, "(5, 3)", "r"]]}],
+    ["Slide the triangle right, then up. Stop when M is on the counter. Do not turn it.", {"k": "grid", "x": [0, 8], "y": [0, 6], "polys": [{"p": [[2, 1], [4, 1], [3, 3]], "c": "b"}], "pts": [[2, 1, "M", "n"], [5, 3, "(5, 3)", "r"]], "arrows": [[2, 1, 5, 1, "?"], [5, 1, 5, 3, "?"]]}]
+   ],
+   "see": [
+    ["Look at the triangle. M must go to (5, 3). Find 5 across, 3 up. Draw a dot.", {"k": "own", "marks": [["dot", 272.8, 170.39999999999998, "r"], ["t", 314.8, 154.39999999999998, "(5, 3)", "r", 28]]}],
+    ["Go from M to the dot. Count the squares right. Then count the squares up.", {"k": "own", "marks": [["dot", 272.8, 170.39999999999998, "r"], ["arrow", 157.8, 258.4, 272.8, 258.4, "r"], ["arrow", 272.8, 258.4, 272.8, 170.39999999999998, "r"], ["t", 162.8, 278.4, "1", "r", 24], ["t", 206.8, 278.4, "2", "r", 24], ["t", 250.8, 288.4, "?", "r", 24], ["t", 290.8, 236.39999999999998, "1", "r", 24], ["t", 304.8, 192.39999999999998, "?", "r", 24]]}],
+    ["Now look at the other 2 corners. They make the same move as M.", {"k": "own", "marks": [["dot", 272.8, 170.39999999999998, "r"], ["ring", 211.8, 241.39999999999998, 34, 34], ["ring", 167.8, 153.39999999999998, 34, 34]]}],
+    ["So write the move. Draw dots for the other 2 new corners. Join the 3 dots.", [{"k": "own", "marks": [["dot", 272.8, 170.39999999999998, "r"], ["arrow", 184.8, 170.39999999999998, 228.8, 170.39999999999998, "g"], ["arrow", 228.8, 258.4, 272.8, 258.4, "g"]], "h": 280}, {"k": "eq", "rows": ["? squares right, ? squares up"]}]]
+   ]
+  }
  }
 }

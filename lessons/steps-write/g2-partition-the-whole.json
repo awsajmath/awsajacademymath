@@ -110,180 +110,343 @@
  "ido-0": {
   "goal": "We find: ? = 1, when all the parts are shaded.",
   "steps": [
-   "Count the equal parts: 4.",
-   "Count the shaded parts: 4.",
-   "Write 4 over 4: 4/4.",
-   "So 4/4 = 1."
+   "The bottom number is all the equal parts.",
+   "The top number is the shaded parts.",
+   "Every part is shaded. The 2 numbers are the same.",
+   "So 4/4 = 1. 4 fourths is 1 whole."
   ],
-  "why": "Every part is shaded, so we have the whole: 4 fourths is 1.",
+  "why": "Every part is shaded, so we have the whole.",
   "say": [
    "All parts shaded is 1 whole.",
    "4 fourths is 1 whole."
   ],
-  "answer": "4/4 is 1 whole."
+  "answer": "4/4 is 1 whole.",
+  "pic": {
+   "fp": "12fb71w",
+   "make": [
+    ["Take a paper strip with 4 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]]}]}],
+    ["Color 1 part. This is 1 fourth.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "under": [[0, 0, "1/4"]]}]}],
+    ["Color all the parts. Is any part white?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}],
+    ["How many fourths did you color? How many fourths make 1 whole?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "under": [[0, 3, "? fourths"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1. It has equal parts.", {"k": "own", "crop": [0, -30, 212, 200]}],
+    ["The bottom number counts all the equal parts. Touch each part and count.", {"k": "own", "marks": [["path", "M5.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 106.0, -14, "? parts in all", "r", 18], ["t", 68.1, 140.7, "?", "r", 24]], "crop": [0, -30, 212, 200]}],
+    ["The top number counts the blue parts. Is any part white?", {"k": "own", "marks": [["path", "M5.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 106.0, -14, "? blue parts", "r", 18], ["t", 68.1, 92.9, "?", "r", 24]], "crop": [0, -30, 212, 200]}],
+    ["So write how many parts are blue on top. Write all the parts at the bottom.", {"k": "own", "marks": [["path", "M5.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 68.1, 92.9, "?", "r", 24], ["t", 68.1, 140.7, "?", "r", 24]], "crop": [0, -30, 212, 200]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 1 = 1/3 + ?",
   "steps": [
    "The bar is 3 thirds. That is 1 whole.",
-   "1 third is yellow.",
-   "Count the other parts: 2 thirds.",
-   "So 1 = 1/3 + 2/3."
+   "1 third is blue.",
+   "Take 1 from 3 to find the other parts.",
+   "So 3 − 1 = 2. 1 = 1/3 + 2/3."
   ],
-  "why": "1 + 2 = 3, so 1 third and 2 thirds make the whole bar.",
+  "why": "1 + 2 = 3, so 1 third and 2 thirds make 1 whole.",
   "say": [
-   "The 3 parts make the whole.",
-   "1 = 1 third + 2 thirds."
+   "3 thirds make 1 whole.",
+   "1 + 2 = 3.",
+   "The other part is 2 thirds."
   ],
-  "answer": "The missing part is 2/3."
+  "answer": "The missing part is 2/3.",
+  "pic": {
+   "fp": "wo0402",
+   "make": [
+    ["Take a paper strip with 3 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"]]}]}],
+    ["Color 1 of the 3 parts. This is 1 third.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/3", "o"], [1, "1/3", "w"], [1, "1/3", "w"]], "under": [[0, 0, "1/3"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/3", "o"], [1, "1/3", "w"], [1, "1/3", "w"]], "under": [[0, 0, "1/3"], [1, 2, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "? parts", "r", 18]], "crop": [0, -30, 244, 200]}],
+    ["There are 3 equal parts. Each part is 1 third.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "3 thirds = 1 whole", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["Look at the blue part. This is 1/3. Is the whole bar blue?", {"k": "own", "marks": [["path", "M21.0,5 h68.7 v42 h-68.7 Z", "r"], ["t", 55.3, -14, "1 third", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["So count the orange parts. Write the missing fraction.", {"k": "own", "marks": [["path", "M87.7,5 h135.3 v42 h-135.3 Z", "r"], ["t", 55.3, -14, "1 third", "b", 18], ["t", 155.3, -14, "?", "r", 18], ["t", 209, 92.9, "?", "r", 24], ["t", 209, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200]}]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the fraction Dana eats.",
   "steps": [
-   "The bag is 1 whole: 7 sevenths.",
+   "All the dates are 1 whole. That is 7 sevenths.",
    "Mo eats 3 sevenths.",
-   "Dana eats the rest: 7 − 3 = 4.",
-   "So Dana eats 4/7 of the dates."
+   "Dana eats the rest. Take 3 from 7.",
+   "So 7 − 3 = 4. Dana eats 4/7 of the dates."
   ],
   "why": "3/7 + 4/7 = 1, because 3 + 4 = 7.",
   "say": [
-   "The bag is 1 whole.",
-   "1 whole is 7 sevenths.",
+   "All the dates are 7 sevenths.",
    "7 − 3 = 4.",
    "Dana eats 4 sevenths."
   ],
-  "answer": "Dana eats 4/7 of the dates."
+  "answer": "Dana eats 4/7 of the dates.",
+  "pic": {
+   "fp": "uir86z",
+   "make": [
+    ["Take a paper strip with 7 equal parts. The strip is all the dates.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}],
+    ["Mo eats 3/7 of the dates. Color 3 parts for Mo.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 2, "Mo 3/7"]]}]}],
+    ["The other parts are for Dana. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 2, "Mo 3/7"], [3, 6, "Dana ?"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Then look at the bar. The whole bar is all the dates.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "? parts", "r", 18]], "crop": [0, -30, 244, 200]}],
+    ["There are 7 equal parts. Each part is 1 seventh.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "7 sevenths = 1 whole", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["The blue parts are for Mo. Mo eats 3/7. Dana eats the rest.", {"k": "own", "marks": [["path", "M21.0,5 h87.7 v42 h-87.7 Z", "r"], ["t", 64.9, -14, "Mo", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["So count the parts for Dana. Write the fraction Dana eats.", {"k": "own", "marks": [["path", "M106.7,5 h116.3 v42 h-116.3 Z", "r"], ["t", 64.9, -14, "Mo", "b", 18], ["t", 164.9, -14, "Dana: ?", "r", 18], ["t", 133.4, 92.9, "?", "r", 24], ["t", 133.4, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: 1 = 2/5 + ?",
   "steps": [
    "The bar is 5 fifths. That is 1 whole.",
-   "2 fifths are shaded.",
-   "Count the parts not shaded: 3.",
-   "So 1 = 2/5 + 3/5."
+   "2 fifths are blue.",
+   "Take 2 from 5 to find the other parts.",
+   "So 5 − 2 = 3. 1 = 2/5 + 3/5."
   ],
-  "why": "2 + 3 = 5, so 2 fifths and 3 fifths make 5 fifths, 1 whole.",
+  "why": "2 + 3 = 5, so 2 fifths and 3 fifths make 1 whole.",
   "say": [
    "5 fifths make 1 whole.",
-   "2 and 3 make 5.",
-   "2 fifths + 3 fifths = 1."
+   "2 + 3 = 5.",
+   "The other part is 3 fifths."
   ],
-  "answer": "The missing part is 3/5."
+  "answer": "The missing part is 3/5.",
+  "pic": {
+   "fp": "wo0402",
+   "make": [
+    ["Take a paper strip with 5 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}],
+    ["Color 2 of the 5 parts. This is 2 fifths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]], "under": [[0, 1, "2/5"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]], "under": [[0, 1, "2/5"], [2, 4, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "? parts", "r", 18]], "crop": [0, -30, 244, 200]}],
+    ["There are 5 equal parts. Each part is 1 fifth.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "5 fifths = 1 whole", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["Look at the blue parts. This is 2/5. Is the whole bar blue?", {"k": "own", "marks": [["path", "M21.0,5 h82.0 v42 h-82.0 Z", "r"], ["t", 62.0, -14, "2 fifths", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["So count the white parts. Write the missing fraction.", {"k": "own", "marks": [["path", "M101.0,5 h122.0 v42 h-122.0 Z", "r"], ["t", 62.0, -14, "2 fifths", "b", 18], ["t", 162.0, -14, "?", "r", 18], ["t", 209, 92.9, "?", "r", 24], ["t", 209, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the other part when the whole is 1 and one part is 5/8.",
   "steps": [
    "The whole is 1. That is 8 eighths.",
    "One part is 5 eighths.",
-   "5 + 3 = 8.",
-   "So the other part is 3/8."
+   "Take 5 from 8 to find the other part.",
+   "So 8 − 5 = 3. The other part is 3/8."
   ],
   "why": "5/8 + 3/8 = 8/8, which is 1.",
   "say": [
    "The parts make the whole, 1.",
    "1 is 8 eighths.",
-   "5 + 3 = 8.",
    "The other part is 3 eighths."
   ],
-  "answer": "The other part is 3/8."
+  "answer": "The other part is 3/8.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Take a paper strip with 8 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}],
+    ["Color 5 of the 8 parts. This is 5 eighths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 4, "5/8"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 4, "5/8"], [5, 7, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the card. The whole is 1. One part is 5/8. The other part is empty.", {"k": "own", "marks": [["t", 188, 189, "?", "r", 36]]}],
+    ["Draw a bar for the whole. The bottom number of 5/8 is 8. How many equal parts?", [{"k": "own", "marks": [["ring", 69, 2, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[8, "? parts", "w"]]}]}]],
+    ["Cut the bar into 8 equal parts. 8 eighths make 1 whole.", [{"k": "own", "marks": [["ring", 69, 2, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}]],
+    ["One part is 5/8. Color 5 eighths.", [{"k": "own", "marks": [["ring", 2, 137, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 4, "5/8"]]}]}]],
+    ["So count the white parts. Write the other fraction in the empty circle.", [{"k": "own", "marks": [["ring", 136, 137, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 4, "5/8"], [5, 7, "?"]]}]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: true or false, 6/6 = 1.",
   "steps": [
-   "The top number is 6. The bottom number is 6.",
-   "6 of 6 equal parts is every part.",
-   "Every part is the whole: 1.",
-   "So 6/6 = 1 is true."
+   "The bottom number is 6. The whole has 6 equal parts.",
+   "The top number is 6. We have 6 of the parts.",
+   "We have every part. Every part together is the whole.",
+   "So 6/6 = 1. It is true."
   ],
   "why": "All 6 sixths make 1 whole.",
   "say": [
-   "All parts shaded is 1 whole.",
+   "6 sixths is all the parts.",
    "6 sixths is 1 whole.",
    "It is true."
   ],
-  "answer": "It is true. 6/6 is 1."
+  "answer": "True. All 6 sixths make 1 whole.",
+  "pic": {
+   "fp": "1aggj2n",
+   "make": [
+    ["Take a paper strip with 6 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]]}]}],
+    ["Color 1 part. This is 1 sixth.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 0, "1/6"]]}]}],
+    ["Color more parts until you have 6 sixths. Is any part white?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the card. It says 6/6 = 1. Is it true?", {"k": "own"}],
+    ["The bottom number is 6. Cut 1 whole bar into 6 equal parts.", [{"k": "own", "marks": [["ring", 12, 60, 46, 40]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]]}]}]],
+    ["The top number is 6. Color 6 parts.", [{"k": "own", "marks": [["ring", 12, 10, 46, 40]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}]}]],
+    ["So look at the bar. Is the whole bar colored? Circle True or False.", [{"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: all the ways to make 1 with fourths.",
   "steps": [
-   "1 whole is 4 fourths. The top numbers must make 4.",
-   "Start with 1 fourth: 1 + 3 = 4.",
-   "Then 2 fourths: 2 + 2 = 4.",
-   "Then 3 fourths: 3 + 1 = 4.",
-   "So 1 = 1/4 + 3/4, 1 = 2/4 + 2/4, 1 = 3/4 + 1/4."
+   "1 whole is 4 fourths. The 2 top numbers must make 4.",
+   "Start with 1 fourth. Find how many more make 4.",
+   "Then start with 2 fourths. Then start with 3 fourths.",
+   "So 1 = 1/4 + 3/4, 1 = 2/4 + 2/4 and 1 = 3/4 + 1/4."
   ],
   "why": "We worked in order, so no way is missed. Each pair of top numbers makes 4.",
   "say": [
-   "The top numbers add to 4.",
+   "The top numbers make 4.",
    "1 fourth + 3 fourths.",
    "2 fourths + 2 fourths.",
    "3 fourths + 1 fourth."
   ],
-  "answer": "1/4 + 3/4, 2/4 + 2/4 and 3/4 + 1/4 make 1."
+  "answer": "1/4 + 3/4, 2/4 + 2/4 and 3/4 + 1/4 make 1.",
+  "pic": {
+   "fp": "1iarbv2",
+   "make": [
+    ["Take a paper strip with 4 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]]}]}],
+    ["Color 1 part orange. How many parts are left for green?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "under": [[0, 0, "1/4"], [1, 3, "?"]]}]}],
+    ["Color the parts that are left green. The 2 colors make the whole strip.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]], "under": [[0, 0, "1/4"], [1, 3, "?"]]}]}],
+    ["Take 2 new strips. Color 2 parts orange. Then color 3 parts orange on the other strip.", {"k": "bar", "rows": [{"lab": "2 orange", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"]]}, {"lab": "3 orange", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the card. The whole is 1. The bottom number is 4. We need the top numbers.", {"k": "own", "h": 330}],
+    ["Start with 1 fourth. How many more fourths make 1 whole?", [{"k": "own", "marks": [["t", 117, 30, "1", "b", 34], ["t", 227, 30, "?", "r", 28], ["path", "M4,2 h256 v110 h-256 Z", "r"]], "crop": [-2, -4, 268, 368], "h": 300}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "under": [[0, 0, "1/4"], [1, 3, "?"]]}]}]],
+    ["Now start with 2 fourths. How many more fourths make 1 whole?", [{"k": "own", "marks": [["t", 117, 30, "1", "b", 34], ["t", 227, 30, "?", "r", 28], ["t", 117, 154, "2", "b", 34], ["t", 227, 154, "?", "r", 28], ["path", "M4,126 h256 v110 h-256 Z", "r"]], "crop": [-2, -4, 268, 368], "h": 300}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"]], "under": [[0, 1, "2/4"], [2, 3, "?"]]}]}]],
+    ["Now start with 3 fourths. How many more fourths make 1 whole?", [{"k": "own", "marks": [["t", 117, 30, "1", "b", 34], ["t", 227, 30, "?", "r", 28], ["t", 117, 154, "2", "b", 34], ["t", 227, 154, "?", "r", 28], ["t", 117, 278, "3", "b", 34], ["t", 227, 278, "?", "r", 28], ["path", "M4,250 h256 v110 h-256 Z", "r"]], "crop": [-2, -4, 268, 368], "h": 300}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "w"]], "under": [[0, 2, "3/4"], [3, 3, "?"]]}]}]],
+    ["So write the top numbers. In each way, the 2 top numbers make 4.", {"k": "own", "marks": [["t", 117, 30, "1", "b", 34], ["t", 227, 30, "?", "r", 28], ["t", 117, 154, "2", "b", 34], ["t", 227, 154, "?", "r", 28], ["t", 117, 278, "3", "b", 34], ["t", 227, 278, "?", "r", 28]], "h": 330}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 4/6 + ? = 1",
   "steps": [
    "The bar is 6 sixths. That is 1 whole.",
-   "4 sixths are shaded.",
-   "Count the parts not shaded: 2.",
-   "So 4/6 + 2/6 = 1."
+   "4 sixths are blue.",
+   "Take 4 from 6 to find the other parts.",
+   "So 6 − 4 = 2. 4/6 + 2/6 = 1."
   ],
   "why": "4 + 2 = 6, so 4 sixths and 2 sixths make 1 whole.",
   "say": [
-   "The unshaded parts are the rest.",
+   "6 sixths make 1 whole.",
    "4 + 2 = 6.",
-   "I need 2 more sixths."
+   "The other part is 2 sixths."
   ],
-  "answer": "The missing part is 2/6."
+  "answer": "The missing part is 2/6.",
+  "pic": {
+   "fp": "wo0402",
+   "make": [
+    ["Take a paper strip with 6 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]]}]}],
+    ["Color 4 of the 6 parts. This is 4 sixths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 3, "4/6"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 3, "4/6"], [4, 5, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "? parts", "r", 18]], "crop": [0, -30, 244, 200]}],
+    ["There are 6 equal parts. Each part is 1 sixth.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "6 sixths = 1 whole", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["Look at the blue parts. This is 4/6. Is the whole bar blue?", {"k": "own", "marks": [["path", "M21.0,5 h135.3 v42 h-135.3 Z", "r"], ["t", 88.7, -14, "4 sixths", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["So count the white parts. Write the missing fraction.", {"k": "own", "marks": [["path", "M154.3,5 h68.7 v42 h-68.7 Z", "r"], ["t", 88.7, -14, "4 sixths", "b", 18], ["t", 188.7, -14, "?", "r", 18], ["t", 133.4, 92.9, "?", "r", 24], ["t", 133.4, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 1 = 3/9 + ?",
   "steps": [
    "The bar is 9 ninths. That is 1 whole.",
-   "3 ninths are shaded.",
-   "Count the rest: 6.",
-   "So 1 = 3/9 + 6/9."
+   "3 ninths are blue.",
+   "Take 3 from 9 to find the other parts.",
+   "So 9 − 3 = 6. 1 = 3/9 + 6/9."
   ],
   "why": "3 + 6 = 9, so 3 ninths and 6 ninths make 1 whole.",
   "say": [
    "9 ninths make 1 whole.",
    "3 + 6 = 9.",
-   "1 = 3 ninths + 6 ninths."
+   "The other part is 6 ninths."
   ],
-  "answer": "The missing part is 6/9."
+  "answer": "The missing part is 6/9.",
+  "pic": {
+   "fp": "wo0402",
+   "make": [
+    ["Take a paper strip with 9 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]]}]}],
+    ["Color 3 of the 9 parts. This is 3 ninths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "under": [[0, 2, "3/9"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "under": [[0, 2, "3/9"], [3, 8, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "? parts", "r", 18]], "crop": [0, -30, 244, 200]}],
+    ["There are 9 equal parts. Each part is 1 ninth.", {"k": "own", "marks": [["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"], ["t", 122.0, -14, "9 ninths = 1 whole", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["Look at the blue parts. This is 3/9. Is the whole bar blue?", {"k": "own", "marks": [["path", "M21.0,5 h68.7 v42 h-68.7 Z", "r"], ["t", 55.3, -14, "3 ninths", "b", 18]], "crop": [0, -30, 244, 200]}],
+    ["So count the white parts. Write the missing fraction.", {"k": "own", "marks": [["path", "M87.7,5 h135.3 v42 h-135.3 Z", "r"], ["t", 55.3, -14, "3 ninths", "b", 18], ["t", 155.3, -14, "?", "r", 18], ["t", 209, 92.9, "?", "r", 24], ["t", 209, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: 1 = ? + 7/10",
   "steps": [
-   "The bottom number is 10. 1 whole is 10 tenths.",
-   "7 and what make 10? 7 and 3 make 10.",
-   "So 1 = 3/10 + 7/10."
+   "1 whole is 10 tenths.",
+   "We have 7 tenths.",
+   "Take 7 from 10 to find the other part.",
+   "So 10 − 7 = 3. 1 = 3/10 + 7/10."
   ],
   "why": "3 + 7 = 10, so 3 tenths and 7 tenths make 1 whole.",
   "say": [
-   "The top numbers add to 10.",
+   "10 tenths make 1 whole.",
    "7 and 3 make 10.",
    "The other part is 3 tenths."
   ],
-  "answer": "The missing part is 3/10."
+  "answer": "The missing part is 3/10.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Take a paper strip with 10 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}],
+    ["Color 7 of the 10 parts. This is 7 tenths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "under": [[0, 6, "7/10"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "under": [[0, 6, "7/10"], [7, 9, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the card. 1 whole is a missing fraction and 7/10.", {"k": "own", "marks": [["t", 123.8, 33, "?", "r", 28], ["t", 123.8, 89, "?", "r", 28]]}],
+    ["Draw a bar for 1. The bottom number of 7/10 is 10. How many equal parts?", [{"k": "own", "marks": [["t", 123.8, 33, "?", "r", 28], ["t", 123.8, 89, "?", "r", 28], ["ring", 212, 66, 58, 46]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[10, "? parts", "w"]]}]}]],
+    ["Cut the bar into 10 equal parts. 10 tenths make 1 whole.", [{"k": "own", "marks": [["t", 123.8, 33, "?", "r", 28], ["t", 123.8, 89, "?", "r", 28], ["ring", 212, 66, 58, 46]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}]],
+    ["Color 7 tenths.", [{"k": "own", "marks": [["t", 123.8, 33, "?", "r", 28], ["t", 123.8, 89, "?", "r", 28], ["ring", 207, 8, 68, 110]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "under": [[0, 6, "7/10"]]}]}]],
+    ["So count the white parts. Write the missing fraction.", [{"k": "own", "marks": [["t", 123.8, 33, "?", "r", 28], ["t", 123.8, 89, "?", "r", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "under": [[0, 6, "7/10"], [7, 9, "?"]]}]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the other part when the whole is 1 and one part is 2/7.",
   "steps": [
    "The whole is 1. That is 7 sevenths.",
    "One part is 2 sevenths.",
-   "2 + 5 = 7.",
-   "So the other part is 5/7."
+   "Take 2 from 7 to find the other part.",
+   "So 7 − 2 = 5. The other part is 5/7."
   ],
   "why": "2/7 + 5/7 = 7/7, which is 1.",
   "say": [
    "The parts make the whole, 1.",
    "1 is 7 sevenths.",
-   "2 + 5 = 7.",
    "The other part is 5 sevenths."
   ],
-  "answer": "The other part is 5/7."
+  "answer": "The other part is 5/7.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Take a paper strip with 7 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}],
+    ["Color 2 of the 7 parts. This is 2 sevenths.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 1, "2/7"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 1, "2/7"], [2, 6, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the card. The whole is 1. One part is 2/7. The other part is empty.", {"k": "own", "marks": [["t", 188, 189, "?", "r", 36]]}],
+    ["Draw a bar for the whole. The bottom number of 2/7 is 7. How many equal parts?", [{"k": "own", "marks": [["ring", 69, 2, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[7, "? parts", "w"]]}]}]],
+    ["Cut the bar into 7 equal parts. 7 sevenths make 1 whole.", [{"k": "own", "marks": [["ring", 69, 2, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}]],
+    ["One part is 2/7. Color 2 sevenths.", [{"k": "own", "marks": [["ring", 2, 137, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 1, "2/7"]]}]}]],
+    ["So count the white parts. Write the other fraction in the empty circle.", [{"k": "own", "marks": [["ring", 136, 137, 104, 104], ["t", 188, 189, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]], "under": [[0, 1, "2/7"], [2, 6, "?"]]}]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: all the fractions equal to 1.",
@@ -306,17 +469,32 @@
   "goal": "We find: 1 = 1/6 + 2/6 + ?",
   "steps": [
    "The bar is 6 sixths. That is 1 whole.",
-   "1 sixth and 2 sixths are shaded. That is 3.",
-   "Count the rest: 3.",
-   "So 1 = 1/6 + 2/6 + 3/6."
+   "1 + 2 = 3. That is 3 sixths with a color.",
+   "Take these 3 sixths from 6 sixths.",
+   "So 6 − 3 = 3. 1 = 1/6 + 2/6 + 3/6."
   ],
   "why": "1 + 2 + 3 = 6, so the 3 parts make 6 sixths, 1 whole.",
   "say": [
-   "3 parts still make the whole.",
+   "3 parts can make the whole.",
    "1 + 2 + 3 = 6.",
    "The rest is 3 sixths."
   ],
-  "answer": "The missing part is 3/6."
+  "answer": "The missing part is 3/6.",
+  "pic": {
+   "fp": "wo0402",
+   "make": [
+    ["Take a paper strip with 6 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]]}]}],
+    ["Color 1 part orange. Color 2 parts green.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 0, "1/6"], [1, 2, "2/6"]]}]}],
+    ["Look at the parts with no color. What fraction of the strip are they?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 0, "1/6"], [1, 2, "2/6"], [3, 5, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1. It has 6 equal parts.", {"k": "own", "crop": [0, -30, 295, 179]}],
+    ["1 part is blue. 2 parts are orange. How many sixths have a color? 1 + 2 = ?", {"k": "own", "marks": [["path", "M46.5,5 h102.0 v42 h-102.0 Z", "r"], ["t", 97.5, -14, "? sixths", "r", 18]], "crop": [0, -30, 295, 179]}],
+    ["1 + 2 = 3. 3 sixths have a color.", {"k": "own", "marks": [["path", "M46.5,5 h102.0 v42 h-102.0 Z", "r"], ["t", 97.5, -14, "3 sixths", "b", 18]], "crop": [0, -30, 295, 179]}],
+    ["6 sixths make the whole bar. Look at the white parts.", {"k": "own", "marks": [["path", "M146.5,5 h102.0 v42 h-102.0 Z", "r"], ["t", 97.5, -14, "3 sixths", "b", 18]], "crop": [0, -30, 295, 179]}],
+    ["So count the white parts. Write the missing fraction.", {"k": "own", "marks": [["path", "M146.5,5 h102.0 v42 h-102.0 Z", "r"], ["t", 97.5, -14, "3 sixths", "b", 18], ["t", 197.5, -14, "?", "r", 18], ["t", 265.4, 86.7, "?", "r", 24], ["t", 265.4, 126, "?", "r", 24]], "crop": [0, -30, 295, 179]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: what fraction of the class drink juice.",
@@ -339,10 +517,10 @@
   "goal": "We decide: is Rania right that 3/8 + 3/8 = 1?",
   "steps": [
    "1 whole is 8 eighths.",
-   "3 eighths + 3 eighths = 6 eighths.",
-   "6 is not 8. It is false.",
-   "3 and 5 make 8.",
-   "So it is false. 3/8 + 5/8 = 1."
+   "3 + 3 = 6. That is 6 eighths.",
+   "6 eighths do not make 8 eighths.",
+   "Find what Rania needs. Take 3 from 8.",
+   "So it is false. 8 − 3 = 5. 3/8 + 5/8 = 1."
   ],
   "why": "3 + 3 = 6, not 8. Rania needs 5 eighths, not 3.",
   "say": [
@@ -351,7 +529,22 @@
    "It is false.",
    "3 eighths + 5 eighths = 1."
   ],
-  "answer": "False. 3/8 + 5/8 = 1."
+  "answer": "False. 3/8 + 5/8 = 1.",
+  "pic": {
+   "fp": "b8yz0o",
+   "make": [
+    ["Take a paper strip with 8 equal parts. The whole strip is 1.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}],
+    ["Color 3 parts orange. This is 3/8.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 2, "3/8"]]}]}],
+    ["Rania adds 3/8 more. Color 3 parts green. Is the whole strip colored?", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "w"], [1, "1/8", "w"]], "under": [[0, 2, "3/8"], [3, 5, "3/8"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1. 3 of the 8 parts are blue. This is 3/8.", {"k": "own", "crop": [0, -30, 244, 200]}],
+    ["Rania adds 3/8 more. Color 3 more parts. 3 + 3 = ?", [{"k": "own", "marks": [["fill", 97, 6, 25, 40, "g"], ["fill", 122, 6, 25, 40, "g"], ["fill", 147, 6, 25, 40, "g"], ["t", 97.0, -14, "? eighths", "r", 18], ["path", "M21.0,5 h152.0 v42 h-152.0 Z", "r"]], "crop": [-30, -30, 304, 84]}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
+    ["3 + 3 = 6. 6 eighths have a color.", [{"k": "own", "marks": [["fill", 97, 6, 25, 40, "g"], ["fill", 122, 6, 25, 40, "g"], ["fill", 147, 6, 25, 40, "g"], ["t", 97.0, -14, "6 eighths", "b", 18], ["path", "M21.0,5 h152.0 v42 h-152.0 Z", "r"]], "crop": [-30, -30, 304, 84]}, {"k": "eq", "rows": ["3 + 3 = 6"]}]],
+    ["1 whole is 8 eighths. Do 6 eighths fill the whole bar?", [{"k": "own", "marks": [["fill", 97, 6, 25, 40, "g"], ["fill", 122, 6, 25, 40, "g"], ["fill", 147, 6, 25, 40, "g"], ["t", 97.0, -14, "6 eighths", "b", 18], ["path", "M21.0,5 h202.0 v42 h-202.0 Z", "r"]], "crop": [-30, -30, 304, 84]}, {"k": "cards", "items": ["True", "False"]}]],
+    ["So circle True or False. Then count from the blue parts to the end. Write the fraction that makes 1.", [{"k": "own", "marks": [["path", "M96.0,5 h127.0 v42 h-127.0 Z", "r"], ["t", 159.5, -14, "?", "r", 18], ["t", 133.4, 92.9, "?", "r", 24], ["t", 133.4, 140.7, "?", "r", 24]], "crop": [0, -30, 244, 200], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 5/9 + ? = 1",

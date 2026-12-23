@@ -307,7 +307,21 @@
    "2 tens and 8 ones is 28."
   ],
   "answer": "There are 2 tens and 8 ones: 28.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "jae6zb",
+   "make": [
+    ["Count 10 cubes. Join them: 1 ten.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Make 1 more ten. Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0]]}],
+    ["Put down 1 cube for each single pencil. Count on.", [{"k": "own", "h": 140, "crop": [0, -3, 322, 124], "marks": [["path", "M183.0,0 h128.0 v117 h-128.0 Z", "y"]]}, {"k": "gk", "p": [["b10", 0, 2, 2]]}]]
+   ],
+   "see": [
+    ["Look at the packs and the single pencils.", {"k": "own"}],
+    ["Each pack has 10. Count the packs: 10, 20.", {"k": "own", "crop": [0, 0, 322, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26]]}],
+    ["Count on the single pencils: 21, ...", {"k": "own", "crop": [0, 0, 322, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 194.0, 132, "21", "r", 24], ["t", 303.0, 132, "?", "r", 24]]}],
+    ["So write how many tens and how many ones.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? tens and ? ones"], "size": 32}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: how many pencils in tens and ones?",
@@ -324,7 +338,21 @@
    "3 tens and 7 ones is 37."
   ],
   "answer": "There are 3 tens and 7 ones: 37.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1voip9v",
+   "make": [
+    ["Count 10 cubes. Join them: 1 ten.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Make 2 more tens. Count in 10s: 10, 20, 30.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
+    ["Put down 1 cube for each single pencil. Count on.", [{"k": "own", "h": 140, "crop": [0, -3, 398, 124], "marks": [["path", "M275.0,0 h112.0 v117 h-112.0 Z", "y"]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]]
+   ],
+   "see": [
+    ["Look: 3 packs and some single pencils.", {"k": "own"}],
+    ["Each pack has 10. Count the packs: 10, 20, 30.", {"k": "own", "crop": [0, 0, 398, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 223, 132, "30", "b", 26]]}],
+    ["Count on the single pencils: 31, ...", {"k": "own", "crop": [0, 0, 398, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 223, 132, "30", "b", 26], ["t", 286.0, 132, "31", "r", 24], ["t", 379.0, 132, "?", "r", 24]]}],
+    ["So write how many tens and how many ones.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["3 tens and ? ones"], "size": 32}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the number Aisha's tens and Amir's ones make.",
@@ -341,7 +369,21 @@
    "20 and 3 make 23."
   ],
   "answer": "The number is 23 (2 tens and 3 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1efqf1o",
+   "make": [
+    ["Make 2 tens with cubes for Aisha.", [{"k": "own", "crop": [0, -28, 166, 146], "h": 140, "marks": [["t", 64, -12, "Aisha", "n", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
+    ["Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0], ["trk", ["10", "20"]]]}],
+    ["Put 1 cube for each of Amir's ones. Count on.", [{"k": "own", "h": 140, "marks": [["path", "M172,6 h144 v40 h-144 Z", "y"], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}, {"k": "gk", "p": [["b10", 0, 2, 1]]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at Aisha's tens and Amir's ones.", {"k": "own", "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}],
+    ["Each full frame is 10. Count: 10, 20.", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
+    ["Count on Amir's ones: 21, ...", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 194, 60, "21", "r", 22], ["t", 294, 60, "?", "r", 24], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
+    ["So write the number they make.", [{"k": "own", "h": 150, "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}, {"k": "eq", "rows": ["20 and Amir's ones make ?"], "size": 30}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the number Fatima's tens and Rami's ones make.",
@@ -358,7 +400,22 @@
    "20 and 9 make 29."
   ],
   "answer": "The number is 29 (2 tens and 9 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "aad2cv",
+   "make": [
+    ["Make 2 tens with cubes for Fatima. Count: 10, 20.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
+    ["Take 9 single cubes for Rami.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["b10", 0, 0, 9]]}]],
+    ["Put them together. Count on from 20.", {"k": "gk", "p": [["b10", 0, 2, 9]]}]
+   ],
+   "see": [
+    ["Read it two times. Look at Fatima's tens.", {"k": "own"}],
+    ["Each rod is 10. Count: 10, 20.", {"k": "own", "crop": [0, 0, 222, 56], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24]]}],
+    ["Draw 9 ones for Rami.", {"k": "own", "crop": [0, 0, 222, 104], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24], ["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"]]}],
+    ["Count on from 20: 21, ...", {"k": "own", "crop": [0, 0, 222, 104], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24], ["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"], ["t", 14, 92, "21", "r", 22], ["t", 172, 92, "?", "r", 22]]}],
+    ["So write the number they make.", [{"k": "own", "crop": [0, 0, 188, 84], "h": 160, "marks": [["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"]]}, {"k": "eq", "rows": ["20 and 9 make ?"], "size": 32}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We decide: which number is bigger, 7 or 4.",

@@ -92,205 +92,17 @@
   "pic": {
    "fp": "1fpep9e",
    "make": [
-    [
-     "Hide a number under a cup. Call it n.",
-     {
-      "k": "cards",
-      "items": [
-       "n"
-      ]
-     }
-    ],
-    [
-     "Multiply by 2. Take one more cup with the same number. Now there are 2 cups.",
-     {
-      "k": "cards",
-      "items": [
-       "n",
-       "n"
-      ]
-     }
-    ],
-    [
-     "Add 5. Put 5 counters next to the cups.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "n",
-        "n"
-       ]
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5
-      }
-     ]
-    ],
-    [
-     "The answer is 19. Put it all on a balance. 19 on the other side makes it level.",
-     {
-      "k": "bal",
-      "l": [
-       "n",
-       "n",
-       "5"
-      ],
-      "r": [
-       "19"
-      ]
-     }
-    ]
+    ["Hide a number under a cup. Call it n.", {"k": "cards", "items": ["n"]}],
+    ["Multiply by 2. Take one more cup with the same number. Now there are 2 cups.", {"k": "cards", "items": ["n", "n"]}],
+    ["Add 5. Put 5 counters next to the cups.", [{"k": "cards", "items": ["n", "n"]}, {"k": "arr", "r": 1, "c": 5}]],
+    ["The answer is 19. Put it all on a balance. 19 on the other side makes it level.", {"k": "bal", "l": ["n", "n", "5"], "r": ["19"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle the 2 steps and the 19.",
-     {
-      "k": "story",
-      "nums": [
-       "multiply by 2",
-       "add 5",
-       "19"
-      ],
-      "q": "I think of a number, n. What is the equation?"
-     }
-    ],
-    [
-     "Start with n. Multiply it by 2. Draw 2 equal parts of n.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add 5. Draw a part of 5 at the end.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "5",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The answer is 19. The whole bar is just as long as a bar of 19.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "5",
-          "w"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          19,
-          "19",
-          "n"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the top bar as letters and numbers. It is equal to 19.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           7,
-           "n",
-           "o"
-          ],
-          [
-           7,
-           "n",
-           "o"
-          ],
-          [
-           5,
-           "5",
-           "w"
-          ]
-         ]
-        },
-        {
-         "parts": [
-          [
-           19,
-           "19",
-           "n"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? = 19"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle the 2 steps and the 19.", {"k": "story", "nums": ["multiply by 2", "add 5", "19"], "q": "I think of a number, n. What is the equation?"}],
+    ["Start with n. Multiply it by 2. Draw 2 equal parts of n.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "", "w", "d"]]}]}],
+    ["Add 5. Draw a part of 5 at the end.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "5", "w"]]}]}],
+    ["The answer is 19. The whole bar is just as long as a bar of 19.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "5", "w"]]}, {"parts": [[19, "19", "n"]]}]}],
+    ["So write the top bar as letters and numbers. It is equal to 19.", [{"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "5", "w"]]}, {"parts": [[19, "19", "n"]]}]}, {"k": "eq", "rows": ["? = 19"]}]]
    ]
   }
  },
@@ -310,78 +122,9 @@
   "pic": {
    "fp": "ykvotm",
    "see": [
-    [
-     "Draw one bar for x + x + x. Every part is the same length: x.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "x",
-          "o"
-         ],
-         [
-          1,
-          "x",
-          "o"
-         ],
-         [
-          1,
-          "x",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The parts are equal. Adding equal parts is the same as groups of x.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 0,
-      "as": "txt",
-      "t": "x"
-     }
-    ],
-    [
-     "So count the x's. Write how many x's there are.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           1,
-           "x",
-           "o"
-          ],
-          [
-           1,
-           "x",
-           "o"
-          ],
-          [
-           1,
-           "x",
-           "o"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "x + x + x = ?x"
-       ]
-      }
-     ]
-    ]
+    ["Draw one bar for x + x + x. Every part is the same length: x.", {"k": "bar", "rows": [{"parts": [[1, "x", "o"], [1, "x", "o"], [1, "x", "o"]]}]}],
+    ["The parts are equal. Adding equal parts is the same as groups of x.", {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "x"}],
+    ["So count the x's. Write how many x's there are.", [{"k": "bar", "rows": [{"parts": [[1, "x", "o"], [1, "x", "o"], [1, "x", "o"]]}]}, {"k": "eq", "rows": ["x + x + x = ?x"]}]]
    ]
   }
  },
@@ -402,197 +145,15 @@
   "pic": {
    "fp": "1vdlehw",
    "make": [
-    [
-     "Build x + 3. Put 1 cup for x and 3 counters.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "x"
-       ]
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 3
-      }
-     ]
-    ],
-    [
-     "Build 3 lots of x. Put 3 cups.",
-     {
-      "k": "cards",
-      "items": [
-       "x",
-       "x",
-       "x"
-      ]
-     }
-    ],
-    [
-     "Put 2 counters in each cup. x + 3 is the first line. 3 lots of x is the second. Count.",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5,
-       "cuts": [
-        2
-       ],
-       "top": "x + 3"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 6,
-       "cuts": [
-        2,
-        4
-       ],
-       "top": "3 lots of x"
-      }
-     ]
-    ]
+    ["Build x + 3. Put 1 cup for x and 3 counters.", [{"k": "cards", "items": ["x"]}, {"k": "arr", "r": 1, "c": 3}]],
+    ["Build 3 lots of x. Put 3 cups.", {"k": "cards", "items": ["x", "x", "x"]}],
+    ["Put 2 counters in each cup. x + 3 is the first line. 3 lots of x is the second. Count.", [{"k": "arr", "r": 1, "c": 5, "cuts": [2], "top": "x + 3"}, {"k": "arr", "r": 1, "c": 6, "cuts": [2, 4], "top": "3 lots of x"}]]
    ],
    "see": [
-    [
-     "Draw x + 3. It is one part of x and a part of 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "x",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "x + 3"
-       },
-       {
-        "parts": [
-         [
-          15,
-          "",
-          "w",
-          "d"
-         ]
-        ],
-        "lab": "3 lots of x"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 3 lots of x under it. That is 3 groups of x. Compare the bars.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "x",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "x + 3"
-       },
-       {
-        "parts": [
-         [
-          5,
-          "x",
-          "o"
-         ],
-         [
-          5,
-          "x",
-          "o"
-         ],
-         [
-          5,
-          "x",
-          "o"
-         ]
-        ],
-        "lab": "3 lots of x"
-       }
-      ]
-     }
-    ],
-    [
-     "Test a number. Put 5 in for x. Add up each bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "x + 3"
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          5,
-          "5",
-          "o"
-         ]
-        ],
-        "lab": "3 lots of x"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Then write 3 lots of x the short way.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "True",
-        "False"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "x + x + x = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw x + 3. It is one part of x and a part of 3.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[15, "", "w", "d"]], "lab": "3 lots of x"}]}],
+    ["Draw 3 lots of x under it. That is 3 groups of x. Compare the bars.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"]], "lab": "3 lots of x"}]}],
+    ["Test a number. Put 5 in for x. Add up each bar.", {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "lab": "3 lots of x"}]}],
+    ["So circle True or False. Then write 3 lots of x the short way.", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["x + x + x = ?"]}]]
    ]
   }
  },
@@ -613,180 +174,16 @@
   "pic": {
    "fp": "lfu70b",
    "make": [
-    [
-     "Write each choice on a card. Put your finger on the = sign, if there is one.",
-     {
-      "k": "cards",
-      "items": [
-       "2b + 9",
-       "2b + 9 = 15",
-       "15"
-      ]
-     }
-    ],
-    [
-     "Put b, b and 9 on a balance. The other side is empty. Nothing is equal to it.",
-     {
-      "k": "bal",
-      "l": [
-       "b",
-       "b",
-       "9"
-      ],
-      "r": [],
-      "tilt": "l"
-     }
-    ],
-    [
-     "Put 15 on the other side. Now it is level. Which card says this?",
-     {
-      "k": "bal",
-      "l": [
-       "b",
-       "b",
-       "9"
-      ],
-      "r": [
-       "15"
-      ]
-     }
-    ]
+    ["Write each choice on a card. Put your finger on the = sign, if there is one.", {"k": "cards", "items": ["2b + 9", "2b + 9 = 15", "15"]}],
+    ["Put b, b and 9 on a balance. The other side is empty. Nothing is equal to it.", {"k": "bal", "l": ["b", "b", "9"], "r": [], "tilt": "l"}],
+    ["Put 15 on the other side. Now it is level. Which card says this?", {"k": "bal", "l": ["b", "b", "9"], "r": ["15"]}]
    ],
    "see": [
-    [
-     "An equation says that 2 sides are equal. It needs an = sign.",
-     [
-      {
-       "k": "eq",
-       "rows": [
-        "5 + 3 [=] 8"
-       ]
-      },
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           5,
-           "5",
-           "g"
-          ],
-          [
-           3,
-           "3",
-           "w"
-          ]
-         ]
-        },
-        {
-         "parts": [
-          [
-           8,
-           "8",
-           "n"
-          ]
-         ]
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "Look at a). One bar: b, b and 9. Is there a second side that is equal to it?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "b",
-          "o"
-         ],
-         [
-          3,
-          "b",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "w"
-         ]
-        ],
-        "lab": "a)"
-       }
-      ]
-     }
-    ],
-    [
-     "Look at b). It has b, b, 9 and also 15. The 2 bars are the same length.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "b",
-          "o"
-         ],
-         [
-          3,
-          "b",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "w"
-         ]
-        ],
-        "lab": "b)"
-       },
-       {
-        "parts": [
-         [
-          15,
-          "15",
-          "n"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at c). It is only the number 15. Is there a second side?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          15,
-          "15",
-          "n"
-         ]
-        ],
-        "lab": "c)"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the one that says 2 sides are equal.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 2b + 9",
-       "b) 2b + 9 = 15",
-       "c) 15"
-      ],
-      "w": 1
-     }
-    ]
+    ["An equation says that 2 sides are equal. It needs an = sign.", [{"k": "eq", "rows": ["5 + 3 [=] 8"]}, {"k": "bar", "rows": [{"parts": [[5, "5", "g"], [3, "3", "w"]]}, {"parts": [[8, "8", "n"]]}]}]],
+    ["Look at a). One bar: b, b and 9. Is there a second side that is equal to it?", {"k": "bar", "rows": [{"parts": [[3, "b", "o"], [3, "b", "o"], [9, "9", "w"]], "lab": "a)"}]}],
+    ["Look at b). It has b, b, 9 and also 15. The 2 bars are the same length.", {"k": "bar", "rows": [{"parts": [[3, "b", "o"], [3, "b", "o"], [9, "9", "w"]], "lab": "b)"}, {"parts": [[15, "15", "n"]]}]}],
+    ["Look at c). It is only the number 15. Is there a second side?", {"k": "bar", "rows": [{"parts": [[15, "15", "n"]], "lab": "c)"}]}],
+    ["So circle the one that says 2 sides are equal.", {"k": "cards", "items": ["a) 2b + 9", "b) 2b + 9 = 15", "c) 15"], "w": 1}]
    ]
   }
  },
@@ -808,184 +205,17 @@
   "pic": {
    "fp": "7p52vt",
    "make": [
-    [
-     "Write each choice on a card. Find the = sign on each card, if there is one.",
-     {
-      "k": "cards",
-      "items": [
-       "3a = 15",
-       "a + 7",
-       "20 = b − 4",
-       "4c"
-      ],
-      "w": 2
-     }
-    ],
-    [
-     "Build 3a = 15 on a balance. Both sides have something, and it is level.",
-     {
-      "k": "bal",
-      "l": [
-       "a",
-       "a",
-       "a"
-      ],
-      "r": [
-       "15"
-      ]
-     }
-    ],
-    [
-     "Build a + 7. The other side is empty. Nothing is equal to it.",
-     {
-      "k": "bal",
-      "l": [
-       "a",
-       "7"
-      ],
-      "r": [],
-      "tilt": "l"
-     }
-    ],
-    [
-     "Now try 20 = b − 4 and 4c. Which one fills both sides of the balance?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "20 = b − 4",
-        "4c"
-       ]
-      },
-      {
-       "k": "bal",
-       "l": [],
-       "r": []
-      }
-     ]
-    ]
+    ["Write each choice on a card. Find the = sign on each card, if there is one.", {"k": "cards", "items": ["3a = 15", "a + 7", "20 = b − 4", "4c"], "w": 2}],
+    ["Build 3a = 15 on a balance. Both sides have something, and it is level.", {"k": "bal", "l": ["a", "a", "a"], "r": ["15"]}],
+    ["Build a + 7. The other side is empty. Nothing is equal to it.", {"k": "bal", "l": ["a", "7"], "r": [], "tilt": "l"}],
+    ["Now try 20 = b − 4 and 4c. Which one fills both sides of the balance?", [{"k": "cards", "items": ["20 = b − 4", "4c"]}, {"k": "bal", "l": [], "r": []}]]
    ],
    "see": [
-    [
-     "An equation has 2 equal sides. Look at a) 3a = 15. Are there 2 sides?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "a)",
-        "n": [
-         3,
-         5,
-         "a",
-         "o"
-        ]
-       },
-       {
-        "parts": [
-         [
-          15,
-          "15",
-          "n"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at b) a + 7. Is there a second side?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "a",
-          "o"
-         ],
-         [
-          7,
-          "7",
-          "w"
-         ]
-        ],
-        "lab": "b)"
-       }
-      ]
-     }
-    ],
-    [
-     "Look at c) 20 = b − 4. Take 4 from b. What is left is as long as 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "c)",
-        "parts": [
-         [
-          20,
-          "20",
-          "n"
-         ]
-        ]
-       },
-       {
-        "top": "b",
-        "parts": [
-         [
-          20,
-          "b − 4",
-          "o"
-         ],
-         [
-          4,
-          "",
-          "n",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "4"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at d) 4c. That is 4 parts of c. Is there a second side?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "d)",
-        "n": [
-         4,
-         3,
-         "c",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every one that says 2 sides are equal.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 3a = 15",
-       "b) a + 7",
-       "c) 20 = b − 4",
-       "d) 4c"
-      ],
-      "w": 2
-     }
-    ]
+    ["An equation has 2 equal sides. Look at a) 3a = 15. Are there 2 sides?", {"k": "bar", "rows": [{"lab": "a)", "n": [3, 5, "a", "o"]}, {"parts": [[15, "15", "n"]]}]}],
+    ["Look at b) a + 7. Is there a second side?", {"k": "bar", "rows": [{"parts": [[5, "a", "o"], [7, "7", "w"]], "lab": "b)"}]}],
+    ["Look at c) 20 = b − 4. Take 4 from b. What is left is as long as 20.", {"k": "bar", "rows": [{"lab": "c)", "parts": [[20, "20", "n"]]}, {"top": "b", "parts": [[20, "b − 4", "o"], [4, "", "n", "x"]], "under": [[1, 1, "4"]]}]}],
+    ["Look at d) 4c. That is 4 parts of c. Is there a second side?", {"k": "bar", "rows": [{"lab": "d)", "n": [4, 3, "c", "o"]}]}],
+    ["So circle every one that says 2 sides are equal.", {"k": "cards", "items": ["a) 3a = 15", "b) a + 7", "c) 20 = b − 4", "d) 4c"], "w": 2}]
    ]
   }
  },
@@ -1007,242 +237,16 @@
   "pic": {
    "fp": "1kehem3",
    "make": [
-    [
-     "Hide a number under a cup. Call it n.",
-     {
-      "k": "cards",
-      "items": [
-       "n"
-      ]
-     }
-    ],
-    [
-     "Multiply by 3. Put 3 cups, all with the same number.",
-     {
-      "k": "cards",
-      "items": [
-       "n",
-       "n",
-       "n"
-      ]
-     }
-    ],
-    [
-     "Subtract 4. Take 4 counters out of the cups. 11 counters are left in them.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "n",
-        "n",
-        "n"
-       ]
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 4,
-       "xo": 4,
-       "top": "take 4 away"
-      }
-     ]
-    ]
+    ["Hide a number under a cup. Call it n.", {"k": "cards", "items": ["n"]}],
+    ["Multiply by 3. Put 3 cups, all with the same number.", {"k": "cards", "items": ["n", "n", "n"]}],
+    ["Subtract 4. Take 4 counters out of the cups. 11 counters are left in them.", [{"k": "cards", "items": ["n", "n", "n"]}, {"k": "arr", "r": 1, "c": 4, "xo": 4, "top": "take 4 away"}]]
    ],
    "see": [
-    [
-     "Read the story two times. Circle the 2 steps and the 11.",
-     {
-      "k": "story",
-      "nums": [
-       "multiply by 3",
-       "subtract 4",
-       "11"
-      ],
-      "q": "I think of a number, n. What is the equation?"
-     }
-    ],
-    [
-     "Start with n. Multiply it by 3. Draw 3 equal parts of n.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Subtract 4. Mark 4 at the end of the bar and cross it out.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          11,
-          "",
-          "w"
-         ],
-         [
-          4,
-          "",
-          "n",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "take 4"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The answer is 11. That is the part that is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ],
-         [
-          5,
-          "n",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          11,
-          "11",
-          "n"
-         ],
-         [
-          4,
-          "",
-          "n",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "take 4"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the picture as an equation: the n's, then take away, then = 11.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           5,
-           "n",
-           "o"
-          ],
-          [
-           5,
-           "n",
-           "o"
-          ],
-          [
-           5,
-           "n",
-           "o"
-          ]
-         ]
-        },
-        {
-         "parts": [
-          [
-           11,
-           "11",
-           "n"
-          ],
-          [
-           4,
-           "",
-           "n",
-           "x"
-          ]
-         ],
-         "under": [
-          [
-           1,
-           1,
-           "take 4"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? = 11"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle the 2 steps and the 11.", {"k": "story", "nums": ["multiply by 3", "subtract 4", "11"], "q": "I think of a number, n. What is the equation?"}],
+    ["Start with n. Multiply it by 3. Draw 3 equal parts of n.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}]}],
+    ["Subtract 4. Mark 4 at the end of the bar and cross it out.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}, {"parts": [[11, "", "w"], [4, "", "n", "x"]], "under": [[1, 1, "take 4"]]}]}],
+    ["The answer is 11. That is the part that is left.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}, {"parts": [[11, "11", "n"], [4, "", "n", "x"]], "under": [[1, 1, "take 4"]]}]}],
+    ["So write the picture as an equation: the n's, then take away, then = 11.", [{"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}, {"parts": [[11, "11", "n"], [4, "", "n", "x"]], "under": [[1, 1, "take 4"]]}]}, {"k": "eq", "rows": ["? = 11"]}]]
    ]
   }
  },
@@ -1264,322 +268,16 @@
   "pic": {
    "fp": "1niwpud",
    "make": [
-    [
-     "Make 5 price cards for the pens. We do not know the price. Write p on each.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ]
-      ],
-      "w": 5
-     }
-    ],
-    [
-     "Make one price card for the ruler: 3.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "p",
-        "pen"
-       ],
-       [
-        "3",
-        "ruler"
-       ]
-      ],
-      "w": 6
-     }
-    ],
-    [
-     "Put the cards on a balance. Put QR 18 on the other side. It is level.",
-     {
-      "k": "bal",
-      "l": [
-       "p",
-       "p",
-       "p",
-       "p",
-       "p",
-       "3"
-      ],
-      "r": [
-       "18"
-      ]
-     }
-    ]
+    ["Make 5 price cards for the pens. We do not know the price. Write p on each.", {"k": "cards", "items": [["p", "pen"], ["p", "pen"], ["p", "pen"], ["p", "pen"], ["p", "pen"]], "w": 5}],
+    ["Make one price card for the ruler: 3.", {"k": "cards", "items": [["p", "pen"], ["p", "pen"], ["p", "pen"], ["p", "pen"], ["p", "pen"], ["3", "ruler"]], "w": 6}],
+    ["Put the cards on a balance. Put QR 18 on the other side. It is level.", {"k": "bal", "l": ["p", "p", "p", "p", "p", "3"], "r": ["18"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR p, 5 pens, QR 3 and QR 18.",
-     {
-      "k": "story",
-      "nums": [
-       "QR p",
-       "5 pens",
-       "QR 3",
-       "QR 18"
-      ],
-      "q": "1 pen costs QR p. What is the equation?"
-     }
-    ],
-    [
-     "Draw the pens. Each pen costs p, and there are 5 pens.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "",
-          "w",
-          "d"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          4,
-          "5 pens"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add the ruler. It costs 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          4,
-          "5 pens"
-         ],
-         [
-          5,
-          5,
-          "ruler"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "All of it costs 18. Write 18 over the whole bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "p",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "top": "18",
-        "under": [
-         [
-          0,
-          4,
-          "5 pens"
-         ],
-         [
-          5,
-          5,
-          "ruler"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the parts of the bar as an equation. They are equal to 18.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           3,
-           "p",
-           "o"
-          ],
-          [
-           3,
-           "p",
-           "o"
-          ],
-          [
-           3,
-           "p",
-           "o"
-          ],
-          [
-           3,
-           "p",
-           "o"
-          ],
-          [
-           3,
-           "p",
-           "o"
-          ],
-          [
-           3,
-           "3",
-           "w"
-          ]
-         ],
-         "top": "18",
-         "under": [
-          [
-           0,
-           4,
-           "5 pens"
-          ],
-          [
-           5,
-           5,
-           "ruler"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? = 18"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle QR p, 5 pens, QR 3 and QR 18.", {"k": "story", "nums": ["QR p", "5 pens", "QR 3", "QR 18"], "q": "1 pen costs QR p. What is the equation?"}],
+    ["Draw the pens. Each pen costs p, and there are 5 pens.", {"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "", "w", "d"]], "under": [[0, 4, "5 pens"]]}]}],
+    ["Add the ruler. It costs 3.", {"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "3", "w"]], "under": [[0, 4, "5 pens"], [5, 5, "ruler"]]}]}],
+    ["All of it costs 18. Write 18 over the whole bar.", {"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "3", "w"]], "top": "18", "under": [[0, 4, "5 pens"], [5, 5, "ruler"]]}]}],
+    ["So write the parts of the bar as an equation. They are equal to 18.", [{"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "3", "w"]], "top": "18", "under": [[0, 4, "5 pens"], [5, 5, "ruler"]]}]}, {"k": "eq", "rows": ["? = 18"]}]]
    ]
   }
  },
@@ -1600,249 +298,293 @@
   "pic": {
    "fp": "1wqhuut",
    "make": [
-    [
-     "Put out 2 cups for 2n, then 3 counters.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "n",
-        "n"
-       ]
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 3
-      }
-     ]
-    ],
-    [
-     "Move the 3 counters to the front, before the cups. Did you add or take away anything?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 3
-      },
-      {
-       "k": "cards",
-       "items": [
-        "n",
-        "n"
-       ]
-      }
-     ]
-    ],
-    [
-     "Put the first way on one side of a balance and Badr's way on the other.",
-     {
-      "k": "bal",
-      "l": [
-       "n",
-       "n",
-       "3"
-      ],
-      "r": [
-       "3",
-       "n",
-       "n"
-      ]
-     }
-    ]
+    ["Put out 2 cups for 2n, then 3 counters.", [{"k": "cards", "items": ["n", "n"]}, {"k": "arr", "r": 1, "c": 3}]],
+    ["Move the 3 counters to the front, before the cups. Did you add or take away anything?", [{"k": "arr", "r": 1, "c": 3}, {"k": "cards", "items": ["n", "n"]}]],
+    ["Put the first way on one side of a balance and Badr's way on the other.", {"k": "bal", "l": ["n", "n", "3"], "r": ["3", "n", "n"]}]
    ],
    "see": [
-    [
-     "Read the words: n times 2, then add 3. Draw n, n and 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "the words"
-       }
-      ]
-     }
-    ],
-    [
-     "Now draw what Badr writes under it: 3 first, then 2n.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "the words"
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3",
-          "w"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ]
-        ],
-        "lab": "Badr"
-       }
-      ]
-     }
-    ],
-    [
-     "The words say the answer is 17. Compare: is Badr's bar the same length?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "lab": "the words"
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3",
-          "w"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ],
-         [
-          7,
-          "n",
-          "o"
-         ]
-        ],
-        "lab": "Badr"
-       },
-       {
-        "parts": [
-         [
-          17,
-          "17",
-          "n"
-         ]
-        ],
-        "lab": "answer"
-       }
-      ]
-     }
-    ],
-    [
-     "So decide if Badr is right. Fill the box with the part that comes before 2n.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           7,
-           "n",
-           "o"
-          ],
-          [
-           7,
-           "n",
-           "o"
-          ],
-          [
-           3,
-           "3",
-           "w"
-          ]
-         ],
-         "lab": "the words"
-        },
-        {
-         "parts": [
-          [
-           3,
-           "3",
-           "w"
-          ],
-          [
-           7,
-           "n",
-           "o"
-          ],
-          [
-           7,
-           "n",
-           "o"
-          ]
-         ],
-         "lab": "Badr"
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "2n + 3 = ? + 2n"
-       ]
-      }
-     ]
-    ]
+    ["Read the words: n times 2, then add 3. Draw n, n and 3.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [3, "3", "w"]], "lab": "the words"}]}],
+    ["Now draw what Badr writes under it: 3 first, then 2n.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [3, "3", "w"]], "lab": "the words"}, {"parts": [[3, "3", "w"], [7, "n", "o"], [7, "n", "o"]], "lab": "Badr"}]}],
+    ["The words say the answer is 17. Compare: is Badr's bar the same length?", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [3, "3", "w"]], "lab": "the words"}, {"parts": [[3, "3", "w"], [7, "n", "o"], [7, "n", "o"]], "lab": "Badr"}, {"parts": [[17, "17", "n"]], "lab": "answer"}]}],
+    ["So decide if Badr is right. Fill the box with the part that comes before 2n.", [{"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [3, "3", "w"]], "lab": "the words"}, {"parts": [[3, "3", "w"], [7, "n", "o"], [7, "n", "o"]], "lab": "Badr"}]}, {"k": "eq", "rows": ["2n + 3 = ? + 2n"]}]]
    ]
   }
+ },
+ "pre-0": {
+  "goal": "We find: an expression for 2 cubes and 3 counters.",
+  "steps": [
+   "1 cube is x. 2 cubes are 2 groups of x. We write 2x.",
+   "1 counter is 1. 3 counters are 3.",
+   "So we add them: 2x + 3."
+  ],
+  "why": "The number in front of x tells how many cubes. The ones are a different size, so we add them on their own.",
+  "say": [
+   "2 cubes are 2x.",
+   "3 counters are 3.",
+   "2x plus 3."
+  ],
+  "answer": "The expression is 2x + 3.",
+  "pic": {
+   "fp": "zgwuzb",
+   "see": [
+    ["Look at the cubes. 1 cube is x. How many cubes are there?", {"k": "own", "marks": [["ring", 0, 2, 232, 116]]}],
+    ["There are 2 cubes. That is x + x. Now count the counters. How many ones?", [{"k": "own", "marks": [["ring", 248, 38, 195, 68]], "h": 150}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "? ones"]]}]}]],
+    ["There are 3 counters. They make 3.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
+    ["So write x + x the short way. Then add the ones.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["x + x + 1 + 1 + 1", "= ?"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: an equation for the cubes and counters.",
+  "steps": [
+   "2 cubes are 2 groups of x. We write 2x.",
+   "3 counters are 3 ones. We add them: + 3.",
+   "The = sign and 11 tell us the whole.",
+   "So the equation is 2x + 3 = 11."
+  ],
+  "why": "An equation says that two sides are equal. The cubes and counters are worth the same as 11.",
+  "say": [
+   "2 cubes are 2x.",
+   "3 counters are plus 3.",
+   "2x plus 3 equals 11."
+  ],
+  "answer": "2x + 3 = 11.",
+  "pic": {
+   "fp": "162vp5e",
+   "make": [
+    ["Take 2 cubes. Write x on each one. Put them on the left side of a balance.", {"k": "bal", "l": ["x", "x"], "r": [], "tilt": "l"}],
+    ["Put 3 counters on the left side too. Each counter is 1.", {"k": "bal", "l": ["x", "x", "1", "1", "1"], "r": [], "tilt": "l"}],
+    ["Put 11 on the right side. The balance is level. Both sides are equal.", {"k": "bal", "l": ["x", "x", "1", "1", "1"], "r": ["11"]}],
+    ["Touch each thing on the left. Say what it is worth. All of it is equal to what number?", "="]
+   ],
+   "see": [
+    ["Look at the picture. 1 cube is x. 1 counter is 1. Look for the = sign.", {"k": "own", "marks": [["ring", 448, 28, 150, 70]]}],
+    ["Count the cubes. How many x's are there?", [{"k": "own", "marks": [["ring", 0, 2, 232, 116]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "? cubes"]]}]}]],
+    ["There are 2 cubes. That is x + x. Now count the counters. How many ones?", [{"k": "own", "marks": [["ring", 248, 38, 195, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "? ones"]]}]}]],
+    ["There are 3 ones.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
+    ["The = 11 tells us the whole bar. The cubes and the ones make 11.", [{"k": "own", "marks": [["ring", 448, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "top": "11", "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
+    ["So write the cubes the short way, add the ones, and write = 11.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["x + x + 3 = 11", "? = 11"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: an equation for the bar model.",
+  "steps": [
+   "The bottom bar has 3 equal parts. Each part is a.",
+   "a + a + a is 3 groups of a. We write 3a.",
+   "The parts and the whole are the same length. The whole is 21.",
+   "So the equation is 3a = 21."
+  ],
+  "why": "The parts of a bar make the whole. 3a means 3 × a.",
+  "say": [
+   "3 parts of a are 3a.",
+   "The whole is 21.",
+   "3a equals 21."
+  ],
+  "answer": "3a = 21.",
+  "pic": {
+   "fp": "exjh09",
+   "make": [
+    ["Take a paper strip. Write 21 on it. This is the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}]}],
+    ["Take another strip, the same length. Fold it into 3 equal parts. Write a on each part.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]]}]}],
+    ["Put it under the 21 strip. Point to each part and say: a, a, a. Then point to the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]], "under": [[0, 2, "the same length as 21"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. They are the same length. The top bar is 21.", {"k": "own", "marks": [["ring", 2, 1, 488, 98]]}],
+    ["Look at the bottom bar. Each part is a. How many parts?", {"k": "own", "marks": [["ring", 2, 97, 488, 98]]}],
+    ["There are 3 equal parts.", {"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]]}],
+    ["Add the parts: a + a + a. The top bar tells us they make 21.", [{"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21"]}]],
+    ["So write a + a + a the short way. Then write = 21.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21", "? = 21"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: an equation for the cubes.",
+  "steps": [
+   "Count the cubes: x, x, x. There are 3.",
+   "3 groups of x is 3 × x. We write 3x.",
+   "The cubes are equal to 18.",
+   "So the equation is 3x = 18."
+  ],
+  "why": "3x means 3 × x. The = sign says the cubes are worth the same as 18.",
+  "say": [
+   "3 cubes are 3x.",
+   "They are equal to 18.",
+   "3x equals 18."
+  ],
+  "answer": "3x = 18.",
+  "pic": {
+   "fp": "1un085d",
+   "make": [
+    ["Take 3 cubes. Write x on each one. Put them on the left side of a balance.", {"k": "bal", "l": ["x", "x", "x"], "r": [], "tilt": "l"}],
+    ["Put 18 on the right side. The balance is level.", {"k": "bal", "l": ["x", "x", "x"], "r": ["18"]}],
+    ["Touch each cube and say x. Then touch the 18. Level means both sides are equal.", "="]
+   ],
+   "see": [
+    ["Look at the picture. 1 cube is x. The cubes are equal to 18.", {"k": "own", "marks": [["ring", 362, 28, 150, 70]]}],
+    ["Count the cubes. How many x's are there?", [{"k": "own", "marks": [["ring", 0, 2, 352, 116]], "h": 140}, {"k": "bar", "rows": [{"parts": [[6, "x"], [6, "x"], [6, "x"]], "under": [[0, 2, "? cubes"]]}]}]],
+    ["There are 3 cubes: x + x + x.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"parts": [[6, "x"], [6, "x"], [6, "x"]], "under": [[0, 2, "3 cubes"]]}]}]],
+    ["The 3 cubes make 18. The whole bar is 18.", [{"k": "own", "marks": [["ring", 362, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[6, "x"], [6, "x"], [6, "x"]], "top": "18", "under": [[0, 2, "3 cubes"]]}]}]],
+    ["So write x + x + x the short way. Then write = 18.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["x + x + x = 18", "? = 18"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: an equation for the bar model.",
+  "steps": [
+   "2 parts are y. We write 2y.",
+   "One more part is 4. We add it: + 4.",
+   "The whole bar is 20.",
+   "So the equation is 2y + 4 = 20."
+  ],
+  "why": "All the parts together are as long as the whole. Equal parts can be written with one number and one letter.",
+  "say": [
+   "2 parts of y are 2y.",
+   "Add the part of 4.",
+   "2y plus 4 equals 20."
+  ],
+  "answer": "2y + 4 = 20.",
+  "pic": {
+   "fp": "exjh08",
+   "make": [
+    ["Take a paper strip. Write 20 on it. This is the whole.", {"k": "bar", "rows": [{"parts": [[20, "20", "w"]]}]}],
+    ["Take another strip, the same length. Color a part for 4 at the end.", {"k": "bar", "rows": [{"parts": [[20, "20", "w"]]}, {"parts": [[16, "", "w"], [4, "4", "g"]]}]}],
+    ["Fold the other part into 2 equal parts. Write y on each one.", {"k": "bar", "rows": [{"parts": [[20, "20", "w"]]}, {"parts": [[8, "y"], [8, "y"], [4, "4", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the top bar. The whole is 20. The bottom bar is the same length.", {"k": "own", "marks": [["ring", 2, 1, 488, 98]]}],
+    ["Look at the blue parts. Each one is y. How many y parts?", {"k": "own", "marks": [["ring", 2, 97, 362, 98]]}],
+    ["There are 2 y parts: y + y. There is also a part of 4.", {"k": "own", "marks": [["t", 94.9, 118, "1", "r", 22], ["t", 272.7, 118, "2", "r", 22], ["ring", 358, 97, 132, 98]]}],
+    ["Add all the parts. Together they make 20.", [{"k": "own", "marks": [["t", 94.9, 118, "1", "r", 22], ["t", 272.7, 118, "2", "r", 22]], "h": 170}, {"k": "eq", "rows": ["y + y + 4 = 20"]}]],
+    ["So write y + y the short way. Keep the 4 and the = 20.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["y + y + 4 = 20", "? = 20"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: an equation for the cubes.",
+  "steps": [
+   "Count the cubes: c, c, c, c. There are 4.",
+   "4 groups of c is 4 × c. We write 4c.",
+   "The cubes are equal to 12.",
+   "So the equation is 4c = 12."
+  ],
+  "why": "Any letter can stand for the cube. Here it is c, and there are 4 of them.",
+  "say": [
+   "4 cubes are 4c.",
+   "They are equal to 12.",
+   "4c equals 12."
+  ],
+  "answer": "4c = 12.",
+  "pic": {
+   "fp": "3oztp3",
+   "make": [
+    ["Take 4 cubes. Write c on each one. Put them on the left side of a balance.", {"k": "bal", "l": ["c", "c", "c", "c"], "r": [], "tilt": "l"}],
+    ["Put 12 on the right side. The balance is level.", {"k": "bal", "l": ["c", "c", "c", "c"], "r": ["12"]}],
+    ["Touch each cube and say c. Then touch the 12. Both sides are equal.", "="]
+   ],
+   "see": [
+    ["Look at the picture. This time 1 cube is c. The cubes are equal to 12.", {"k": "own", "marks": [["ring", 482, 28, 150, 70]]}],
+    ["Count the cubes. How many c's are there?", [{"k": "own", "marks": [["ring", 0, 2, 472, 116]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "c"], [3, "c"], [3, "c"], [3, "c"]], "under": [[0, 3, "? cubes"]]}]}]],
+    ["There are 4 cubes: c + c + c + c.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "c"], [3, "c"], [3, "c"], [3, "c"]], "under": [[0, 3, "4 cubes"]]}]}]],
+    ["The 4 cubes make 12. The whole bar is 12.", [{"k": "own", "marks": [["ring", 482, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "c"], [3, "c"], [3, "c"], [3, "c"]], "top": "12", "under": [[0, 3, "4 cubes"]]}]}]],
+    ["So write c + c + c + c the short way. Then write = 12.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["c + c + c + c = 12", "? = 12"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: an equation for the cube and counters.",
+  "steps": [
+   "1 cube is x. We write only x.",
+   "5 counters are 5 ones. We add them: + 5.",
+   "Together they are equal to 9.",
+   "So the equation is x + 5 = 9."
+  ],
+  "why": "One x is just x. The ones are added on, because they are not cubes.",
+  "say": [
+   "1 cube is x.",
+   "5 counters are plus 5.",
+   "x plus 5 equals 9."
+  ],
+  "answer": "x + 5 = 9.",
+  "pic": {
+   "fp": "1j34164",
+   "make": [
+    ["Take 1 cube. Write x on it. Put it on the left side of a balance.", {"k": "bal", "l": ["x"], "r": [], "tilt": "l"}],
+    ["Put 5 counters on the left side too. Each counter is 1.", {"k": "bal", "l": ["x", "1", "1", "1", "1", "1"], "r": [], "tilt": "l"}],
+    ["Put 9 on the right side. The balance is level. Both sides are equal.", {"k": "bal", "l": ["x", "1", "1", "1", "1", "1"], "r": ["9"]}]
+   ],
+   "see": [
+    ["Look at the picture. There is only 1 cube. It is x.", {"k": "own", "marks": [["ring", 0, 2, 112, 116]]}],
+    ["Count the counters. How many ones?", [{"k": "own", "marks": [["ring", 128, 38, 323, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [5, "", "g"]], "under": [[0, 0, "1 cube"], [1, 1, "? ones"]]}]}]],
+    ["There are 5 ones.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [5, "", "g"]], "under": [[0, 0, "1 cube"], [1, 1, "5 ones"]]}]}]],
+    ["The cube and the ones are equal to 9. The whole bar is 9.", [{"k": "own", "marks": [["ring", 458, 28, 118, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [5, "", "g"]], "top": "9", "under": [[0, 0, "1 cube"], [1, 1, "5 ones"]]}]}]],
+    ["So write the cube, add the ones, and write = 9.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["? + ? = 9"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: an equation for the bar model.",
+  "steps": [
+   "The bottom bar has 4 equal parts. Each part is p.",
+   "4 groups of p is 4 × p. We write 4p.",
+   "The whole bar is 32.",
+   "So the equation is 4p = 32."
+  ],
+  "why": "Equal parts are groups of the same thing. 4p means 4 × p.",
+  "say": [
+   "4 parts of p are 4p.",
+   "The whole is 32.",
+   "4p equals 32."
+  ],
+  "answer": "4p = 32.",
+  "pic": {
+   "fp": "exjh17",
+   "make": [
+    ["Take a paper strip. Write 32 on it. This is the whole.", {"k": "bar", "rows": [{"parts": [[32, "32", "w"]]}]}],
+    ["Take another strip, the same length. Fold it in half, and in half again. Open it.", {"k": "bar", "rows": [{"parts": [[32, "32", "w"]]}, {"parts": [[8, ""], [8, ""], [8, ""], [8, ""]]}]}],
+    ["Write p on each part. The p parts together are as long as 32.", {"k": "bar", "rows": [{"parts": [[32, "32", "w"]]}, {"parts": [[8, "p"], [8, "p"], [8, "p"], [8, "p"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. They are the same length. The top bar is 32.", {"k": "own", "marks": [["ring", 2, 1, 488, 98]]}],
+    ["Look at the bottom bar. Each part is p. How many parts?", {"k": "own", "marks": [["ring", 2, 97, 488, 98]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 66, 118, "1", "r", 22], ["t", 186, 118, "2", "r", 22], ["t", 306, 118, "3", "r", 22], ["t", 426, 118, "4", "r", 22]]}],
+    ["Add the parts: p + p + p + p. They make 32.", [{"k": "own", "marks": [["t", 66, 118, "1", "r", 22], ["t", 186, 118, "2", "r", 22], ["t", 306, 118, "3", "r", 22], ["t", 426, 118, "4", "r", 22]], "h": 170}, {"k": "eq", "rows": ["p + p + p + p = 32"]}]],
+    ["So write p + p + p + p the short way. Then write = 32.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["p + p + p + p = 32", "? = 32"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 2 different equations for the same bar model.",
+  "steps": [
+   "2 parts of x are 2x. The other part is 6.",
+   "Add the parts to make the whole: 2x and 6 together are 30.",
+   "Or start with the whole. Take the part of 6 away, and 2x is left.",
+   "So 2 equations are 2x + 6 = 30 and 30 − 6 = 2x."
+  ],
+  "why": "One bar model shows adding and taking away. Parts make the whole, and the whole without one part leaves the others.",
+  "say": [
+   "The parts make the whole.",
+   "2x plus 6 equals 30.",
+   "30 minus 6 equals 2x."
+  ],
+  "answer": "2x + 6 = 30 and 30 − 6 = 2x.",
+  "pic": {
+   "fp": "1o4zvck",
+   "make": [
+    ["Take a paper strip. Write 30 on it. Make strips x, x and 6 that fit under it.", {"k": "bar", "rows": [{"parts": [[30, "30", "w"]]}, {"parts": [[12, "x"], [12, "x"], [6, "6", "g"]]}]}],
+    ["Point to each small strip, then to the whole. Say: the parts make 30.", "="],
+    ["Now cut 6 off the 30 strip. Take away the 6 strip too.", {"k": "bar", "rows": [{"parts": [[24, "30 − 6", "w"], [6, "6", "w", "x"]]}, {"parts": [[12, "x"], [12, "x"], [6, "6", "g", "x"]]}]}],
+    ["Look at what is left. The 2 rows are still the same length.", {"k": "bar", "rows": [{"parts": [[24, "30 − 6", "w"]]}, {"parts": [[12, "x"], [12, "x"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar model. The whole is 30. How many x parts are there?", {"k": "own", "marks": [["ring", 2, 97, 326, 98]]}],
+    ["There are 2 x parts: x + x. There is also a part of 6.", {"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["ring", 324, 97, 166, 98]]}],
+    ["First equation: add all the parts to make the whole.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["part + part + part = whole"]}]],
+    ["Second equation: start with the whole and take the 6 away. Which parts are left?", [{"k": "own", "marks": [["x", 326, 100, 160, 92]], "h": 170}, {"k": "eq", "rows": ["30 − 6 = ?"]}]],
+    ["The 2 x parts are left. They are the same as 30 − 6.", [{"k": "own", "marks": [["x", 326, 100, 160, 92], ["ring", 2, 97, 326, 98]], "h": 170}]],
+    ["So write both equations. Write x + x the short way.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["? = 30", "30 − 6 = ?"]}]]
+   ]
+  },
+  "note": "Other right answers: x + x + 6 = 30, 30 = 2x + 6, 30 − 2x = 6."
  }
 }

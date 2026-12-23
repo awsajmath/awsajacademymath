@@ -381,5 +381,37 @@
    "38 ÷ 5 = 7 r 3."
   ],
   "answer": "True. False (38 ÷ 5 = 7 r 3)."
+ },
+ "wedo-2": {
+  "goal": "We decide: does 56 ÷ 4 have remainder 2?",
+  "steps": [
+   "Share 5 tens into 4 groups: 1 ten in each group. 1 ten is left.",
+   "Reem forgot this ten. Exchange it: 10 + 6 = 16 ones.",
+   "16 ÷ 4 = 4 ones in each group. No remainder.",
+   "So 56 ÷ 4 = 10 + 4 = 14. Disagree with Reem."
+  ],
+  "why": "The ten that is left must be shared too. Exchange it for 10 ones.",
+  "say": [
+   "1 ten is left.",
+   "Exchange it: 16 ones.",
+   "56 ÷ 4 = 14, no remainder."
+  ],
+  "answer": "Disagree. 1 ten is left: exchange it. 56 ÷ 4 = 14, no remainder.",
+  "pic": {
+   "fp": "1i0s3gz",
+   "make": [
+    ["Build 56: 5 tens and 6 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 6}]}],
+    ["Share the tens into 4 groups: 1 ten in each. Cross out 4 tens. 1 ten is left.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 6}], "gone": {"T": 4}}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10"}]],
+    ["Exchange the ten for 10 ones. Now you have 16 ones.", {"k": "pv", "cols": "T O", "cnt": [{"O": 16}], "add": {"O": 10}}],
+    ["Share the 16 ones into 4 groups. Give each group 1, then 1 more. Is anything left?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 16}]}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10 + ?"}]]
+   ],
+   "see": [
+    ["Look at the tens. 4 tens are shared. 56 has 5 tens. Where is the other ten?", {"k": "own", "marks": [["fill", 116, 44, 168, 44, "w"], ["fill", 116, 92, 168, 44, "w"], ["fill", 116, 140, 168, 44, "w"], ["fill", 116, 188, 168, 44, "w"], ["t", 379, 62, "?", "r", 36]]}],
+    ["Reem forgets 1 ten. It is left over. Put 10 and 6 together: 16.", [{"k": "own", "h": 170, "marks": [["fill", 116, 44, 168, 44, "w"], ["fill", 116, 92, 168, 44, "w"], ["fill", 116, 140, 168, 44, "w"], ["fill", 116, 188, 168, 44, "w"], ["t", 379, 62, "?", "r", 36]]}, {"k": "bar", "rows": [{"top": "56", "parts": [[40, "40", "y"], [10, "10", "y"], [6, "6", "r"]], "under": [[1, 2, "16"]]}]}]],
+    ["Share 40 into 4 parts: 40 ÷ 4 = 10. Each part gets 10.", [{"k": "own", "h": 170, "marks": [["fill", 116, 44, 168, 44, "w"], ["fill", 116, 92, 168, 44, "w"], ["fill", 116, 140, 168, 44, "w"], ["fill", 116, 188, 168, 44, "w"], ["t", 379, 62, "?", "r", 36], ["ring", 30, 43, 58, 190]]}, {"k": "bar", "rows": [{"top": "56", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [16, "16", "r"]]}]}]],
+    ["Now share 16 into 4 equal parts. Nothing is left over.", [{"k": "own", "h": 170, "marks": [["fill", 116, 44, 168, 44, "w"], ["fill", 116, 92, 168, 44, "w"], ["fill", 116, 140, 168, 44, "w"], ["fill", 116, 188, 168, 44, "w"], ["t", 379, 62, "?", "r", 36]]}, {"k": "bar", "rows": [{"top": "56", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [4, "?", "r"], [4, "?", "r"], [4, "?", "r"], [4, "?", "r"]]}]}]],
+    ["So add 10 and the ones in one part. Write 56 ÷ 4. Circle Agree or Disagree.", [{"k": "own", "h": 170, "marks": [["fill", 116, 44, 168, 44, "w"], ["fill", 116, 92, 168, 44, "w"], ["fill", 116, 140, 168, 44, "w"], ["fill", 116, 188, 168, 44, "w"], ["t", 379, 62, "?", "r", 36]]}, {"k": "bar", "rows": [{"top": "56", "parts": [[10, "10", "y"], [4, "?", "r"], [10, "10", "y"], [4, "?", "r"], [10, "10", "y"], [4, "?", "r"], [10, "10", "y"], [4, "?", "r"]], "under": [[0, 1, "?"], [2, 3, "?"], [4, 5, "?"], [6, 7, "?"]]}]}]]
+   ]
+  }
  }
 }

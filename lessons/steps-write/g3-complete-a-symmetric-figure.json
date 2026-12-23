@@ -351,5 +351,133 @@
    "Ali is not right."
   ],
   "answer": "False. The reflection is 2 squares from the line."
+ },
+ "wedo-2": {
+  "goal": "We decide: did Talal reflect the pattern?",
+  "steps": [
+   "Top row: 1 empty square to the line on both sides.",
+   "Next row: 2 empty squares on the left, but 1 on the right.",
+   "The distances are not the same. This is not a reflection.",
+   "So circle False. Talal slid the pattern."
+  ],
+  "why": "In a reflection, each square and its partner are the same distance from the line.",
+  "say": [
+   "Count to the line on each side.",
+   "2 squares and 1 square.",
+   "Talal slid the pattern."
+  ],
+  "answer": "False. Talal slid the pattern: the squares are not the same distance from the line on both sides.",
+  "pic": {
+   "fp": "16mjx9p",
+   "make": [
+    ["Copy Talal's blue squares on the left. Put a tile on each one.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"]], "m": 4}]]}],
+    ["Put a mirror on the line. The orange tiles show what you see in the mirror.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"], [5, 1, "o"], [6, 1, "o"], [6, 2, "o"]], "m": 4}]]}],
+    ["Look at the right side of Talal's pattern. Is it the same as the mirror picture?", [{"k": "own", "marks": [["ring", 226, 50, 92, 92]], "h": 150}, {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"], [5, 1, "o"], [6, 1, "o"], [6, 2, "o"]], "m": 4}]]}]]
+   ],
+   "see": [
+    ["Look at Talal's pattern. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Look at the top blue squares. Count the empty squares to the line on each side.", {"k": "own", "marks": [["t", 162, 74, "1", "r", 24], ["t", 206, 74, "1", "r", 24]]}],
+    ["Look at the next row. Count the empty squares to the line on each side again.", {"k": "own", "marks": [["t", 162, 118, "1", "r", 24], ["t", 118, 118, "2", "r", 24], ["t", 206, 118, "1", "r", 24], ["ring", 5, 93, 358, 50]]}],
+    ["Look at this other shape. See how a flip and a slide look different.", [{"k": "gk", "p": [["grid", 9, 3, {"f": [[1, 0, "g"], [1, 1, "g"], [1, 2, "g"], [2, 2, "g"], [7, 0, "g"], [7, 1, "g"], [7, 2, "g"], [6, 2, "g"]], "m": 4.5}]]}, {"k": "gk", "p": [["grid", 9, 3, {"f": [[1, 0, "p"], [1, 1, "p"], [1, 2, "p"], [2, 2, "p"], [6, 0, "p"], [6, 1, "p"], [6, 2, "p"], [7, 2, "p"]], "a": [[3.2, 1.5, 5.8, 1.5]]}]]}]],
+    ["So circle True or False. Then circle flipped or slid.", [{"k": "own"}, {"k": "cards", "items": ["True", "False", "flipped", "slid"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the 4 partner squares on the other side of the diagonal line.",
+  "steps": [
+   "Count squares across to the line. Count the same number down.",
+   "Row 1: 2 across, then 2 down.",
+   "Row 2, first square: 2 across, then 2 down.",
+   "Row 2, last square: 4 across, then 4 down.",
+   "Row 4: 1 across, then 1 down.",
+   "So shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5."
+  ],
+  "why": "Each square and its partner are the same distance from the mirror line.",
+  "say": [
+   "Count across to the line.",
+   "Count the same number down.",
+   "Shade the partner square."
+  ],
+  "answer": "Shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5.",
+  "pic": {
+   "fp": "qlq6xu",
+   "make": [
+    ["Put a counter on each blue square.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"]]}],
+    ["Fold the paper on the diagonal line. The top part comes down on the bottom part.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["arrow", 206, 74, 74, 206, "r"]]}],
+    ["Push a pencil through the paper at this counter. Open the paper. Find the hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"], ["ring", 142, 54, 40, 40]]}],
+    ["Do this for the other 3 counters. Mark each hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"]]}]
+   ],
+   "see": [
+    ["Look at the grid. The mirror line goes from corner to corner.", {"k": "own"}],
+    ["Start at this square. Go 2 squares across to the line. Then go 2 squares down.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
+    ["Shade the square where you stop. This is the partner square.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["fill", 52, 140, 44, 44, "o"], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
+    ["Do the top square. Go 2 across to the line. How many squares do you go down?", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["t", 30, 82, "?", "r", 24]]}],
+    ["So do the same for each blue square. Shade 4 partner squares in all.", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"]]}]
+   ]
+  },
+  "note": "Count columns from the left and rows from the top, starting at 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the name of the whole shape.",
+  "steps": [
+   "2 corners are on the line. They stay.",
+   "2 corners are above the line. Draw 2 partners below the line.",
+   "Count the corners: 2 + 2 + 2.",
+   "So 2 + 2 + 2 = 6. A shape with 6 corners is a hexagon. Circle b)."
+  ],
+  "why": "The mirror line makes a partner for each corner that is not on the line.",
+  "say": [
+   "2 corners are on the line.",
+   "2 are above and 2 are below.",
+   "6 corners make a hexagon."
+  ],
+  "answer": "b) hexagon: the whole shape has 6 corners.",
+  "pic": {
+   "fp": "1frnoye",
+   "make": [
+    ["Put a counter on each corner of the shape.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"]]}],
+    ["2 counters are on the mirror line. They stay. Count from each top counter to the line.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"], ["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24]]}],
+    ["Put a partner counter 2 squares below the line. Do the same for the other top counter.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"], ["dot", 96, 228, "r"], ["arrow", 96, 146, 96, 220, "r"], ["t", 112, 184, "2", "r", 24], ["t", 228, 228, "?", "r", 24]]}]
+   ],
+   "see": [
+    ["Look at half of the shape. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Each top corner is 2 squares above the line.", {"k": "own", "marks": [["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24]]}],
+    ["Draw a dot 2 squares below the line. Where is the other dot?", {"k": "own", "marks": [["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24], ["dot", 96, 228, "r"], ["arrow", 96, 146, 96, 220, "r"], ["t", 112, 184, "2", "r", 24], ["t", 228, 228, "?", "r", 24]]}],
+    ["Look at the names. The name tells how many corners a shape has.", [{"k": "own", "h": 160}, {"k": "tab", "head": ["Name", "pentagon", "hexagon", "octagon", "rhombus"], "rows": [["Corners", "5", "6", "8", "4"]], "first": true}]],
+    ["So join the dots. Count the corners of the whole shape. Circle its name.", [{"k": "own", "marks": [["dot", 96, 228, "r"], ["t", 228, 228, "?", "r", 24]], "h": 220}, {"k": "cards", "items": ["a) pentagon", "b) hexagon", "c) octagon", "d) rhombus"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which patterns are reflected correctly?",
+  "steps": [
+   "A: top row 1 and 1. Next row 0 and 0. The sides match.",
+   "B: top row 1 and 1. Next row 0 and 2. The sides do not match.",
+   "C: middle row 1 and 1. Bottom row 2 and 2. The sides match.",
+   "So circle A and C. B is slid, not reflected."
+  ],
+  "why": "In a reflection, both sides have the same number of empty squares to the line.",
+  "say": [
+   "Count to the line.",
+   "The 2 sides must match.",
+   "A and C match."
+  ],
+  "answer": "A and C are reflected correctly. B is slid, not reflected.",
+  "pic": {
+   "fp": "ik8fg",
+   "make": [
+    ["Copy the left side of A with tiles. Put a mirror on the line. Compare with card A.", [{"k": "own", "crop": [-2, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 1, "b"], [4, 0, "o"], [3, 1, "o"]], "m": 3}]]}]],
+    ["Now copy the left side of B. The orange tiles show the mirror picture. Compare.", [{"k": "own", "crop": [270, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 1, "b"], [4, 0, "o"], [3, 1, "o"]], "m": 3}]]}]],
+    ["Now copy the left side of C. Compare the mirror picture with card C.", [{"k": "own", "crop": [542, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 1, "b"], [0, 2, "b"], [4, 1, "o"], [5, 2, "o"]], "m": 3}]]}]]
+   ],
+   "see": [
+    ["Look at the 3 patterns. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Look at A. Count the empty squares to the line in the top row. The next row has none.", {"k": "own", "marks": [["t", 102, 30, "1", "r", 22], ["t", 138, 30, "1", "r", 22]], "crop": [-2, -2, 244, 204], "h": 260}],
+    ["Look at B. Check the top row. Then check the next row.", {"k": "own", "marks": [["t", 374, 30, "1", "r", 22], ["t", 410, 30, "1", "r", 22], ["t", 410, 66, "1", "r", 22], ["t", 446, 66, "2", "r", 22]], "crop": [270, -2, 244, 204], "h": 260}],
+    ["Look at C. Check each row in the same way.", {"k": "own", "marks": [["t", 646, 66, "1", "r", 22], ["t", 682, 66, "1", "r", 22], ["t", 646, 102, "1", "r", 22], ["t", 610, 102, "2", "r", 22], ["t", 682, 102, "1", "r", 22], ["t", 718, 102, "2", "r", 22]], "crop": [542, -2, 244, 204], "h": 260}],
+    ["So circle each pattern where the 2 sides match in every row.", [{"k": "own"}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
  }
 }
