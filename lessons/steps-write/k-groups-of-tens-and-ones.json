@@ -177,22 +177,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
-  "goal": "We find: 4 ones and 2 tens = ?",
+  "goal": "We find: 2 tens and 4 ones = ?",
   "steps": [
-   "Find the tens: 2 tens is 20.",
-   "Find the ones: 4 ones.",
+   "Count the rods. Each rod is 10: 10, 20.",
+   "Count on the cubes: 21, 22, 23, 24.",
    "Write the tens digit first, then the ones digit.",
-   "So 4 ones and 2 tens = 24."
+   "So 2 tens and 4 ones = 24."
   ],
-  "why": "2 tens is 20. 4 more ones make 24. The tens digit comes first.",
+  "why": "2 tens is 20. 4 more ones make 24.",
   "say": [
-   "Find the tens first.",
+   "Count the tens first.",
    "2 tens is 20.",
    "Then the ones: 4.",
    "The number is 24."
   ],
-  "answer": "4 ones and 2 tens = 24.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "answer": "2 tens and 4 ones = 24."
  },
  "youdo-1": {
   "goal": "We find: how many tens and ones?",

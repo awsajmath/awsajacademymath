@@ -85,20 +85,18 @@
  "exit-0": {
   "goal": "We find: how many points Ali got.",
   "steps": [
-   "Find the Ali bar. The scale goes up in 10s.",
+   "Find the Ali bar. The scale goes up in 1s.",
    "Look across from the top of the bar to the scale.",
-   "The top is halfway between 40 and 50.",
-   "Halfway is 5 more than 40.",
-   "So 40 + 5 = 45. Ali got 45 points."
+   "The top is level with 6.",
+   "So Ali got 6 points."
   ],
-  "why": "Halfway between 2 numbers is half a step, and half of 10 is 5.",
+  "why": "The top of the bar shows the number on the scale.",
   "say": [
-   "The scale goes up in 10s.",
-   "It is halfway between 40 and 50.",
-   "40 + 5 = 45."
+   "The scale goes up in 1s.",
+   "The Ali bar reaches 6.",
+   "Ali got 6 points."
   ],
-  "answer": "Ali got 45 points.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "Ali got 6 points."
  },
  "exit-1": {
   "goal": "We find: how many more points Saad got than Talal.",

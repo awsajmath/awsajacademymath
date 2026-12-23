@@ -21,22 +21,22 @@
   {
    "id": "G4_Customary_length_and_weight-exit-1",
    "n": 1,
-   "prompt": "Circle the best estimate for the height of a classroom door.",
+   "prompt": "Complete. Use 1 foot = 12 inches and 1 pound = 16 ounces.",
    "kind": "text",
-   "answer_line": "a) 7 inches b) 7 feet c) 7 yards d) 7 miles",
-   "read_aloud": "Say: \"Circle the best estimate for the height of a classroom door.\"",
+   "answer_line": "5 feet = ___ inches\n3 pounds = ___ ounces",
+   "read_aloud": "Say: \"Complete. Use 1 foot = 12 inches and 1 pound = 16 ounces.\"",
    "ccss": "4.MD.A.1",
    "source_lesson": {
     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
     "url": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
     "problem": "Exit 1"
    },
-   "answer": "b) 7 feet",
-   "answer_full": "b) 7 feet",
-   "work": "<p class=\"choices\"><span class=\"ch\">a) 7 inches</span><span class=\"ch\">b) 7 feet</span><span class=\"ch\">c) 7 yards</span><span class=\"ch\">d) 7 miles</span></p>",
+   "answer": "60 · 48",
+   "answer_full": "60 · 48",
+   "work": "<p class=\"frame\">5 feet = <span class=\"box\"></span> inches</p><p class=\"frame\">3 pounds = <span class=\"box\"></span> ounces</p>",
    "teacher": {
-    "introduce": "In this problem all 4 choices say 7. Only the unit changes. We picture each unit.",
-    "ell": "Read each choice aloud once. Hold up a 1-foot ruler. Frame: “A door is about ___.”",
+    "introduce": "In this problem we change feet to inches and pounds to ounces.",
+    "ell": "Read each line aloud once.",
     "tier2": "Allow a ruler to hold up against a door."
    }
   },
