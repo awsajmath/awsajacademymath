@@ -150,5 +150,21 @@
    "QR 13 is left."
   ],
   "answer": "QR 13"
+ },
+ "warm-3": {
+  "goal": "We find: a factor pair of 20.",
+  "steps": [
+   "A factor pair multiplies to make 20.",
+   "4 × 5 = 20. Yes.",
+   "3 × 7 = 21. 2 × 9 = 18. No.",
+   "So circle 4 × 5."
+  ],
+  "why": "4 rows of 5 is exactly 20.",
+  "say": [
+   "4 × 5 = 20.",
+   "3 × 7 = 21.",
+   "2 × 9 = 18."
+  ],
+  "answer": "4 × 5 is a factor pair of 20."
  }
 }

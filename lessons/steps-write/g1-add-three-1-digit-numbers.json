@@ -76,9 +76,9 @@
  "exit-0": {
   "goal": "We find: 8 + 5 + 2 = ?",
   "steps": [
-   "Find 2 numbers that make 10: 8 and 2.",
-   "8 + 2 = 10. Draw them as one full ten.",
-   "Add the 5 to 10.",
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
    "So 10 + 5 = 15. 8 + 5 + 2 = 15."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
@@ -195,9 +195,9 @@
  "wedo-0": {
   "goal": "We find: 7 + 6 + 3.",
   "steps": [
-   "Find 2 numbers that make 10: 7 and 3.",
-   "7 + 3 = 10. Draw them as one full ten.",
-   "Add the 6 to 10.",
+   "7 and 3 make 10. Add them first.",
+   "Start on 7 on the number track. Jump 3 to 10.",
+   "Then jump 6 more from 10.",
    "So 10 + 6 = 16. 7 + 6 + 3 = 16."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 6 to 10.",
@@ -211,14 +211,14 @@
  "youdo-0": {
   "goal": "We find: 2 + 5 + 8.",
   "steps": [
-   "Find 2 numbers that make 10: 2 and 8.",
-   "2 + 8 = 10. Draw them as one full ten.",
-   "Add the 5 to 10.",
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
    "So 10 + 5 = 15. 2 + 5 + 8 = 15."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
   "say": [
-   "2 and 8 make 10.",
+   "8 and 2 make 10.",
    "Then add 5.",
    "10 + 5 = 15."
   ],
@@ -227,9 +227,9 @@
  "youdo-1": {
   "goal": "We find: 9 + 2 + 1.",
   "steps": [
-   "Find 2 numbers that make 10: 9 and 1.",
-   "9 + 1 = 10. Draw them as one full ten.",
-   "Add the 2 to 10.",
+   "9 and 1 make 10. Add them first.",
+   "Start on 9 on the number track. Jump 1 to 10.",
+   "Then jump 2 more from 10.",
    "So 10 + 2 = 12. 9 + 2 + 1 = 12."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 2 to 10.",
@@ -243,9 +243,9 @@
  "youdo-2": {
   "goal": "We find: 6 + 4 + 7.",
   "steps": [
-   "Find 2 numbers that make 10: 6 and 4.",
-   "6 + 4 = 10. Draw them as one full ten.",
-   "Add the 7 to 10.",
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10. 6 + 4 = 10.",
+   "Then jump 7 more from 10.",
    "So 10 + 7 = 17. 6 + 4 + 7 = 17."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
@@ -259,10 +259,10 @@
  "youdo-3": {
   "goal": "We find: 9 + 2 + 3.",
   "steps": [
-   "Add 9 + 2 first. Start at 9 on the number track.",
-   "Make 2 jumps of 1: 10, 11. That is 11.",
-   "Start at 11. Count on 3 more. Say each number.",
-   "So 12, 13, 14. 9 + 2 + 3 = 14."
+   "No 2 numbers make 10. Start on 9 on the number track.",
+   "Make 2 jumps of 1. 9 + 2 = 11.",
+   "Start on 11. Make 3 jumps of 1. Say each number.",
+   "So 11 + 3 = 14. 9 + 2 + 3 = 14."
   ],
   "why": "No 2 numbers make 10. We add 2 numbers first, then count on the last one.",
   "say": [
@@ -271,5 +271,54 @@
    "Then count on 3."
   ],
   "answer": "9 + 2 + 3 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: 1 + 5 + 9 and 9 + 1 + 5.",
+  "steps": [
+   "5 + 9 + 1 = 15.",
+   "1 + 5 + 9 has the same 3 numbers. The total is the same.",
+   "Check: 9 + 1 = 10, and 10 + 5 = 15.",
+   "So 1 + 5 + 9 = 15 and 9 + 1 + 5 = 15."
+  ],
+  "why": "A new order does not add or take away any.",
+  "say": [
+   "Same numbers, new order.",
+   "The total stays the same.",
+   "9 + 1 = 10. 10 + 5 = 15."
+  ],
+  "answer": "Both totals are 15."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 4 + 3 + 6 = 6 + 3 + 4 true or false?",
+  "steps": [
+   "Left side: 4 + 6 = 10, and 10 + 3 = 13.",
+   "Right side: 6 + 4 = 10, and 10 + 3 = 13.",
+   "13 and 13 are the same.",
+   "So circle True."
+  ],
+  "why": "The same numbers in a new order have the same total.",
+  "say": [
+   "Same numbers, new order.",
+   "Both sides are 13.",
+   "It is True."
+  ],
+  "answer": "True. Both sides are 13."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "5 + 5 = 10, and 10 + 8 = 18.",
+   "8 + 10 = 18. Both sides are 18. True.",
+   "3 + 7 = 10, and 10 + 4 = 14.",
+   "14 is not 15. False.",
+   "So 5 + 8 + 5 = 8 + 10 is true. 3 + 7 + 4 = 15 is false."
+  ],
+  "why": "The = sign means both sides are the same amount.",
+  "say": [
+   "Make 10 first.",
+   "18 and 18: True.",
+   "14 is not 15: False."
+  ],
+  "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14."
  }
 }

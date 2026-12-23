@@ -4,33 +4,70 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_flats",
+  "base10_rods",
   "cubes",
-  "straws",
   "number_line",
   "coins_notes",
-  "counters",
-  "base10_rods",
   "base10_units",
   "ten_frames",
   "clock"
  ],
  "materials": [
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 3 flats and 7 cubes. No rods.",
+   "example": "Put 9 and 6 counters in 2 ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 14)",
+    "You Do (slide 23)",
+    "You Do (slide 25)",
+    "You Do (slide 26)",
+    "You Do (slide 30)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "9 flats per student (99 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 9,
+   "class_total": 99,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 900 with 9 flats.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
     "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 27)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Add 1 rod: 10 rods.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4",
     "We Do (slide 13)",
     "You Do (slide 27)"
    ]
@@ -45,28 +82,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make towers of 5 cubes: 4 towers.",
+   "example": "Make 4 towers of 5 cubes.",
    "sources": [
     "Check 5",
     "I Do (slide 9)"
-   ]
-  },
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "50 straws per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Use 50 dh coins (or bags of 50 straws). Put out 7.",
-   "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "Exit 1"
    ]
   },
   {
@@ -79,8 +98,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A number line marked in 50s to 1,000 and play 50 dh coins on the tables.",
+   "example": "Put a counter on 200 on your desk number line, 200 to 700.",
    "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 25)",
+    "You Do (slide 26)",
+    "You Do (slide 30)",
     "Support line (Student sheet note)"
    ]
   },
@@ -94,48 +117,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use 50 dh coins (or bags of 50 straws). Put out 7.",
+   "example": "Use 50 dh coins. Put out 7.",
    "sources": [
-    "Check 6",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "... 11 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 9 and 6 counters in 2 ten frames.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 10 rods for 1 flat: 305.",
-   "sources": [
-    "Warm-up 3",
-    "Warm-up 4"
+    "... 12 more"
    ]
   },
   {
@@ -148,7 +140,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 3 flats and 7 cubes. No rods.",
+   "example": "Build 295: 2 flats, 9 rods and 5 cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
@@ -179,7 +171,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 4:00. Move the long hand half way round to 6.",
+   "example": "Set a clock to 4:00.",
    "sources": [
     "Warm-up 2"
    ]

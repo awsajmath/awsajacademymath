@@ -263,13 +263,14 @@
         "3,300,000",
         "5,031,284"
        ],
-       "answer": "2,437,105 and 5,031,284",
+       "answer": "2,437,105; 8,130,562; 5,031,284",
        "accept": [
-        "2,437,105 and 5,031,284",
-        "2437105 and 5031284"
+        "2,437,105",
+        "8,130,562",
+        "5,031,284"
        ],
-       "paper_answer": "2,437,105 and 5,031,284",
-       "answer_full": "2,437,105 and 5,031,284",
+       "paper_answer": "2,437,105, 8,130,562 and 5,031,284",
+       "answer_full": "2,437,105, 8,130,562 and 5,031,284",
        "points": 1,
        "help": "Circle all the numbers with a 3 worth 30,000. Is it 2,437,105, 8,130,562, 3,300,000 or 5,031,284?",
        "read_aloud": "Circle all the numbers with a 3 worth 30,000. Is it 2,437,105, 8,130,562, 3,300,000 or 5,031,284?",
@@ -294,7 +295,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g5-w01-5",
@@ -314,10 +316,10 @@
         "50,000",
         "550,000"
        ],
-       "answer": "550,000 and 1,500,000",
+       "answer": "1,500,000; 550,000",
        "accept": [
-        "550,000 and 1,500,000",
-        "550000 and 1500000"
+        "1,500,000",
+        "550,000"
        ],
        "paper_answer": "550,000 and 1,500,000",
        "answer_full": "550,000 and 1,500,000",
@@ -345,7 +347,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g5-w01-6",
@@ -674,10 +677,10 @@
         "999,999",
         "3,000,000"
        ],
-       "answer": "2,600,001 and 3,000,000",
+       "answer": "2,600,001; 3,000,000",
        "accept": [
-        "2,600,001 and 3,000,000",
-        "2600001 and 3000000"
+        "2,600,001",
+        "3,000,000"
        ],
        "paper_answer": "2,600,001 and 3,000,000",
        "answer_full": "2,600,001 and 3,000,000",
@@ -708,7 +711,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g5-w02-6",
@@ -728,10 +732,10 @@
         "999,999",
         "3,000,000"
        ],
-       "answer": "2,700,001 and 3,000,000",
+       "answer": "2,700,001; 3,000,000",
        "accept": [
-        "2,700,001 and 3,000,000",
-        "2700001 and 3000000"
+        "2,700,001",
+        "3,000,000"
        ],
        "paper_answer": "2,700,001 and 3,000,000",
        "answer_full": "2,700,001 and 3,000,000",
@@ -762,7 +766,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g5-w02-7",

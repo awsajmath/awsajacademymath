@@ -47,33 +47,34 @@
  "ido-0": {
   "goal": "We find: 25 + 7 = ?",
   "steps": [
-   "25 is 2 tens and 5 ones.",
-   "25 needs 5 to make 30. 7 is 5 and 2.",
-   "25 + 5 = 30.",
-   "30 + 2 = 32.",
-   "So 25 + 5 = 30 and 25 + 7 = 32."
+   "25 needs 5 to make the next ten.",
+   "7 is 5 and 2.",
+   "Start at 25. Jump 5 to the next ten.",
+   "Jump 2 more.",
+   "So 25 + 5 = 30, 30 + 2 = 32 and 25 + 7 = 32."
   ],
-  "why": "The 5 ones and 5 new ones make a new ten, so 25 becomes 30. 2 more make 32.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "25 needs 5 to make 30.",
    "7 is 5 and 2.",
-   "30 + 2 = 32."
+   "25 + 7 = 32."
   ],
   "answer": "25 + 5 = 30. 30 + 2 = 32. 25 + 7 = 32."
  },
  "wedo-0": {
   "goal": "We find: 36 + 8 = ?",
   "steps": [
-   "36 needs 4 to make 40. 8 is 4 and 4.",
-   "36 + 4 = 40.",
-   "40 + 4 = 44.",
-   "So 36 + 4 = 40 and 36 + 8 = 44."
+   "36 needs 4 to make the next ten.",
+   "8 is 4 and 4.",
+   "Start at 36. Jump 4 to the next ten.",
+   "Jump 4 more.",
+   "So 36 + 4 = 40 and 40 + 4 = 44. 36 + 8 = 44."
   ],
-  "why": "6 + 4 = 10 makes a new ten, so 36 + 4 = 40. 4 more make 44.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "36 needs 4 to make 40.",
    "8 is 4 and 4.",
-   "40 + 4 = 44."
+   "36 + 8 = 44."
   ],
   "answer": "36 + 4 = 40. 40 + 4 = 44. 36 + 8 = 44."
  },
@@ -178,36 +179,38 @@
   "answer": "+5 to 650, +2 to 652. 645 + 7 = 652."
  },
  "youdo-0": {
-  "goal": "We find: 47 + 6.",
+  "goal": "We find: 47 + 6 = ?",
   "steps": [
-   "Start at 47. 6 is 3 and 3.",
-   "Jump 3 to 50: 47 + 3 = 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first, then added the rest.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
-  "answer": "47 + 3 = 50; 50 + 3 = 53. So 47 + 6 = 53."
+  "answer": "47 + 3 = 50. 50 + 3 = 53. 47 + 6 = 53."
  },
  "youdo-1": {
-  "goal": "We find: 58 + 2 = ? and 60 + 3.",
+  "goal": "We find: 58 + 5 = ?",
   "steps": [
-   "58 needs 2 to fill the ten. 5 is 2 and 3.",
-   "58 + 2: start at 58. Jump 2 to the next ten: 60.",
-   "60 + 3: jump 3 more: 63.",
-   "So 58 + 2 = 60 and 60 + 3 = 63."
-  ],
-  "why": "We filled the ten first, then added the 3 that were left.",
-  "say": [
-   "58 needs 2 to fill the ten.",
+   "58 needs 2 to make the next ten.",
    "5 is 2 and 3.",
-   "60 + 3 = 63."
+   "Start at 58. Jump 2 to the next ten.",
+   "Jump 3 more.",
+   "So 58 + 2 = 60 and 60 + 3 = 63. 58 + 5 = 63."
   ],
-  "answer": "58 + 2 = 60. 60 + 3 = 63. So 58 + 5 = 63."
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "58 needs 2 to make 60.",
+   "5 is 2 and 3.",
+   "58 + 5 = 63."
+  ],
+  "answer": "58 + 2 = 60. 60 + 3 = 63. 58 + 5 = 63."
  },
  "youdo-6": {
   "goal": "We find: 57 dh + 6 dh + 5 dh = ?",
@@ -224,5 +227,127 @@
    "Amna has 68 dh."
   ],
   "answer": "63 dh; 68 dh"
+ },
+ "warm-1": {
+  "goal": "We find: 43 + 5 = ?",
+  "steps": [
+   "Start at 43. Count on 5.",
+   "43, 44, 45, 46, 47, 48.",
+   "So 43 + 5 = 48."
+  ],
+  "why": "48 is 5 more than 43.",
+  "say": [
+   "Start at 43.",
+   "43 + 5 = 48."
+  ],
+  "answer": "43 + 5 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 27 + ? = 30",
+  "steps": [
+   "Start at 27. Count up to 30.",
+   "27, 28, 29, 30. That is 3 jumps.",
+   "So 27 + 3 = 30."
+  ],
+  "why": "27 and 3 are the 2 parts of 30.",
+  "say": [
+   "The missing number is 3.",
+   "27 + 3 = 30."
+  ],
+  "answer": "27 + 3 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 40 + 6 = ?",
+  "steps": [
+   "40 is 4 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 6 = 46."
+  ],
+  "why": "40 fills the tens. 6 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 6 = 46."
+  ],
+  "answer": "40 + 6 = 46."
+ },
+ "exit-1": {
+  "goal": "We decide: True or False for each sum.",
+  "steps": [
+   "367 + 3 = 370. 370 + 2 = 372. That is True.",
+   "254 + 6 = 260. It is not 250. That is False.",
+   "So circle True, then False."
+  ],
+  "why": "When we add, the number gets bigger. 250 is less than 254.",
+  "say": [
+   "367 + 5 = 372. True.",
+   "254 + 6 = 260.",
+   "Not 250. False."
+  ],
+  "answer": "True. Then False, because 254 + 6 = 260."
+ },
+ "wedo-2": {
+  "goal": "We decide: does only the ones digit change in 385 + 7?",
+  "steps": [
+   "385 + 5 = 390.",
+   "390 + 2 = 392.",
+   "The tens digit was 8. Now it is 9.",
+   "So No. 385 + 7 = 392. The tens digit changes too."
+  ],
+  "why": "5 ones and 7 ones make a new ten.",
+  "say": [
+   "385 + 5 = 390.",
+   "390 + 2 = 392.",
+   "The tens digit changes too."
+  ],
+  "answer": "No. 385 + 7 = 392. The tens digit changes too."
+ },
+ "youdo-4": {
+  "goal": "We find: 378 + 5. Circle the answer.",
+  "steps": [
+   "5 is 2 and 3.",
+   "378 + 2 = 380.",
+   "380 + 3 = 383.",
+   "So circle b) 383."
+  ],
+  "why": "We jump to the next ten first, then add what is left.",
+  "say": [
+   "378 + 2 = 380.",
+   "380 + 3 = 383.",
+   "Circle 383."
+  ],
+  "answer": "378 + 5 = 383. Circle b)."
+ },
+ "youdo-5": {
+  "goal": "We decide: which ones cross a 10?",
+  "steps": [
+   "a) 5 + 7 = 12. 10 or more: it crosses.",
+   "b) 2 + 3 = 5. Less than 10: it does not cross.",
+   "c) 8 + 6 = 14. It crosses.",
+   "d) 4 + 9 = 13. It crosses.",
+   "So circle a), c) and d)."
+  ],
+  "why": "The ones make a new ten when they add to 10 or more.",
+  "say": [
+   "Add the ones.",
+   "10 or more: it crosses.",
+   "Circle a), c) and d)."
+  ],
+  "answer": "a), c) and d) cross a 10. 62 + 3 does not."
+ },
+ "youdo-7": {
+  "goal": "We find: 845 + 9, and why Luay is wrong.",
+  "steps": [
+   "845 + 5 = 850.",
+   "850 + 4 = 854.",
+   "The tens changed from 4 to 5. The hundreds stay 8.",
+   "So 845 + 9 = 854. Luay changed the hundreds, but they stay 8."
+  ],
+  "why": "9 more ones can make a new ten, but not a new hundred here.",
+  "say": [
+   "845 + 5 = 850.",
+   "850 + 4 = 854.",
+   "The hundreds stay 8."
+  ],
+  "answer": "850 and 854. 845 + 9 = 854, because the hundreds do not change."
  }
 }

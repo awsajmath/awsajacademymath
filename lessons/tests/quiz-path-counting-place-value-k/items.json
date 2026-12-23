@@ -71,14 +71,16 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "1 space is empty. How many counters?",
-       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "prompt": "2 spaces are empty. How many counters?",
+       "form_prompt": "2 spaces are empty in the ten frame. How many counters? There are ___ counters.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
-        "8"
+        "8",
+        "eight",
+        "8 counters"
        ],
        "paper_answer": "8",
        "answer_full": "8",
@@ -1282,9 +1284,10 @@
         "8",
         "2"
        ],
-       "answer": "7 and 2",
+       "answer": "7; 2",
        "accept": [
-        "7 and 2"
+        "7",
+        "2"
        ],
        "paper_answer": "7 and 2",
        "answer_full": "7 and 2",
@@ -1312,7 +1315,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-k-w04-4",
@@ -1324,13 +1328,15 @@
         "K.CC.A.2"
        ],
        "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13, 14",
+       "answer": "13; 14; 18; 17; 16",
        "accept": [
-        "13, 14"
+        "13; 14; 18; 17; 16",
+        "13, 14, 18, 17, 16",
+        "13, 14; 18, 17, 16"
        ],
        "paper_answer": "13, 14",
        "answer_full": "13, 14. 18, 17, 16.",
@@ -1741,48 +1747,49 @@
        "ccss": [
         "K.CC.C.7"
        ],
-       "prompt": "Circle the greater number. Use the number line.",
-       "form_prompt": "Circle the greater number. Use the number line.",
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "12",
-        "19"
+        "9",
+        "7",
+        "8",
+        "2"
        ],
-       "answer": "19",
+       "answer": "7; 2",
        "accept": [
-        "19"
+        "7",
+        "2"
        ],
-       "paper_answer": "19",
-       "answer_full": "19",
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
        "points": 1,
-       "help": "Circle the greater number. Use the number line. Is it 12 or 19?",
-       "read_aloud": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "help": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
+       "read_aloud": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
        "model_boxes": false,
-       "answer_line": "12 19",
+       "answer_line": "9 7 8 2",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w05.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "slug": "k-compare-numbers-to-20",
-        "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "line20"
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "slug": "k-compare-numbers",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-k-w05-6",
@@ -1790,40 +1797,45 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "prompt": "Circle the words that fit.",
-       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Order from greatest to smallest.",
+       "form_prompt": "Order from greatest to smallest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5; 4; 0",
        "accept": [
-        "1"
+        "5; 4; 0",
+        "5, 4, 0"
        ],
-       "paper_answer": "12 is less than 15",
-       "answer_full": "12 is less than 15.",
+       "paper_answer": "5, 4, 0",
+       "answer_full": "5, 4, 0",
        "points": 1,
-       "help": "Circle the words that fit.",
-       "read_aloud": "Circle the words that fit.",
+       "help": "Order from greatest to smallest. What numbers are missing in the number sentence?",
+       "read_aloud": "Order from greatest to smallest. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "12 is greater than less than 15.",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "slug": "k-compare-numbers-to-20",
-        "week": "Week 5",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "slug": "k-order-objects-and-numbers",
+        "week": "",
+        "problem": "You Do 7",
+        "helper": "sized"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1914,25 +1926,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "prompt": "Write the numbers in order. Start with the smallest.",
-       "form_prompt": "Write the numbers in order. Start with the smallest. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the words.",
+       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 12; 15",
+       "answer": "1",
        "accept": [
-        "8; 12; 15",
-        "8, 12, 15"
+        "1"
        ],
-       "paper_answer": "8, 12, 15",
-       "answer_full": "8, 12, 15",
+       "paper_answer": "1 is less than 3",
+       "answer_full": "1 is less than 3.",
        "points": 1,
-       "help": "Write the numbers in order. Start with the smallest.",
-       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "help": "Circle the words.",
+       "read_aloud": "Circle the words.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1941,17 +1953,19 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "slug": "k-order-numbers-to-20",
-        "week": "Week 6",
-        "problem": "You Do 1",
-        "helper": "cards"
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "slug": "k-less-than-greater-than-equal-to",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "towers_sym"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "4": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1965,46 +1979,49 @@
        "ccss": [
         "K.CC.C.7"
        ],
-       "prompt": "Write the numbers in order. Start with the smallest.",
-       "form_prompt": "Write the numbers in order. Start with the smallest. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "9; 13; 20",
-       "accept": [
-        "9; 13; 20",
-        "9, 13, 20"
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "7",
+        "8",
+        "2"
        ],
-       "paper_answer": "9, 13, 20",
-       "answer_full": "9, 13, 20",
+       "answer": "7; 2",
+       "accept": [
+        "7",
+        "2"
+       ],
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
        "points": 1,
-       "help": "Write the numbers in order. Start with the smallest.",
-       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "help": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
+       "read_aloud": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "9 7 8 2",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "slug": "k-order-numbers-to-20",
-        "week": "Week 6",
-        "problem": "You Do 2",
-        "helper": "cards"
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "slug": "k-compare-numbers",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-k-w06-3",
@@ -2112,23 +2129,22 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Complete the sentences.",
-       "form_prompt": "Complete the sentences. (a) ___ ones (b) ___ tens Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "How many straws?",
+       "form_prompt": "How many straws? ___ straws",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 2",
+       "answer": "30",
        "accept": [
-        "20; 2",
-        "20, 2"
+        "30"
        ],
-       "paper_answer": "2 tens",
-       "answer_full": "20 ones · 2 tens",
+       "paper_answer": "30 straws",
+       "answer_full": "30 straws",
        "points": 1,
-       "help": "Complete the sentences. How many ones? How many tens?",
-       "read_aloud": "Complete the sentences. How many ones? How many tens?",
+       "help": "How many straws?",
+       "read_aloud": "How many straws?",
        "model_boxes": false,
-       "answer_line": "___ ones ___ tens",
+       "answer_line": "___ straws",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2142,11 +2158,11 @@
         "url": "/lessons/k-20-30-40-and-50/",
         "slug": "k-20-30-40-and-50",
         "week": "Week 6",
-        "problem": "You Do 5",
-        "helper": "tfn"
+        "problem": "You Do 4",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2159,25 +2175,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.A.1",
+        "K.CC.A.2"
        ],
-       "prompt": "How many tens? What number?",
-       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the frogs. Write how many.",
+       "form_prompt": "Count the frogs. Write how many. There are ___ frogs.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 50",
+       "answer": "11",
        "accept": [
-        "5; 50",
-        "5, 50"
+        "11"
        ],
-       "paper_answer": "There are 5 tens in 50",
-       "answer_full": "There are 5 tens in 50.",
+       "paper_answer": "11",
+       "answer_full": "11",
        "points": 1,
-       "help": "How many tens? What number?",
-       "read_aloud": "How many tens? What number?",
+       "help": "Count the frogs. Write how many. How many frogs?",
+       "read_aloud": "Count the frogs. Write how many. How many frogs?",
        "model_boxes": false,
-       "answer_line": "___ tens = ___",
+       "answer_line": "There are ___ frogs.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2186,16 +2202,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_20_30_40_and_50",
-        "title": "20, 30, 40 and 50",
-        "url": "/lessons/k-20-30-40-and-50/",
-        "slug": "k-20-30-40-and-50",
-        "week": "Week 6",
-        "problem": "You Do 3",
-        "helper": "rods"
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "slug": "k-count-within-20",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "scat_pics"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3062,13 +3078,16 @@
         "K.NBT.A.1"
        ],
        "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "8",
        "accept": [
-        "first"
+        "8",
+        "eight",
+        "8 counters",
+        "8 ones"
        ],
        "paper_answer": "10 counters in the first frame and 8 in the second frame",
        "answer_full": "10 counters in the first frame and 8 in the second frame",
@@ -3207,28 +3226,22 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Circle groups of ten. Circle the number.",
-       "form_prompt": "Circle groups of ten. Circle the number.",
+       "prompt": "Draw counters to fill the ten frame.",
+       "form_prompt": "Draw counters to fill the ten frame. 8 and ___ make 10.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 207",
-        "b) 27",
-        "c) 72"
-       ],
-       "answer": "b) 27",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "b) 27",
-        "b",
-        "27"
+        "2"
        ],
-       "paper_answer": "b) 27",
-       "answer_full": "b) 27",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
-       "read_aloud": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "help": "Draw counters to fill the ten frame.",
+       "read_aloud": "Draw counters to fill the ten frame.",
        "model_boxes": false,
-       "answer_line": "a) 207 b) 27 c) 72",
+       "answer_line": "8 and ___ make 10.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3237,17 +3250,20 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "Week 9",
-        "problem": "You Do 6",
-        "helper": "rows10"
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "slug": "k-understand-10",
+        "week": "Week 8",
+        "problem": "You Do 7",
+        "helper": "tf1"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "8",
+        "3": "2"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3261,22 +3277,23 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Each rod is 10 cubes. Count the cubes.",
-       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "35",
+       "answer": "1; 3",
        "accept": [
-        "35"
+        "1; 3",
+        "1, 3"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "1 ten 3 ones",
+       "answer_full": "1 ten 3 ones",
        "points": 1,
-       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "help": "How many tens? How many ones?",
+       "read_aloud": "How many tens? How many ones?",
        "model_boxes": false,
-       "answer_line": "___ in all",
+       "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3285,16 +3302,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "Week 9",
-        "problem": "You Do 7",
-        "helper": "rods"
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "slug": "k-understand-11-12-and-13",
+        "week": "Week 8",
+        "problem": "You Do 5",
+        "helper": "rod_cubes"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

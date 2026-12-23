@@ -47,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 15 cubes in 3 equal rows of 5.",
+   "example": "Build 15 cubes in 3 equal rows.",
    "sources": [
     "We Do (slide 10)",
     "You Do (slide 15)",
@@ -57,14 +57,14 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put Saad's 12 counters on plates: 4 plates of 3.",
+   "example": "Deal 9 counters onto 3 plates.",
    "sources": [
     "Check 6",
     "Check 7",

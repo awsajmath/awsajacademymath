@@ -4,16 +4,33 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "shapes_3d",
   "stickers",
-  "counters",
   "base10_rods",
   "base10_units",
   "ten_frames",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 8 and 5 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "You Do (slide 26)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -47,7 +64,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Hold a box (a cuboid).",
+   "example": "Hold a box. It is a cuboid.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -77,22 +94,6 @@
     "We Do (slide 12)",
     "You Do (slide 21)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 8 and 5 counters on two ten frames.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2"
    ]
   },
   {

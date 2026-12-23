@@ -8,6 +8,7 @@
   "cubes",
   "number_track",
   "hundred_chart",
+  "coins_notes",
   "base10_rods",
   "ten_frames"
  ],
@@ -22,24 +23,22 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 counters on a ten frame.",
+   "example": "Hands, ten frames, a hundred square, number tracks, counters.",
    "sources": [
-    "Check 7",
-    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 5 cube sticks of 5 (or 5 hands).",
+   "example": "Make 7 cube sticks of 5.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
@@ -49,7 +48,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 12 more"
+    "... 11 more"
    ]
   },
   {
@@ -83,6 +82,21 @@
    ]
   },
   {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 paper 5 dh coins in a row: 50.",
+   "sources": [
+    "You Do (slide 20)"
+   ]
+  },
+  {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
    "amount": "5 rods per student (55 for the class with the teacher set)",
@@ -108,7 +122,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 10 counters on a ten frame.",
+   "example": "Fill a ten frame like the slide.",
    "sources": [
     "Check 7",
     "Support line (Student sheet note)"

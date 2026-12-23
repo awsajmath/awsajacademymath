@@ -4,6 +4,9 @@ before and after the row, "items": [{"old": set-up, "new": set-up or null (taken
 One set-up of a row is changed at a time, so another list may change the row's other set-ups. A row is found by its text
 before and after it, and a set-up that is not there any more is left alone: running it twice changes nothing.
 
+Second list, best_back_smd.json = {slug: [{"q", "pre", "post", "add": [set-up, ...]}]}: tools put back or added after they
+were made to work the problem. They go at the end of the row, never more than 3 tools and never the same tool twice.
+
     python3 best_fixes_smd.py [slug ...]        # patch the built lessons/<slug>/index.html in place (no re-render)
     python3 best_fixes_smd.py --check [slug]    # count what would change
 
@@ -13,14 +16,20 @@ KIT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(KIT, '..'))
 sys.path.insert(0, KIT)
 from best_topup import GB_RAW, GB_ESC, _div
-_FIX = None
+_FIX = {}
 
 
-def fixes():
-    global _FIX
-    if _FIX is None:
-        with open(os.path.join(KIT, 'best_fixes_smd.json'), encoding='utf-8') as f: _FIX = json.load(f)
-    return _FIX
+def fixes(name='best_fixes_smd.json'):
+    if name not in _FIX:
+        p = os.path.join(KIT, name)
+        _FIX[name] = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
+    return _FIX[name]
+
+
+BACK = 'best_back_smd.json'
+
+
+def slugs(): return sorted(set(fixes()) | set(fixes(BACK)))
 
 
 def _forms(s, esc):
@@ -31,7 +40,14 @@ def _forms(s, esc):
 
 
 def _sub(text, slug, esc):
-    F = [dict(f, _pre=_forms(f['pre'], esc), _post=_forms(f['post'], esc)) for f in fixes().get(slug) or []]
+    """The corrected set-ups first, then the tools put back."""
+    text, a, miss = _pass(text, fixes().get(slug) or [], esc)
+    text, b, miss2 = _pass(text, fixes(BACK).get(slug) or [], esc)
+    return text, a + b, miss + miss2
+
+
+def _pass(text, F, esc):
+    F = [dict(f, _pre=_forms(f['pre'], esc), _post=_forms(f['post'], esc)) for f in F]
     n, hit = [0], set()
     def rep(m):
         try: cur = json.loads(H.unescape(json.loads('"' + m.group(1) + '"') if esc else m.group(1)))
@@ -40,7 +56,9 @@ def _sub(text, slug, esc):
         for i, f in enumerate(F):
             if not any(s.endswith(p, 0, m.start()) for p in f['_pre']) or not any(s.startswith(p, m.end()) for p in f['_post']): continue
             new, k = list(cur), 0
-            for it in f['items']:
+            for c in f.get('add') or []:
+                if len(new) < 3 and not any(x.get('k') == c['k'] for x in new): new.append(c); k += 1
+            for it in f.get('items') or []:
                 if it['old'] in new:
                     j = new.index(it['old']); k += 1
                     if it['new']: new[j] = it['new']
@@ -60,26 +78,46 @@ def apply_text(text, slug):
 
 def apply_lesson(L, slug):
     """Every string in the lesson dict, before it is rendered."""
-    if slug not in fixes(): return 0
-    n = [0]
-    def walk(o):
+    if slug not in fixes() and slug not in fixes(BACK): return 0
+    n, seen = [0], set()
+    def walk(o, fn):
         if isinstance(o, str):
             if 'gbest' not in o: return o
-            t, k, _ = _sub(o, slug, False); n[0] += k
+            t = fn(o)
             return type(o)(t) if type(o) is not str else t
         if isinstance(o, list):
-            for i, v in enumerate(o): o[i] = walk(v)
+            for i, v in enumerate(o): o[i] = walk(v, fn)
         elif isinstance(o, dict):
-            for k2, v in o.items(): o[k2] = walk(v)
+            for k2, v in o.items(): o[k2] = walk(v, fn)
         return o
-    walk(L)
+    def full(o):
+        t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK)) for f in F.get(slug) or [] if f['q'] not in m)
+        return t
+    walk(L, full)
+    # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson
+    # source: such a row is found by the 60 characters on each side, when only 1 row of the lesson has them
+    for name in ('best_fixes_smd.json', BACK):
+        for f in fixes(name).get(slug) or []:
+            if f['q'] in seen: continue
+            near = dict(f, pre=f['pre'][-60:], post=f['post'][:60]); hits = [0]
+            if len(near['pre']) + len(near['post']) < 60: continue
+            def count(o):
+                hits[0] += sum(o.endswith(near['pre'], 0, m.start()) and o.startswith(near['post'], m.end()) for m in GB_RAW.finditer(o))
+                return o
+            walk(L, count)
+            if hits[0] != 1: continue
+            def patch(o):
+                t, k, _ = _pass(o, [near], False); n[0] += k
+                return t
+            walk(L, patch)
     return n[0]
 
 
 if __name__ == '__main__':
     check = '--check' in sys.argv; want = [a for a in sys.argv[1:] if not a.startswith('-')]
     tot = 0; miss = []
-    for slug in want or sorted(fixes()):
+    for slug in want or slugs():
         p = os.path.join(SITE, slug, 'index.html')
         if not os.path.isfile(p): miss.append(slug); continue
         t = open(p, encoding='utf-8').read()

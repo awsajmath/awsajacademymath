@@ -954,6 +954,7 @@ def run_folder(Q, weeks, check_only, fc, report):
             for k, x in old.items(): forms.setdefault(k, x)
             d['versions'][Q['tr']]['forms'] = dict(sorted(forms.items()))
             json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        import fix_test_keys as TK; TK.fix_built(os.path.join(OUT, Q['folder']))     # corrections found when every question was solved fresh (22 Dec)
     return res
 
 

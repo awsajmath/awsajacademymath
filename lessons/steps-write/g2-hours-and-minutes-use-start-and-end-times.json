@@ -217,20 +217,20 @@
   "answer": "From 7:40 to 8:15 is 35 minutes."
  },
  "youdo-6": {
-  "goal": "We find: each film’s duration, and the longer film.",
+  "goal": "We find: how long each film is, and the longer film.",
   "steps": [
-   "Film A: 5:15 to 6:00 is 45 minutes. 6:00 to 6:50 is 50.",
-   "45 + 50 = 95 minutes: 1 hour and 35 minutes.",
-   "Film B: 4:55 to 5:00 is 5. 5:00 to 6:00 is 1 hour.",
-   "6:00 to 6:40 is 40. 5 + 40 = 45: 1 hour and 45 minutes.",
-   "1 hour 45 is longer than 1 hour 35.",
-   "So A is 1 hour 35, B is 1 hour 45. Circle film B."
+   "Film A: 5:15 to 6:15 is 1 hour.",
+   "6:15 to 6:50 is 35 minutes. Film A is 1 hour and 35 minutes.",
+   "Film B: 4:55 to 5:55 is 1 hour.",
+   "5:55 to 6:40 is 45 minutes. Film B is 1 hour and 45 minutes.",
+   "Both have 1 hour. 45 minutes is more than 35 minutes.",
+   "So circle film B. It is 10 minutes longer."
   ],
-  "why": "Both are over 1 hour, and 45 minutes is more than 35 minutes.",
+  "why": "The hours are the same, and film B has more minutes.",
   "say": [
-   "Find each duration first.",
    "A: 1 hour 35 minutes.",
-   "B: 1 hour 45. B is longer."
+   "B: 1 hour 45 minutes.",
+   "Film B is longer."
   ],
   "answer": "Film A is 1 hour and 35 minutes. Film B is 1 hour and 45 minutes. Film B is longer."
  },
@@ -383,5 +383,20 @@
    "92 − 47 = 45."
   ],
   "answer": "92 − 47 = 45."
+ },
+ "warm-1": {
+  "goal": "We decide: is lunch at 12:30 a.m. or p.m.?",
+  "steps": [
+   "Midday is 12:00.",
+   "12:30 is 30 minutes after midday.",
+   "After midday we say p.m.",
+   "So lunch is at 12:30 p.m."
+  ],
+  "why": "a.m. is before midday. p.m. is after midday.",
+  "say": [
+   "12:30 is after midday.",
+   "After midday is p.m."
+  ],
+  "answer": "Lunch is at 12:30 p.m."
  }
 }

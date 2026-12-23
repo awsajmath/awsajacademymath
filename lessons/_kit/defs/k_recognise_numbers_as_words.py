@@ -31,7 +31,7 @@ L = dict(
     wrm="WRM Year 1 · Autumn Block 1 · Step 5",
     prereq=[
         dict(q=wq("Count the counters. Write the number.", TEN(6, cell=44), "{B}"), a="6", slide="Count the counters. Write the number."),
-        dict(q=wq("Circle 9.", None) + choices([6, 9, 3]), a="9", slide="Circle the number 9."),
+        dict(q=wq("Circle 9.", None) + choices([6, 9, 3]), a="9", slide="Circle the number 9: 6, 9, 3."),
         dict(q=wq("Count the apples. Write the number.", nc(group("apple", 4, s=46, per=4)), "{B}"), a="4", slide="How many apples?"),
     ],
     intro=dict(

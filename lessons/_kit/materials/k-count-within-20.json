@@ -6,9 +6,9 @@
  "manipulatives": [
   "counters",
   "ten_frames",
+  "number_track",
   "digit_cards",
-  "cubes",
-  "number_track"
+  "cubes"
  ],
  "materials": [
   {
@@ -21,17 +21,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill a ten frame with 10 counters.",
+   "example": "Fill 1 ten frame with 10 counters.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
     "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 9)",
     "You Do (slide 12)",
-    "You Do (slide 13)",
-    "... 7 more"
+    "... 9 more"
    ]
   },
   {
@@ -58,6 +58,23 @@
    ]
   },
   {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 9 on a number track.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "digit_cards",
    "item": "Digit or number cards",
    "amount": "1 set per student (11 for the class with the teacher set)",
@@ -67,8 +84,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 18 to 14 in a row; turn over 16 and 15.",
+   "example": "Find the number card for that many.",
    "sources": [
+    "Check 7",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "Exit 1",
@@ -89,22 +107,6 @@
    "example": "Build towers of 3 and 7 cubes.",
    "sources": [
     "Warm-up 2"
-   ]
-  },
-  {
-   "id": "number_track",
-   "item": "Number track",
-   "amount": "1 track per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Stand on 9 on a floor number track.",
-   "sources": [
-    "Check 6",
-    "Support line (Student sheet note)"
    ]
   }
  ],

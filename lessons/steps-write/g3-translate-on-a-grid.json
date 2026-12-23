@@ -317,5 +317,20 @@
    "85 dh."
   ],
   "answer": "85 dh"
+ },
+ "pre-2": {
+  "goal": "We find: the word that means slide.",
+  "steps": [
+   "Rotate means turn. Reflect means flip.",
+   "Translate means slide.",
+   "So we write translate."
+  ],
+  "why": "When we translate a shape, it moves but does not turn or flip.",
+  "say": [
+   "Rotate means turn.",
+   "Reflect means flip.",
+   "Translate means slide."
+  ],
+  "answer": "Translate means slide."
  }
 }

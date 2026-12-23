@@ -145,14 +145,15 @@
         "K.OA.A.2"
        ],
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7: “First there were 4",
+       "answer": "7",
        "accept": [
-        "7: “First there were 4",
-        "7: “first there were 4"
+        "7",
+        "seven",
+        "7 in all"
        ],
        "paper_answer": "7: “First there were 4",
        "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
@@ -292,20 +293,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3 (on the left)",
        "points": 1,
-       "help": "First 3 cubes. Now 5. Circle how many were added.",
-       "read_aloud": "First 3 cubes. Now 5. Circle how many were added.",
+       "help": "Count the yellow counters. Circle how many were added.",
+       "read_aloud": "Count the yellow counters. Circle how many were added.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -321,11 +322,11 @@
         "url": "/lessons/pk-how-many-did-i-add/",
         "slug": "pk-how-many-did-i-add",
         "week": "Week 1",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -342,16 +343,18 @@
         "K.OA.A.2"
        ],
        "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 were taken away",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
         "3 were taken away"
        ],
        "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "answer_full": "3 were taken away",
        "points": 1,
        "help": "First 5. Now 2. Circle how many were taken away.",
        "read_aloud": "First 5. Now 2. Circle how many were taken away.",

@@ -67,9 +67,9 @@
   "goal": "We find: the height of the tree in year 2.",
   "steps": [
    "Find year 2 at the bottom. Go up to the line.",
-   "Go across to the scale on the side.",
-   "It is halfway between 10 and 12. Halfway is 11.",
-   "So the tree is 11 m tall in year 2."
+   "Go across to the numbers on the side.",
+   "It is halfway between 10 and 12.",
+   "So halfway between 10 and 12 is 11. The tree is 11 m tall in year 2."
   ],
   "why": "Up from the time, then across, reads the amount at that time.",
   "say": [
@@ -90,9 +90,9 @@
   ],
   "why": "Across from the amount, then down, reads the time for that amount.",
   "say": [
-   "I start at the amount.",
+   "I start at 7 m.",
    "Across to the line, then down.",
-   "7 m is at year 4."
+   "It was year 4."
   ],
   "answer": "The tree was 7 m in year 4.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -101,16 +101,15 @@
   "goal": "We find: the temperature at 10 o'clock.",
   "steps": [
    "Find 10 o'clock at the bottom. Go up to the line.",
-   "Go across to the scale. It is on a small line.",
-   "From 20 to 30 there are 2 steps, so each step is 5.",
-   "Count up from 20 in 5s: 25.",
+   "Go across to the numbers on the side.",
+   "It is between 20 and 30.",
+   "Each small step is 5. Count up 1 step from 20.",
    "So it is 25 °C at 10 o'clock."
   ],
   "why": "Up from the time, then across, reads the temperature at that time.",
   "say": [
    "Up to the line, then across.",
    "Each small step is 5.",
-   "Halfway between 20 and 30 is 25.",
    "It is 25 °C."
   ],
   "answer": "It is 25 °C at 10 o'clock.",
@@ -119,16 +118,17 @@
  "ido-1": {
   "goal": "We find: the time when it was 35 °C.",
   "steps": [
-   "Find 35 °C on the side. Count up from 30 in 5s: 35.",
+   "Find 35 °C on the side. It is between 30 and 40.",
+   "Each small step is 5. Count up 1 step from 30.",
    "Go across from 35 °C to the line.",
    "Go down to the bottom. Read the time.",
    "So it was 35 °C at 12 o'clock."
   ],
   "why": "Across from the amount, then down, reads the time for that amount.",
   "say": [
-   "I start at the amount.",
+   "I start at 35 °C.",
    "Across to the line, then down.",
-   "35 °C is at 12 o'clock."
+   "It was 12 o'clock."
   ],
   "answer": "It was 35 °C at 12 o'clock.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -136,17 +136,18 @@
  "wedo-0": {
   "goal": "We find: how much warmer it is at 12 o'clock than at 8 o'clock.",
   "steps": [
-   "Read 12 o'clock: up, then across. Count from 30 in 5s: 35 °C.",
-   "Read 8 o'clock: it is on the 20 line. 20 °C.",
-   "How much warmer means subtract: 35 − 20 = 15.",
-   "So it is 15 °C warmer at 12 o'clock."
+   "Find 12 o'clock. Go up to the line, then across. It is between 30 and 40.",
+   "Each small step is 5. Count up 1 step from 30: 35 °C.",
+   "Do the same for 8 o'clock. It is right on 20 °C.",
+   "12 o'clock is higher on the graph. Find the gap: 35 − 20.",
+   "So 35 − 20 = 15. It is 15 °C warmer at 12 o'clock."
   ],
-  "why": "The difference between 2 readings tells how much warmer.",
+  "why": "The gap between the 2 heights on the graph shows how much warmer it is.",
   "say": [
-   "How much warmer is the difference.",
    "12 o'clock is 35.",
    "8 o'clock is 20.",
-   "35 − 20 = 15 °C."
+   "The gap is 35 − 20 = 15.",
+   "It is 15 °C warmer."
   ],
   "answer": "35 − 20 = 15. It is 15 °C warmer at 12 o'clock.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -155,9 +156,9 @@
   "goal": "We find: about how tall the plant is on day 5.",
   "steps": [
    "Find day 5 at the bottom. There is no point there.",
-   "Day 4 is 8 cm. Day 6 is 12 cm.",
-   "Go up to the line between the points, then across.",
-   "Halfway between 8 and 12 is 10.",
+   "Day 4 is 8 cm and day 6 is 12 cm.",
+   "Go up to the line, between the 2 points.",
+   "Go across to the side. Read about how much it is.",
    "So on day 5 the plant is about 10 cm."
   ],
   "why": "Day 5 is between day 4 and day 6, so its height is between too.",
@@ -173,8 +174,8 @@
   "goal": "We find: the temperature at 11 o'clock.",
   "steps": [
    "Find 11 o'clock at the bottom. Go up to the line.",
-   "Go across to the scale on the side.",
-   "It is right on the 30 line.",
+   "Go across to the numbers on the side.",
+   "It is right on a number. Read it.",
    "So it is 30 °C at 11 o'clock."
   ],
   "why": "Up from the time, then across, reads the temperature at that time.",
@@ -190,8 +191,8 @@
   "goal": "We find: the height of the plant on day 3.",
   "steps": [
    "Find day 3 at the bottom. Go up to the line.",
-   "Go across to the scale. The scale goes up in 2s.",
-   "It is right on the 6 line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 2s. It is right on a number. Read it.",
    "So the plant is 6 cm on day 3."
   ],
   "why": "Up from the day, then across, reads the height on that day.",
@@ -206,18 +207,82 @@
  "youdo-3": {
   "goal": "We find: how much the plant grew from day 1 to day 7.",
   "steps": [
-   "Read day 1: up, then across. It is 2 cm.",
-   "Read day 7: up, then across. It is 14 cm.",
-   "How much it grew means subtract: 14 − 2 = 12.",
-   "So the plant grew 12 cm."
+   "Find day 1. Go up to the line, then across. It is 2 cm.",
+   "Do the same for day 7. It is 14 cm.",
+   "The line goes up from 2 to 14. Find how far it goes up.",
+   "Write the bigger number first: 14 − 2.",
+   "So 14 − 2 = 12. The plant grew 12 cm."
   ],
-  "why": "The difference between the 2 heights is how much it grew.",
+  "why": "The line goes up as the plant grows. The gap between the 2 heights is how much it grew.",
   "say": [
-   "How much it grew is the difference.",
-   "Day 7: 14. Day 1: 2.",
-   "14 − 2 = 12 cm."
+   "Day 1 is 2.",
+   "Day 7 is 14.",
+   "The gap is 14 − 2 = 12.",
+   "The plant grew 12 cm."
   ],
   "answer": "14 − 2 = 12. The plant grew 12 cm.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 5, 10, ?, 20",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "10 and 5 more is 15.",
+   "So the missing number is 15."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "pre-1": {
+  "goal": "We find: 2, 4, ?, 8",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "4 and 2 more is 6.",
+   "So the missing number is 6."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing number is 6."
+ },
+ "pre-2": {
+  "goal": "We find: 35 − 20 = ?",
+  "steps": [
+   "Take away the tens: 3 − 2 = 1 ten.",
+   "The ones stay the same: 5.",
+   "So 35 − 20 = 15."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "35 − 20 = 15."
+  ],
+  "answer": "35 − 20 = 15."
+ },
+ "youdo-7": {
+  "goal": "We find: how much warmer, and the temperature now.",
+  "steps": [
+   "Compare 35 °C and 20 °C: 35 − 20 = 15.",
+   "It is 15 °C warmer at 12 o'clock.",
+   "Then it gets 5 °C cooler: 35 − 5.",
+   "So it is 15 °C warmer, and now it is 30 °C."
+  ],
+  "why": "The gap from 20 to 35 is 15. 5 less than 35 is 30.",
+  "say": [
+   "35 − 20 = 15.",
+   "It is 15 °C warmer.",
+   "35 − 5 = 30.",
+   "Now it is 30 °C."
+  ],
+  "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C."
  }
 }

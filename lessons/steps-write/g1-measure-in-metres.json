@@ -189,5 +189,98 @@
   ],
   "answer": "The rope is 4 m long.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: where we start measuring.",
+  "steps": [
+   "Look at the first mark on the ruler.",
+   "The number there is 0.",
+   "Put the end of the thing at 0.",
+   "So we start measuring at 0."
+  ],
+  "why": "At 0 we have not measured any length yet.",
+  "say": [
+   "Find the first mark.",
+   "Start at 0."
+  ],
+  "answer": "On a ruler, we start measuring at 0."
+ },
+ "youdo-0": {
+  "goal": "We find: the length of the rug.",
+  "steps": [
+   "Each stick is 1 m long.",
+   "The sticks have no gaps.",
+   "Count the sticks: 1 m, 2 m, 3 m.",
+   "So the rug is 3 m long."
+  ],
+  "why": "3 sticks of 1 m fit along the rug.",
+  "say": [
+   "Each stick is 1 m.",
+   "1 m, 2 m, 3 m."
+  ],
+  "answer": "The rug is 3 m long."
+ },
+ "youdo-2": {
+  "goal": "We decide: cm or m for the playground.",
+  "steps": [
+   "cm are for small things, like a pencil.",
+   "m are for long things, like a room.",
+   "A playground is very long.",
+   "So circle m."
+  ],
+  "why": "A playground is long, and meters are longer than centimeters.",
+  "say": [
+   "cm for small things.",
+   "m for long things.",
+   "A playground is long."
+  ],
+  "answer": "The better unit is m."
+ },
+ "youdo-3": {
+  "goal": "We find: the height of the date palm.",
+  "steps": [
+   "Start at the ground: 0 m.",
+   "Go from the top of the palm across to the ruler.",
+   "Read the number there: 4 m.",
+   "So the date palm is 4 m tall."
+  ],
+  "why": "The top of the palm is level with 4 m.",
+  "say": [
+   "Start at the ground.",
+   "Look at the top.",
+   "1, 2, 3, 4 meters."
+  ],
+  "answer": "The date palm is 4 m tall."
+ },
+ "youdo-4": {
+  "goal": "We find: the length to the nearest meter.",
+  "steps": [
+   "The whiteboard starts at 0 m.",
+   "It ends just after 2 m.",
+   "It is close to 2 m and far from 3 m.",
+   "So the whiteboard is about 2 m long."
+  ],
+  "why": "The end is much closer to 2 m than to 3 m.",
+  "say": [
+   "It ends just after 2.",
+   "2 is nearer than 3.",
+   "About 2 m."
+  ],
+  "answer": "The whiteboard is about 2 m long."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the wall.",
+  "steps": [
+   "The stick is 1 m long.",
+   "Rashid puts it in 3 places with no gaps.",
+   "Count the places: 1 m, 2 m, 3 m.",
+   "So the wall is 3 m long."
+  ],
+  "why": "1 stick used 3 times measures 3 m.",
+  "say": [
+   "1 stick is 1 m.",
+   "1 m, 2 m, 3 m."
+  ],
+  "answer": "The wall is 3 m long."
  }
 }

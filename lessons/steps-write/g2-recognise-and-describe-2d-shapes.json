@@ -303,7 +303,7 @@
   "why": "It is closed with 4 straight sides, but they are not all equal, so it is not a square.",
   "say": [
    "4 straight sides, closed.",
-   "Not all sides equal.",
+   "It is not a square.",
    "It is a quadrilateral."
   ],
   "answer": "I drew a closed shape with 4 straight sides that are not all equal: a quadrilateral, not a square.",

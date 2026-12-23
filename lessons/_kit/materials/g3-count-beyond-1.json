@@ -4,14 +4,36 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "number_line",
   "fraction_pieces",
-  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "straws",
   "paper_to_fold",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 groups of 4 counters.",
+   "sources": [
+    "Warm-up 1",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "Exit 1",
+    "Exit 2"
+   ]
+  },
   {
    "id": "number_line",
    "item": "Number line",
@@ -43,18 +65,48 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "7 flats per student (77 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 7,
+   "class_total": 77,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 7 groups of 4 counters.",
+   "example": "Build 703: 7 flats and 3 cubes.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {
@@ -82,7 +134,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fold a strip into 3 equal parts.",
+   "example": "Fold a paper strip into equal parts like the bar on the slide.",
    "sources": [
     "Check 7"
    ]
@@ -97,7 +149,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out 2 QR 1 notes and a 50 dh coin.",
+   "example": "Put out 2 QR 1 bills and a 50 dh coin.",
    "sources": [
     "Warm-up 3"
    ]

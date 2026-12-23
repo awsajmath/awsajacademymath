@@ -98,7 +98,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count on from 7. Find 7 + 3.", svg=line(6, 10, start=7, jumps=3, unit=76, fs=36), work=big("7 + 3 = {B}"), a="10"),
-        dict(wide=True, prompt="First 2 birds. Then 6 more come. Circle the number you count on from. How many now?",
+        dict(wide=True, prompt="First 2 birds. Then 6 more come. Circle the greater number. Count on from it.",
              svg=first_then("bird", 2, 6), work=fr(pick("2", "6")) + big("2 + 6 = {B}"), a="6. 2 + 6 = 8."),
     ],
 )

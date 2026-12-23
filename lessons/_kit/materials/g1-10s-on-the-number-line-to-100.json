@@ -65,13 +65,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay rods along a 0 to 100 line.",
+   "example": "Lay 10 base 10 rods along a 0 to 100 line.",
    "sources": [
-    "We Do (slide 13)",
     "We Do (slide 15)",
-    "You Do (slide 22)",
     "You Do (slide 27)",
-    "You Do (slide 29)",
     "You Do (slide 32)",
     "Support line (Student sheet note)"
    ]

@@ -1156,6 +1156,7 @@
     coach: [HELPBTN],
     readProb, planOf, routeOrder, statements, relParts,
   };
+  if (window.AwsajJobs) window.AwsajJobs.wrap(def);
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { topview: ['👁️ Side and top view', c => TK.open('topview', c)] });
 })();

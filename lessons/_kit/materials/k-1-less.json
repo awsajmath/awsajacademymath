@@ -42,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a tower of 9 cubes.",
+   "example": "Build a tower of 10 cubes.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -52,7 +52,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 13 more"
    ]
   },
   {
@@ -97,7 +97,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "Put 5 counters in a dice pattern.",
+   "example": "Put out 5 counters, the same as the dots on the dice.",
    "sources": [
     "We Do (slide 12)",
     "You Do (slide 29)",
@@ -114,7 +114,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 3 counters next to word cards five, three, two.",
+   "example": "Lay word cards five, three and two next to them.",
    "sources": [
     "Warm-up 4"
    ]

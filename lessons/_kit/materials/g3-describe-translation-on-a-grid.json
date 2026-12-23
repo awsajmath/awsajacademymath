@@ -6,6 +6,10 @@
  "manipulatives": [
   "counters",
   "grid_paper",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "number_line",
   "clock"
  ],
  "materials": [
@@ -19,9 +23,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 rows of 6 counters.",
+   "example": "Put a counter on 367 on your desk number line, 360 to 370.",
    "sources": [
-    "Warm-up 1",
+    "Warm-up 4",
     "Check 5",
     "Check 6",
     "Check 7",
@@ -45,6 +49,66 @@
    "example": "Grid paper, a counter to slide, the grid map tool, arrow cards (left, right, up, down).",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 250: 2 flats and 5 rods.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count: 3 flats, 7 rods and 5 cubes is QR 375.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 125: 1 flat, 2 rods and 5 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 367 on your desk number line, 360 to 370.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {

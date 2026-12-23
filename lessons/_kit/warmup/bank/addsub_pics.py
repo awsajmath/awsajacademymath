@@ -241,8 +241,9 @@ def bar(whole, parts, w=300, h=58, fs=28):
     x = x0
     for v, lab in parts:
         pw = W * v / tot
+        pf = min(fs, (pw - 3) / (len(str(lab)) * .57))        # a label wider than its part gets smaller
         b += (f'<rect x="{x:.1f}" y="{y2}" width="{pw:.1f}" height="{h}" fill="#d6ecd0" stroke="{INK}" stroke-width="2.4"/>'
-              + text(x + pw / 2, y2 + h / 2 + fs * .36, lab, fs, BLUE if lab == '?' else INK).replace('<text ', f'<text data-part="{lab}" ', 1))
+              + text(x + pw / 2, y2 + h / 2 + pf * .36, lab, round(pf, 1) if pf < fs else fs, BLUE if lab == '?' else INK).replace('<text ', f'<text data-part="{lab}" ', 1))
         x += pw
     return svg(w, y2 + h + 6, b)
 

@@ -32,7 +32,7 @@ L = dict(
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],
     prereq=[
-        dict(q=f'Count the hundreds.<div class="vis">{flats(4, s=6)}</div>{big(BOX)}', a="400", slide="4 hundreds = ___"),
+        dict(q=f'Count in 100s.<div class="vis">{flats(4, s=6)}</div>{big("4 hundreds = " + BOX)}', a="400", slide="4 hundreds = ___"),
         dict(q=big(f"10 × 10 = {BOX}"), a="100", slide="10 × 10 = ___", calc=True),
         dict(q=f'What is the 3 worth in 1,350? Circle.{choices(["3", "30", "300"])}', a="300", slide="What is the 3 worth in 1,350?"),
     ],

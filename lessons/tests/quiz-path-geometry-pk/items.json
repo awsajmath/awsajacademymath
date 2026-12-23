@@ -110,14 +110,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -207,13 +206,13 @@
         "K.G.A.2"
        ],
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -370,17 +369,31 @@
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+       "form_prompt": "Where is teddy? Say: Teddy is (a) ___ the (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "under; chair",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "under; chair",
+        "under, chair",
+        "below; chair",
+        "below, chair",
+        "underneath; chair",
+        "underneath, chair",
+        "beneath; chair",
+        "beneath, chair",
+        "under; bed",
+        "under, bed",
+        "below; bed",
+        "below, bed",
+        "underneath; bed",
+        "underneath, bed",
+        "beneath; bed",
+        "beneath, bed"
        ],
-       "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-       "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
+       "paper_answer": "“Teddy is under the chair.”",
+       "answer_full": "“Teddy is under the chair.”",
        "points": 1,
        "help": "Where is teddy? Say: Teddy is the.",
        "read_aloud": "Where is teddy? Say: Teddy is the.",
@@ -874,16 +887,21 @@
         "K.G.B.6"
        ],
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "B",
        "accept": [
-        "the 2 triangles"
+        "B",
+        "b",
+        "the 2 triangles",
+        "2 triangles",
+        "triangles",
+        "two triangles"
        ],
-       "paper_answer": "the 2 triangles",
-       "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+       "paper_answer": "B, the 2 triangles",
+       "answer_full": "B, the 2 triangles",
        "points": 1,
        "help": "Cut the rectangle on the line. Circle the shapes you make.",
        "read_aloud": "Cut the rectangle on the line. Circle the shapes you make.",
@@ -922,13 +940,20 @@
         "K.G.B.6"
        ],
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
+       "form_prompt": "Cut on the line. Circle the shapes you make. What shapes do you make? Type the name.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "triangles",
        "accept": [
-        "the 2 triangles"
+        "triangles",
+        "triangle",
+        "the triangles",
+        "2 triangles",
+        "two triangles",
+        "the 2 triangles",
+        "the two triangles",
+        "right triangles"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (on the left)",
@@ -1017,14 +1042,20 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Circle the fruit under the bananas.",
-       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the fruit just under the bananas.",
+       "form_prompt": "Circle the fruit just under the bananas. Which fruit is it? Type the name.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "strawberries",
        "accept": [
-        "1"
+        "strawberries",
+        "strawberry",
+        "the strawberries",
+        "the strawberry",
+        "a strawberry",
+        "4 strawberries",
+        "red strawberries"
        ],
        "paper_answer": "the strawberries",
        "answer_full": "the strawberries (the middle shelf)",

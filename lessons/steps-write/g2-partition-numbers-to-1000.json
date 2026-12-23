@@ -339,5 +339,34 @@
    "Circle False."
   ],
   "answer": "False · 538 = 500 + 30 + 8"
+ },
+ "warm-3": {
+  "goal": "We find: 46 − 20 = ?",
+  "steps": [
+   "Take away the tens: 4 − 2 = 2 tens.",
+   "The ones stay the same: 6.",
+   "So 46 − 20 = 26."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "46 − 20 = 26."
+  ],
+  "answer": "46 − 20 = 26."
+ },
+ "pre-1": {
+  "goal": "We find: what the 3 is worth in 38.",
+  "steps": [
+   "The 3 is in the tens place.",
+   "3 tens: 10, 20, 30.",
+   "So the 3 is worth 30."
+  ],
+  "why": "A digit gets its value from its place.",
+  "say": [
+   "The 3 is in the tens.",
+   "3 tens is 30."
+  ],
+  "answer": "The 3 in 38 is worth 30."
  }
 }

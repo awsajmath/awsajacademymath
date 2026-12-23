@@ -123,11 +123,11 @@
         "c) 5 cm by 5 cm",
         "d) 10 cm by 10 cm"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; c) 5 cm by 5 cm",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "c) 5 cm by 5 cm"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c)",
@@ -155,7 +155,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-measurement-g4-w01-2",
@@ -221,7 +222,9 @@
        "answer": "5; 2; 10; 10",
        "accept": [
         "5; 2; 10; 10",
-        "5, 2, 10, 10"
+        "5, 2, 10, 10",
+        "2; 5; 10; 10",
+        "2, 5, 10, 10"
        ],
        "paper_answer": "10 square cm",
        "answer_full": "5 × 2 = 10. 10 square cm.",
@@ -270,7 +273,9 @@
        "answer": "9; 4; 36; 36",
        "accept": [
         "9; 4; 36; 36",
-        "9, 4, 36, 36"
+        "9, 4, 36, 36",
+        "4; 9; 36; 36",
+        "4, 9, 36, 36"
        ],
        "paper_answer": "36 square m",
        "answer_full": "9 × 4 = 36. 36 square m.",
@@ -321,9 +326,11 @@
         "7 × 8 − 4 × 5",
         "3 × 8 + 4 × 3"
        ],
-       "answer": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5",
+       "answer": "7 × 3 + 3 × 5; 7 × 8 − 4 × 5; 3 × 8 + 4 × 3",
        "accept": [
-        "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5"
+        "7 × 3 + 3 × 5",
+        "7 × 8 − 4 × 5",
+        "3 × 8 + 4 × 3"
        ],
        "paper_answer": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5",
        "answer_full": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5 (all 36)",
@@ -354,7 +361,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-measurement-g4-w01-6",
@@ -489,12 +497,15 @@
         "4.MD.B.4"
        ],
        "prompt": "4 erasers are 2/8 inch thick. Find their total.",
-       "form_prompt": "4 erasers are 2/8 inch thick. Find their total.",
+       "form_prompt": "4 erasers are 2/8 inch thick. Find their total. 2/8 + 2/8 + 2/8 + 2/8 = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/8 = 1 inch",
+       "answer": "8/8",
        "accept": [
+        "8/8",
+        "1",
+        "8/8 = 1",
         "8/8 = 1 inch"
        ],
        "paper_answer": "8/8 = 1 inch",
@@ -537,13 +548,17 @@
         "4.MD.B.4"
        ],
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inches",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
+       "answer": "1 2/4",
        "accept": [
-        "2 3/4 − 1 1/4 = 1 2/4 inches"
+        "1 2/4",
+        "1 1/2",
+        "6/4",
+        "3/2",
+        "2 3/4 − 1 1/4 = 1 2/4"
        ],
        "paper_answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
        "answer_full": "2 3/4 − 1 1/4 = 1 2/4 inches",
@@ -636,23 +651,23 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Write 4,750 g in kg and g.",
-       "form_prompt": "Write 4,750 g in kg and g. 4,750 g = (a) ___ kg (b) ___ g Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 6 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 750",
+       "answer": "6,000",
        "accept": [
-        "4; 750",
-        "4, 750"
+        "6,000",
+        "6000"
        ],
-       "paper_answer": "4 kg 750 g",
-       "answer_full": "4 kg 750 g",
+       "paper_answer": "6,000 g",
+       "answer_full": "6,000 g",
        "points": 1,
-       "help": "Write 4,750 g in kg and g.",
-       "read_aloud": "Write 4,750 g in kg and g.",
+       "help": "Convert.",
+       "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "4,750 g = ___ kg ___ g",
+       "answer_line": "6 kg = ___ g",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -663,11 +678,11 @@
         "url": "/lessons/g4-kilograms-and-kilometres/",
         "slug": "g4-kilograms-and-kilometres",
         "week": "Week 2",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -683,12 +698,13 @@
         "4.MD.A.1"
        ],
        "prompt": "Find how many pints are in 1 quart.",
-       "form_prompt": "Find how many pints are in 1 quart.",
+       "form_prompt": "Find how many pints are in 1 quart. 1 quart = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 pints",
+       "answer": "2",
        "accept": [
+        "2",
         "2 pints"
        ],
        "paper_answer": "2 pints",
@@ -731,12 +747,13 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert 4 pints to cups.",
-       "form_prompt": "Convert 4 pints to cups.",
+       "form_prompt": "Convert 4 pints to cups. 4 pints = ___ cups",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cups",
+       "answer": "8",
        "accept": [
+        "8",
         "8 cups"
        ],
        "paper_answer": "8 cups",
@@ -913,11 +930,20 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; 1,800; 2",
+       "answer": "150 cm; 1,800 mm; 2 m",
        "accept": [
+        "150 cm; 1,800 mm; 2 m",
+        "150 cm, 1,800 mm, 2 m",
+        "150 cm; 1800 mm; 2 m",
+        "150 cm, 1800 mm, 2 m",
         "150; 1,800; 2",
+        "150, 1,800, 2",
         "150; 1800; 2",
-        "150, 1,800, 2"
+        "150, 1800, 2",
+        "150cm; 1800mm; 2m",
+        "150cm, 1800mm, 2m",
+        "150cm; 1,800mm; 2m",
+        "150cm, 1,800mm, 2m"
        ],
        "paper_answer": "150 cm, 1,800 mm, 2 m",
        "answer_full": "150 cm, 1,800 mm, 2 m",
@@ -1338,9 +1364,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "7.50",
        "accept": [
-        "7"
+        "7.50",
+        "7.5"
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
@@ -1434,9 +1461,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10 min + 1 h + 5 min = 1 h 15 min",
+       "answer": "1; 15",
        "accept": [
-        "10 min + 1 h + 5 min = 1 h 15 min"
+        "1; 15",
+        "1, 15",
+        "1 h 15 min"
        ],
        "paper_answer": "10 min + 1 h + 5 min = 1 h 15 min",
        "answer_full": "10 min + 1 h + 5 min = 1 h 15 min",

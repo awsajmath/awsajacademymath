@@ -3,7 +3,7 @@
  "scripts": {
   "662a79f464": "Touch each counter / *once*. | 1, 2, 3, 4, 5, [6]. / [6] counters.",
   "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
-  "41ac07547c": "16 is *10* / and 6 more. | 10, then 11, 12, / 13, 14, 15, [16]. / I circle [16].",
+  "41ac07547c": "[16] is *10* / and 6 more. | 10, then 11, 12, / 13, 14, 15, [16]. / I circle [16].",
   "aa8e8eb2f7": "After 29 / comes a *new ten*. | 27, 28, 29, / [30].",
   "cc5697fb18": "*Add* makes it more. / Count on. | 6, then 7, 8, [9]. / Now there are [9].",
   "e266f0d947": "*Count on* / from 4. | 4, 5, 6, [7].",
@@ -16,7 +16,7 @@
   "8a431422eb": "First 3. / Now 5. / *Count on*. | 3, then 4, 5. / [2] got in.",
   "e7e3ee1594": "The yellow / is the part *added*. | 1, [2]. / [2] were added.",
   "c639c94d31": "Color yellow / *up to* 8. | 6, then 7, 8. / [2] were added.",
-  "90d20da41b": "Fill *up to* 7. / Count the yellow. | 4, then 5, 6, 7. / [3] were added.",
+  "6636a5cde2": "Fill *up to* 7. / Count the yellow. | 4, then 5, 6, 7. / [3] were added.",
   "a5e9c5ff66": "First 3. / Now 5. / *Count on*. | 3, then 4, 5. / [2] were added.",
   "7323aef12e": "Draw *up to* 7. / Count the new ones. | 4, then 5, 6, 7. / [3] were added."
  }

@@ -383,13 +383,18 @@
         "1.NBT.B.2"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 34. The parts are (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "30",
+       "answer": "30; 4",
        "accept": [
-        "30"
+        "30; 4",
+        "30, 4",
+        "4; 30",
+        "4, 30",
+        "30 and 4",
+        "4 and 30"
        ],
        "paper_answer": "30",
        "answer_full": "30 · 4",
@@ -430,22 +435,22 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the cubes. Write how many in numerals and in words.",
-       "form_prompt": "Count the cubes. Write how many in numerals and in words.",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "53",
+       "answer": "26",
        "accept": [
-        "53"
+        "26"
        ],
-       "paper_answer": "53; fifty-three",
-       "answer_full": "53; fifty-three",
+       "paper_answer": "26 cubes",
+       "answer_full": "26 cubes",
        "points": 1,
-       "help": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
-       "read_aloud": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
+       "help": "Count the cubes. Write how many.",
+       "read_aloud": "Count the cubes. Write how many.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -459,12 +464,14 @@
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "slug": "g1-write-numbers-to-100-in-words",
         "week": "W02",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "36": "26"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -966,9 +973,10 @@
         "7 + 60",
         "70 + 6"
        ],
-       "answer": "60 + 7 and 7 + 60",
+       "answer": "60 + 7; 7 + 60",
        "accept": [
-        "60 + 7 and 7 + 60"
+        "60 + 7",
+        "7 + 60"
        ],
        "paper_answer": "60 + 7 and 7 + 60",
        "answer_full": "60 + 7 and 7 + 60",
@@ -1002,7 +1010,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w03-6",
@@ -1236,23 +1245,27 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the counters in 2s.",
-       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Estimate the number the arrow points to.",
+       "form_prompt": "Estimate the number the arrow points to. It is about ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 8; 10; 12; 14",
+       "answer": "42",
        "accept": [
-        "6; 8; 10; 12; 14",
-        "6, 8, 10, 12, 14"
+        "42",
+        "41",
+        "43",
+        "about 42",
+        "about 41",
+        "about 43"
        ],
-       "paper_answer": "6, 8, 10, 12, 14",
-       "answer_full": "6, 8, 10, 12, 14",
+       "paper_answer": "About 42",
+       "answer_full": "About 42 (41 to 43).",
        "points": 1,
-       "help": "Count the counters in 2s.",
-       "read_aloud": "Count the counters in 2s.",
-       "model_boxes": false,
-       "answer_line": null,
+       "help": "Estimate the number the arrow points to.",
+       "read_aloud": "Estimate the number the arrow points to.",
+       "model_boxes": true,
+       "answer_line": "It is about ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1261,16 +1274,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "groups"
+        "id": "G1_Estimate_numbers_on_a_number_line",
+        "title": "Estimate numbers on a number line",
+        "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
+        "slug": "g1-estimate-numbers-on-a-number-line",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1461,20 +1474,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Circle the numbers you say when you count in 3s from 0.",
-       "form_prompt": "Circle the numbers you say when you count in 3s from 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "98; 99; 100; 101",
        "accept": [
-        "1"
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
        ],
-       "paper_answer": "3, 6, 9, 12, 15",
-       "answer_full": "3, 6, 9, 12, 15",
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
        "points": 1,
-       "help": "Circle the numbers you say when you count in 3s from 0.",
-       "read_aloud": "Circle the numbers you say when you count in 3s from 0.",
+       "help": "Count on from 96.",
+       "read_aloud": "Count on from 96.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1485,16 +1499,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G1_Count_in_3s",
-        "title": "Count in 3s",
-        "url": "/lessons/g1-count-in-3s/",
-        "slug": "g1-count-in-3s",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
         "week": "W05",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "problem": "Exit ticket 1",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1609,25 +1623,24 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Write the numbers in numerals.",
-       "form_prompt": "Write the numbers in numerals. fifteen = (a) ___ eighteen = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract. Write the answer in the column.",
+       "form_prompt": "Subtract. Write the answer in the column.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "15; 18",
+       "answer": "10",
        "accept": [
-        "15; 18",
-        "15, 18"
+        "10"
        ],
-       "paper_answer": "18",
-       "answer_full": "15; 18",
+       "paper_answer": "10",
+       "answer_full": "10 (take away the 5 ones: 1 ten is left)",
        "points": 1,
-       "help": "Write the numbers in numerals.",
-       "read_aloud": "Write the numbers in numerals.",
+       "help": "Subtract. Write the answer in the column.",
+       "read_aloud": "Subtract. Write the answer in the column.",
        "model_boxes": false,
-       "answer_line": "fifteen = ___ eighteen = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -1636,12 +1649,15 @@
         "url": "/lessons/g1-numbers-to-20/",
         "slug": "g1-numbers-to-20",
         "week": "W01",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "colsum"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "6": "5",
+        "16": "15"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1957,21 +1973,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count back.",
+       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 35; 45",
+       "answer": "118; 117; 116",
        "accept": [
-        "30; 35; 45",
-        "30, 35, 45"
+        "118; 117; 116",
+        "118, 117, 116"
        ],
-       "paper_answer": "30, 35, 45",
-       "answer_full": "30, 35, 45",
+       "paper_answer": "118, 117, 116",
+       "answer_full": "118, 117, 116",
        "points": 1,
-       "help": "Count in 5s. Fill in the missing numbers.",
-       "read_aloud": "Count in 5s. Fill in the missing numbers.",
+       "help": "Count back.",
+       "read_aloud": "Count back.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1982,16 +1998,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "W04",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
+        "week": "W05",
         "problem": "You Do 5",
-        "helper": ""
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2011,14 +2027,14 @@
         "1.NBT.B.2"
        ],
        "prompt": "Write 60 in the chart.",
-       "form_prompt": "Write 60 in the chart.",
+       "form_prompt": "Write 60 in the chart. Tens: (a) ___, Ones: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 in Tens, 0 in Ones",
+       "answer": "6; 0",
        "accept": [
-        "6 in Tens, 0 in Ones",
-        "6 in tens, 0 in ones"
+        "6; 0",
+        "6, 0"
        ],
        "paper_answer": "6 in Tens, 0 in Ones",
        "answer_full": "6 in Tens, 0 in Ones.",
@@ -2123,20 +2139,21 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line. 31 + 20 = (a) ___ 17 + 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "51; 67",
        "accept": [
-        "90 − 60 = 30"
+        "51; 67",
+        "51, 67"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Add. Write the answer under the line.",
+       "read_aloud": "Add. Write the answer under the line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2152,11 +2169,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "cols"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2465,15 +2482,14 @@
         "1.G.A.1"
        ],
        "prompt": "Draw a square.",
-       "form_prompt": "Draw a square. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form_prompt": "Draw a square. A square has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "e.g. 3 by 3 squares. A square has 4; 4",
+       "answer": "4; 4",
        "accept": [
-        "e.g. 3 by 3 squares. A square has 4; 4",
-        "e.g. 3 by 3 squares. A square has 4, 4",
-        "e.g. 3 by 3 squares. a square has 4; 4"
+        "4; 4",
+        "4, 4"
        ],
        "paper_answer": "e.g",
        "answer_full": "e.g. 3 by 3 squares. A square has 4 sides and 4 vertices.",
@@ -2482,7 +2498,7 @@
        "read_aloud": "Draw a square. How many sides and how many vertices?",
        "model_boxes": false,
        "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2514,15 +2530,21 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Order by number of sides. Fewest first.",
-       "form_prompt": "Order by number of sides. Fewest first. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order by number of sides. Fewest first. Write the letters.",
+       "form_prompt": "Order by number of sides. Fewest first. Write the letters. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 3; 4; 5; 8",
+       "answer": "E; D; B; A; C",
        "accept": [
-        "0; 3; 4; 5; 8",
-        "0, 3, 4, 5, 8"
+        "E; D; B; A; C",
+        "e; d; b; a; c",
+        "E, D, B, A, C",
+        "e, d, b, a, c",
+        "E D B A C",
+        "e d b a c",
+        "EDBAC",
+        "edbac"
        ],
        "paper_answer": "E",
        "answer_full": "E (0), D (3), B (4), A (5), C (8)",
@@ -2568,20 +2590,21 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line. 31 + 20 = (a) ___ 17 + 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "51; 67",
        "accept": [
-        "90 − 60 = 30"
+        "51; 67",
+        "51, 67"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Add. Write the answer under the line.",
+       "read_aloud": "Add. Write the answer under the line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2597,11 +2620,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "cols"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2759,12 +2782,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A cube has 6",
+       "answer": "6",
        "accept": [
-        "A cube has 6",
-        "a cube has 6"
+        "6"
        ],
        "paper_answer": "A cube has 6 faces",
        "answer_full": "A cube has 6 faces.",
@@ -2856,12 +2878,11 @@
        "prompt": "How many vertices?",
        "form_prompt": "How many vertices? ___ vertices",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A square-based pyramid has 5",
+       "answer": "5",
        "accept": [
-        "A square-based pyramid has 5",
-        "a square-based pyramid has 5"
+        "5"
        ],
        "paper_answer": "A square-based pyramid has 5 vertices",
        "answer_full": "A square-based pyramid has 5 vertices.",
@@ -2958,20 +2979,21 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line. 31 + 20 = (a) ___ 17 + 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "51; 67",
        "accept": [
-        "90 − 60 = 30"
+        "51; 67",
+        "51, 67"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Add. Write the answer under the line.",
+       "read_aloud": "Add. Write the answer under the line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2987,11 +3009,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "cols"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3256,12 +3278,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A rectangular prism has 6",
+       "answer": "6",
        "accept": [
-        "A rectangular prism has 6",
-        "a rectangular prism has 6"
+        "6"
        ],
        "paper_answer": "A rectangular prism has 6 faces",
        "answer_full": "A rectangular prism has 6 faces.",
@@ -3307,20 +3328,21 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line. 31 + 20 = (a) ___ 17 + 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "51; 67",
        "accept": [
-        "90 − 60 = 30"
+        "51; 67",
+        "51, 67"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Add. Write the answer under the line.",
+       "read_aloud": "Add. Write the answer under the line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3336,11 +3358,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "cols"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3445,9 +3467,11 @@
         "door",
         "window"
        ],
-       "answer": "roof, door, window",
+       "answer": "roof; door; window",
        "accept": [
-        "roof, door, window"
+        "roof",
+        "door",
+        "window"
        ],
        "paper_answer": "roof, door, window",
        "answer_full": "roof, door, window",
@@ -3478,7 +3502,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w12-2",
@@ -3489,13 +3514,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -3541,17 +3566,16 @@
         "1.G.A.1"
        ],
        "prompt": "Choose a word. Complete the sentence.",
-       "form_prompt": "Choose a word. Complete the sentence.",
+       "form_prompt": "Choose a word. Complete the sentence. A cylinder has ___ vertices than a cube.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "more",
         "fewer"
        ],
-       "answer": "A cylinder has fewer vertices than a cube",
+       "answer": "fewer",
        "accept": [
-        "A cylinder has fewer vertices than a cube",
-        "a cylinder has fewer vertices than a cube"
+        "fewer"
        ],
        "paper_answer": "A cylinder has fewer vertices than a cube",
        "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
@@ -3597,22 +3621,23 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
-       "form": "as on paper",
+       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "70; 70",
        "accept": [
-        "90 − 60 = 30"
+        "70; 70",
+        "70, 70"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "read_aloud": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3626,11 +3651,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W07",
-        "problem": "You Do 1",
-        "helper": "cols"
+        "problem": "You Do 2",
+        "helper": "packs"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3798,22 +3823,22 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find half of 6.",
-       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
+       "prompt": "Half of a number is 6. Find the number.",
+       "form_prompt": "Half of a number is 6. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "12",
        "accept": [
-        "3"
+        "12"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Find half of 6.",
-       "read_aloud": "Find half of 6.",
+       "help": "Half of a number is 6. Find the number.",
+       "read_aloud": "Half of a number is 6. Find the number.",
        "model_boxes": false,
-       "answer_line": "1/2 of 6 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3827,11 +3852,11 @@
         "url": "/lessons/g1-find-a-half/",
         "slug": "g1-find-a-half",
         "week": "W13",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3968,9 +3993,11 @@
         "nail",
         "thumb"
        ],
-       "answer": "finger, thumb, nail",
+       "answer": "finger; nail; thumb",
        "accept": [
-        "finger, thumb, nail"
+        "finger",
+        "nail",
+        "thumb"
        ],
        "paper_answer": "finger, thumb, nail",
        "answer_full": "finger, thumb, nail",
@@ -3998,7 +4025,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w13-6",
@@ -4134,23 +4162,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 1/4",
+       "answer": "1",
        "accept": [
-        "4; 1/4",
-        "4, 1/4"
+        "1"
        ],
-       "paper_answer": "1/4 is circled",
-       "answer_full": "4 equal parts. 1/4 is circled.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
-       "read_aloud": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
+       "help": "Circle the shapes with 1 equal part shaded.",
+       "read_aloud": "Circle the shapes with 1 equal part shaded.",
        "model_boxes": false,
-       "answer_line": "___ parts 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4164,11 +4191,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 2",
-        "helper": "ring_row"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4290,12 +4317,11 @@
        "prompt": "How many vertices?",
        "form_prompt": "How many vertices? ___ vertices",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A triangle-based pyramid has 4",
+       "answer": "4",
        "accept": [
-        "A triangle-based pyramid has 4",
-        "a triangle-based pyramid has 4"
+        "4"
        ],
        "paper_answer": "A triangle-based pyramid has 4 vertices",
        "answer_full": "A triangle-based pyramid has 4 vertices.",
@@ -4460,14 +4486,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 cubes",
+       "answer": "4; 5",
        "accept": [
-        "A: 4 cubes",
-        "a: 4 cubes"
+        "4; 5",
+        "4, 5"
        ],
        "paper_answer": "A: 4 cubes",
        "answer_full": "A: 4 cubes · B: 5 cubes",
@@ -4515,23 +4541,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1 group is circled. Write the fraction that is circled.",
-       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 1/3",
+       "answer": "1",
        "accept": [
-        "3; 1/3",
-        "3, 1/3"
+        "1"
        ],
-       "paper_answer": "1/3 is circled",
-       "answer_full": "3 equal groups. 1/3 is circled (the first group).",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
-       "read_aloud": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
+       "help": "Circle the shapes with 1 equal part shaded.",
+       "read_aloud": "Circle the shapes with 1 equal part shaded.",
        "model_boxes": false,
-       "answer_line": "___ groups 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4545,11 +4570,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 6",
-        "helper": "ring_plates"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4739,9 +4764,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -4769,7 +4795,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w16-2",
@@ -4881,23 +4908,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 1/4",
+       "answer": "1",
        "accept": [
-        "4; 1/4",
-        "4, 1/4"
+        "1"
        ],
-       "paper_answer": "1/4 is circled",
-       "answer_full": "4 equal parts. 1/4 is circled.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
-       "read_aloud": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
+       "help": "Circle the shapes with 1 equal part shaded.",
+       "read_aloud": "Circle the shapes with 1 equal part shaded.",
        "model_boxes": false,
-       "answer_line": "___ parts 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4911,11 +4937,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 2",
-        "helper": "ring_row"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5279,9 +5305,10 @@
         "yellow",
         "green"
        ],
-       "answer": "yellow and purple",
+       "answer": "purple; yellow",
        "accept": [
-        "yellow and purple"
+        "purple",
+        "yellow"
        ],
        "paper_answer": "yellow and purple",
        "answer_full": "yellow and purple",
@@ -5312,7 +5339,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w18-6",
@@ -5336,10 +5364,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -5370,7 +5398,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-standard-w18-7",
@@ -5384,23 +5413,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1 group is circled. Write the fraction that is circled.",
-       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 1/3",
+       "answer": "1",
        "accept": [
-        "3; 1/3",
-        "3, 1/3"
+        "1"
        ],
-       "paper_answer": "1/3 is circled",
-       "answer_full": "3 equal groups. 1/3 is circled (the first group).",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
-       "read_aloud": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
+       "help": "Circle the shapes with 1 equal part shaded.",
+       "read_aloud": "Circle the shapes with 1 equal part shaded.",
        "model_boxes": false,
-       "answer_line": "___ groups 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5414,11 +5442,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 6",
-        "helper": "ring_plates"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5602,14 +5630,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 cubes",
+       "answer": "2; 5",
        "accept": [
-        "A: 2 cubes",
-        "a: 2 cubes"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "A: 2 cubes",
        "answer_full": "A: 2 cubes · B: 5 cubes",
@@ -5824,27 +5852,26 @@
        "review_of": null,
        "ccss": [
         "1.OA.C.5",
-        "1.NBT.C.4"
+        "1.OA.C.6"
        ],
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 34 + 5 = (a) ___ 78 − 6 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Add 3 ones.",
+       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "39; 72",
+       "answer": "45",
        "accept": [
-        "39; 72",
-        "39, 72"
+        "45"
        ],
-       "paper_answer": "72",
-       "answer_full": "39; 72",
+       "paper_answer": "45",
+       "answer_full": "45",
        "points": 1,
-       "help": "Find the answers. What is 34 plus 5? What is 78 minus 6?",
-       "read_aloud": "Find the answers. What is 34 plus 5? What is 78 minus 6?",
+       "help": "Add 3 ones.",
+       "read_aloud": "Add 3 ones.",
        "model_boxes": false,
-       "answer_line": "34 + 5 = ___ 78 − 6 = ___",
+       "answer_line": "42 + 3 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -5853,11 +5880,11 @@
         "url": "/lessons/g1-add-and-subtract-1s/",
         "slug": "g1-add-and-subtract-1s",
         "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "b10t"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5943,9 +5970,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -5973,7 +6001,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -6223,13 +6252,14 @@
         "1.NBT.C.4"
        ],
        "prompt": "Find the wholes.",
-       "form_prompt": "Find the wholes.",
+       "form_prompt": "Find the wholes. Parts 6 and 2: the whole is (a) ___ . Parts 60 and 20: the whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "8; 80",
        "accept": [
-        "8"
+        "8; 80",
+        "8, 80"
        ],
        "paper_answer": "8",
        "answer_full": "8 · 80",

@@ -30,14 +30,14 @@
    "example": "Base 10 rods and cubes, ten frames and coins.",
    "sources": [
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 12 more"
+    "... 13 more"
    ]
   },
   {
@@ -50,17 +50,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put all the cubes together: 18. Exchange 10 cubes for a rod.",
+   "example": "Exchange 10 cubes for a rod.",
    "sources": [
+    "Check 7",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "... 8 more"
+    "... 10 more"
    ]
   },
   {
@@ -73,14 +73,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 cubes and 4 cubes on a ten frame: a full ten.",
+   "example": "Put 6 cubes and 4 cubes on a ten frame.",
    "sources": [
     "Warm-up 1",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "You Do (slide 16)",
-    "3 · ★★★",
-    "You Do (slide 20)"
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 9 more"
    ]
   },
   {
@@ -97,9 +100,6 @@
    "sources": [
     "Check 5",
     "I Do (slide 9)",
-    "You Do (slide 15)",
-    "2 · ★★",
-    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -113,7 +113,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each number on a tens and ones mat.",
+   "example": "Build 25, 13, 32 and 18 on a tens and ones mat.",
    "sources": [
     "We Do (slide 12)",
     "You Do (slide 20)"
@@ -153,14 +153,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Build 23 with straws: 2 bundles of 10 and 3 single straws.",
+   "example": "Copy the rods and cubes on the slide with straws.",
    "sources": [
     "Check 7"
    ]

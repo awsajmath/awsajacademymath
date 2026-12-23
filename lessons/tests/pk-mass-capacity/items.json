@@ -594,13 +594,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -836,13 +836,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -997,13 +997,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",
@@ -1239,13 +1239,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -1400,13 +1400,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",

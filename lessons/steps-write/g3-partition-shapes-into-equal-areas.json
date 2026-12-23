@@ -302,7 +302,7 @@
   "answer": "Amira and Omar shaded the same amount: 1/4 each."
  },
  "youdo-7": {
-  "goal": "We find: how to split the rectangle into 3 equal parts with different shapes.",
+  "goal": "We find: how to split the rectangle into 3 equal parts with at least 2 different shapes.",
   "steps": [
    "Count the squares: 12.",
    "12 shared into 3 equal parts is 12 ÷ 3 = 4.",
@@ -319,7 +319,7 @@
    "Each part has 4 squares."
   ],
   "answer": "Each part has 4 squares, for example a 2 by 2 square and two L shapes.",
-  "note": "In the 2 by 6 rectangle (guide), the key's two L shapes are the same shape turned; no split of 2 by 6 into parts of 4 squares gives 3 different shapes, so read 'different shapes' as not all the same."
+  "note": "In the 2 by 6 rectangle (guide), the key's two L shapes are the same shape turned; no split of 2 by 6 into parts of 4 squares gives 3 different shapes, so the question asks for at least 2 different shapes."
  },
  "warm-2": {
   "goal": "We find: the total of QR 1, 50 dh, 25 dh and 10 dh.",
@@ -367,5 +367,20 @@
    "It is 6:40."
   ],
   "answer": "The time is 6:40."
+ },
+ "warm-1": {
+  "goal": "We find: 503 − 10 = ?",
+  "steps": [
+   "Take away the tens: 50 − 1 = 49 tens.",
+   "The ones stay the same: 3.",
+   "So 503 − 10 = 493."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "503 − 10 = 493."
+  ],
+  "answer": "503 − 10 = 493."
  }
 }

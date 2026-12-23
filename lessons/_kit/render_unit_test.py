@@ -2172,6 +2172,7 @@ def run_unit(uid, check_only, fc, report):
                 p = os.path.join(d, old + ext)
                 if os.path.isfile(p): os.remove(p)
         json.dump(forms_json(uid, plans, P1 if not n1 else None), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        import fix_test_keys as TK; TK.fix_built(d)     # corrections found when every question was solved fresh (22 Dec)
     return dict(unit=uid, test=True, fail=nfail, plans=plans, part1=P1)
 
 
@@ -2382,6 +2383,7 @@ def items_only(uids, args):
                               answer=m['form_answer'], accept=m['form_accept'], help=m['read_aloud'], read_aloud=m['read_aloud'], choices=m['choices'])
                     n += 1
         json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        import fix_test_keys as TK; TK.fix_built(os.path.dirname(p))
         print(f'{uid}: {n} items rewritten', flush=True)
     print('mismatches:', bad)
     write_form_list()

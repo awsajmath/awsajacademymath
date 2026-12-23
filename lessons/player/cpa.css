@@ -27,6 +27,7 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 /* a Make it / See it step with no picture: the step in the middle, the whole width (no empty half) */
 .ps-layer.ps-new.cpa-ownpic:not(.ps-all) .ps-cardpic{display:none}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-parts{display:none}
+.ps-layer.cpa-ownpic .ps-cardpic{display:none}   /* the step has its own picture: the card's does not cover it */
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-stepnav{grid-column:1 / -1;grid-row:2;justify-self:center;width:min(100%,36em)}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-dots{grid-column:1 / -1}
 /* a type's own Make it / See it picture (cpa_types.js): as big as its half allows */
@@ -51,3 +52,6 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .cpa-echo{display:block;font-size:1.2em;font-weight:700}
 .ps-note .ps-n.cpa-n2{font-size:.72em}
 .cpa-ans{display:block;margin-top:.35em;font-size:1.1em}
+/* Read and Circle steps (22 Dec): the problem line itself is marked */
+.ps-layer .ps-qt.cpa-readq{outline:.12em solid var(--now,#C98A00);outline-offset:.3em;border-radius:.2em;background:#FFFBF0}
+.ps-layer .cpa-ring{display:inline-block;border:.11em solid #d62828;border-radius:1em;padding:0 .3em;margin:-.11em .06em;line-height:1.25}

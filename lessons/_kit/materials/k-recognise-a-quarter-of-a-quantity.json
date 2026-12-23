@@ -8,30 +8,32 @@
   "cubes",
   "plates",
   "whiteboard",
+  "base10_rods",
+  "base10_units",
   "string"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 8 counters onto 2 plates, 1 at a time.",
+   "example": "Share 20 counters onto the plates, 1 at a time.",
    "sources": [
     "Warm-up 4",
     "Check 5",
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 13)",
-    "You Do (slide 14)",
-    "... 13 more"
+    "... 12 more"
    ]
   },
   {
@@ -47,9 +49,12 @@
    "example": "Put 20 cubes on a strip folded into 4.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 3",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
     "You Do (slide 24)"
    ]
   },
@@ -92,6 +97,36 @@
    ]
   },
   {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 19 with 1 rod and 9 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 19 with 1 rod and 9 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
    "id": "string",
    "item": "String or ribbon",
    "amount": "1 piece per student (11 for the class with the teacher set)",
@@ -101,7 +136,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 4 rings of string on the table, 1 star in each.",
+   "example": "Put a loop of string on the table for each red circle on the slide.",
    "sources": [
     "Check 7"
    ]

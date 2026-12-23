@@ -700,7 +700,7 @@
      }
     ],
     [
-     "So circle every way that ends at 4,700.",
+     "So circle every way that makes 47 into 4,700.",
      {
       "k": "cards",
       "items": [
@@ -1119,6 +1119,22 @@
    "8 × 12 = 96."
   ],
   "answer": "8 × 12 = 96."
+ },
+ "warm-3": {
+  "goal": "We find: how many lines of symmetry a square has.",
+  "steps": [
+   "Picture a square. Fold it straight down, then straight across. Do the halves fit?",
+   "Fold it corner to corner, both ways. Do the halves fit?",
+   "Count each fold that fits.",
+   "So a square has 4 lines of symmetry."
+  ],
+  "why": "Each fold where the 2 halves fit exactly is a line of symmetry.",
+  "say": [
+   "I fold straight down and across.",
+   "I fold corner to corner.",
+   "A square has 4 lines."
+  ],
+  "answer": "A square has 4 lines of symmetry."
  },
  "pre-2": {
   "goal": "We find: how many tens are in 300.",

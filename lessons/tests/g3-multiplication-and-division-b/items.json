@@ -209,79 +209,80 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 61 × 10.",
-       "form_prompt": "Use the place value chart. Work out 61 × 10. 61 × 10 = ___",
+       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "610",
+       "answer": "480",
        "accept": [
-        "610"
+        "480"
        ],
-       "paper_answer": "610",
-       "answer_full": "610",
+       "paper_answer": "480 pages",
+       "answer_full": "480 pages",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "61 × 10 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-1.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W04",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "61",
-        "310": "610"
+        "7": "8",
+        "40": "60",
+        "280": "480"
        }
       },
       {
        "id": "G3_OA_2-standard-pre-2",
        "n": 2,
        "ccss": [
-        "3.NBT.A.3",
+        "3.OA.B.5",
         "3.OA.B.6"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 8 × 6 = 48. Complete.",
-       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "3.OA.B.5 · 3.OA.B.6",
+       "prompt": "Complete the division.",
+       "form_prompt": "Complete the division. 43 ÷ 1 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "480; 4,800",
+       "answer": "43",
        "accept": [
-        "480; 4,800",
-        "480; 4800",
-        "480, 4,800"
+        "43"
        ],
-       "paper_answer": "4,800",
-       "answer_full": "480. 4,800.",
+       "paper_answer": "43",
+       "answer_full": "43",
        "points": 1,
-       "help": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the division.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the division.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "answer_line": "43 ÷ 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-2.png",
+       "image": null,
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
+        "id": "G3_Divide_a_number_by_1_and_itself",
+        "title": "Divide a number by 1 and itself",
+        "url": "/lessons/g3-divide-a-number-by-1-and-itself/",
+        "week": "W11",
+        "problem": "You Do 3",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "13": "43"
+       }
       },
       {
        "id": "G3_OA_2-standard-pre-3",
@@ -338,18 +339,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 7 = ?",
+       "answer": "3; 7; 21; 21",
        "accept": [
-        "3 × 7 = ?"
+        "3; 7; 21; 21",
+        "7; 3; 21; 21",
+        "3; 7; ?; 21",
+        "7; 3; ?; 21",
+        "3, 7, 21, 21",
+        "7, 3, 21, 21",
+        "3, 7, ?, 21",
+        "7, 3, ?, 21"
        ],
-       "paper_answer": "3 × 7 = ?",
-       "answer_full": "3 × 7 = ? · ? = 21 chairs",
+       "paper_answer": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
+       "answer_full": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
        "points": 1,
        "help": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-4.png",
        "source_lesson": {
@@ -383,7 +391,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",
@@ -462,7 +472,9 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21"
+        "7; 3; 21",
+        "3, 7, 21",
+        "7, 3, 21"
        ],
        "paper_answer": "3 × 7 = 21",
        "answer_full": "3 × 7 = 21",
@@ -498,13 +510,13 @@
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Partition 63. Then divide by 3.",
-       "form_prompt": "Partition 63. Then divide by 3.",
+       "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60 and 3",
+       "answer": "21",
        "accept": [
-        "60 and 3"
+        "21"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -546,22 +558,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 51 × 10.",
-       "form_prompt": "Use the place value chart. Work out 51 × 10. 51 × 10 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "510",
+       "answer": "420",
        "accept": [
-        "510"
+        "420"
        ],
-       "paper_answer": "510",
-       "answer_full": "510",
+       "paper_answer": "420",
+       "answer_full": "420",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "51 × 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-1.png",
@@ -570,13 +582,14 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W04",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "51",
-        "310": "510"
+        "5": "6",
+        "60": "70",
+        "300": "420"
        }
       },
       {
@@ -673,18 +686,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 × 5 = ?",
+       "answer": "4; 5; 20; 20",
        "accept": [
-        "4 × 5 = ?"
+        "4; 5; 20; 20",
+        "5; 4; 20; 20",
+        "4; 5; ?; 20",
+        "5; 4; ?; 20",
+        "4, 5, 20, 20",
+        "5, 4, 20, 20",
+        "4, 5, ?, 20",
+        "5, 4, ?, 20"
        ],
-       "paper_answer": "4 × 5 = ?",
-       "answer_full": "4 × 5 = ? · ? = 20 chairs",
+       "paper_answer": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
+       "answer_full": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
        "points": 1,
        "help": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-4.png",
        "source_lesson": {
@@ -796,7 +816,9 @@
        "answer": "5; 6; 30",
        "accept": [
         "5; 6; 30",
-        "5, 6, 30"
+        "6; 5; 30",
+        "5, 6, 30",
+        "6, 5, 30"
        ],
        "paper_answer": "5 × 6 = 30",
        "answer_full": "5 × 6 = 30",
@@ -988,79 +1010,81 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 61 × 10.",
-       "form_prompt": "Use the place value chart. Work out 61 × 10. 61 × 10 = ___",
+       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "610",
+       "answer": "180",
        "accept": [
-        "610"
+        "180"
        ],
-       "paper_answer": "610",
-       "answer_full": "610",
+       "paper_answer": "180 pages",
+       "answer_full": "180 pages",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "61 × 10 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-1.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W03",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "61",
-        "310": "610"
+        "7": "6",
+        "40": "30",
+        "280": "180"
        }
       },
       {
        "id": "G3_OA_2-priority-pre-2",
        "n": 2,
        "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
+        "3.NBT.A.3"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 8 × 6 = 48. Complete.",
-       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "480; 4,800",
+       "answer": "120",
        "accept": [
-        "480; 4,800",
-        "480; 4800",
-        "480, 4,800"
+        "120"
        ],
-       "paper_answer": "4,800",
-       "answer_full": "480. 4,800.",
+       "paper_answer": "120",
+       "answer_full": "120",
        "points": 1,
-       "help": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-2.png",
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
         "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "60": "30",
+        "300": "120"
+       }
       },
       {
        "id": "G3_OA_2-priority-pre-3",
@@ -1078,7 +1102,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",
@@ -1114,18 +1140,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 7 = ?",
+       "answer": "3; 7; 21; 21",
        "accept": [
-        "3 × 7 = ?"
+        "3; 7; 21; 21",
+        "7; 3; 21; 21",
+        "3; 7; ?; 21",
+        "7; 3; ?; 21",
+        "3, 7, 21, 21",
+        "7, 3, 21, 21",
+        "3, 7, ?, 21",
+        "7, 3, ?, 21"
        ],
-       "paper_answer": "3 × 7 = ?",
-       "answer_full": "3 × 7 = ? · ? = 21 chairs",
+       "paper_answer": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
+       "answer_full": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
        "points": 1,
        "help": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-4.png",
        "source_lesson": {
@@ -1160,7 +1193,9 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21"
+        "7; 3; 21",
+        "3, 7, 21",
+        "7, 3, 21"
        ],
        "paper_answer": "3 × 7 = 21",
        "answer_full": "3 × 7 = 21",
@@ -1196,13 +1231,13 @@
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Partition 63. Then divide by 3.",
-       "form_prompt": "Partition 63. Then divide by 3.",
+       "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60 and 3",
+       "answer": "21",
        "accept": [
-        "60 and 3"
+        "21"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -1244,22 +1279,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 51 × 10.",
-       "form_prompt": "Use the place value chart. Work out 51 × 10. 51 × 10 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "510",
+       "answer": "120",
        "accept": [
-        "510"
+        "120"
        ],
-       "paper_answer": "510",
-       "answer_full": "510",
+       "paper_answer": "120",
+       "answer_full": "120",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "51 × 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-1.png",
@@ -1268,13 +1303,14 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W03",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "51",
-        "310": "510"
+        "5": "3",
+        "60": "40",
+        "300": "120"
        }
       },
       {
@@ -1367,18 +1403,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 × 5 = ?",
+       "answer": "4; 5; 20; 20",
        "accept": [
-        "4 × 5 = ?"
+        "4; 5; 20; 20",
+        "5; 4; 20; 20",
+        "4; 5; ?; 20",
+        "5; 4; ?; 20",
+        "4, 5, 20, 20",
+        "5, 4, 20, 20",
+        "4, 5, ?, 20",
+        "5, 4, ?, 20"
        ],
-       "paper_answer": "4 × 5 = ?",
-       "answer_full": "4 × 5 = ? · ? = 20 chairs",
+       "paper_answer": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
+       "answer_full": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
        "points": 1,
        "help": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-4.png",
        "source_lesson": {
@@ -1413,7 +1456,9 @@
        "answer": "5; 6; 30",
        "accept": [
         "5; 6; 30",
-        "5, 6, 30"
+        "6; 5; 30",
+        "5, 6, 30",
+        "6, 5, 30"
        ],
        "paper_answer": "5 × 6 = 30",
        "answer_full": "5 × 6 = 30",
@@ -1595,22 +1640,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 61 × 10.",
-       "form_prompt": "Use the place value chart. Work out 61 × 10. 61 × 10 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "610",
+       "answer": "120",
        "accept": [
-        "610"
+        "120"
        ],
-       "paper_answer": "610",
-       "answer_full": "610",
+       "paper_answer": "120",
+       "answer_full": "120",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "61 × 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-1.png",
@@ -1619,55 +1664,57 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W02",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "61",
-        "310": "610"
+        "5": "4",
+        "60": "30",
+        "300": "120"
        }
       },
       {
        "id": "G3_OA_2-essential-pre-2",
        "n": 2,
        "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
+        "3.NBT.A.3"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 8 × 6 = 48. Complete.",
-       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "480; 4,800",
+       "answer": "210",
        "accept": [
-        "480; 4,800",
-        "480; 4800",
-        "480, 4,800"
+        "210"
        ],
-       "paper_answer": "4,800",
-       "answer_full": "480. 4,800.",
+       "paper_answer": "210",
+       "answer_full": "210",
        "points": 1,
-       "help": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-2.png",
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W02",
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "60": "70",
+        "300": "210"
+       }
       },
       {
        "id": "G3_OA_2-essential-pre-3",
@@ -1682,18 +1729,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 7 = ?",
+       "answer": "3; 7; 21; 21",
        "accept": [
-        "3 × 7 = ?"
+        "3; 7; 21; 21",
+        "7; 3; 21; 21",
+        "3; 7; ?; 21",
+        "7; 3; ?; 21",
+        "3, 7, 21, 21",
+        "7, 3, 21, 21",
+        "3, 7, ?, 21",
+        "7, 3, ?, 21"
        ],
-       "paper_answer": "3 × 7 = ?",
-       "answer_full": "3 × 7 = ? · ? = 21 chairs",
+       "paper_answer": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
+       "answer_full": "Bar: 3 equal parts, 7 in each part. 3 × 7 = 21. There are 21 chairs.",
        "points": 1,
        "help": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 3 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
        "source_lesson": {
@@ -1727,7 +1781,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",
@@ -1759,13 +1815,13 @@
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Partition 63. Then divide by 3.",
-       "form_prompt": "Partition 63. Then divide by 3.",
+       "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60 and 3",
+       "answer": "21",
        "accept": [
-        "60 and 3"
+        "21"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -1807,22 +1863,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 51 × 10.",
-       "form_prompt": "Use the place value chart. Work out 51 × 10. 51 × 10 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "510",
+       "answer": "420",
        "accept": [
-        "510"
+        "420"
        ],
-       "paper_answer": "510",
-       "answer_full": "510",
+       "paper_answer": "420",
+       "answer_full": "420",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 51 × 10.\" Point to the picture. Read the answer line: \"51 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "51 × 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-1.png",
@@ -1831,13 +1887,14 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W02",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "51",
-        "310": "510"
+        "5": "6",
+        "60": "70",
+        "300": "420"
        }
       },
       {
@@ -1892,18 +1949,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 × 5 = ?",
+       "answer": "4; 5; 20; 20",
        "accept": [
-        "4 × 5 = ?"
+        "4; 5; 20; 20",
+        "5; 4; 20; 20",
+        "4; 5; ?; 20",
+        "5; 4; ?; 20",
+        "4, 5, 20, 20",
+        "5, 4, 20, 20",
+        "4, 5, ?, 20",
+        "5, 4, ?, 20"
        ],
-       "paper_answer": "4 × 5 = ?",
-       "answer_full": "4 × 5 = ? · ? = 20 chairs",
+       "paper_answer": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
+       "answer_full": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
        "points": 1,
        "help": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
        "source_lesson": {
@@ -2255,8 +2319,8 @@
     ],
     "review": false,
     "ccss_label": "K.CC.A.1",
-    "prompt": "6 full ten frames. How many tens? What number?",
-    "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+    "prompt": "Count the full ten frames. How many tens? What number?",
+    "form_prompt": "Count the full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -2305,10 +2369,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "2; . 20",
+    "answer": "2; 20",
     "accept": [
-     "2; . 20",
-     "2, . 20"
+     "2; 20",
+     "2, 20"
     ],
     "paper_answer": "20 in all",
     "answer_full": "2 rows of 10. 20 in all.",
@@ -2566,10 +2630,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5 columns of 4. 5; 4; 20",
+    "answer": "5; 4; 20",
     "accept": [
-     "5 columns of 4. 5; 4; 20",
-     "5 columns of 4. 5, 4, 20"
+     "5; 4; 20",
+     "4; 5; 20",
+     "5, 4, 20",
+     "4, 5, 20"
     ],
     "paper_answer": "20",
     "answer_full": "5 columns of 4. 5 × 4 = 20",

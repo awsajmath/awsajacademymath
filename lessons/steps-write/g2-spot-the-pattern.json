@@ -179,5 +179,102 @@
    "698 comes out."
   ],
   "answer": "676, then 696, then 698. 698 comes out."
+ },
+ "warm-1": {
+  "goal": "We find: 52 + 4 = ?",
+  "steps": [
+   "Start at 52. Count on 4.",
+   "52, 53, 54, 55, 56.",
+   "So 52 + 4 = 56."
+  ],
+  "why": "56 is 4 more than 52.",
+  "say": [
+   "Start at 52.",
+   "52 + 4 = 56."
+  ],
+  "answer": "52 + 4 = 56."
+ },
+ "wedo-0": {
+  "goal": "We find: which digit changed from 315 to 335.",
+  "steps": [
+   "Hundreds: 3 and 3. Same.",
+   "Tens: 1 and 3. Different.",
+   "Ones: 5 and 5. Same.",
+   "So the tens digit changed."
+  ],
+  "why": "20 is 2 tens, and 1 ten + 2 tens = 3 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "1 ten changed to 3 tens.",
+   "The tens digit changed."
+  ],
+  "answer": "The tens digit changed."
+ },
+ "youdo-1": {
+  "goal": "We find: 777 − 4, 777 − 40 and 777 − 400.",
+  "steps": [
+   "7 − 4 = 3 every time.",
+   "− 4 changes the ones: 773.",
+   "− 40 changes the tens: 737.",
+   "− 400 changes the hundreds: 377.",
+   "So the answers are 773, 737 and 377."
+  ],
+  "why": "We do 7 − 4 each time, but in a different column.",
+  "say": [
+   "777 − 4 = 773.",
+   "777 − 40 = 737.",
+   "777 − 400 = 377."
+  ],
+  "answer": "777 − 4 = 773, 777 − 40 = 737 and 777 − 400 = 377."
+ },
+ "youdo-4": {
+  "goal": "We find: the sums where only the tens digit changes.",
+  "steps": [
+   "a) 30 is 3 tens. 352 + 30 = 382. Only the tens change.",
+   "b) 3 is 3 ones. The ones change.",
+   "c) 300 is 3 hundreds. The hundreds change.",
+   "d) 50 is 5 tens. 614 + 50 = 664. Only the tens change.",
+   "So circle a) and d)."
+  ],
+  "why": "Adding tens changes the tens digit here.",
+  "say": [
+   "30 is 3 tens.",
+   "50 is 5 tens.",
+   "Circle a and d."
+  ],
+  "answer": "Only the tens digit changes in a) 352 + 30 and d) 614 + 50."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 548 + 30 = 848?",
+  "steps": [
+   "30 is 3 tens.",
+   "4 tens + 3 tens = 7 tens.",
+   "548 + 30 = 578.",
+   "Dawood changed the hundreds. That adds 300, not 30.",
+   "So circle False. 548 + 30 = 578."
+  ],
+  "why": "30 is 3 tens, and only the tens digit changes.",
+  "say": [
+   "30 is 3 tens.",
+   "3 more tens is 7 tens.",
+   "548 + 30 = 578."
+  ],
+  "answer": "False. 548 + 30 = 578."
+ },
+ "youdo-6": {
+  "goal": "We find: where we end.",
+  "steps": [
+   "Start at 482. 4 hundreds + 3 hundreds = 7 hundreds: 782.",
+   "8 tens − 2 tens = 6 tens: 762.",
+   "2 ones + 7 ones = 9 ones: 769.",
+   "So we end at 769."
+  ],
+  "why": "Each step changes only 1 digit.",
+  "say": [
+   "482 + 300 = 782.",
+   "782 − 20 = 762.",
+   "762 + 7 = 769."
+  ],
+  "answer": "The numbers are 782, 762 and 769. We end at 769."
  }
 }

@@ -419,5 +419,19 @@
    "It is half past 4."
   ],
   "answer": "The time is half past 4. Circle half past 4."
+ },
+ "warm-3": {
+  "goal": "We find: 10 more than 295.",
+  "steps": [
+   "10 more: add 10.",
+   "295 + 10 = 305.",
+   "So 10 more than 295 is 305."
+  ],
+  "why": "305 is 10 more than 295.",
+  "say": [
+   "10 more: 295 + 10.",
+   "10 more than 295 is 305."
+  ],
+  "answer": "10 more than 295 is 305."
  }
 }

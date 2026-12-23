@@ -76,7 +76,7 @@ L = dict(
              svg=TP([("Add 2", [0, 2, 4, 6, 8]), ("Add 1", [0, 1, 2, 3, 4])], [(None, None)] * 5),
              work="", a="(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",
              notes="Partner A points to a column, partner B says the pair: 'x is 2, y is 1: (2, 1).' Swap. SAY: 'Now x is the bigger pattern.'"),
-        dict(prompt="Tamim says (2, 1) is a pair from this table. Circle Yes or No.",
+        dict(prompt="Tamim says the pair for term 2 is (2, 1). Circle Yes or No.",
              svg=big(tab([("Add 1", [0, 1, 2, 3]), ("Add 2", [0, 2, 4, 6])]), 30),
              work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. x is 1 and y is 2, so the pair is (1, 2).",
              notes="ASK: 'Which row is x?' (Add 1.) 'In the column with 1 and 2, x is 1.' So (1, 2). SAY: 'Tamim put y first. x always comes first.'"),

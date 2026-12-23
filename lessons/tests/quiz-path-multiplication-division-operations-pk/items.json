@@ -126,13 +126,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
-       "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them. How many cookies does each teddy get? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4 on each plate",
+       "answer": "4",
        "accept": [
-        "4 on each plate"
+        "4",
+        "four",
+        "4 cookies",
+        "4 on each plate",
+        "4 cookies on each plate",
+        "4 each"
        ],
        "paper_answer": "4 on each plate",
        "answer_full": "4 on each plate (8 in all)",
@@ -174,13 +179,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
-       "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them. How many cookies are on each plate? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 cookies on each plate",
+       "answer": "2",
        "accept": [
-        "2 cookies on each plate"
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 each"
        ],
        "paper_answer": "2 cookies on each plate",
        "answer_full": "2 cookies on each plate",
@@ -269,20 +279,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the groups of 3. Circle the number.",
+       "form_prompt": "Count the groups of 3. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "3 loops of 2; circle 3",
-       "answer_full": "3 loops of 2; circle 3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "read_aloud": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "help": "Count the groups of 3. Circle the number.",
+       "read_aloud": "Count the groups of 3. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -298,11 +308,11 @@
         "url": "/lessons/pk-grouping/",
         "slug": "pk-grouping",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -318,13 +328,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share the 4 cookies. Draw them on the plates.",
-       "form_prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form_prompt": "Share the 4 cookies. Draw them on the plates. How many on each plate? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 cookies on each plate",
+       "answer": "2",
        "accept": [
-        "2 cookies on each plate"
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 and 2"
        ],
        "paper_answer": "2 cookies on each plate",
        "answer_full": "2 cookies on each plate",

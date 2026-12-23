@@ -6,7 +6,7 @@
  "manipulatives": [
   "counters",
   "part_whole_mat",
-  "objects",
+  "number_track",
   "tiles"
  ],
  "materials": [
@@ -20,17 +20,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 9 counters in the whole circle of a paper part-whole mat.",
+   "example": "Put 8 counters in the whole circle of a paper part-whole mat.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 3",
     "Check 5",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 12)",
-    "... 11 more"
+    "... 13 more"
    ]
   },
   {
@@ -43,7 +43,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 7 counters in the whole circle of a paper part-whole mat.",
+   "example": "Put 4 counters in one part circle of a paper part-whole mat.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
@@ -57,18 +57,18 @@
    ]
   },
   {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Put 5 toy animals in the whole circle of a paper part-whole mat.",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 5 on a number track.",
    "sources": [
-    "I Do (slide 8)"
+    "Warm-up 3"
    ]
   },
   {

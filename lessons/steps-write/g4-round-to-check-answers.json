@@ -298,9 +298,8 @@
    "Mo is wrong."
   ],
   "answer": "31,000 + 7,000 = 38,000. No, Mo's answer is wrong.",
-  "note": "Card frame and key round to different places (30,000 + 7,000 = 37,000). Review 18 Dec: round both to the nearest 1,000 (31,000 + 7,000 = 38,000); the verdict No is the same.",
   "pic": {
-   "fp": "1xeny89",
+   "fp": "1gie8ds",
    "make": [
     [
      "Build 31,207 and 6,529 with counters. Put ones under ones.",
@@ -858,7 +857,7 @@
      }
     ],
     [
-     "So circle True if you land on 8,000. Circle False if you do not.",
+     "So add 5,000 and 3,000. Circle True if the total is 8,000. Circle False if it is not.",
      [
       {
        "k": "eq",
@@ -1117,7 +1116,7 @@
   "answer": "8,207 − 2,950 is about 5,000."
  },
  "youdo-2": {
-  "goal": "We find: the best estimate for 6,489 + 3,320.",
+  "goal": "We find: the estimate for 6,489 + 3,320, to the nearest 1,000.",
   "steps": [
    "6,489 rounds to 6,000.",
    "3,320 rounds to 3,000.",
@@ -1130,9 +1129,9 @@
    "6,000 + 3,000 = 9,000.",
    "Circle 9,000."
   ],
-  "answer": "The best estimate is b) 9,000.",
+  "answer": "The estimate is b) 9,000.",
   "pic": {
-   "fp": "v91zos",
+   "fp": "17ht4zy",
    "make": [
     [
      "Build 6,489. Count the hundreds: 4. 4 or less stays: 6 thousands.",
@@ -1684,7 +1683,7 @@
      }
     ],
     [
-     "So write both estimates. Circle the name with the smaller gap.",
+     "So write both estimates. Circle the name with the estimate closer to 6,684.",
      [
       {
        "k": "eq",
@@ -1851,7 +1850,7 @@
      }
     ],
     [
-     "So circle every number where a jump lands.",
+     "So circle every number you say when you count in 3s.",
      {
       "k": "cards",
       "items": [

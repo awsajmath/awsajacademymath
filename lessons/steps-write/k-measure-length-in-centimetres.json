@@ -260,5 +260,35 @@
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 20, 19, ?",
+  "steps": [
+   "20 to 19 is 1 less.",
+   "Every number goes down 1.",
+   "19 and 1 less is 18.",
+   "So the missing number is 18."
+  ],
+  "why": "We count back in 1s. Every jump is the same size.",
+  "say": [
+   "Count back in 1s.",
+   "20, 19, 18."
+  ],
+  "answer": "The missing number is 18."
+ },
+ "pre-2": {
+  "goal": "We find: 6, 7, ?",
+  "steps": [
+   "6 to 7 is 1 more.",
+   "Every number goes up 1.",
+   "7 and 1 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "6, 7, 8."
+  ],
+  "answer": "The missing number is 8."
  }
 }

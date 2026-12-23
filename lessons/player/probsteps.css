@@ -209,6 +209,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-scroll{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:1.2em}
 .ps-layer.ps-new:not(.ps-all) .ps-q,.ps-layer.ps-new:not(.ps-all) .ps-cardpic{grid-column:1 / -1}
 .ps-layer.ps-new:not(.ps-all) .ps-parts{grid-column:1;grid-row:2 / span 2;align-self:center}
+/* the card's own picture sits under the model, in the picture's column: never behind the step card */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic{grid-column:1;grid-row:3;min-width:0;overflow:hidden}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic .ps-qpic{max-width:100%}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic ~ .ps-parts{grid-row:2}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav{grid-column:2;grid-row:2;align-self:center;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"big big big" "back . next";row-gap:.8em;margin:0}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-back{grid-area:back}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{grid-area:next}
@@ -310,11 +314,11 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
    clean box with no digit cells; the answer in a step is bold blue with no box */
 .ps-layer .ps-r-given{color:inherit;text-decoration:none;font-weight:700}
 .ps-layer .ps-q .ps-r-given.ps-lit{background:none;box-shadow:none;color:var(--given);font-weight:800}
-.ps-layer .ps-r-res{border:0;padding:0;color:var(--res);font-weight:800}
+.ps-layer .ps-r-res{display:inline;border:0;padding:0;color:var(--res);font-weight:800}
 .ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
 .ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
 .ps-layer .ps-q .ps-abox>.jd{width:.62em}
-.ps-layer .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:.62em;padding:0 .1em}
+.ps-layer .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:.62em;padding:0 .12em}   /* a word or a long answer (CMLXXIV, 18 m): the box grows with it */
 .ps-layer .ps-q .ps-abox>.jd.ps-wide>.kd{width:auto;height:auto;min-height:var(--js)}
 .ps-layer .ps-q .ps-abox{padding:0 .18em}
 /* the comma and the decimal point have their own room between the digits (they lay on top of them, 22 Dec) */
@@ -368,3 +372,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-so:not(.ps-bm)::before{content:"✓ ";font-weight:800}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm > :last-child::after{content:none}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm:not(.ps-hasso) .ps-bm::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.7em}
+
+/* Back and Next step always in view (fitNav in probsteps.js): a long step on a small screen gives up the earlier steps and some room */
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-prev{display:none}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-stepnav{row-gap:.3em}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-big{min-height:0}
+.ps-layer.ps-new.ps-navtight .ps-big .cpa-fold{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:.15em .7em}
+.ps-layer.ps-new.ps-navscroll:not(.ps-all) .ps-scroll{overflow-y:auto}

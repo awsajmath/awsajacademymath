@@ -30,7 +30,7 @@ L = dict(
     ccss="2.MD.D.10",
     wrm="WRM Year 3 · Summer Block 5 · Step 6",
     prereq=[
-        dict(q=wq("How many chose apple?", ttable(["Fruit", "Children"], [["Apple", 6], ["Pear", 4]])) + big("{B}"), a="6", slide="Read the table."),
+        dict(q=wq("How many chose apple?", ttable(["Fruit", "Children"], [["Apple", 6], ["Pear", 4]])) + big("{B}"), a="6", slide="How many chose apple?"),
         dict(q=big("12 + 7 = {B}"), a="19", slide="12 + 7 = ___", calc=True),
         dict(q=big("10 − 5 = {B}"), a="5", slide="10 − 5 = ___", calc=True),
     ],

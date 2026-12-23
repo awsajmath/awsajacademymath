@@ -93,11 +93,11 @@
   "goal": "We find: how many children chose football.",
   "steps": [
    "The whole circle is 100%: all 200 children.",
-   "Find 10% first: 200 ÷ 10 = 20.",
-   "20% is 2 times 10%: 2 × 20 = 40.",
-   "So 40 children chose football."
+   "Football is 20%. Find 10% first: 200 ÷ 10 = 20.",
+   "20% is 2 times 10%. Multiply: 2 × 20.",
+   "So 2 × 20 = 40. 40 children chose football."
   ],
-  "why": "10% of 200 is 20, and 20% is double 10%.",
+  "why": "10% of 200 is 20, and 20% is 2 times 10%.",
   "say": [
    "10% of 200 is 20.",
    "20% is 2 times 10%.",
@@ -111,8 +111,9 @@
   "steps": [
    "A 10% part is 1 of 10 equal parts.",
    "10 × 10% = 100%, the whole.",
-   "Each part is worth 12.",
-   "So the total is 10 × 12 = 120."
+   "Each part is worth the same: 12.",
+   "Multiply: 10 × 12.",
+   "So 10 × 12 = 120. The total is 120."
   ],
   "why": "10 equal parts of 10% make 100%, the whole.",
   "say": [
@@ -127,13 +128,13 @@
   "goal": "We find: how many more chose football than dancing.",
   "steps": [
    "The whole circle is 100%: all 200 children.",
-   "Find 10% first: 200 ÷ 10 = 20.",
-   "Football is 20%: 2 × 20 = 40.",
-   "Dancing is 5%, half of 10%: half of 20 is 10.",
-   "40 − 10 = 30.",
-   "So 30 more children chose football than dancing."
+   "Football is 20% and dancing is 5%. Find 10%: 200 ÷ 10 = 20.",
+   "Football: 20% is 2 times 10%. 2 × 20 = 40.",
+   "Dancing: 5% is half of 10%. 20 ÷ 2 = 10.",
+   "Football is the bigger part. Find the extra part: 40 − 10.",
+   "So 40 − 10 = 30. 30 more children chose football than dancing."
   ],
-  "why": "We find the number of children for each part first, then subtract.",
+  "why": "We find the number of children in each part first. Then we find the extra part.",
   "say": [
    "10% of 200 is 20.",
    "Football 40, dancing 10.",
@@ -147,8 +148,9 @@
   "steps": [
    "The blue part is 25%: 1 of 4 equal parts.",
    "4 × 25% = 100%, the whole.",
-   "Each part is worth 30.",
-   "So the total is 4 × 30 = 120."
+   "Each part is worth the same: 30.",
+   "Multiply: 4 × 30.",
+   "So 4 × 30 = 120. The total is 120."
   ],
   "why": "4 equal parts of 25% make 100%, the whole.",
   "say": [
@@ -159,21 +161,22 @@
   "answer": "Total = 120"
  },
  "wedo-0": {
-  "goal": "We find: how many chose apple and banana.",
+  "goal": "We find: how many chose each fruit.",
   "steps": [
    "The whole circle is 100%: all 40 children.",
-   "Find 1 fourth first: 40 ÷ 4 = 10.",
-   "Banana is 25%, 1 fourth: 10.",
-   "Apple is 50%, 2 fourths: 2 × 10 = 20.",
-   "So 20 chose apple and 10 chose banana."
+   "Apple is 50%. Banana is 25%. Orange is 25%.",
+   "Apple: 50% is half. 40 ÷ 2 = 20.",
+   "Banana and orange: 25% is 1 fourth. 40 ÷ 4 = 10.",
+   "So 20 children chose apple, 10 chose banana and 10 chose orange."
   ],
-  "why": "25% is 1 fourth of the circle, and 50% is 2 fourths.",
+  "why": "50% is half of the circle, and 25% is 1 fourth. The children are shared the same way.",
   "say": [
-   "1 fourth of 40 is 10.",
-   "Apple 20, banana 10.",
-   "Orange is 10 too."
+   "50% is half.",
+   "Half of 40 is 20.",
+   "25% is 1 fourth.",
+   "1 fourth of 40 is 10."
   ],
-  "answer": "Apple 20, banana 10 (orange is also 10).",
+  "answer": "Apple 20, banana 10, orange 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
@@ -181,8 +184,9 @@
   "steps": [
    "A 10% part is 1 of 10 equal parts.",
    "10 × 10% = 100%, the whole.",
-   "Each part is worth 9.",
-   "So the total is 10 × 9 = 90."
+   "Each part is worth the same: 9.",
+   "Multiply: 10 × 9.",
+   "So 10 × 9 = 90. The total is 90."
   ],
   "why": "10 equal parts of 10% make 100%, the whole.",
   "say": [
@@ -196,14 +200,14 @@
   "goal": "We find: how many children chose chess.",
   "steps": [
    "The whole circle is 100%: all 100 children.",
-   "Find 10% first: 100 ÷ 10 = 10.",
-   "Chess is 40%, 4 times 10%: 4 × 10 = 40.",
-   "So 40 children chose chess."
+   "Chess is 40%. Find 10% first: 100 ÷ 10 = 10.",
+   "40% is 4 times 10%. Multiply: 4 × 10.",
+   "So 4 × 10 = 40. 40 children chose chess."
   ],
   "why": "The total is 100, so 40% is 40 out of 100.",
   "say": [
    "10% of 100 is 10.",
-   "40% is 4 times that.",
+   "40% is 4 times 10%.",
    "4 × 10 = 40."
   ],
   "answer": "40 children",
@@ -213,9 +217,9 @@
   "goal": "We find: the missing percent C.",
   "steps": [
    "The whole circle is 100%.",
-   "A is 50% and B is 30%: 50 + 30 = 80.",
-   "100 − 80 = 20.",
-   "So C = 20%."
+   "Add the percents we know: 50 + 30 = 80.",
+   "Take that away from 100%: 100 − 80.",
+   "So 100 − 80 = 20. C = 20%."
   ],
   "why": "All the parts of a pie chart add to 100%.",
   "say": [
@@ -230,9 +234,9 @@
   "goal": "We find: how many children chose games.",
   "steps": [
    "The whole circle is 100%: all 60 children.",
-   "Games is 50%. 50% is 1/2.",
-   "Find half: 60 ÷ 2 = 30.",
-   "So 30 children chose games."
+   "Games is 50%. 50% is half of the circle.",
+   "Find half of 60: 60 ÷ 2.",
+   "So 60 ÷ 2 = 30. 30 children chose games."
   ],
   "why": "50% is half of the circle, so it is half of the children.",
   "say": [
@@ -246,17 +250,17 @@
   "goal": "We find: how many chose football and basketball.",
   "steps": [
    "The whole circle is 100%: all 80 people.",
-   "Find 10% first: 80 ÷ 10 = 8.",
-   "Football is 25%, two 10% parts and half: 8 + 8 + 4 = 20.",
-   "Basketball is 40%: 4 × 8 = 32.",
-   "Check: tennis is 80 − 20 − 32 = 28.",
-   "So 20 chose football and 32 chose basketball."
+   "Football: 25% is 1 fourth. 80 ÷ 4 = 20.",
+   "For basketball, find 10% first: 80 ÷ 10 = 8.",
+   "Basketball: 40% is 4 times 10%. 4 × 8 = 32.",
+   "The part left is tennis: 80 − 20 − 32 = 28.",
+   "So 20 people chose football and 32 chose basketball."
   ],
-  "why": "10% of 80 is 8, and every percent is built from 10% parts.",
+  "why": "25% is 1 fourth of the circle, and 40% is 4 times 10%. Check: 20 + 32 + 28 = 80.",
   "say": [
+   "Football is 1 fourth: 20.",
    "10% of 80 is 8.",
-   "Football 20, basketball 32.",
-   "Tennis is 28."
+   "Basketball is 4 × 8 = 32."
   ],
   "answer": "Football 20, basketball 32 (tennis is 28).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -266,8 +270,9 @@
   "steps": [
    "A 20% part is 1 of 5 equal parts.",
    "5 × 20% = 100%, the whole.",
-   "Each part is worth 16.",
-   "So the total is 5 × 16 = 80."
+   "Each part is worth the same: 16.",
+   "Multiply: 5 × 16.",
+   "So 5 × 16 = 80. The total is 80."
   ],
   "why": "5 equal parts of 20% make 100%, the whole.",
   "say": [
@@ -281,14 +286,15 @@
   "goal": "We find: the number in the 40% part.",
   "steps": [
    "The 5% part is worth 4.",
-   "40% is 8 parts of 5%: 8 × 5 = 40.",
-   "Each of those parts is worth 4.",
-   "So the 40% part is 8 × 4 = 32."
+   "40% is 8 times 5%.",
+   "Each of those 8 parts is worth 4.",
+   "Multiply: 8 × 4.",
+   "So 8 × 4 = 32. The number in the 40% part is 32."
   ],
   "why": "40% is made of 8 parts of 5%, and each 5% part is 4.",
   "say": [
-   "5% is 4.",
-   "40% is 8 parts of 5%.",
+   "5% is worth 4.",
+   "40% is 8 times 5%.",
    "8 × 4 = 32."
   ],
   "answer": "40% = 32 (8 × 4)"

@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 20 counters.",
+   "example": "Share 20 counters onto 2 plates.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -46,7 +46,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 8 into 4 cups: 2 each. 2 cups: 4.",
+   "example": "Share 8 into 4 cups: 2 each.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 13)",

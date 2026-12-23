@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Find the midpoint, then see if the arrow is near it.",
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
    "ask": "About what number is at the arrow?",
    "look_for": {
-    "right": "about 35,000",
+    "right": "about 35,500",
     "mistake": "Writes 30,000: reads the mark, not the space."
    }
   },
@@ -183,10 +183,10 @@
   },
   {
    "n": 21,
-   "say": "Find the midpoint, then see if the arrow is near it.",
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
    "ask": "About what number is at the arrow?",
    "look_for": {
-    "right": "about 35,000",
+    "right": "about 35,500",
     "mistake": "Writes 30,000: reads the mark, not the space."
    }
   },

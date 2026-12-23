@@ -287,10 +287,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 4. 5; 4; 20",
+       "answer": "5; 4; 20",
        "accept": [
-        "5 columns of 4. 5; 4; 20",
-        "5 columns of 4. 5, 4, 20"
+        "5; 4; 20",
+        "4; 5; 20",
+        "5, 4, 20",
+        "4, 5, 20"
        ],
        "paper_answer": "20",
        "answer_full": "5 columns of 4. 5 × 4 = 20",
@@ -332,13 +334,15 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 rows of 6. 4; 6; 24",
+       "answer": "3; 5; 15",
        "accept": [
-        "4 rows of 6. 4; 6; 24",
-        "4 rows of 6. 4, 6, 24"
+        "3; 5; 15",
+        "5; 3; 15",
+        "3, 5, 15",
+        "5, 3, 15"
        ],
-       "paper_answer": "24",
-       "answer_full": "4 rows of 6. 4 × 6 = 24",
+       "paper_answer": "3; 5; 15",
+       "answer_full": "3 rows of 5. 3 × 5 = 15",
        "points": 1,
        "help": "Say: \"Write the multiplication for the rows.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the multiplication for the rows.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
@@ -352,11 +356,15 @@
         "title": "Use arrays",
         "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
        "skill": 2,
        "step": "g2-use-arrays"
       },
@@ -453,14 +461,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 15 odd or even? 15 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7; 1; Odd",
+        "7, 1, odd",
+        "7, 1, Odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -494,14 +504,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 7 odd or even? 7 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3; 1; Odd",
+        "3, 1, odd",
+        "3, 1, Odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -628,23 +640,25 @@
        ],
        "review": false,
        "ccss_label": "2.OA.C.4",
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6 columns of 5. 6; 5; 30",
-       "accept": [
-        "6 columns of 5. 6; 5; 30",
-        "6 columns of 5. 6, 5, 30"
+       "prompt": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "form_prompt": "Can you make 5 equal rows with 12 counters? Choose the answer and why.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes. The rows are equal",
+        "No. The rows are not equal"
        ],
-       "paper_answer": "30",
-       "answer_full": "6 columns of 5. 6 × 5 = 30",
+       "answer": "No. The rows are not equal",
+       "accept": [
+        "No. The rows are not equal"
+       ],
+       "paper_answer": "No: the rows would not be equal",
+       "answer_full": "No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)",
        "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Can you make 5 equal rows with 12 counters? Circle why.\" Point to the picture. Read the choices: \"Yes. The rows are equal\", \"No. The rows are not equal\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Can you make 5 equal rows with 12 counters? Circle why.\" Point to the picture. Read the choices: \"Yes. The rows are equal\", \"No. The rows are not equal\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No The rows are not equal. The rows are equal.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-3.png",
@@ -653,15 +667,11 @@
         "title": "Use arrays",
         "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "arr"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "12": "30"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 2,
        "step": "g2-use-arrays"
       },
@@ -673,21 +683,23 @@
        ],
        "review": false,
        "ccss_label": "2.OA.C.4",
-       "prompt": "Write two multiplications for the array.",
-       "form_prompt": "Write two multiplications for the array. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Write the multiplication for the columns.",
+       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 4; 8; and 4; 2; 8",
+       "answer": "3; 4; 12",
        "accept": [
-        "2; 4; 8; and 4; 2; 8",
-        "2, 4, 8, and 4, 2, 8"
+        "3; 4; 12",
+        "4; 3; 12",
+        "3, 4, 12",
+        "4, 3, 12"
        ],
-       "paper_answer": "2 × 4 = 8 and 4 × 2 = 8",
-       "answer_full": "2 × 4 = 8 and 4 × 2 = 8",
+       "paper_answer": "3; 4; 12",
+       "answer_full": "3 columns of 4. 3 × 4 = 12",
        "points": 1,
-       "help": "Say: \"Write two multiplications for the array.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write two multiplications for the array.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -698,11 +710,15 @@
         "title": "Use arrays",
         "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
        "skill": 2,
        "step": "g2-use-arrays"
       },
@@ -716,19 +732,16 @@
        "review": false,
        "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
-       "form_prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
+       "form_prompt": "Is 90 a multiple of 5? (a) ___ Type Yes or No. Is 90 a multiple of 10? (b) ___ Type Yes or No. How do you know? The ones digit is (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No",
-        "Yes",
-        "No"
-       ],
-       "answer": "Yes and yes",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes; Yes; 0",
        "accept": [
-        "Yes and yes",
-        "yes and yes"
+        "Yes; Yes; 0",
+        "yes; yes; 0",
+        "Yes, Yes, 0",
+        "yes, yes, 0"
        ],
        "paper_answer": "Yes and yes",
        "answer_full": "Yes and yes. The ones digit is 0.",
@@ -804,14 +817,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Is 8 odd or even? Write the doubles fact.",
-       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is odd even 8 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is (a) ___ 8 = (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4",
+       "answer": "even; 4; 4",
        "accept": [
-        "4; 4",
-        "4, 4"
+        "even; 4; 4",
+        "Even; 4; 4",
+        "even, 4, 4",
+        "Even, 4, 4"
        ],
        "paper_answer": "Even",
        "answer_full": "Even. 8 = 4 + 4",
@@ -820,7 +835,7 @@
        "read_aloud": "Say: \"Is 8 odd or even? Write the doubles fact.\" Point to the picture. Read the answer line: \"8 is odd even 8 = blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "8 is odd even 8 = ___ + ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-7.png",
        "source_lesson": {
@@ -983,13 +998,15 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 2. 5; 2; 10",
+       "answer": "4; 5; 20",
        "accept": [
-        "5 columns of 2. 5; 2; 10",
-        "5 columns of 2. 5, 2, 10"
+        "4; 5; 20",
+        "5; 4; 20",
+        "4, 5, 20",
+        "5, 4, 20"
        ],
-       "paper_answer": "10",
-       "answer_full": "5 columns of 2. 5 × 2 = 10",
+       "paper_answer": "4; 5; 20",
+       "answer_full": "4 columns of 5. 4 × 5 = 20",
        "points": 1,
        "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
@@ -1006,11 +1023,11 @@
         "problem": "You Do 2",
         "helper": "arr"
        },
-       "how": "numbers changed",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {
-        "3": "2",
+        "3": "4",
         "4": "5",
-        "12": "10"
+        "12": "20"
        },
        "skill": 2,
        "step": "g2-use-arrays"
@@ -1023,22 +1040,25 @@
        ],
        "review": false,
        "ccss_label": "2.OA.C.4",
-       "prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15.",
-       "form_prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15. ___ × 3 = 15",
-       "form": "as on paper",
+       "prompt": "Write the multiplication for the columns.",
+       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 rows of 3. 5",
+       "answer": "5; 4; 20",
        "accept": [
-        "5 rows of 3. 5"
+        "5; 4; 20",
+        "4; 5; 20",
+        "5, 4, 20",
+        "4, 5, 20"
        ],
-       "paper_answer": "5 rows of 3",
-       "answer_full": "5 rows of 3. 5 × 3 = 15",
+       "paper_answer": "20",
+       "answer_full": "5 columns of 4. 5 × 4 = 20",
        "points": 1,
-       "help": "Say: \"Draw an array for 3 + 3 + 3 + 3 + 3 = 15.\" Point to the picture. Read the answer line: \"blank × 3 = 15\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw an array for 3 + 3 + 3 + 3 + 3 = 15.\" Point to the picture. Read the answer line: \"blank × 3 = 15\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ × 3 = 15",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-4.png",
@@ -1047,11 +1067,15 @@
         "title": "Use arrays",
         "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 2",
+        "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
        "skill": 2,
        "step": "g2-use-arrays"
       },

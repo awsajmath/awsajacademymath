@@ -70,14 +70,14 @@
   "steps": [
    "Find Red along the bottom.",
    "The scale goes up in 10s.",
-   "Count up the scale: 10, 20, 30.",
+   "Find 30 on the scale.",
+   "Go across from 30 to the Red bar. The top of the bar goes there.",
    "So draw the Red bar from 0 up to 30. It stops at 30."
   ],
   "why": "The scale counts in 10s, so we read the numbers, not the lines.",
   "say": [
-   "The scale",
-   "counts in 10s.",
-   "10, 20, 30.",
+   "The scale goes up in 10s.",
+   "I find 30 on the scale.",
    "The bar stops at 30."
   ],
   "answer": "The Red bar stops at 30."
@@ -87,14 +87,14 @@
   "steps": [
    "Find dates along the bottom.",
    "The scale goes up in 5s.",
-   "Count up the scale: 5, 10, 15, 20.",
+   "Find 20 on the scale.",
+   "Go across from 20 to the dates bar. The top of the bar goes there.",
    "So draw the dates bar from 0 up to 20. It stops at 20."
   ],
   "why": "The scale counts in 5s, so we read the numbers, not the lines.",
   "say": [
-   "The scale",
-   "counts in 5s.",
-   "5, 10, 15, 20.",
+   "The scale goes up in 5s.",
+   "I find 20 on the scale.",
    "The bar stops at 20."
   ],
   "answer": "The dates bar stops at 20."
@@ -104,14 +104,14 @@
   "steps": [
    "Find red along the bottom.",
    "The scale goes up in 2s.",
-   "Count up the scale: 2, 4, 6, 8.",
+   "Find 8 on the scale.",
+   "Go across from 8 to the red bar. The top of the bar goes there.",
    "So draw the red bar from 0 up to 8. It stops at 8."
   ],
   "why": "The scale counts in 2s, so we read the numbers, not the lines.",
   "say": [
-   "The scale",
-   "counts in 2s.",
-   "2, 4, 6, 8.",
+   "The scale goes up in 2s.",
+   "I find 8 on the scale.",
    "The bar stops at 8."
   ],
   "answer": "The red bar stops at 8."
@@ -121,14 +121,14 @@
   "steps": [
    "Read the table: dates 20 and orange 10.",
    "The scale goes up in 5s.",
-   "Dates: count 5, 10, 15, 20.",
-   "Orange: count 5, 10.",
-   "So draw dates from 0 up to 20 and orange from 0 up to 10."
+   "Dates: find 20 on the scale. Go across to the dates bar.",
+   "Orange: find 10 on the scale. Go across to the orange bar.",
+   "So draw the bars. Dates stops at 20 and orange stops at 10."
   ],
   "why": "The scale counts in 5s, so we read the numbers, not the lines.",
   "say": [
-   "The scale counts in 5s.",
-   "Dates stop at 20.",
+   "The scale goes up in 5s.",
+   "Dates stops at 20.",
    "Orange stops at 10."
   ],
   "answer": "Dates: the bar stops at 20. Orange: the bar stops at 10."
@@ -138,16 +138,14 @@
   "steps": [
    "Read the table: red 30, blue 50 and white 40.",
    "The scale goes up in 10s.",
-   "Red: count 10, 20, 30.",
-   "Blue: count 10, 20, 30, 40, 50.",
-   "White: count 10, 20, 30, 40.",
-   "So draw each bar from 0 up to its number. Blue stops at 50."
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number. Red stops at 30, blue stops at 50 and white stops at 40."
   ],
   "why": "The scale counts in 10s, so we read the numbers, not the lines.",
   "say": [
-   "The scale counts in 10s.",
-   "Red 30, blue 50.",
-   "White 40."
+   "The scale goes up in 10s.",
+   "Red 30, blue 50, white 40."
   ],
   "answer": "Blue: the bar stops at 50. Red stops at 30, white at 40."
  },
@@ -156,13 +154,13 @@
   "steps": [
    "Read the table: Monday 25 and Tuesday 35.",
    "The scale goes up in 5s.",
-   "Monday: count 5, 10, 15, 20, 25.",
-   "Tuesday: count on 30, 35.",
-   "So draw each bar from 0 up to its number. Tuesday stops at 35."
+   "Monday: find 25 on the scale. Go across to the Monday bar.",
+   "Tuesday: find 35 on the scale. Go across to the Tuesday bar.",
+   "So draw the bars. Monday stops at 25 and Tuesday stops at 35."
   ],
   "why": "The scale counts in 5s, so we read the numbers, not the lines.",
   "say": [
-   "The scale counts in 5s.",
+   "The scale goes up in 5s.",
    "Monday stops at 25.",
    "Tuesday stops at 35."
   ],
@@ -199,5 +197,51 @@
    "Ali has 30 riyals."
   ],
   "answer": "Ali has 30 riyals."
+ },
+ "pre-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the key that gives whole circles for 40, 25 and 50.",
+  "steps": [
+   "Key of 2: 24, 26. It misses 25.",
+   "Key of 10: 20, 30. It misses 25.",
+   "Key of 5: 8 circles make 40, 5 make 25, 10 make 50.",
+   "So circle the key of 5."
+  ],
+  "why": "40, 25 and 50 are all in the 5s count.",
+  "say": [
+   "Count in 5s.",
+   "It lands on 25, 40, 50.",
+   "Circle the key of 5."
+  ],
+  "answer": "The key of 5 gives whole circles for every row."
  }
 }

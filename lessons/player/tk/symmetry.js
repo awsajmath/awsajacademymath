@@ -90,7 +90,7 @@
       return { kind: 'yn', sh: S.name, spec, match, wrong, word: wrong && /\bmatch\b/i.test(at) ? 'match' : null, t };
     }
     // how many lines (draw them all)
-    if (/\bhow many lines\b|\bdraw all the lines\b|\bwrite how many\b|\bnumber of lines\b/i.test(t)) {
+    if (/\bhow many lines\b|\bdraw all the lines\b|\bwrite how many\b|\bnumber of lines\b|\bhas (?:_+ )?lines of symmetry\b/i.test(t)) {
       if (S.circ) {
         const w = (at.match(/\b(infinitely many|infinite(?:ly)?|so many|lots|endless|any number|more than you can count|too many to count)\b/i) || [])[1];
         if (at && !w) return null;
@@ -902,6 +902,7 @@
     coach: [HELPBTN],
     readProb, planOf, gridGeo,
   };
+  if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     symmetry: ['🦋 Symmetry', c => TK.open('symmetry', c)],

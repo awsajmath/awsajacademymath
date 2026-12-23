@@ -114,14 +114,14 @@
   "goal": "We find: ? = 6 + 3",
   "steps": [
    "The parts are 6 and 3.",
-   "Draw 6 red dots and 3 blue dots.",
-   "Count the red dots. Count on the blue. Say each number.",
-   "So the whole is 9. Write 9 first: 9 = 6 + 3."
+   "Start on 6 on the number track.",
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 9. Write 9 first: 9 = 6 + 3."
   ],
   "why": "The whole is both parts together: 6 and 3 make 9.",
   "say": [
    "The parts are 6 and 3.",
-   "Count all the dots.",
+   "Start on 6. Count on 3.",
    "The whole is 9."
   ],
   "answer": "9 = 6 + 3."

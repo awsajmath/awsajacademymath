@@ -1,151 +1,177 @@
 # bar-chart: problem list for L5 (Write it pass)
 
-80 problems in 13 lessons (by grade: G2 24, G3 23, G5 33). Template: lessons/player/cpa_types.js, bar-chart. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+81 problems in 13 lessons (by grade: G2 24, G3 24, G5 33). Template: lessons/player/cpa_types.js, bar-chart. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps. Every step has a picture.
 
 
 ## g2-draw-bar-charts
 - **pre-2** (quick): Read the red bar.
   - S: Find the Red bar. Look across from the top of the bar to the scale. The scale goes up in 1s.
 - **ido-0** (full): Draw the bar for Green. 3 children chose green.
-  - M: Lay out a paper strip with the names. Build a tower of 3 cubes on Green.
+  - M: Build a tower of 3 cubes for Green.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Green along the bottom. The scale goes up in 1s.
-  - S: Find 3 on the scale. Go across from 3 to the place for the Green bar.
-  - S: So draw the Green bar from 0 up to 3.
+  - S: Find 3 on the scale.
+  - S: Go across to the place for the Green bar. The top of the bar goes here.
+  - S: So draw the Green bar.
 - **ido-1** (full): Draw the bars. Use the table.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 5 cubes on Apple, 2 cubes on Pear and 4 cubes on Plum.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 5 cubes for Apple, 2 cubes for Pear and 4 cubes for Plum.
+  - M: Stand the Apple tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: Apple 5, Pear 2 and Plum 4. The scale goes up in 1s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **ido-2** (full): The scale goes up in 2s. Draw a bar for Car: 7.
-  - M: Lay out a paper strip with the names. Build a tower of 7 cubes on Car.
+  - M: Build a tower of 7 cubes for Car.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Car along the bottom. The scale goes up in 2s.
-  - S: 7 is not a number on the scale. Count in 2s to find the 2 numbers it is between.
-  - S: So draw the Car bar from 0 up to halfway between those 2 numbers.
+  - S: 7 is not a number on the scale. It is halfway between 6 and 8.
+  - S: Go across to the place for the Car bar. The top of the bar goes here.
+  - S: So draw the Car bar.
 - **wedo-0** (full): Draw the bars. Use the table.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 3 cubes on Sun, 5 cubes on Rain and 1 cube on Wind.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 3 cubes for Sun, 5 cubes for Rain and 1 cube for Wind.
+  - M: Stand the Sun tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: Sun 3, Rain 5 and Wind 1. The scale goes up in 1s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **youdo-0** (line): ★ Draw the bar for Fish. 4 children chose fish.
-  - M: Lay out a paper strip with the names. Build a tower of 4 cubes on Fish.
+  - M: Build a tower of 4 cubes for Fish.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Fish along the bottom. The scale goes up in 1s.
-  - S: Find 4 on the scale. Go across from 4 to the place for the Fish bar.
-  - S: So draw the Fish bar from 0 up to 4.
+  - S: Find 4 on the scale.
+  - S: Go across to the place for the Fish bar. The top of the bar goes here.
+  - S: So draw the Fish bar.
 - **youdo-1** (line): ★ Draw the bar for Blue. 2 children chose blue.
-  - M: Lay out a paper strip with the names. Build a tower of 2 cubes on Blue.
+  - M: Build a tower of 2 cubes for Blue.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Blue along the bottom. The scale goes up in 1s.
-  - S: Find 2 on the scale. Go across from 2 to the place for the Blue bar.
-  - S: So draw the Blue bar from 0 up to 2.
+  - S: Find 2 on the scale.
+  - S: Go across to the place for the Blue bar. The top of the bar goes here.
+  - S: So draw the Blue bar.
 - **youdo-3** (line): ★★ Draw the bars. Use the table.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 3 cubes on Red, 6 cubes on Blue, 4 cubes on Yellow and 1 cube on Green.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 3 cubes for Red, 6 cubes for Blue, 4 cubes for Yellow and 1 cube for Green.
+  - M: Stand the Red tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: Red 3, Blue 6, Yellow 4 and Green 1. The scale goes up in 1s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **youdo-6** (line): ★★★ Draw the bars. Use the table.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 6 cubes on Blue, 7 cubes on Yellow, 5 cubes on Green and 2 cubes on Red.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 6 cubes for Blue, 7 cubes for Yellow, 5 cubes for Green and 2 cubes for Red.
+  - M: Stand the Blue tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: Blue 6, Yellow 7, Green 5 and Red 2. The scale goes up in 1s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **exit-0** (pill): Draw the bar for Pear. 5 children chose pear.
-  - M: Lay out a paper strip with the names. Build a tower of 5 cubes on Pear.
+  - M: Build a tower of 5 cubes for Pear.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Pear along the bottom. The scale goes up in 1s.
-  - S: Find 5 on the scale. Go across from 5 to the place for the Pear bar.
-  - S: So draw the Pear bar from 0 up to 5.
+  - S: Find 5 on the scale.
+  - S: Go across to the place for the Pear bar. The top of the bar goes here.
+  - S: So draw the Pear bar.
 - **youdo-2** (line): ★ How many chose Dog? children
   - M: Build a cube tower as tall as the Dog bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the Dog bar. The scale goes up in 1s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many chose Dog.
 - **youdo-4** (line): ★★ The scale goes up in 2s. Draw a bar for Run: 5.
-  - M: Lay out a paper strip with the names. Build a tower of 5 cubes on Run.
+  - M: Build a tower of 5 cubes for Run.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Run along the bottom. The scale goes up in 2s.
-  - S: 5 is not a number on the scale. Count in 2s to find the 2 numbers it is between.
-  - S: So draw the Run bar from 0 up to halfway between those 2 numbers.
+  - S: 5 is not a number on the scale. It is halfway between 4 and 6.
+  - S: Go across to the place for the Run bar. The top of the bar goes here.
+  - S: So draw the Run bar.
 - **exit-1** (line): How many more chose Red than Blue? more
   - M: Build a cube tower as tall as the Red bar and one as tall as the Blue bar. Each cube is 1.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
   - S: Find the Red bar and the Blue bar. The scale goes up in 1s.
   - S: Look across from the top of each bar to the scale: Red is 7 and Blue is 4.
-  - S: So subtract 7 − 4 and write how many more.
+  - S: Subtract: 7 − 4.
+  - S: So write the number.
 
 ## g2-interpret-bar-charts
 - **ido-0** (full): Find how many children chose apple. children
   - M: Build a cube tower as tall as the apple bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the apple bar. The scale goes up in 1s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children chose apple.
 - **ido-1** (full): Find how many more children chose apple than grapes. − =
   - M: Build a cube tower as tall as the apple bar and one as tall as the grapes bar. Each cube is 1.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
   - S: Find the apple bar and the grapes bar. The scale goes up in 1s.
-  - S: Look across from the top of each bar to the scale.
-  - S: So write the 2 numbers, the bigger one first. Subtract and write how many more.
+  - S: Look across from the top of each bar to the scale. Read the 2 numbers.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **wedo-1** (line): Find how many more children came on Wednesday than Tuesday. − =
   - M: Build a cube tower as tall as the Wed bar and one as tall as the Tue bar. Each cube is 10.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 10s.
   - S: Find the Wed bar and the Tue bar. The scale goes up in 10s.
-  - S: Look across from the top of each bar to the scale.
-  - S: So write the 2 numbers, the bigger one first. Subtract and write how many more.
+  - S: Look across from the top of each bar to the scale. Read the 2 numbers.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **wedo-2** (line): The scale goes up in 2s. Find how many children chose running. children
-  - M: Build a cube tower as tall as the running bar. Each cube is 1.
+  - M: Make a row of cubes as long as the running bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the running bar. The scale goes up in 2s.
-  - S: Look down from the end of the bar to the scale. The end is halfway between 2 numbers on the scale: halfway is 1 more than the number before.
+  - S: Look down from the end of the bar to the scale. The end is halfway between 2 numbers. Halfway is 1 more than the number before.
   - S: So write how many children chose running.
 - **youdo-0** (line): ★ Find how many children have a dog. children
   - M: Build a cube tower as tall as the dog bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the dog bar. The scale goes up in 1s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children have a dog.
 - **youdo-3** (line): ★★ The scale goes up in 2s. Find how many books Omar read. books
   - M: Build a cube tower as tall as the Omar bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the Omar bar. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 1 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 1 more than the number below.
   - S: So write how many books Omar read.
 - **exit-0** (pill): Find how many points Ali got. points
   - M: Build a cube tower as tall as the Ali bar. Each cube is 5.
   - M: Count the cubes in 5s.
   - S: Find the Ali bar. The scale goes up in 10s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 5 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 5 more than the number below.
   - S: So write how many points Ali got.
 - **youdo-2** (line): ★ Find how many more children have a cat than a fish. − =
   - M: Build a cube tower as tall as the cat bar and one as tall as the fish bar. Each cube is 1.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
   - S: Find the cat bar and the fish bar. The scale goes up in 1s.
-  - S: Look across from the top of each bar to the scale.
-  - S: So write the 2 numbers, the bigger one first. Subtract and write how many more.
+  - S: Look across from the top of each bar to the scale. Read the 2 numbers.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **youdo-4** (line): ★★ Find how many more books Sara read than Mona. − =
-  - M: Build a cube tower as tall as the Sara bar and one as tall as the Mona bar. Each cube is 1.
-  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
+  - M: Build a cube tower as tall as the Sara bar and one as tall as the Mona bar. Each cube is 2.
+  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 2s.
   - S: Find the Sara bar and the Mona bar. The scale goes up in 2s.
-  - S: Look across from the top of each bar to the scale.
-  - S: So write the 2 numbers, the bigger one first. Subtract and write how many more.
+  - S: Look across from the top of each bar to the scale. Read the 2 numbers.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **youdo-7** (line): ★★★ Use the fruit chart. Find how many children are in the class.
   - M: Build a cube tower as tall as each bar. Each cube is 1.
-  - M: Put all the towers together. Count all the cubes.
+  - M: Put all the cubes together. Count them all.
   - S: Look at every bar. The scale goes up in 1s.
   - S: Look across from the top of each bar to the scale: apple is 8, banana is 6, grapes is 4 and orange is 3.
-  - S: So add 8 + 6 + 4 + 3 and write the total.
+  - S: Add: 8 + 6 + 4 + 3.
+  - S: So write the number.
 - **exit-1** (line): Find how many more points Saad got than Talal. − =
   - M: Build a cube tower as tall as the Saad bar and one as tall as the Talal bar. Each cube is 10.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 10s.
   - S: Find the Saad bar and the Talal bar. The scale goes up in 10s.
-  - S: Look across from the top of each bar to the scale.
-  - S: So write the 2 numbers, the bigger one first. Subtract and write how many more.
+  - S: Look across from the top of each bar to the scale. Read the 2 numbers.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 
 ## g3-comparison-sum-and-difference
 - **pre-1** (quick): The scale goes up in 2s. Read the bar.
@@ -155,150 +181,182 @@
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
   - S: Find the Mon bar and the Fri bar. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Mon is 7 and Fri is 3.
-  - S: So subtract 7 − 3 and write how many more.
+  - S: Subtract: 7 − 3.
+  - S: So write the number.
 - **ido-1** (full): How many hours of sun in all?
   - M: Build a cube tower as tall as each bar. Each cube is 1.
-  - M: Put all the towers together. Count all the cubes.
+  - M: Put all the cubes together. Count them all.
   - S: Look at every bar. The scale goes up in 2s. Thu has no bar: that is 0.
   - S: Look across from the top of each bar to the scale: Mon is 7, Tue is 4, Wed is 5 and Fri is 3.
-  - S: So add 7 + 4 + 5 + 0 + 3 and write the total.
+  - S: Add: 7 + 4 + 5 + 0 + 3.
+  - S: So write the number.
+- **wedo-3** (line): How many more votes for Green than for Blue? more votes
+  - M: Build a cube tower as tall as the Green bar and one as tall as the Blue bar. Each cube is 1.
+  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
+  - S: Find the Green bar and the Blue bar. The scale goes up in 4s.
+  - S: Look across from the top of each bar to the scale: Green is 13 and Blue is 8. From 12 to 16 there are 4 small steps of 1.
+  - S: Subtract: 13 − 8.
+  - S: So write the number.
 - **youdo-0** (line): ★ How many children chose banana? children
   - M: Build a cube tower as tall as the Banana bar. Each cube is 4.
   - M: Count the cubes in 4s.
   - S: Find the Banana bar. The scale goes up in 4s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children chose banana.
 - **youdo-1** (line): ★ How many more children chose banana than apple? more children
   - M: Build a cube tower as tall as the Banana bar and one as tall as the Apple bar. Each cube is 4.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 4s.
   - S: Find the Banana bar and the Apple bar. The scale goes up in 4s.
   - S: Look across from the top of each bar to the scale: Banana is 20 and Apple is 12.
-  - S: So subtract 20 − 12 and write how many more.
+  - S: Subtract: 20 − 12.
+  - S: So write the number.
 - **youdo-3** (line): ★★ How many children in all?
   - M: Build a cube tower as tall as each bar. Each cube is 2.
-  - M: Put all the towers together. Count all the cubes in 2s.
+  - M: Put all the cubes together. Count them all in 2s.
   - S: Look at every bar. The scale goes up in 4s.
   - S: Look across from the top of each bar to the scale: Apple is 12, Banana is 20, Grape is 6 and Orange is 8.
-  - S: So add 12 + 20 + 6 + 8 and write the total.
+  - S: Add: 12 + 20 + 6 + 8.
+  - S: So write the number.
 - **exit-0** (pill): How many more hours of sun on Wednesday than on Friday? more hours
   - M: Build a cube tower as tall as the Wed bar and one as tall as the Fri bar. Each cube is 1.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
   - S: Find the Wed bar and the Fri bar. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Wed is 5 and Fri is 3.
-  - S: So subtract 5 − 3 and write how many more.
+  - S: Subtract: 5 − 3.
+  - S: So write the number.
 - **exit-1** (pill): How many hours of sun on Monday and Tuesday in all? hours
   - M: Build a cube tower as tall as the Mon bar and one as tall as the Tue bar. Each cube is 1.
-  - M: Put all the towers together. Count all the cubes.
+  - M: Put all the cubes together. Count them all.
   - S: Find the Mon and Tue bars. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Mon is 7 and Tue is 4.
-  - S: So add 7 + 4 and write the total.
+  - S: Add: 7 + 4.
+  - S: So write the number.
 - **youdo-2** (line): ★ How many fewer children chose grape than orange? fewer children
-  - M: Build a cube tower as tall as the Grape bar and one as tall as the Orange bar. Each cube is 1.
-  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
+  - M: Build a cube tower as tall as the Grape bar and one as tall as the Orange bar. Each cube is 2.
+  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 2s.
   - S: Find the Grape bar and the Orange bar. The scale goes up in 4s.
   - S: Look across from the top of each bar to the scale: Grape is 6 and Orange is 8.
-  - S: So subtract 8 − 6 and write how many fewer.
+  - S: Subtract: 8 − 6.
+  - S: So write the number.
 - **youdo-7** (line): ★★★ How many more children chose apple and grape than orange?
-  - M: Build a cube tower as tall as each bar. Each cube is 1.
-  - M: Put the towers of each side together. Stand the 2 sides next to each other and count the extra cubes.
+  - M: Build a cube tower as tall as each bar. Each cube is 2.
+  - M: Put the towers of each side together. Put the 2 sides next to each other. Count the extra cubes in 2s.
   - S: Find the Apple, Grape and Orange bars. The scale goes up in 4s.
   - S: Look across from the top of each bar to the scale: Apple is 12, Grape is 6 and Orange is 8.
   - S: Add the bars on each side. Apple and Grape: 12 + 6. Orange: 8.
-  - S: So subtract the smaller total from the bigger one and write how many more.
+  - S: Subtract the smaller total from the bigger total.
+  - S: So write the number.
 
 ## g3-draw-scaled-picture-and-bar-graphs
 - **ido-1** (full): Draw the bar for dates: 20 children. The scale counts in 5s. The dates bar stops at
-  - M: Lay out a paper strip with the names. Build a tower of 4 cubes on dates. Each cube is 5.
+  - M: Build a tower of 4 cubes for dates. Each cube is 5.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find dates along the bottom. The scale goes up in 5s.
-  - S: Find 20 on the scale. Go across from 20 to the place for the dates bar.
-  - S: So draw the dates bar from 0 up to 20 and write where it stops.
+  - S: Find 20 on the scale.
+  - S: Go across to the place for the dates bar. The top of the bar goes here.
+  - S: So draw the dates bar and write where it stops.
 - **wedo-0** (full): Draw the bars for dates and orange. The scale counts in 5s. dates: the bar stops at orange: the bar stops at
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 4 cubes on dates and 2 cubes on orange. Each cube is 5.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 4 cubes for dates and 2 cubes for orange. Each cube is 5.
+  - M: Stand the dates tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: dates 20 and orange 10. The scale goes up in 5s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number and write where the bars stop.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar and write where the bars stop.
 - **wedo-2** (line): Draw the bars. The scale counts in 10s. blue: the bar stops at
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 3 cubes on red, 5 cubes on blue and 4 cubes on white. Each cube is 10.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 3 cubes for red, 5 cubes for blue and 4 cubes for white. Each cube is 10.
+  - M: Stand the red tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: red 30, blue 50 and white 40. The scale goes up in 10s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number and write where the bars stop.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar and write where the bars stop.
 - **youdo-1** (line): ★ Draw the bar for red: 8 votes. The scale counts in 2s. The red bar stops at
-  - M: Lay out a paper strip with the names. Build a tower of 8 cubes on red.
+  - M: Build a tower of 4 cubes for red. Each cube is 2.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find red along the bottom. The scale goes up in 2s.
-  - S: Find 8 on the scale. Go across from 8 to the place for the red bar.
-  - S: So draw the red bar from 0 up to 8 and write where it stops.
+  - S: Find 8 on the scale.
+  - S: Go across to the place for the red bar. The top of the bar goes here.
+  - S: So draw the red bar and write where it stops.
 - **youdo-3** (line): ★★ Draw the bars for Monday and Tuesday. The scale counts in 5s. Tuesday: the bar stops at
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 5 cubes on Monday and 7 cubes on Tuesday. Each cube is 5.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 5 cubes for Monday and 7 cubes for Tuesday. Each cube is 5.
+  - M: Stand the Monday tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the table: Monday 25 and Tuesday 35. The scale goes up in 5s.
-  - S: For each bar, find its number on the scale.
-  - S: So draw each bar from 0 up to its number and write where the bars stop.
+  - S: Find each number on the scale.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar and write where the bars stop.
 - **exit-1** (line): Draw the bar for Red: 30. The scale counts in 10s. The bar stops at
-  - M: Lay out a paper strip with the names. Build a tower of 3 cubes on Red. Each cube is 10.
+  - M: Build a tower of 3 cubes for Red. Each cube is 10.
   - M: Stand the tower next to the scale. The top of the tower shows where the bar stops.
   - S: Find Red along the bottom. The scale goes up in 10s.
-  - S: Find 30 on the scale. Go across from 30 to the place for the Red bar.
-  - S: So draw the Red bar from 0 up to 30 and write where it stops.
+  - S: Find 30 on the scale.
+  - S: Go across to the place for the Red bar. The top of the bar goes here.
+  - S: So draw the Red bar and write where it stops.
 
 ## g3-interpret-charts
 - **ido-1** (full): How many children chose music? children
   - M: Build a cube tower as tall as the Music bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the Music bar. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 1 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 1 more than the number below.
   - S: So write how many children chose music.
 - **wedo-1** (line): Draw the bars: Blue 8, Yellow 5, Green 13, Red 12.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 8 cubes on Blue, 5 cubes on Yellow, 13 cubes on Green and 12 cubes on Red.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 8 cubes for Blue, 5 cubes for Yellow, 13 cubes for Green and 12 cubes for Red.
+  - M: Stand the Blue tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the numbers: Blue 8, Yellow 5, Green 13 and Red 12. The scale goes up in 2s.
-  - S: For each bar, find its number on the scale. A number that is not on the scale is halfway between 2 numbers that are.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale. 5 is halfway between 4 and 6 and 13 is halfway between 12 and 14.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **youdo-1** (line): ★ How many children walk to school? children
   - M: Build a cube tower as tall as the Walk bar. Each cube is 5.
   - M: Count the cubes in 5s.
   - S: Find the Walk bar. The scale goes up in 5s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children walk to school.
 - **youdo-4** (line): ★★ How many goals did Team B score? goals
   - M: Build a cube tower as tall as the Team B bar. Each cube is 1.
   - M: Count the cubes.
   - S: Find the Team B bar. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 1 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 1 more than the number below.
   - S: So write how many goals.
 - **youdo-6** (line): ★★★ Draw the bars: Cats 6, Dogs 11, Fish 3, Birds 9.
-  - M: Lay out a paper strip with the names. Build a cube tower for each bar: 6 cubes on Cats, 11 cubes on Dogs, 3 cubes on Fish and 9 cubes on Birds.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each bar: 6 cubes for Cats, 11 cubes for Dogs, 3 cubes for Fish and 9 cubes for Birds.
+  - M: Stand the Cats tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
   - S: Read the numbers: Cats 6, Dogs 11, Fish 3 and Birds 9. The scale goes up in 2s.
-  - S: For each bar, find its number on the scale. A number that is not on the scale is halfway between 2 numbers that are.
-  - S: So draw each bar from 0 up to its number.
+  - S: Find each number on the scale. 11 is halfway between 10 and 12, 3 is halfway between 2 and 4 and 9 is halfway between 8 and 10.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each bar.
 - **youdo-9** (line): ★ How many children chose water? children
   - M: Build a cube tower as tall as the Water bar. Each cube is 5.
   - M: Count the cubes in 5s.
   - S: Find the Water bar. The scale goes up in 5s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children chose water.
 - **youdo-10** (line): ★★ How many more children chose water than juice? more children
   - M: Build a cube tower as tall as the Water bar and one as tall as the Juice bar. Each cube is 5.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 5s.
   - S: Find the Water bar and the Juice bar. The scale goes up in 5s.
   - S: Look across from the top of each bar to the scale: Water is 35 and Juice is 15.
-  - S: So subtract 35 − 15 and write how many more.
+  - S: Subtract: 35 − 15.
+  - S: So write the number.
 
 ## g5-angles-in-a-triangle-missing-angles
 - **warm-1** (quick): The meanFind the mean of 2, 4, 6 and 8.
-  - S: Add 2 + 4 + 6 + 8. Then share the total equally into 4 parts: divide by 4.
+  - S: Add 2 + 4 + 6 + 8.
+  - S: There are 4 numbers. Divide the total by 4.
 
 ## g5-calculate-angles
 - **warm-1** (quick): The meanFind the mean of 4, 6 and 8.
-  - S: Add 4 + 6 + 8. Then share the total equally into 3 parts: divide by 3.
+  - S: Add 4 + 6 + 8.
+  - S: There are 3 numbers. Divide the total by 3.
 
 ## g5-draw-pie-charts
 - **warm-3** (quick): StatisticsThe mean of 4, 6 and 11 =
-  - S: Add 4 + 6 + 11. Then share the total equally into 3 parts: divide by 3.
+  - S: Add 4 + 6 + 11.
+  - S: There are 3 numbers. Divide the total by 3.
 
 ## g5-dual-bar-charts
 - **pre-0** (quick): How many children chose apples?
@@ -306,175 +364,227 @@
 - **ido-0** (full): How many children had school lunch on Tuesday? children
   - M: Build a cube tower as tall as the School lunch bar for Tue. Each cube is 1.
   - M: Count the cubes.
+  - S: Look at the key. Blue is School lunch.
   - S: Find the School lunch bar for Tue. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 1 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 1 more than the number below.
   - S: So write how many children had school lunch on Tuesday.
 - **ido-2** (full): How many more children had school lunch than home lunch on Tuesday? more children
   - M: Build a cube tower as tall as the School lunch bar for Tue and one as tall as the Home lunch bar for Tue. Each cube is 1.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
+  - S: Look at the key. Blue is School lunch. Orange is Home lunch.
   - S: Find the School lunch bar for Tue and the Home lunch bar for Tue. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: School lunch for Tue is 13 and Home lunch for Tue is 7.
-  - S: So subtract 13 − 7 and write how many more.
+  - S: Subtract: 13 − 7.
+  - S: So write the number.
 - **wedo-0** (full): How many children visited the museum in February? children
   - M: Build a cube tower as tall as the Children bar for Feb. Each cube is 200.
   - M: Count the cubes in 200s.
+  - S: Look at the key. Orange is Children.
   - S: Find the Children bar for Feb. The scale goes up in 200s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many children visited the museum in February.
 - **wedo-1** (line): Find the difference between adults and children in March. visitors
   - M: Build a cube tower as tall as the Adults bar for Mar and one as tall as the Children bar for Mar. Each cube is 100.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 100s.
+  - S: Look at the key. Blue is Adults. Orange is Children.
   - S: Find the Adults bar for Mar and the Children bar for Mar. The scale goes up in 200s.
   - S: Look across from the top of each bar to the scale: Adults for Mar is 700 and Children for Mar is 500.
-  - S: So subtract 700 − 500 and write the difference.
+  - S: Subtract: 700 − 500.
+  - S: So write the number.
 - **wedo-3** (line): Draw the Class B bars. Class B: Blue 6, Yellow 9, Green 10, Red 7.
-  - M: Lay out a paper strip with the names. Build a cube tower for each Class B bar: 6 cubes on Blue, 9 cubes on Yellow, 10 cubes on Green and 7 cubes on Red.
-  - M: Stand each tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Build a cube tower for each Class B bar: 6 cubes for Blue, 9 cubes for Yellow, 10 cubes for Green and 7 cubes for Red.
+  - M: Stand the Blue tower next to the scale. The top of the tower shows where the bar stops.
+  - M: Do the same with each tower.
+  - S: Look at the key. Class B is orange.
   - S: Read the numbers: Blue 6, Yellow 9, Green 10 and Red 7. The scale goes up in 2s.
-  - S: For each Class B bar, find its number on the scale. A number that is not on the scale is halfway between 2 numbers that are.
-  - S: So draw each Class B bar from 0 up to its number.
+  - S: Find each number on the scale. 9 is halfway between 8 and 10 and 7 is halfway between 6 and 8.
+  - S: Go across from each number to the place for its bar. The top of the bar goes there.
+  - S: So draw each Class B bar.
 - **youdo-0** (line): ★ How many Grade 4 students chose football? students
   - M: Build a cube tower as tall as the Grade 4 bar for Football. Each cube is 2.
   - M: Count the cubes in 2s.
+  - S: Look at the key. Blue is Grade 4.
   - S: Find the Grade 4 bar for Football. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many Grade 4 students chose football.
 - **youdo-1** (line): ★ How many Grade 5 students chose basketball? students
-  - M: Build a cube tower as tall as the Grade 5 bar for Basketball. Each cube is 1.
-  - M: Count the cubes.
+  - M: Build a cube tower as tall as the Grade 5 bar for Basketball. Each cube is 2.
+  - M: Count the cubes in 2s.
+  - S: Look at the key. Orange is Grade 5.
   - S: Find the Grade 5 bar for Basketball. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is right on a number of the scale.
+  - S: Look across from the top of the bar to the scale. The top is right on a number. Read it.
   - S: So write how many Grade 5 students chose basketball.
 - **youdo-3** (line): ★★ How many more Grade 4 than Grade 5 students chose swimming? more students
-  - M: Build a cube tower as tall as the Grade 4 bar for Swimming and one as tall as the Grade 5 bar for Swimming. Each cube is 1.
-  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower.
+  - M: Build a cube tower as tall as the Grade 4 bar for Swimming and one as tall as the Grade 5 bar for Swimming. Each cube is 2.
+  - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 2s.
+  - S: Look at the key. Blue is Grade 4. Orange is Grade 5.
   - S: Find the Grade 4 bar for Swimming and the Grade 5 bar for Swimming. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Grade 4 for Swimming is 10 and Grade 5 for Swimming is 6.
-  - S: So subtract 10 − 6 and write how many more.
+  - S: Subtract: 10 − 6.
+  - S: So write the number.
 - **youdo-6** (line): ★★★ How many more students chose football than swimming? Use both grades.
   - M: Build a cube tower as tall as each bar. Each cube is 2.
-  - M: Put the towers of each side together. Stand the 2 sides next to each other and count the extra cubes in 2s.
+  - M: Put the towers of each side together. Put the 2 sides next to each other. Count the extra cubes in 2s.
+  - S: Look at the key. Blue is Grade 4. Orange is Grade 5.
   - S: Find the Grade 4 and Grade 5 bars for Football and Swimming. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Grade 4 for Football is 14, Grade 5 for Football is 10, Grade 4 for Swimming is 10 and Grade 5 for Swimming is 6.
   - S: Add the bars on each side. Football: 14 + 10. Swimming: 10 + 6.
-  - S: So subtract the smaller total from the bigger one and write how many more.
+  - S: Subtract the smaller total from the bigger total.
+  - S: So write the number.
 - **exit-0** (pill): How many children had school lunch on Thursday? children
-  - M: Build a cube tower as tall as the School lunch bar for Thu. Each cube is 5.
-  - M: Count the cubes in 5s.
+  - M: Build a cube tower as tall as the School lunch bar for Thu. Each cube is 1.
+  - M: Count the cubes.
+  - S: Look at the key. Blue is School lunch.
   - S: Find the School lunch bar for Thu. The scale goes up in 2s.
-  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers on the scale: halfway is 1 more than the number below.
+  - S: Look across from the top of the bar to the scale. The top is halfway between 2 numbers. Halfway is 1 more than the number below.
   - S: So write how many children had school lunch on Thursday.
 - **youdo-5** (line): ★★ How many students chose running in all? students
   - M: Build a cube tower as tall as the Grade 4 bar for Running and one as tall as the Grade 5 bar for Running. Each cube is 1.
-  - M: Put all the towers together. Count all the cubes.
+  - M: Put all the cubes together. Count them all.
+  - S: Look at the key. Blue is Grade 4. Orange is Grade 5.
   - S: Find the Grade 4 and Grade 5 bars for Running. The scale goes up in 2s.
   - S: Look across from the top of each bar to the scale: Grade 4 for Running is 6 and Grade 5 for Running is 9.
-  - S: So add 6 + 9 and write the total.
+  - S: Add: 6 + 9.
+  - S: So write the number.
 - **exit-1** (line): Find the difference between adults and children in April. visitors
   - M: Build a cube tower as tall as the Adults bar for Apr and one as tall as the Children bar for Apr. Each cube is 100.
   - M: Stand the 2 towers next to each other. Count the extra cubes on the taller tower in 100s.
+  - S: Look at the key. Blue is Adults. Orange is Children.
   - S: Find the Adults bar for Apr and the Children bar for Apr. The scale goes up in 200s.
   - S: Look across from the top of each bar to the scale: Adults for Apr is 900 and Children for Apr is 600.
-  - S: So subtract 900 − 600 and write the difference.
+  - S: Subtract: 900 − 600.
+  - S: So write the number.
 
 ## g5-nets-of-3d-shapes
 - **warm-3** (quick): StatisticsFind the mean of 4, 6 and 8.
-  - S: Add 4 + 6 + 8. Then share the total equally into 3 parts: divide by 3.
+  - S: Add 4 + 6 + 8.
+  - S: There are 3 numbers. Divide the total by 3.
 
 ## g5-problem-solving-across-strands
 - **youdo-2** (line): ★ Find the mean of 6, 8 and 10. The mean is .
   - M: Build a cube tower for each number: 6, 8 and 10 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 6 + 8 + 10.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 
 ## g5-the-mean
 - **ido-0** (full): Level the towers. Find the mean of 7, 3 and 5. Total = Mean = ÷ 3 =
   - M: Build a cube tower for each number: 7, 3 and 5 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 7 + 3 + 5.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 - **ido-1** (full): Find the mean of 3, 9, 6 and 10.
   - M: Build a cube tower for each number: 3, 9, 6 and 10 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 4 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 4 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 3 + 9 + 6 + 10.
-  - S: There are 4 numbers. Share the total equally into 4 towers: the total ÷ 4.
+  - S: There are 4 numbers. Share the total equally into 4 towers. Divide the total by 4.
   - S: So write the mean.
 - **wedo-0** (full): Find the mean of 2, 6 and 4. Mean =
   - M: Build a cube tower for each number: 2, 6 and 4 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 2 + 6 + 4.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 - **wedo-1** (line): Find the mean of 12, 15 and 9.
   - M: Build a cube tower for each number: 12, 15 and 9 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 12 + 15 + 9.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 - **wedo-2** (line): The mean of 5 numbers is 6. What is the total of the 5 numbers? Total =
   - M: Build 5 cube towers, all the same height: 6 cubes in each.
   - M: Put all the cubes together and count them.
   - S: The mean is 6. Make the 5 numbers level: each one is 6.
-  - S: The total is the same as 5 towers of 6: 5 lots of 6.
-  - S: So multiply 5 × 6 and write the total.
+  - S: The total is the same as 5 towers of 6. Multiply: 5 × 6.
+  - S: So write the number.
 - **youdo-0** (line): ★ Find the mean of 6, 2 and 4. Mean =
   - M: Build a cube tower for each number: 6, 2 and 4 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 6 + 2 + 4.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 - **youdo-1** (line): ★ Find the mean of 10, 20 and 30.
   - M: Build a cube tower for each number. Each cube is 10: 1, 2 and 3 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 10 + 20 + 30.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 numbers. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean.
 - **youdo-3** (line): ★★ 4 glasses hold 200 mL, 150 mL, 250 mL and 200 mL of juice. Find the mean.
   - M: Build a cube tower for each number. Each cube is 50 mL: 4, 3, 5 and 4 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 4 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 4 towers are the same height. Count the cubes in 1 tower.
+  - S: Read the story two times.
+  - S: Circle 200 mL, 150 mL, 250 mL and 200 mL.
   - S: Add all the numbers to find the total: 200 + 150 + 250 + 200.
-  - S: There are 4 numbers. Share the total equally into 4 towers: the total ÷ 4.
+  - S: There are 4 glasses. Share the total equally into 4 towers. Divide the total by 4.
   - S: So write the mean in mL.
 - **youdo-6** (line): ★★★ The mean of 3 numbers is 8. Two of the numbers are 6 and 10. Find the third number.
   - M: Build 3 cube towers of 8: the mean makes them level.
-  - M: Take all the cubes. Make towers of 6 and 10. The cubes left over make the last tower.
-  - S: The mean is 8 for 3 numbers: the total is 3 × 8.
-  - S: The numbers you know: 6 and 10. Add them: 6 + 10.
-  - S: So take that away from the total and write the third number.
+  - M: Take all the cubes. Make towers of 6 and 10.
+  - M: Use the cubes left over to make the last tower. Count its cubes.
+  - S: The mean is 8 for 3 numbers. All 3 numbers make a total of 3 × 8.
+  - S: Add the numbers you know: 6 + 10.
+  - S: Take that sum away from the total. What is left is the third number.
+  - S: So write the third number.
 - **exit-0** (pill): Find the mean of 4, 8, 9 and 3.
   - M: Build a cube tower for each number: 4, 8, 9 and 3 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 4 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 4 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 4 + 8 + 9 + 3.
-  - S: There are 4 numbers. Share the total equally into 4 towers: the total ÷ 4.
+  - S: There are 4 numbers. Share the total equally into 4 towers. Divide the total by 4.
   - S: So write the mean.
 - **exit-1** (pill): The mean of 4 numbers is 11. What is their total? Total =
   - M: Build 4 cube towers, all the same height: 11 cubes in each.
   - M: Put all the cubes together and count them.
   - S: The mean is 11. Make the 4 numbers level: each one is 11.
-  - S: The total is the same as 4 towers of 11: 4 lots of 11.
-  - S: So multiply 4 × 11 and write the total.
+  - S: The total is the same as 4 towers of 11. Multiply: 4 × 11.
+  - S: So write the number.
 - **youdo-2** (line): ★ Find the mean of 5, 7, 9 and 3.
   - M: Build a cube tower for each number: 5, 7, 9 and 3 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 4 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 4 towers are the same height. Count the cubes in 1 tower.
   - S: Add all the numbers to find the total: 5 + 7 + 9 + 3.
-  - S: There are 4 numbers. Share the total equally into 4 towers: the total ÷ 4.
+  - S: There are 4 numbers. Share the total equally into 4 towers. Divide the total by 4.
   - S: So write the mean.
 - **youdo-4** (line): ★★ Ali saves QR 3, QR 5 and QR 4 in 3 weeks. Find the mean each week.
   - M: Build a cube tower for each number: 3, 5 and 4 cubes.
-  - M: Move cubes from the tall towers to the short towers. Stop when all 3 towers are the same height.
+  - M: Move cubes from the tall towers to the short towers.
+  - M: Stop when all 3 towers are the same height. Count the cubes in 1 tower.
+  - S: Read the story two times.
+  - S: Circle QR 3, QR 5 and QR 4.
   - S: Add all the numbers to find the total: 3 + 5 + 4.
-  - S: There are 3 numbers. Share the total equally into 3 towers: the total ÷ 3.
+  - S: There are 3 weeks. Share the total equally into 3 towers. Divide the total by 3.
   - S: So write the mean in QR.
 - **youdo-7** (line): ★★★ A team scored a mean of 3 goals in 5 games. The first 4 games: 2, 4, 3 and 1 goals. How many goals in game 5?
   - M: Build 5 cube towers of 3: the mean makes them level.
-  - M: Take all the cubes. Make towers of 2, 4, 3 and 1. The cubes left over make the last tower.
-  - S: The mean is 3 for 5 numbers: the total is 5 × 3.
-  - S: The numbers you know: 2, 4, 3 and 1. Add them: 2 + 4 + 3 + 1.
-  - S: So take that away from the total and write the goals in game 5.
+  - M: Take all the cubes. Make towers of 2, 4, 3 and 1.
+  - M: Use the cubes left over to make the last tower. Count its cubes.
+  - S: Read the story two times.
+  - S: Circle 3, 5 games, 2, 4, 3 and 1.
+  - S: The mean is 3 for 5 games. All 5 games make a total of 5 × 3.
+  - S: Add the numbers you know: 2 + 4 + 3 + 1.
+  - S: Take that sum away from the total. What is left is the number of goals in game 5.
+  - S: So write the number of goals in game 5.
 
 ## g5-vertically-opposite-angles
 - **warm-1** (quick): The meanFind the mean of 4, 7 and 10.
-  - S: Add 4 + 7 + 10. Then share the total equally into 3 parts: divide by 3.
+  - S: Add 4 + 7 + 10.
+  - S: There are 3 numbers. Divide the total by 3.
+
+## Write it (L5, 22 Dec 2026)
+81 entries (80 rewritten, 1 new: g3-comparison-sum-and-difference wedo-3). Each follows the See it steps.
+- Read a bar: the step says to look across to the scale and read; the number is only in the So line. Halfway bars: "Halfway is 1 more than 6." then "So 6 + 1 = 7."
+- Compare: read both bars, say which bar is taller, find the extra part, subtract. Totals: "Put the bars together." No key words choose the operation.
+- Draw: the numbers are given on the card, so they may show in the steps.
+- Dual charts start with "Look at the key."
+- Mean: total, how many numbers, share the total equally; the mean only in the So line. Stories start with "Read the story two times." and "Circle ...".
+- g3-comparison-sum-and-difference wedo-3: the card's scale goes up in 4s; the guide says 2s.

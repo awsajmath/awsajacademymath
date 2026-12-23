@@ -75,5 +75,96 @@
    "1 year is 12 months."
   ],
   "answer": "There are 12 months in a year."
+ },
+ "pre-1": {
+  "goal": "We find: the day before Friday.",
+  "steps": [
+   "Say the days in order.",
+   "Tuesday, Wednesday, Thursday, Friday.",
+   "Step back 1 from Friday.",
+   "So Thursday comes before Friday."
+  ],
+  "why": "The days are always in the same order: Thursday, then Friday.",
+  "say": [
+   "Thursday, Friday.",
+   "Thursday is before Friday."
+  ],
+  "answer": "Thursday comes before Friday."
+ },
+ "warm-2": {
+  "goal": "We find: the day after Monday.",
+  "steps": [
+   "Say the days in order.",
+   "Sunday, Monday, Tuesday.",
+   "Step on 1 from Monday.",
+   "So Tuesday comes after Monday."
+  ],
+  "why": "The days are always in the same order: Monday, then Tuesday.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Tuesday is after Monday."
+  ],
+  "answer": "Tuesday comes after Monday."
+ },
+ "wedo-3": {
+  "goal": "We decide: does a year have 10 months?",
+  "steps": [
+   "Say the months from January to December.",
+   "Count them: 12.",
+   "10 stops at October. November and December are left.",
+   "So Jassim's sentence is False. A year has 12 months."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Count all the months.",
+   "A year has 12 months.",
+   "10 is not enough."
+  ],
+  "answer": "False. A year has 12 months."
+ },
+ "youdo-0": {
+  "goal": "We find: the first month of the year.",
+  "steps": [
+   "Say the months: January, February, March.",
+   "January starts the year.",
+   "December is the last month.",
+   "So January is first. Circle January."
+  ],
+  "why": "The year starts in January and ends in December.",
+  "say": [
+   "January is first.",
+   "December is last."
+  ],
+  "answer": "January is the first month of the year."
+ },
+ "youdo-4": {
+  "goal": "We find: the month before October.",
+  "steps": [
+   "Say: August, September, October, November.",
+   "Step back 1 from October. It is September.",
+   "November comes after October.",
+   "So circle September."
+  ],
+  "why": "September comes just before October.",
+  "say": [
+   "August, September, October.",
+   "September is before October."
+  ],
+  "answer": "September comes before October."
+ },
+ "youdo-6": {
+  "goal": "We find: all the months between April and August.",
+  "steps": [
+   "Say: April, May, June, July, August.",
+   "May, June and July are in the middle.",
+   "September comes after August. No.",
+   "So circle May, June and July."
+  ],
+  "why": "Between means after April and before August.",
+  "say": [
+   "April, May, June, July, August.",
+   "May, June, July are between."
+  ],
+  "answer": "May, June and July are between April and August."
  }
 }

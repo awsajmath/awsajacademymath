@@ -24,6 +24,7 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
+    "Check 6",
     "We Do (slide 14)",
     "You Do (slide 25)",
     "You Do (slide 26)",
@@ -41,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a row of 9 cubes for Khalid and a row of 6 for Yousef, lined up from the left.",
+   "example": "Make a row of 9 cubes for Khalid.",
    "sources": [
     "Warm-up 3",
     "Check 5",

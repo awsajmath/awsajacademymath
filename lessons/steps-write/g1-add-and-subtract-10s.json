@@ -272,5 +272,19 @@
    "74 is greater."
   ],
   "answer": "74 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 3 = ?",
+  "steps": [
+   "Start with 6.",
+   "Take away 3: 5, 4, 3.",
+   "So 6 − 3 = 3. Circle 3."
+  ],
+  "why": "3 and 3 make 6.",
+  "say": [
+   "6 take away 3.",
+   "3 are left."
+  ],
+  "answer": "6 − 3 = 3."
  }
 }

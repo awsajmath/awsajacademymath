@@ -8,6 +8,7 @@
   "cubes",
   "ten_frames",
   "plates",
+  "word_cards",
   "objects"
  ],
  "materials": [
@@ -21,15 +22,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill a ten frame with counters: 10.",
+   "example": "Put 6 brown counters in a line under them. They are the bears.",
    "sources": [
     "Warm-up 4",
     "Check 5",
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 17)",
-    "4 · ★★",
-    "Support line (Student sheet note)"
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "... 5 more"
    ]
   },
   {
@@ -50,8 +53,8 @@
     "We Do (slide 11)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "2 · ★",
-    "3 · ★",
     "... 4 more"
    ]
   },
@@ -65,7 +68,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 12: 1 full ten frame and 2. Build 18: 1 full ten frame and 8.",
+   "example": "Build 12: 1 full ten frame and 2.",
    "sources": [
     "Warm-up 2",
     "Warm-up 4",
@@ -84,12 +87,29 @@
    "used_in": "lesson",
    "example": "Put 4 red and 3 blue counters in 2 hoops.",
    "sources": [
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 13)",
     "You Do (slide 23)",
     "You Do (slide 26)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out a picture card for each thing on the slide.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 13)",
+    "You Do (slide 23)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -102,14 +122,12 @@
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Put 6 teddies or counters in a row.",
+   "example": "Put a teddy or counter in a row for each bear.",
    "sources": [
     "Check 5",
-    "Check 6",
     "We Do (slide 12)",
     "Exit 1",
     "You Do (slide 20)",
-    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   }

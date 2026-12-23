@@ -160,21 +160,20 @@
   "answer": "1,300 ÷ 100 = 13."
  },
  "youdo-6": {
-  "goal": "We find: 7,000 ÷ 100.",
+  "goal": "We decide: is 7,000 ÷ 100 = 700?",
   "steps": [
-   "Write 7,000 in a place value chart: 7 thousands.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "7 thousands become 7 tens.",
-   "Write 0 in the empty ones place.",
-   "So 7,000 ÷ 100 = 70."
+   "÷ 100: every digit moves 2 places right.",
+   "7 thousands become 7 tens. 7,000 ÷ 100 = 70.",
+   "Ali wrote 700. The 7 moved only 1 place. That is 7,000 ÷ 10.",
+   "So circle No. 7,000 ÷ 100 = 70."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 70 × 100 = 7,000.",
+  "why": "7,000 is 70 hundreds. Check: 70 × 100 = 7,000.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
-   "7,000 ÷ 100 = 70."
+   "7,000 ÷ 100 = 70.",
+   "Ali is not right."
   ],
-  "answer": "7,000 ÷ 100 = 70."
+  "answer": "No. 7,000 ÷ 100 = 70. Ali moved the digits only 1 place."
  },
  "exit-0": {
   "goal": "We find: 2,300 ÷ 100.",
@@ -335,5 +334,34 @@
    "5,000 − 1,250 = 3,750."
   ],
   "answer": "5,000 − 1,250 = 3,750."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundreds make 800.",
+  "steps": [
+   "Count in 100s: 100, 200, 300, 400, 500, 600, 700, 800.",
+   "That is 8 counts.",
+   "So 800 = 8 hundreds."
+  ],
+  "why": "8 × 100 = 800.",
+  "say": [
+   "Count in 100s.",
+   "800 is 8 hundreds."
+  ],
+  "answer": "800 = 8 hundreds."
+ },
+ "warm-2": {
+  "goal": "We find: a factor pair of 12.",
+  "steps": [
+   "3 × 4 = 12. Yes.",
+   "5 × 2 = 10. No.",
+   "6 × 3 = 18. No.",
+   "So 3 and 4 is a factor pair of 12."
+  ],
+  "why": "A factor pair multiplies to make the number.",
+  "say": [
+   "Multiply each pair.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 and 4 is a factor pair of 12."
  }
 }

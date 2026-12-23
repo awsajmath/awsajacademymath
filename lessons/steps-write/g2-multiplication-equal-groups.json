@@ -176,5 +176,19 @@
    "2 in each group."
   ],
   "answer": "There are 2 coins in each group."
+ },
+ "pre-2": {
+  "goal": "We decide: does equal mean the same or different?",
+  "steps": [
+   "Equal groups: 4 and 4. The number is the same.",
+   "Not equal: 4 and 2. The number is different.",
+   "So equal means the same."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "4 and 4 are equal.",
+   "Equal means the same."
+  ],
+  "answer": "Equal means the same."
  }
 }

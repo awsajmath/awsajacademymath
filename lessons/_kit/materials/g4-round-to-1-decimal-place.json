@@ -30,7 +30,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "... 21 more"
    ]
   },
   {
@@ -87,6 +87,11 @@
    "item": "Student sheet",
    "file": "lessons/g4-round-to-1-decimal-place/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-round-to-1-decimal-place/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -104,5 +109,5 @@
   }
  ],
  "support_line": "Number line strips in hundredths, a place value chart (ones, tenths, hundredths), a decimal grid.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

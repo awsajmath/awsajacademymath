@@ -691,7 +691,7 @@
      }
     ],
     [
-     "So circle True or False for each sentence. Use the 3 pictures.",
+     "So use the table to check each sentence. Circle True or False.",
      {
       "k": "tab",
       "first": true,

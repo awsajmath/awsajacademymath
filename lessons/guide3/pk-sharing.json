@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we share equally.", "ask": "What does share equally mean?", "look_for": {"right": "Each one gets the same.", "mistake": "Gives out handfuls, so one gets more."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the 2 triangles · 3: 5 apples · 4: the purple tower", "mistake": "Says 4 apples: forgets the 1 more."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which tower is shorter?", "look_for": {"right": "1: 6 · 2: the 2 triangles · 3: 5 apples · 4: the purple tower", "mistake": "Circles the taller tower."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which tower is the shortest?", "look_for": {"right": "1: 6 · 2: the 2 triangles · 3: 5 apples · 4: the purple tower", "mistake": "Circles the taller tower."}},
   {"n": 4, "say": "Look at our path: today we share equally.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to share so it is fair.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Is it fair?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Circles no: does not count each plate."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Counts a shell twice and says 9."}},

@@ -218,7 +218,7 @@ g5-multi-step-problems	walk in all	4	2 1/4
 g5-multiply-decimals-by-deci	use a whole-number fact 1 2 × 0 3	36|0.3|0.36	36|36|0.36
 g5-order-fractions	4/5 85%	80	<
 g5-percentage-of-an-amount-m	halve it	2	half
-g5-primes-to-100	Is 51 divisible by 3	6	Yes
+g5-primes-to-100	@index:	6	Yes
 g5-problem-solving	mean of 6, 8 and 10	3	8
 g5-rules-of-divisibility	Check 7,425	18|5|5	Yes|Yes|Yes
 g5-rules-of-divisibility	Check 702	9|9|3	Yes|Yes|Yes
@@ -430,7 +430,7 @@ g1-count-vertices-on-3d-shapes	Write the letters	4|6|8|10	D|C|A|B
 g1-sort-2d-shapes	Fewest sides first	3|4|5|6	B|D|C|A
 g1-sort-2d-shapes	Order by number of sides	0|3|4|5|8	E|D|B|A|C
 g1-shape-patterns-with-turns	The shape makes a turn counterclockwise	2	quarter
-g1-tell-the-time-to-5-minutes	What time is it?	4	quarter past 4
+g1-tell-the-time-to-5-minutes	@index:	4	quarter past 4
 g1-two-step-problems	My change is QR 16	16	4
 g1-recognise-a-quarter	Color 1 fourth. Write the fraction	1	4
 g1-recognise-2d-and-3d-shapes	This is a square	3	cube
@@ -543,3 +543,40 @@ g5-write-and-interpret-numerical-expressions	add 9 and 6	5	5 × (9 + 6)
 g5-write-and-interpret-numerical-expressions	Saad has 12 stickers	4|5	(12 + 8) ÷ 4|5
 g2-recognise-and-describe-3d	Its faces are	3	squares
 g3-number-line-to-10000	Each interval is	1,500	500
+g3-compare-areas	order the shapes by area	8|10|12	C|A|B
+g3-compare-amounts-of-money	write what the 3 is worth	3|3|30	QR 3|QR 3|30 dh
+g3-compare-amounts-of-money	what is the 2 worth in qr 3	20	20 dh
+g3-estimate-on-a-number-line-to-10000	@sheet:warm-1	9:45|10	9|45
+g3-estimate-on-a-number-line-to-10000	@sheet:warm-2	4	4/10
+g3-make-a-whole-with-hundredths	@sheet:warm-1	8:15|8	8|15
+g3-multiply-three-numbers	@sheet:warm-1	5	5/7
+g3-round-to-the-nearest-10-100-or-1000	@sheet:warm-1	7:15|7	7|15
+g3-pounds-tens-ones-and-pence-us-dollars-cents	@sheet:warm-1	3	3/8
+g3-round-to-the-nearest-100	@sheet:warm-2	7	7/10
+g3-tenths-as-fractions	@sheet:warm-1	3:45|4	3|45
+g3-tenths-as-fractions	Count in tenths. What comes next	10	10/10
+g4-3d-shapes	an even number of vertices	8|6|4	A|C|D
+g4-multi-step-word-problems-divide-and-interpret-the-remainder	@sheet:pre-0	3	3 r 2
+g4-multi-step-word-problems-divide-and-interpret-the-remainder	@extra:youdo-4	7|8	7 r 4|8
+g4-number-line-to-1000000	The arrow is about	35,000	35,500
+g5-form-expressions	@sheet:ido-0	3	h + 3
+g5-form-expressions	Write Reem's new height	3	h + 3
+g5-formulae	@sheet:ido-0	2	2s
+g5-formulae	c represents circles. Write a formula for c	2	2s
+g5-line-graphs	grew from week 1 to week 4	9|4|5	12|4|8
+g5-numbers-to-1000000	@sheet:warm-1	3	3/5
+g5-primes-to-100	@sheet:pre-2	Yes	6
+g5-solve-multi-step-problems	@sheet:warm-3	34	56
+g2-add-10s-across-a-100	Find the missing number 465	525	60
+g2-add-and-subtract-10s	Write the time	3:30|3	3|30
+g2-how-many-ways	Write the time	7:30|7	7|30
+g2-number-line-to-100	Write the time	3:45|4	3|45
+g2-add-up-to-four-two-digit-numbers	Find 14 + 26 + 33	4|6|10	60|13|73
+g2-add-up-to-four-two-digit-numbers	Find 17 + 13 + 25	7|3|10	40|15|55
+g2-complements-to-100	Find two pairs that make 100	37|63|37|63	37|63|45|55
+g2-reasoning-with-fractions-of-an-amount	He has 40 riyals left	40	60
+g2-roman-numerals-to-12	IIII is 4	4	IV
+g2-sharing-and-grouping	Find 3 ways to make equal groups	2|6|2|6|2|6	2|6|3|4|4|3
+k-number-bonds-to-10	10 red 0 yellow is it a bond to 10	0|10	10|0
+k-less-than-greater-than-equal-to	Circle all the numbers that make it true	9	
+g1-tell-the-time-to-5-minutes	@sheet:pre-2	quarter past 4	4

@@ -335,15 +335,14 @@
  "warm-2": {
   "goal": "We find: how many pens Sara has.",
   "steps": [
-   "Ali: 1 bar of 4 pens.",
-   "Sara: 3 bars of 4 pens.",
-   "3 × 4 = 12.",
-   "So Sara has 12 pens."
+   "Draw a bar for Ali: 4 pens.",
+   "Draw 3 bars the same size for Sara.",
+   "3 bars of 4 is 3 × 4.",
+   "So 3 × 4 = 12. Sara has 12 pens."
   ],
-  "why": "3 times as many means 3 equal bars of 4.",
+  "why": "3 times as many means 3 equal bars of 4 pens.",
   "say": [
-   "3 times as many",
-   "is 3 equal bars.",
+   "3 times as many is 3 bars.",
    "3 × 4 = 12.",
    "Sara has 12 pens."
   ],

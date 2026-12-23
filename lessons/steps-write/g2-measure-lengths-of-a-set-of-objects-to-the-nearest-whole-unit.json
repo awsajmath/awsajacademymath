@@ -278,5 +278,20 @@
    "52 − 28 = 24."
   ],
   "answer": "52 − 28 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: which is longer, 5 inches or 8 inches?",
+  "steps": [
+   "Both are in inches.",
+   "Compare 5 and 8. 8 is greater.",
+   "So 8 inches is longer."
+  ],
+  "why": "With the same unit, the greater number is longer.",
+  "say": [
+   "The unit is the same.",
+   "8 is greater than 5.",
+   "8 inches is longer."
+  ],
+  "answer": "8 inches is longer."
  }
 }

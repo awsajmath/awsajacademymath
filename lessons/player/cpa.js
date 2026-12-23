@@ -73,10 +73,10 @@
     return t.replace(/^Draw (a |an |the )?/i, 'Point to the ')
       .replace(/^Make a drawing of /i, 'Point to ').replace(/^Sketch (a |an |the )?/i, 'Point to the ');
   }
-  function get(i, box) {
+  function get(i, box, own) {   // own: the problem's own card, when the slide holds several problems but one guide note
     if (!ON) return null;
     const m = mode(i); if (!m) return null;
-    const b = boxes(i)[box || 0]; if (!b || !(b.make.length || b.see.length)) return null;
+    const b = own || boxes(i)[box || 0]; if (!b || !(b.make.length || b.see.length)) return null;
     const see = GRADE === 'K' ? b.see.map(kSee) : b.see.slice();
     return { mode: m, head: b.head, tp: b.tp || '', make: m === 'quick' ? [] : b.make.slice(), see, mat: b.mat.slice(), tools: b.tools, grade: GRADE };
   }
@@ -85,7 +85,15 @@
     const i = slides.indexOf(sec); if (i < 0) return null;
     const cells = [...sec.querySelectorAll('.wcell, .ccell, .ecell, .cell')];
     const c = el.closest('.wcell, .ccell, .ecell, .cell'), k = c ? Math.max(0, cells.indexOf(c)) : 0;
-    return get(i, k);
+    return get(i, k, c ? null : ownCard(el));
+  }
+  // a You Do list shows 3 or 4 problems on one slide and its guide note is the first one's: each problem's own note is in guideProblems
+  const own = {};
+  function ownCard(el) {
+    const S = window.AwsajSteps; if (el.tagName !== 'LI' || !S || !S.list) return null;
+    const x = S.list().find(y => { const it = S._item(y.q); return it && it.el === el; }), q = x && x.q, g = q && (L.guideProblems || {})[q]; if (!g || !g.html) return null;
+    if (!(q in own)) { const d = document.createElement('div'); d.innerHTML = g.html; own[q] = readCard(d); }
+    return own[q].make.length || own[q].see.length ? own[q] : null;
   }
 
   /* ---------------------------------------------------------------- slide layer */
@@ -131,8 +139,8 @@
     const c = forProblem(el); if (!c || c.mode === 'pill') return null;
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
-    const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
-      see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always }));
+    const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
+      see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
     return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
@@ -150,10 +158,10 @@
     const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
     const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
   }
-  function slidePic(st) {
+  function slidePic(st, old) {   // old: the last step's picture, still in the Steps box, counts too
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
-    const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb') && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
-    const src = st.it.el.querySelector('.pvis') || (st.it.kind === 'slide' && sec ? sec.querySelector('.pvis') : null) || big;
+    const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb' + (old ? '' : ', .ps-layer')) && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
+    const src = [...st.it.el.querySelectorAll('.pvis')].find(v => old || !v.closest('.ps-layer')) || (st.it.kind === 'slide' && sec ? sec.querySelector('.pvis') : null) || big;
     if (!src) return '';
     const c = src.cloneNode(true); c.querySelectorAll('.answer, .jbox, .ps-btn').forEach(x => x.remove());
     return `<div class="cpa-pic">${c.outerHTML}</div>`;
@@ -178,6 +186,36 @@
     const f = st.pre.lines.findIndex(x => x.stage === stage); if (f < 0) return;
     st.pi = f; const S = window.AwsajSteps; if (S && S._showPre) S._showPre(); else paintPre(st, show);
   }
+  // the Read step outlines the problem line, the Circle step rings its numbers there (no second copy of the story)
+  function markQ(box, text) {
+    const q = box.querySelector('.ps-q .ps-qt'); if (!q) return;
+    q.classList.remove('cpa-readq'); q.querySelectorAll('.cpa-ring').forEach(e => { if (e.dataset.cr) { const p = e.parentNode; e.replaceWith(...e.childNodes); p.normalize(); } else e.classList.remove('cpa-ring'); });
+    if (!text) return;
+    if (/^Read (it|the (story|problem)) (two|2) times/.test(text)) { q.classList.add('cpa-readq'); return; }
+    const m = /^Circle ([^.]*?\d.*?)\.?$/.exec(text.replace(/\u00a0/g, ' ')); if (!m || /[a-z]{3,} [a-z]/i.test(m[1].replace(/ and /g, ' ').replace(/full ten frame/, ''))) return;
+    const want = m[1].match(/[−-]?\d[\d,]*(?:\.\d+)?(?: \d+\/\d+|\/\d+)?/g).map(x => x.replace(/,$/, '')), flat = e => e.textContent.replace(/\s+/g, ' ').trim().replace(/\u2044/g, '/'), used = new Set();
+    const wrap = els => { const h = document.createElement('span'); h.className = 'cpa-ring'; h.dataset.cr = '1'; els[0].before(h); h.append(...els); };
+    for (const w of want) {
+      const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(w), ng = /^[−-](\d+)$/.exec(w);
+      if (fr) { const f = [...q.querySelectorAll('.ps-fr')].find(e => !e.closest('.ps-abox, .cpa-ring') && flat(e.querySelector('.ps-fn') || e) === fr[2] && flat(e.querySelector('.ps-fd') || e) === fr[3]);   // 2 2/5: one ring round the whole and the fraction
+        if (f) { const v = f.previousElementSibling, sp = f.previousSibling; wrap(fr[1] && v && flat(v) === fr[1] ? sp === v ? [v, f] : [v, sp, f] : [f]); continue; } }
+      if (ng) { const g = [...q.querySelectorAll('.ps-r-given')].find(e => !e.closest('.ps-abox, .cpa-ring') && flat(e) === ng[1] && e.previousSibling && e.previousSibling.nodeType === 3 && /[−-]$/.test(e.previousSibling.data));   // the minus sign is outside the bold number
+        if (g) { const t = g.previousSibling; wrap([t.splitText(t.data.length - 1), g]); continue; } }
+      const g = [...q.querySelectorAll('.ps-r-given, .frac, .ps-fr')].find(e => !used.has(e) && !e.closest('.ps-abox') && flat(e) === w); if (g) { g.classList.add('cpa-ring'); used.add(g); continue; }
+      const W = document.createTreeWalker(q, NodeFilter.SHOW_TEXT); let n;
+      while ((n = W.nextNode())) { if (n.parentElement.closest('.ps-abox, .cpa-ring')) continue; const h = new RegExp('(^|[^\\d.,/\\u2044])(' + w.replace(/[.+]/g, '\\$&').replace('/', '[/\\u2044]') + ')(?![\\d/\\u2044]|[.,]\\d)').exec(n.data); if (!h) continue;
+        const at = h.index + h[1].length, mid = n.splitText(at); mid.splitText(h[2].length); const s = document.createElement('span'); s.className = 'cpa-ring'; s.dataset.cr = '1'; mid.replaceWith(s); s.append(mid); break; }
+    }
+  }
+  // the Next button always inside the Steps: on a small slide a long step first lets go of its spare room, then of the done lines, then its words get smaller
+  function fitNext(box) {
+    const big = box.querySelector('.ps-big'), note = big && big.querySelector('.ps-note'), nx = [...box.querySelectorAll('.ps-next')].find(b => b.offsetWidth); if (!note || !nx) return;
+    const old = [...box.querySelectorAll('.ps-prev li')]; big.style.minHeight = ''; note.style.fontSize = ''; let n = 0;
+    (function step() {
+      if (!note.isConnected || !box.classList.contains('cpa-on') || box.classList.contains('ps-all') || n++ > 12 || nx.getBoundingClientRect().bottom <= box.getBoundingClientRect().bottom - 6) return;
+      if (!big.style.minHeight) big.style.minHeight = '0'; else if (old.length) old.shift().hidden = true; else note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .92) + 'px';
+      requestAnimationFrame(step); })();
+  }
   function paintPre(st, show) {
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
@@ -186,8 +224,9 @@
     if (like) try { pic = `<div class="cpa-pic cpa-own">${like.pic()}</div>`; } catch (e) { /* no picture */ }
     try { if (x.pic) pic = `<div class="cpa-pic cpa-own">${x.pic()}</div>`; } catch (e) { console.warn('cpa pic', e); }
     box.classList.toggle('cpa-ownpic', !!pic);   // the step has its own picture: the slide's picture steps aside until Write it (it sat under the step card, and did not show what the words say)
-    const card = cardPicShown(box);   // multi-part look with no picture of its own: the slide's picture stays, the step keeps its column
-    pic = card ? '' : pic || slidePic(st);
+    const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
+    pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || (i && L2[i - 1].stage === x.stage ? slidePic(st, true) : '');   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
+    markQ(box, x.stage === 'see' ? x.text : '');
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
     host.innerHTML = pic;
@@ -208,24 +247,10 @@
     foldBtn(st, show); stageRow(st, show, x.stage);
     // the picture moves from the step before to this one (tk/motion.js): going forward only
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
-    fitSoon(st); st.moAt = i; st.moWas = 'pre';
+    fitNext(box); st.moAt = i; st.moWas = 'pre';
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
-  // Next step always in reach: a step column too tall for the slide first drops the small gray steps, then the "Make it if you
-  // need to" line, then its words get smaller (22 Dec: on 1 in 3 problems the answer step hid the Next step button)
-  function fitNav(st) {
-    const box = st.box, nav = box.querySelector('.ps-stepnav'), nx = nav && nav.querySelector('.ps-next'); if (!nx || !box.isConnected) return;
-    const hid = () => { const r = nx.getBoundingClientRect(), e = document.elementFromPoint(r.left + r.width / 2, r.bottom - 2); return !!e && !box.contains(e) && !e.contains(box); };   // under the player's bottom bar
-    const over = () => hid() || nx.getBoundingClientRect().bottom > box.getBoundingClientRect().bottom - 2 || nav.getBoundingClientRect().top < (box.querySelector('.ps-head') || box).getBoundingClientRect().top;
-    const sc = box.querySelector('.ps-scroll'), note = box.querySelector('.ps-big .ps-note'), prev = nav.querySelector('.ps-prev'), fold = nav.querySelector('.cpa-fold');
-    if (prev) prev.style.display = ''; if (note && !note.classList.contains('cpa-know')) note.style.fontSize = '';
-    if (sc) sc.scrollTop = 0;
-    if (over() && prev) prev.style.display = 'none';
-    if (over() && fold) fold.style.display = 'none';
-    for (let n = 0; n < 6 && note && over(); n++) note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .92) + 'px';
-  }
-  const fitSoon = st => requestAnimationFrame(() => requestAnimationFrame(() => { if (st.view !== 'all') fitNav(st); }));
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
@@ -244,9 +269,9 @@
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
-    box.classList.remove('cpa-nopic', 'cpa-ownpic');
+    box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
     if (!P0 && !st.pre.fold.length) return;
-    keepPic(st); fitSoon(st);
+    keepPic(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
@@ -259,7 +284,7 @@
     box.dataset.step = String(k + 1 + P0);
     const sy = box.querySelector('.ps-say'); if (sy) sy.hidden = true;   // the class echo is said in Know it
     if (k === M - 1 && st.view !== 'all') { const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step'; }   // Know it comes next
-    foldBtn(st, show);
+    foldBtn(st, show); fitNext(box);
   }
   /* ---------------------------------------------------------------- Know it: the class echo, then the answer sentence
      The words are the Steps pass's (lessons/steps-write/<slug>.json, kept as data.src.write: say = short chunks of at
@@ -317,7 +342,7 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
     box.dataset.step = String(N);
     stageRow(st, show, 'know');
-    fitKnow(box, say.length + (ans ? 1 : 0)); fitSoon(st);
+    fitKnow(box, say.length + (ans ? 1 : 0));
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
   }
 

@@ -145,14 +145,20 @@
         "2.NBT.B.8"
        ],
        "prompt": "Find 4,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 4,256 − 100. Circle the place that changes. 4,256 − 100 = ___ thousands hundreds tens ones",
+       "form_prompt": "Find 4,256 − 100. Which place changes: thousands, hundreds, tens or ones? 4,256 − 100 = (a) ___ The place that changes: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4,156",
+       "answer": "4,156; hundreds",
        "accept": [
-        "4,156",
-        "4156"
+        "4,156; hundreds",
+        "4156, hundreds",
+        "4,156; the hundreds",
+        "4156, the hundreds",
+        "4,156; hundred",
+        "4156, hundred",
+        "4,156; hundreds place",
+        "4156, hundreds place"
        ],
        "paper_answer": "4,156; the hundreds",
        "answer_full": "4,156; the hundreds",
@@ -203,10 +209,10 @@
         "71,035",
         "7,350"
        ],
-       "answer": "71,035 and 70,503",
+       "answer": "70,503; 71,035",
        "accept": [
-        "71,035 and 70,503",
-        "71035 and 70503"
+        "70,503",
+        "71,035"
        ],
        "paper_answer": "71,035 and 70,503",
        "answer_full": "71,035 and 70,503",
@@ -234,7 +240,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g4-w01-4",
@@ -453,10 +460,11 @@
         "4,000 + 500 + 60",
         "40,000 + 5,000 + 60"
        ],
-       "answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+       "answer": "45 thousands, 6 tens; forty-five thousand, sixty; 40,000 + 5,000 + 60",
        "accept": [
-        "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
-        "40000 + 5000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens"
+        "45 thousands, 6 tens",
+        "forty-five thousand, sixty",
+        "40,000 + 5,000 + 60"
        ],
        "paper_answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
        "answer_full": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
@@ -484,7 +492,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g4-w02-2",
@@ -835,8 +844,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "400,000 + 30,000 + 8,000 + 300 + 90",
+       "answer": "400,000; 30,000; 8,000; 300; 90",
        "accept": [
+        "400,000; 30,000; 8,000; 300; 90",
+        "400000; 30000; 8000; 300; 90",
+        "400,000, 30,000, 8,000, 300, 90",
+        "400000, 30000, 8000, 300, 90",
         "400,000 + 30,000 + 8,000 + 300 + 90",
         "400000 + 30000 + 8000 + 300 + 90"
        ],
@@ -877,14 +890,13 @@
         "4.NBT.A.2"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. 674,000 = 500,000 + ___ + 4,000",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "170,000",
        "accept": [
-        "170,000",
-        "170000"
+        "170,000"
        ],
        "paper_answer": "170,000",
        "answer_full": "170,000",
@@ -1514,23 +1526,23 @@
         "4.NBT.A.1",
         "4.NBT.B.5"
        ],
-       "prompt": "Find 5,400 ÷ 90.",
-       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find 80 ÷ 4.",
+       "form_prompt": "Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 60; 60",
+       "answer": "2; 2; 20",
        "accept": [
-        "6; 60; 60",
-        "6, 60, 60"
+        "2; 2; 20",
+        "2, 2, 20"
        ],
-       "paper_answer": "60",
-       "answer_full": "6; 60; 60",
+       "paper_answer": "20",
+       "answer_full": "2; 2 tens; 20",
        "points": 1,
-       "help": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
-       "read_aloud": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
+       "help": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
+       "read_aloud": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
        "model_boxes": false,
-       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "answer_line": "8 ÷ 4 = ___ 8 tens ÷ 4 = ___ tens 80 ÷ 4 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1541,11 +1553,11 @@
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
         "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
         "week": "Week 4",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

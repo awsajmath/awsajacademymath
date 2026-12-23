@@ -585,13 +585,18 @@
        "review": false,
        "ccss_label": "1.OA.C.6",
        "prompt": "Circle the domino that shows a double.",
-       "form_prompt": "Circle the domino that shows a double. Which one? Type left, middle or right.",
+       "form_prompt": "Circle the domino that shows a double. Which one? Type top, middle or bottom.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "middle",
        "accept": [
-        "middle"
+        "middle",
+        "the middle one",
+        "the middle",
+        "middle domino",
+        "the middle domino",
+        "4 and 4"
        ],
        "paper_answer": "the middle domino",
        "answer_full": "the middle domino (4 and 4)",

@@ -316,5 +316,19 @@
    "5 × 5 = 25."
   ],
   "answer": "The rows are not equal. 5 × 5 = 25."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 + 5 = ?",
+  "steps": [
+   "There are 3 groups of 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So 5 + 5 + 5 = 15."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
  }
 }

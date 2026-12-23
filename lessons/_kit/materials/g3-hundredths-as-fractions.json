@@ -4,14 +4,45 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "base10_rods",
+  "base10_units",
   "bead_string",
   "hundred_chart",
-  "fraction_pieces",
-  "counters",
-  "plates",
-  "paper_to_fold"
+  "fraction_pieces"
  ],
  "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 10 ten rods in a row: 100 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 10)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "30 units per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 10 ten rods in a row: 100 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 10)"
+   ]
+  },
   {
    "id": "bead_string",
    "item": "Bead string or rekenrek",
@@ -22,9 +53,8 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Use a 100-bead string. Push 40 beads left.",
+   "example": "Hundred squares, colored pencils, fraction bars in tenths, a 100-bead Rekenrek.",
    "sources": [
-    "We Do (slide 10)",
     "Support line (Student sheet note)"
    ]
   },
@@ -41,14 +71,14 @@
    "example": "Shade 3 columns of a hundred square.",
    "sources": [
     "I Do (slide 8)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
-    "2 · ★",
-    "Exit 1",
-    "You Do (slide 19)",
-    "... 2 more"
+    "... 11 more"
    ]
   },
   {
@@ -64,55 +94,6 @@
    "example": "Hundred squares, colored pencils, fraction bars in tenths, a 100-bead Rekenrek.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold a strip into 10 parts. Touch each part: 1 tenth … 6, 7, 8 tenths.",
-   "sources": [
-    "Warm-up 2",
-    "Check 5",
-    "Check 6",
-    "Check 7"
    ]
   }
  ],

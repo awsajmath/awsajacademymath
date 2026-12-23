@@ -4,9 +4,9 @@
   "a1beb4cd8f": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "47c82713d4": "The *key* says / 1 circle is 1 child. | [4] children / chose cat.",
   "e3d0e5abf7": "I *count on* 5 / from 25. | 25 dh + 5 dh / = [30] dh.",
-  "692fc52094": "I take away 18 / in *parts*: 10, then 8. | 52 − 10 = [42]. / 42 − 8 = [34].",
+  "692fc52094": "I take away 18 / in *parts*: 10, then 8. | 52 − 10 = [42]. / [42] − 8 = [34].",
   "4ca5289d1a": "I *count in 2s*. / Each step is 2. | 2, 4, [6], [8].",
-  "1579997a3e": "A group is *5*. / Then count on. | 5, 6, 7, 8, 9. / There are [9] marks.",
+  "1579997a3e": "A group is *5*. / Then count on. | 5, 6, 7, 8, [9]. / There are [9] marks.",
   "2ab54cacdc": "I read *across* / from the top of the bar. | [5] children / chose red.",
   "3e98ae04fd": "I read a bar / on the *scale*. | The scale is / [the numbers up the side].",
   "9ba6efa336": "I find 3 / on the *scale*. | The Green bar / reaches [3].",
@@ -23,7 +23,7 @@
   "51ea4d1c57": "I find 5 / on the *scale*. | The Pear bar / reaches [5].",
   "ba295d84b3": "I read *across* / from the top of the bar. | [7] children / chose dog.",
   "d122d2b900": "The scale goes up in *2s*. / 5 is halfway / between 4 and 6. | The Run bar / reaches [5].",
-  "533c3d3c4a": "Each bar must match / the *table*. | Walk is 3, / not 5. / The wrong bar is [Walk].",
+  "533c3d3c4a": "Each bar must match / the *table*. | [Walk] is 3, / not 5. / The wrong bar is [Walk].",
   "eaa5b64158": "*In all* means add. / *How many more* / means compare. | 6 + 7 + 5 + 2 / = [20] votes. / 7 − 2 = [5] more.",
   "b26e8effb5": "*How many more* / means find the difference. | 7 − 4 = [3]. / [3] more chose red."
  }

@@ -4,15 +4,32 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "counters",
   "base10_rods",
   "base10_units",
-  "mult_chart",
   "cubes",
+  "mult_chart",
   "plates",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "For 30 × 60, change each counter for a hundred counter.",
+   "sources": [
+    "You Do (slide 21)",
+    "You Do (slide 22)"
+   ]
+  },
   {
    "id": "counters",
    "item": "Two-color counters",
@@ -30,10 +47,10 @@
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 13)",
-    "... 3 more"
+    "1 · ★",
+    "... 2 more"
    ]
   },
   {
@@ -46,7 +63,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share the 12 rods into 3 rows: 4 rods = 40 each.",
+   "example": "Share the 12 rods into 3 rows: 4 rods in each.",
    "sources": [
     "Warm-up 4",
     "I Do (slide 9)",
@@ -56,7 +73,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "2 · ★",
-    "... 8 more"
+    "... 9 more"
    ]
   },
   {
@@ -74,12 +91,31 @@
     "Warm-up 4",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "You Do (slide 14)",
     "2 · ★",
     "Exit 1",
-    "Exit 2",
-    "... 2 more"
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 9 cubes in 3 equal groups.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 19)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -95,21 +131,6 @@
    "example": "Counters, tens counters (or base 10 rods), an array mat, a multiplication chart.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 8 pairs of cubes.",
-   "sources": [
-    "Warm-up 1"
    ]
   },
   {

@@ -262,9 +262,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -306,13 +307,20 @@
         "2.OA.A.1"
        ],
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -354,13 +362,20 @@
         "2.OA.A.1"
        ],
        "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "46; −; 18; 28; 28; +; 25; 53",
        "accept": [
-        "53"
+        "46; −; 18; 28; 28; +; 25; 53",
+        "46; −; 18; 28; 25; +; 28; 53",
+        "46; -; 18; 28; 28; +; 25; 53",
+        "46; -; 18; 28; 25; +; 28; 53",
+        "46, −, 18, 28, 28, +, 25, 53",
+        "46, −, 18, 28, 25, +, 28, 53",
+        "46, -, 18, 28, 28, +, 25, 53",
+        "46, -, 18, 28, 25, +, 28, 53"
        ],
        "paper_answer": "53",
        "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",

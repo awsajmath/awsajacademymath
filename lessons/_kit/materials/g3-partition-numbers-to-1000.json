@@ -11,6 +11,7 @@
   "base10_units",
   "cubes",
   "pv_chart",
+  "digit_cards",
   "coins_notes",
   "meter_stick"
  ],
@@ -18,15 +19,16 @@
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Keep base-10, place value counters and a place value chart on the tables.",
+   "example": "Put out 4 hundred counters, 2 ten counters and 5 one counters, mixed up.",
    "sources": [
+    "We Do (slide 12)",
     "Support line (Student sheet note)"
    ]
   },
@@ -44,7 +46,8 @@
    "sources": [
     "Warm-up 2",
     "We Do (slide 12)",
-    "You Do (slide 24)"
+    "You Do (slide 24)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -63,11 +66,7 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "We Do (slide 15)",
-    "... 12 more"
+    "We Do (slide 13)"
    ]
   },
   {
@@ -80,7 +79,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 93 with 9 rods and 3 cubes.",
+   "example": "Build 93 with rods and cubes.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -90,7 +89,7 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 16 more"
+    "... 13 more"
    ]
   },
   {
@@ -113,7 +112,7 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 16 more"
+    "... 13 more"
    ]
   },
   {
@@ -126,8 +125,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build Nasser's 4 + 3 + 5 with cubes: only 12.",
+   "example": "Count the cubes left.",
    "sources": [
+    "Check 5",
+    "Check 6",
     "You Do (slide 27)"
    ]
   },
@@ -141,10 +142,26 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put the 3 cards on a place value chart.",
+   "example": "Put them on a place value chart.",
    "sources": [
+    "You Do (slide 26)",
     "You Do (slide 28)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a digit card in each column.",
+   "sources": [
+    "You Do (slide 26)"
    ]
   },
   {
@@ -157,7 +174,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold the QR 1 note and the 25 dh coin.",
+   "example": "Hold the QR 1 bill and the 25 dh coin.",
    "sources": [
     "Warm-up 3"
    ]

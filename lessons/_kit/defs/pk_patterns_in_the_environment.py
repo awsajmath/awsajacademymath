@@ -49,7 +49,7 @@ L = dict(
              notes="Walk to real floor tiles if you have them. Point and say each color together: 'blue, yellow, blue, yellow.' "
                    "ASK: 'What comes next?' A child colors or points. All say: 'Blue comes next in the pattern.'"),
         dict(prompt="Find the part that repeats on the woven band.", svg=sadu([RED, "#222", "white"], 9, s=66),
-             a="red, black, white (then it repeats)",
+             a="the colors red, black, white (then they repeat)",
              notes="SAY: 'This is Al Sadu weaving.' Children point and say: 'red, black, white, red, black, white.' A child loops one red, black, white part with a finger. "
                    "ASK: 'Where else do we see patterns?' (rugs, clothes, the classroom)"),
         dict(prompt="Continue the pattern around the plate.", svg=ringplate([RED, YEL], 10, blanks=4, R=130, bs=46),
@@ -335,7 +335,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the floor tiles at school.', correct_when='Points to blue, then yellow', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'repeats': 3, 'blanks': 2}),
-        dict(mode='point', prompt='Point to the part that repeats on the woven band.', correct_when='Points to red, black, white (then it repeats)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'repeats': 3, 'blanks': 0}),
+        dict(mode='point', prompt='Point to the part that repeats on the woven band.', correct_when='Points to the colors red, black, white (then they repeat)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'repeats': 3, 'blanks': 0}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to red, yellow, red, yellow', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'repeats': 3, 'blanks': 4}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to star, heart, star, heart', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'repeats': 2, 'blanks': 4}),
     ],

@@ -80,7 +80,7 @@ L = dict(
         dict(prompt="A is 4 cm by 2 cm. B is 6 cm by 4 cm. Are they similar? Circle Yes or No. Explain.", svg=R2((4, 2), (6, 4)),
              work=fr(YN) + lines(1), a="No. 2 was added to each side. 4 × 2 = 8, not 6."),
         dict(prompt="Triangle A has sides 2 cm, 3 cm and 4 cm. Which triangle is similar to A? Circle it.",
-             work=mc(["4, 6, 8 cm", "4, 5, 6 cm", "3, 4, 5 cm", "2, 6, 8 cm"]), a="a) 4, 6, 8 cm"),
+             work=mc(["4, 6, 8 cm", "4, 5, 6 cm", "3, 4, 5 cm", "3, 6, 8 cm"]), a="a) 4, 6, 8 cm"),
     ],
     youdo=[
         dict(stars=1, prompt="A and B are similar. Find the scale factor.", svg=R2((4, 1), (8, 2)), work=fr("scale factor {B}"), a="2"),

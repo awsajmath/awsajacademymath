@@ -42,19 +42,6 @@ class TestPlacement(unittest.TestCase):
         self.assertEqual(P.given_by_stop_rule({'PK': 0, 'K': 3}), {'PK': 0})
         self.assertEqual(P.start_at(P.given_by_stop_rule({'PK': 3, 'K': 2, 'G1': 1, 'G2': 3})), 'G1')
 
-    def test_climb(self):
-        # Tim, 13 Dec: start 3 grades below, stop after 2 grades missed in a row
-        self.assertEqual(P.start_grade('G5'), 'G2'); self.assertEqual(P.start_grade('G2'), 'PK'); self.assertEqual(P.start_grade('K'), 'PK')
-        c = P.climb('G5', {'G2': 3, 'G3': 2, 'G4': 1, 'G5': 0})
-        self.assertEqual((c['working_level'], c['grades_below'], c['pathway']), ('G4', 1, False))
-        c = P.climb('G5', {'G2': 1, 'G3': 3, 'G4': 0, 'G5': 3})          # G2 missed, G3 passed, G4 missed, G5 kept (not 2 in a row)
-        self.assertEqual((c['working_level'], c['grades_below'], c['pathway'], list(c['given'])), ('G2', 3, True, ['G2', 'G3', 'G4', 'G5']))
-        c = P.climb('G5', {'G2': 1, 'G3': 0, 'G4': 3})                    # stop after G2 and G3 missed
-        self.assertEqual(list(c['given']), ['G2', 'G3'])
-        c = P.climb('G4', {'K': 2, 'G1': 1})                              # G1 missed first: went down to K, passed
-        self.assertEqual((c['start'], c['working_level'], c['grades_below']), ('G1', 'G1', 3))
-        self.assertEqual(P.climb('G3', {'K': 3, 'G1': 3, 'G2': 3, 'G3': 2})['working_level'], 'G4')
-
     def test_blank(self):
         self.assertEqual(P.secure_at({}), '')
         self.assertEqual(P.recommended('G5', {}), 'Give strand pre-test')

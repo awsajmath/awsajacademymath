@@ -1,9 +1,9 @@
 {
  "slug": "pk-compare-length",
  "scripts": {
-  "0a3c905bce": "6 is 5 / and *1 more*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "0a3c905bce": "[6] is 5 / and *1 more*. | 1, 2, 3, 4, 5, [6]. / [6] dots.",
   "f678abc25e": "*Full*: water / at the top. | The [middle] cup / is full.",
-  "c88a5abc5e": "One number / for *each* apple. | 1, 2, 3, 4, 5, 6, 7. / [7] apples.",
+  "c88a5abc5e": "One number / for *each* apple. | 1, 2, 3, 4, 5, 6, [7]. / [7] apples.",
   "eae66880bb": "*In* means inside. | The cat is in the box / in the [2nd] picture.",
   "c6cae3aeed": "*Long* goes / a long way. | The [blue] ribbon / is long.",
   "f36891c2d8": "Length goes / from *end* to end. | I circle / [both ends].",

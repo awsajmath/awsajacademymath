@@ -9,8 +9,7 @@
   "balance",
   "containers",
   "counters",
-  "ten_frames",
-  "nonstandard_units"
+  "ten_frames"
  ],
  "materials": [
   {
@@ -23,8 +22,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Say: “The mass of the bottle is 9 cubes.”",
+   "example": "Put 9 cubes in a small bag. It is the bottle.",
    "sources": [
+    "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
@@ -32,8 +32,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 17 more"
+    "... 18 more"
    ]
   },
   {
@@ -46,9 +45,8 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put a cup with 4 cubes on 3 scales.",
+   "example": "A balance scale, multilink cubes, an apple, a book, a cup, a spoon, a can.",
    "sources": [
-    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -62,7 +60,7 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Put them on a balance: the heavy side goes down.",
+   "example": "Put them on a balance: the apple side goes down.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -85,7 +83,7 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Put a real bottle (or a classroom object) in one pan of a balance scale.",
+   "example": "Put 9 cubes in a small bag. It is the bottle.",
    "sources": [
     "I Do (slide 9)",
     "You Do (slide 14)",
@@ -123,21 +121,6 @@
    "sources": [
     "Warm-up 2",
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "nonstandard_units",
-   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "paper clip strip cards",
-   "used_in": "warm-up or check only",
-   "example": "Hold a heavy thing in one hand and a paper clip in the other.",
-   "sources": [
-    "Warm-up 3"
    ]
   }
  ],

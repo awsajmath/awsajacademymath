@@ -255,5 +255,64 @@
    "Step 2: 25 + 14 = 39."
   ],
   "answer": "Tariq has 14. Altogether 39."
+ },
+ "pre-1": {
+  "goal": "We find: 48 − 7 = ?",
+  "steps": [
+   "Take away the ones: 8 − 7 = 1.",
+   "The tens stay the same: 4 tens.",
+   "So 48 − 7 = 41."
+  ],
+  "why": "We only take away ones.",
+  "say": [
+   "Start at 48.",
+   "48 − 7 = 41."
+  ],
+  "answer": "48 − 7 = 41."
+ },
+ "pre-2": {
+  "goal": "We find: 58 − 20 = ?",
+  "steps": [
+   "Take away the tens: 5 − 2 = 3 tens.",
+   "The ones stay the same: 8.",
+   "So 58 − 20 = 38."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "58 − 20 = 38."
+  ],
+  "answer": "58 − 20 = 38."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 69.",
+  "steps": [
+   "69 is 6 tens and 9 ones.",
+   "1 more makes 10 ones. That is a new ten.",
+   "So 7 tens is 70. 70 comes after 69."
+  ],
+  "why": "9 ones and 1 more make a new ten.",
+  "say": [
+   "67, 68, 69, 70.",
+   "70 comes after 69."
+  ],
+  "answer": "70 comes after 69."
+ },
+ "youdo-6": {
+  "goal": "We find: digits that make 4? − 2? = 23.",
+  "steps": [
+   "Tens: 4 − 2 = 2. The tens are right.",
+   "The ones must leave 3.",
+   "Pick 2 for the bottom: 2 + 3 = 5 on top.",
+   "Check: 45 − 22 = 23.",
+   "So one answer is 45 − 22. Others: 43 − 20, 44 − 21, up to 49 − 26."
+  ],
+  "why": "The top ones digit is always 3 more.",
+  "say": [
+   "The ones are 3 apart.",
+   "45 − 22 = 23."
+  ],
+  "answer": "One answer is 45 − 22 = 23. Any ones digits 3 apart work, from 43 − 20 to 49 − 26."
  }
 }

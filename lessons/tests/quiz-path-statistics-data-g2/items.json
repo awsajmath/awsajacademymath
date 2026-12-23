@@ -129,9 +129,10 @@
         "red",
         "blue"
        ],
-       "answer": "red and white",
+       "answer": "white; red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
        "paper_answer": "red and white",
        "answer_full": "red and white",
@@ -162,7 +163,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-statistics-data-g2-w01-2",
@@ -172,22 +174,23 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more white cars than red cars.",
-       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "prompt": "How many children chose blue?",
+       "form_prompt": "How many children chose blue? Each circle = 1 child. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "6",
        "accept": [
-        "12 − 10 = 2"
+        "6",
+        "6 children"
        ],
-       "paper_answer": "12 − 10 = 2 more",
-       "answer_full": "12 − 10 = 2 more",
+       "paper_answer": "6",
+       "answer_full": "6 children",
        "points": 1,
-       "help": "Find how many more white cars than red cars.",
-       "read_aloud": "Find how many more white cars than red cars.",
+       "help": "How many children chose blue? Each circle means 1 child.",
+       "read_aloud": "How many children chose blue? Each circle means 1 child.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -201,12 +204,16 @@
         "url": "/lessons/g2-interpret-pictograms/",
         "slug": "g2-interpret-pictograms",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "pic_graph"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4",
+        "5": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -220,23 +227,28 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more books Sara read than Mona.",
-       "form_prompt": "Find how many more books Sara read than Mona. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10; 4; 6",
-       "accept": [
-        "10; 4; 6",
-        "10, 4, 6"
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
        ],
-       "paper_answer": "10 − 4 = 6 more",
-       "answer_full": "10 − 4 = 6 more",
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
        "points": 1,
-       "help": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
+       "help": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
+       "read_aloud": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -250,11 +262,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "C5"
+        "problem": "You Do 2",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -269,23 +281,23 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Use the chart. Circle True or False for each one.",
-       "form_prompt": "Use the chart. Circle True or False for each one.",
-       "form": "as on paper",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "5; 3; 2",
        "accept": [
-        "True",
-        "true"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (Sara read the most). False (10 − 9 = 1 more).",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Use the chart. Circle True or False for each one.",
-       "read_aloud": "Use the chart. Circle True or False for each one.",
+       "help": "Find how many more children have a cat than a fish.",
+       "read_aloud": "Find how many more children have a cat than a fish.",
        "model_boxes": false,
-       "answer_line": "Ali read 6 books. True False Mona read the most books. True False Sara read 2 more than Omar. True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -299,11 +311,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "C5"
+        "problem": "You Do 3",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

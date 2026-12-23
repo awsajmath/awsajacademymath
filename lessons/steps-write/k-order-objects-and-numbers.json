@@ -244,5 +244,22 @@
   ],
   "answer": "6, 5, 0",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers between 2 and 8. 1, 5, 7, 9",
+  "steps": [
+   "1 comes before 2. No.",
+   "5 is after 2 and before 8. Yes.",
+   "7 is after 2 and before 8. Yes.",
+   "9 comes after 8. No.",
+   "So circle 5 and 7."
+  ],
+  "why": "5 and 7 are more than 2 and less than 8.",
+  "say": [
+   "2, 5, 8.",
+   "2, 7, 8.",
+   "5 and 7 fit."
+  ],
+  "answer": "5 and 7 fit."
  }
 }
