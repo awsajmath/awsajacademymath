@@ -179,12 +179,12 @@
     row.innerHTML = STAGES.filter(x => has[x.k]).map((x, n) => `${n ? '<i class="cpa-sep" aria-hidden="true">›</i>' : ''}<button type="button" class="cpa-chip cpa-${x.k}${x.k === now ? ' cpa-now' : ''}" data-stage="${x.k}" aria-pressed="${x.k === now}"><b>${x.letter}</b>${esc(x.label)}</button>`).join('');
   }
   function go(st, show, stage) {
-    if (stage === 'write') { st.pi = -1; st.kn = false; show(st, 0); return; }
+    if (stage === 'write') { st.pi = -1; st.kn = false; show(st, 0, true); return; }
     if (stage === 'know') { const S = window.AwsajSteps; if (S && S._know) S._know(); else { st.pi = -1; st.kn = true; paintKnow(st, show); } return; }
     st.kn = false;
     if (stage === 'make' && st.pre.fold.length) { st.pre.lines = st.pre.fold.concat(st.pre.lines); st.pre.fold = []; }
     const f = st.pre.lines.findIndex(x => x.stage === stage); if (f < 0) return;
-    st.pi = f; const S = window.AwsajSteps; if (S && S._showPre) S._showPre(); else paintPre(st, show);
+    st.pi = f; st.first = true; const S = window.AwsajSteps; if (S && S._showPre) S._showPre(); else paintPre(st, show);
   }
   // the Read step outlines the problem line, the Circle step rings its numbers there (no second copy of the story)
   function markQ(box, text) {
@@ -220,6 +220,8 @@
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage; box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');
+    // ask first: a step that works something out shows ? until the next tap (askOf in probsteps.js)
+    const SS = window.AwsajSteps || {}, wasAsk = !!st.ask; let ask = st.ask = st.first && SS._ask && st.pre.type !== 'gaps-g4-g5' ? SS._ask(x.text, { pre: true, said: L2.slice(0, i).map(y => y.text).join(' '), prompt: st.data.src.prompt, ans: txt(String(st.data.src.answer || '')), from: st.first === true ? 0 : st.first }) : null; st.first = false;
     let pic = ''; const like = !x.pic && /\bdo the same\b/i.test(x.text) ? L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop() : null;   // "Do the same for ..." with no picture of its own: the one to copy stays
     if (like) try { pic = `<div class="cpa-pic cpa-own">${like.pic()}</div>`; } catch (e) { /* no picture */ }
     try { if (x.pic) pic = `<div class="cpa-pic cpa-own">${x.pic()}</div>`; } catch (e) { console.warn('cpa pic', e); }
@@ -227,12 +229,14 @@
     const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
     pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || (i && L2[i - 1].stage === x.stage ? slidePic(st, true) : '');   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
     markQ(box, x.stage === 'see' ? x.text : '');
-    const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
+    const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0 || (wasAsk && i === st.moAt), was = Mo && fwd ? Mo.shot(host) : null, fresh = !(wasAsk && i === st.moAt) && (i === 0 || L2[i - 1].stage !== x.stage);   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
     host.innerHTML = pic;
+    const before = fresh ? [] : st.picTx; if (ask) try { if (!SS._askMask(host, ask, before) && ask.only) ask = st.ask = null; } catch (e) { /* the picture stays as drawn */ }
+    if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
-    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text.replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' '))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
+    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc((ask ? ask.text : x.text).replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' '))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
     if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${esc(y.text)}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(i, N);
@@ -248,24 +252,25 @@
     // the picture moves from the step before to this one (tk/motion.js): going forward only
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
     fitNext(box); st.moAt = i; st.moWas = 'pre';
-    if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: x.text, fresh, still: !x.pic, again: nav }); });
+    if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
+    const k = st.ask && st.k && st.k === st.data.plan.M - 1 ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
     const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
     if (!all && !(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
-    const said = own.write ? ((st.data.src || {}).steps || []).slice(0, st.k + 1).map(s => s.text || '').join(' ') : '';
-    let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[st.k] || {}).text || ''), { k: st.k, last: st.k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
+    const said = own.write ? ((st.data.src || {}).steps || []).slice(0, k + 1).map(s => s.text || '').join(' ') : '';
+    let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
-    if (a && one && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
+    if (a && one && qs.length === 1 && k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it

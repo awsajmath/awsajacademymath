@@ -396,24 +396,28 @@
   const STICK = ['#d62828', '#1565C0', '#2E7D32', '#C98A00', '#6A1B9A', '#00838F', '#AD1457', '#5D4037', '#EF6C00', '#455A64'];
   const TICKS = { square: [1, 1, 1, 1], rhombus: [1, 1, 1, 1], rectangle: [1, 2, 1, 2], parallelogram: [1, 2, 1, 2], kite: [1, 2, 2, 1] };
   function shapePic(name, n, o) {   // o: sides (number each side), verts (dot each vertex; nonum: no numbers), sticks (each side its own color; mono: one color; eq: equal sides one color),
-    // right, par, ticks (equal sides), label, geo (peg board: corners on pegs), trace (finger arrow round a circle)
-    o = o || {}; const W = 300, H = o.label ? 276 : 246, cx = 150, cy = 123, r = 84; let s = '';
-    const pegs = () => { let z = ''; for (let gx = 30; gx <= 270; gx += 30) for (let gy = 33; gy <= 213; gy += 30) z += `<circle cx="${gx}" cy="${gy}" r="4" fill="#6B7685"/>`; return z; };
+    // right, par, ticks (equal sides), label, geo (peg board: corners on pegs), trace (finger arrow round a circle), pts (the card's own shape)
+    o = o || {}; const W = 300, H = o.label ? 300 : 246, cx = 150, cy = 123, r = 84; let s = '';
+    const pegs = B => { let z = ''; for (let gx = 30; gx <= 270; gx += 30) for (let gy = 33; gy <= 213; gy += 30) if (!B.some(b => Math.hypot(b[0] - gx, b[1] - gy) < 21)) z += `<ellipse cx="${gx}" cy="${gy}" rx="4" ry="4" fill="#6B7685"/>`; return z; };   // no peg under a side's number
     if (!n) { s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#E8F0FB" stroke="${INK}" stroke-width="3"/>`;
       if (o.trace) s += `<path d="M${cx + r + 14} ${cy}A${r + 14} ${r + 14} 0 1 1 ${cx} ${cy - r - 14}" fill="none" stroke="${SEE}" stroke-width="4"/><path d="M${cx - 12} ${cy - r - 24}L${cx + 2} ${cy - r - 14}L${cx - 12} ${cy - r - 4}" fill="none" stroke="${SEE}" stroke-width="4"/>`;
       if (o.label) s += txt(cx, H - 22, o.label, { size: 24 }); return svg(W, H, s); }
-    let p = shapePts(name, n, cx, cy, o.geo ? (name === 'square' ? 30 : 66) : r);
+    const top = o.ticks && o.sides ? 136 : o.sides || o.verts ? 150 : 168; let p = shapePts(name, n, cx, cy, o.geo ? (name === 'square' ? 30 : 66) : top / 2);
+    if (o.gp) { p = o.gp.map(q => [30 + q[0] * 30, 33 + q[1] * 30]); n = p.length; }
+    if (o.pts && !o.geo) { const b = s2Box(o.pts), k = Math.min(190 / b.w, Math.min(160, top) / b.h); p = o.pts.map(q => [s2R(cx + (q[0] - b.x - b.w / 2) * k), s2R(cy + (q[1] - b.y - b.h / 2) * k)]); n = p.length; }
     if (o.geo) p = p.map(([x, y]) => [30 + Math.round((x - 30) / 30) * 30, 33 + Math.round((y - 33) / 30) * 30]);
-    s += `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>`;
-    if (o.geo) s += pegs() + p.map(a => `<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`).join('');
-    const tk = TICKS[name];
+    s += `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="none"/>`;
+    const gs = s2Geo({ pts: p, closed: true, sides: p.map((a, i) => { const b = p[(i + 1) % n]; return { a, b, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] }; }) }), out = (i, d) => { const u = s2Out(gs, i), e = gs.sides[i], m = e.m, z = s2Reflex2(gs, i) * 13 / (gs.len[i] || 1); return [s2R(m[0] + u[0] * d + (e.b[0] - e.a[0]) * z), s2R(m[1] + u[1] * d + (e.b[1] - e.a[1]) * z)]; }, bk = o.geo ? 22 : o.ticks ? 28 : n > 8 ? 20 : 26, br = n > 8 ? 13 : 16;
+    if (!o.sticks) p.forEach((a, i) => { const b = p[(i + 1) % n]; s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`; });
+    if (o.geo) s += pegs(o.sides ? p.map((a, i) => out(i, bk)) : []) + p.map(a => `<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`).join('');
+    const tk = gs.eq.some(Boolean) ? gs.eq : null; let tour = '';
     p.forEach((a, i) => { const b = p[(i + 1) % n], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = mx - cx, dy = my - cy, L = Math.hypot(dx, dy) || 1;
-      if (o.sticks) s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${o.mono ? '#8D6E63' : o.eq && tk ? [RED, BLUE][tk[i] - 1] : STICK[i % STICK.length]}" stroke-width="9" stroke-linecap="round"/>`;
+      if (o.sticks) s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${o.mono ? '#8D6E63' : o.eq && tk && tk[i] ? [RED, BLUE][tk[i] - 1] || STICK[i % STICK.length] : STICK[i % STICK.length]}" stroke-width="9" stroke-linecap="round"/>`;
       if (o.ticks && tk) { const ux = (b[0] - a[0]) / Math.hypot(b[0] - a[0], b[1] - a[1]), uy = (b[1] - a[1]) / Math.hypot(b[0] - a[0], b[1] - a[1]);
         for (let t = 0; t < tk[i]; t++) { const ox = mx + ux * (t - (tk[i] - 1) / 2) * 9, oy = my + uy * (t - (tk[i] - 1) / 2) * 9; s += `<line x1="${ox - uy * 10}" y1="${oy + ux * 10}" x2="${ox + uy * 10}" y2="${oy - ux * 10}" stroke="${SEE}" stroke-width="3.5"/>`; } }
-      if (o.sides) { const k = o.geo ? 22 : 26; s += `<circle cx="${mx + dx / L * k}" cy="${my + dy / L * k}" r="16" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` + txt(mx + dx / L * k, my + dy / L * k + 1, i + 1, { size: 20, fill: '#6E4300' }); } });
+      if (o.sides) { const q = out(i, bk); tour += fdpG(i, q[0] - br, q[1] - br, 2 * br, 2 * br) + fdpAt(i, `<circle cx="${q[0]}" cy="${q[1]}" r="${br}" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` + txt(q[0], q[1] + 1, i + 1, { size: br * 1.25, fill: '#6E4300' })); } void dx; void dy; void L; });
     if (o.right) p.forEach((a, i) => { const b = p[(i + 1) % n], z = p[(i + n - 1) % n], u = [b[0] - a[0], b[1] - a[1]], v = [z[0] - a[0], z[1] - a[1]];
-      if (Math.abs(u[0] * v[0] + u[1] * v[1]) > 1) return; const lu = Math.hypot(...u), lv = Math.hypot(...v), k = 20;
+      if (!gs.right.includes(i)) return; const lu = Math.hypot(...u), lv = Math.hypot(...v), k = 20;
       const q1 = [a[0] + u[0] / lu * k, a[1] + u[1] / lu * k], q3 = [a[0] + v[0] / lv * k, a[1] + v[1] / lv * k], q2 = [q1[0] + v[0] / lv * k, q1[1] + v[1] / lv * k];
       s += `<path d="M${q1.join(' ')}L${q2.join(' ')}L${q3.join(' ')}" fill="none" stroke="${RED}" stroke-width="3"/>`; });
     if (o.par) { const seen = []; p.forEach((a, i) => { const b = p[(i + 1) % n], d = Math.atan2(b[1] - a[1], b[0] - a[0]);
@@ -422,9 +426,9 @@
       seen.forEach((pr, k) => pr.forEach(i => { const a = p[i], b = p[(i + 1) % n], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, ang0 = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI, ang = ((ang0 % 180) + 180) % 180 - (((ang0 % 180) + 180) % 180 > 100 ? 180 : 0);
         const ux = Math.cos(ang * Math.PI / 180), uy = Math.sin(ang * Math.PI / 180);
         for (let t = 0; t <= k; t++) s += `<path d="M-10 -10L3 0L-10 10" transform="translate(${mx + ux * (t - k / 2) * 16} ${my + uy * (t - k / 2) * 16}) rotate(${ang})" fill="none" stroke="${SEE}" stroke-width="3.5"/>`; })); }
-    if (o.verts) p.forEach((a, i) => { const dx = a[0] - cx, dy = a[1] - cy, L = Math.hypot(dx, dy) || 1;
+    if (o.verts) p.forEach((a, i) => { const [dx, dy] = s2OutV(gs, i), L = 1;
       s += `<circle cx="${a[0]}" cy="${a[1]}" r="10" fill="${o.nonum ? GOLD : RED}" stroke="${INK}" stroke-width="1.6"/>` + (o.nonum ? '' : txt(a[0] + dx / L * 28, a[1] + dy / L * 28, i + 1, { size: 20, fill: RED })); });
-    if (o.label) s += txt(cx, H - 22, o.label, { size: 24 });
+    s += tour; if (o.label) s += txt(cx, H - 20, o.label, { size: 24 });
     return svg(W, H, s);
   }
   function linesPic(kind, lab) {   // two straws: parallel (never meet) or perpendicular (a right angle where they meet)
@@ -441,6 +445,449 @@
       g.items.forEach((it, k) => { const y = g.items.length > 1 ? 92 + k * 72 : 128, p = shapePts(it[0], it[1], x, y, 30);
         s += it[1] ? `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="2.5"/>` : `<circle cx="${x}" cy="${y}" r="30" fill="#E8F0FB" stroke="${INK}" stroke-width="2.5"/>`; }); });
     return svg(334, 222, s);
+  }
+  /* Write it for shapes-2d: the card's own shapes, read from its picture and drawn again (scaled to fit; a long row of shapes in 2 rows),
+     with what each written step says laid over them: the sides numbered one at a time, a dot on each vertex, right angles, equal sides,
+     parallel sides, a gold ring round a shape that fits, a blue ring and the blue words only on the last step. A card with no picture gets
+     the shapes its words name. Shapes to draw on a grid are drawn side by side with the words (S2_DRAW). */
+  const s2Mul = (m, n) => [m[0] * n[0] + m[2] * n[1], m[1] * n[0] + m[3] * n[1], m[0] * n[2] + m[2] * n[3], m[1] * n[2] + m[3] * n[3], m[0] * n[4] + m[2] * n[5] + m[4], m[1] * n[4] + m[3] * n[5] + m[5]];
+  const s2At = (m, x, y) => [m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5]], s2R = v => Math.round(v * 10) / 10, s2D = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  function s2Tr(s) {
+    let m = [1, 0, 0, 1, 0, 0];
+    for (const q of String(s || '').matchAll(/(\w+)\(([^)]*)\)/g)) { const a = q[2].split(/[\s,]+/).filter(Boolean).map(Number);
+      if (q[1] === 'translate') m = s2Mul(m, [1, 0, 0, 1, a[0], a[1] || 0]); else if (q[1] === 'scale') m = s2Mul(m, [a[0], 0, 0, a[1] == null ? a[0] : a[1], 0, 0]); else if (q[1] === 'matrix') m = s2Mul(m, a);
+      else if (q[1] === 'rotate') { const r = a[0] * Math.PI / 180, c = Math.cos(r), z = Math.sin(r); m = s2Mul(s2Mul(s2Mul(m, [1, 0, 0, 1, a[1] || 0, a[2] || 0]), [c, z, -z, c, 0, 0]), [1, 0, 0, 1, -(a[1] || 0), -(a[2] || 0)]); } }
+    return m;
+  }
+  // a path of straight and curved sides: {pts: corners, sides: [{a, b, m, cv}], closed}
+  function s2Path(d) {
+    const pts = [], sides = []; let p = null, p0 = null, closed = false;
+    for (const q of String(d).matchAll(/([MLHVQCAZ])([^MLHVQCAZ]*)/gi)) { const c = q[1].toUpperCase(), a = (q[2].match(/-?\d*\.?\d+(?:e-?\d+)?/gi) || []).map(Number); if (q[1] !== c && c !== 'Z') return null;
+      const to = (z, m, cv) => { if (s2D(p, z) > .5) { sides.push({ a: p, b: z, m: m || [(p[0] + z[0]) / 2, (p[1] + z[1]) / 2], cv: !!cv }); pts.push(p); } p = z; };
+      if (c === 'M') { p = p0 = [a[0], a[1]]; for (let i = 2; i + 1 < a.length; i += 2) to([a[i], a[i + 1]]); } else if (!p) return null;
+      else if (c === 'L') for (let i = 0; i + 1 < a.length; i += 2) to([a[i], a[i + 1]]); else if (c === 'H') to([a[0], p[1]]); else if (c === 'V') to([p[0], a[0]]);
+      else if (c === 'Q') for (let i = 0; i + 3 < a.length; i += 4) to([a[i + 2], a[i + 3]], [p[0] / 4 + a[i] / 2 + a[i + 2] / 4, p[1] / 4 + a[i + 1] / 2 + a[i + 3] / 4], true);
+      else if (c === 'C') for (let i = 0; i + 5 < a.length; i += 6) to([a[i + 4], a[i + 5]], [(p[0] + 3 * a[i] + 3 * a[i + 2] + a[i + 4]) / 8, (p[1] + 3 * a[i + 1] + 3 * a[i + 3] + a[i + 5]) / 8], true);
+      else if (c === 'A') { const z = [a[5], a[6]], mx = (p[0] + z[0]) / 2, my = (p[1] + z[1]) / 2, L = s2D(p, z), h = a[0] >= L / 2 ? a[0] - Math.sqrt(a[0] * a[0] - L * L / 4) : a[0], k = a[4] ? 1 : -1; to(z, [mx + (z[1] - p[1]) / L * h * k, my - (z[0] - p[0]) / L * h * k], true); }
+      else if (c === 'Z') { to(p0); closed = true; } }
+    if (!closed && p && p0 && s2D(p, p0) < .5) closed = true; if (!closed && p) pts.push(p);
+    return pts.length > 1 ? { pts, sides, closed } : null;
+  }
+  const s2Lum = c => { const h = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(c || ''); if (!h) return /^black$/i.test(c || '') ? 0 : 255; const f = h[1].length === 3 ? h[1].replace(/./g, '$&$&') : h[1]; return .3 * parseInt(f.slice(0, 2), 16) + .59 * parseInt(f.slice(2, 4), 16) + .11 * parseInt(f.slice(4), 16); };
+  const s2Box = P => { const x = P.map(p => p[0]), y = P.map(p => p[1]), a = Math.min(...x), b = Math.min(...y); return { x: a, y: b, w: Math.max(...x) - a, h: Math.max(...y) - b }; };
+  // what a shape is, from its corners: right angles, sides of the same length, parallel pairs, its name
+  function s2Geo(s) {
+    const n = s.pts.length, S = s.sides, L = S.map(q => s2D(q.a, q.b)), big = Math.max(...L, 1); s.n = s.circ ? 0 : S.length; s.len = L;
+    s.right = []; s.par = []; s.eq = L.map(() => 0); s.cv = S.some(q => q.cv);
+    if (!s.circ && s.closed) { for (let i = 0; i < n; i++) { const a = s.pts[i], b = s.pts[(i + 1) % n], z = s.pts[(i + n - 1) % n], u = [b[0] - a[0], b[1] - a[1]], v = [z[0] - a[0], z[1] - a[1]]; if (!S[i].cv && !S[(i + n - 1) % n].cv && Math.abs(u[0] * v[0] + u[1] * v[1]) < .03 * Math.hypot(...u) * Math.hypot(...v)) s.right.push(i); }
+      let g = 0; L.forEach((l, i) => { if (s.eq[i] || S[i].cv) return; const same = L.map((k, j) => j).filter(j => !S[j].cv && Math.abs(L[j] - l) < .035 * big); if (same.length > 1) { g++; same.forEach(j => { s.eq[j] = g; }); } });
+      const an = S.map(q => Math.atan2(q.b[1] - q.a[1], q.b[0] - q.a[0])), used = new Set(); for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) if (!used.has(i) && !used.has(j) && !(i === 0 && j === n - 1) && !S[i].cv && !S[j].cv && Math.abs(Math.sin(an[i] - an[j])) < .035) { s.par.push([i, j]); used.add(i); used.add(j); } }
+    const all = s.n > 1 && s.eq.every(q => q === 1), nb = s.n === 4 && ((s.eq[0] && s.eq[0] === s.eq[1] && s.eq[2] && s.eq[2] === s.eq[3]) || (s.eq[1] && s.eq[1] === s.eq[2] && s.eq[3] && s.eq[3] === s.eq[0]));
+    if (s.right.length === 2 && Math.abs(s.pts[s.right[0]][1] - s.pts[s.right[1]][1]) < 2) s.right.sort((i, j) => s.pts[i][0] - s.pts[j][0]);
+    s.all = all; s.cls = s.circ ? (s.oval ? 'oval' : 'circle') : !s.closed ? 'open' : s.cv ? 'curved' : s.n === 4 ? (all && s.right.length === 4 ? 'square' : s.right.length === 4 ? 'rectangle' : all ? 'rhombus' : s.par.length === 2 ? 'parallelogram' : s.par.length === 1 ? 'trapezoid' : nb ? 'kite' : 'quadrilateral') : ({ 3: 'triangle', 5: 'pentagon', 6: 'hexagon', 7: 'heptagon', 8: 'octagon', 9: 'nonagon', 10: 'decagon' })[s.n] || 'shape';
+    s.bb = s.circ ? s.bb : s2Box(s.pts.concat(S.map(q => q.m))); const ar = s.circ ? 1 : s.pts.reduce((t, p, i) => { const q = s.pts[(i + 1) % n]; return t + p[0] * q[1] - q[0] * p[1]; }, 0); s.turn = ar >= 0 ? 1 : -1;
+    if (s.circ) s.c = [s.bb.x + s.bb.w / 2, s.bb.y + s.bb.h / 2]; else { let A = 0, X = 0, Y = 0; s.pts.forEach((p, i) => { const q = s.pts[(i + 1) % n], k = p[0] * q[1] - q[0] * p[1]; A += k; X += (p[0] + q[0]) * k; Y += (p[1] + q[1]) * k; }); s.c = Math.abs(A) > 1 && s.closed ? [X / 3 / A, Y / 3 / A] : [s.bb.x + s.bb.w / 2, s.bb.y + s.bb.h / 2]; }
+    return s;
+  }
+  const s2Out = (s, i) => { const q = s.sides[i], L = s2D(q.a, q.b) || 1; return [(q.b[1] - q.a[1]) / L * s.turn, -(q.b[0] - q.a[0]) / L * s.turn]; };   // out of the shape, from side i
+  const s2OutV = (s, i) => { const k = s.sides.length, a = s2Out(s, (i + k - 1) % k), b = s2Out(s, i % k), x = a[0] + b[0], y = a[1] + b[1], L = Math.hypot(x, y) || 1; return [x / L, y / L]; };
+  // the card's picture as a scene: {W, H, base (drawn again), shapes, lines, grid, dots, texts, boxes}; o.side: room on the right for a list
+  function s2Read(el, o) {
+    if (!el || !el.querySelectorAll) return null; o = o || {}; let root = el;
+    if (el.matches && el.matches('.ylist > li')) { const sec = el.closest('section'), lis = [...el.parentElement.children].filter(x => x.tagName.toLowerCase() === 'li'), tp = sec ? [...sec.querySelectorAll('template.ypop')][lis.indexOf(el)] : null; if (tp && tp.content && tp.content.querySelector('svg')) root = tp.content; }
+    const g = [...root.querySelectorAll('svg')].find(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm, .bar')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg'))); if (!g) return null;
+    const A = (x, k) => x.getAttribute(k), F = (x, k, d) => { const v = parseFloat(A(x, k)); return isNaN(v) ? d : v; }, L = [], vb = (A(g, 'viewBox') || `0 0 ${F(g, 'width', 300)} ${F(g, 'height', 200)}`).split(/[\s,]+/).map(Number);
+    (function walk(p, m) { [...p.children].forEach(x => { const tg = x.tagName.toLowerCase(), t = s2Mul(m, s2Tr(A(x, 'transform')));
+      if (tg === 'g') return walk(x, t);
+      if (tg === 'svg') { const v = (A(x, 'viewBox') || '').split(/[\s,]+/).map(Number), w = F(x, 'width', v[2]), h = F(x, 'height', v[3]), k = v.length === 4 ? Math.min(w / v[2], h / v[3]) : 1; return walk(x, s2Mul(t, v.length === 4 ? [k, 0, 0, k, F(x, 'x', 0) + (w - v[2] * k) / 2 - v[0] * k, F(x, 'y', 0) + (h - v[3] * k) / 2 - v[1] * k] : [1, 0, 0, 1, F(x, 'x', 0), F(x, 'y', 0)])); }
+      const z = { tag: tg, m: t, fill: A(x, 'fill') || (/^(line|polyline)$/.test(tg) ? 'none' : '#222'), stroke: A(x, 'stroke') || 'none', sw: F(x, 'stroke-width', 1), dash: A(x, 'stroke-dasharray'), rx: tg === 'rect' ? F(x, 'rx', 0) : 0 };
+      if (tg === 'rect') { const X = F(x, 'x', 0), Y = F(x, 'y', 0), w = F(x, 'width', 0), h = F(x, 'height', 0); if (!w || !h) return; z.raw = [[X, Y], [X + w, Y], [X + w, Y + h], [X, Y + h]]; }
+      else if (tg === 'circle' || tg === 'ellipse') { z.c = [F(x, 'cx', 0), F(x, 'cy', 0)]; z.r = [F(x, tg === 'circle' ? 'r' : 'rx', 0), F(x, tg === 'circle' ? 'r' : 'ry', 0)]; }
+      else if (tg === 'line') z.raw = [[F(x, 'x1', 0), F(x, 'y1', 0)], [F(x, 'x2', 0), F(x, 'y2', 0)]];
+      else if (tg === 'polygon' || tg === 'polyline') { const n = (A(x, 'points') || '').match(/-?\d*\.?\d+(?:e-?\d+)?/gi) || []; z.raw = []; for (let i = 0; i + 1 < n.length; i += 2) z.raw.push([+n[i], +n[i + 1]]); }
+      else if (tg === 'path') { z.d = A(x, 'd') || ''; z.pt = s2Path(z.d); }
+      else if (tg === 'text') { z.c = [F(x, 'x', 0), F(x, 'y', 0)]; z.str = x.textContent.trim(); z.fs = F(x, 'font-size', 24); z.an = A(x, 'text-anchor') || 'start'; if (!z.str) return; }
+      else return; L.push(z); }); })(g, [1, 0, 0, 1, -vb[0], -vb[1]]);
+    return s2Scene(L, vb[2], vb[3], o);
+  }
+  function s2Place(z, M) {   // a drawn part at its place in the scene
+    const m = s2Mul(M, z.m), k = Math.sqrt(Math.abs(m[0] * m[3] - m[1] * m[2])), q = { tag: z.tag, fill: z.fill, stroke: z.stroke, sw: z.sw * k, dash: z.dash && z.dash.split(/[\s,]+/).map(v => s2R(v * k)).join(' '), rx: z.rx * k, str: z.str, an: z.an, fs: (z.fs || 0) * k, k, z };
+    if (z.raw) q.pts = z.raw.map(p => s2At(m, ...p)); if (z.c) { q.c = s2At(m, ...z.c); if (z.r) q.r = [z.r[0] * k, z.r[1] * k]; }
+    if (z.pt) { const f = p => s2At(m, ...p); q.pt = { pts: z.pt.pts.map(f), closed: z.pt.closed, sides: z.pt.sides.map(s => ({ a: f(s.a), b: f(s.b), m: f(s.m), cv: s.cv })) }; } q.mx = m;
+    q.bb = q.pts ? s2Box(q.pts) : q.pt ? s2Box(q.pt.pts.concat(q.pt.sides.map(s => s.m))) : q.r ? { x: q.c[0] - q.r[0], y: q.c[1] - q.r[1], w: 2 * q.r[0], h: 2 * q.r[1] } : q.str ? (() => { const w = q.str.length * q.fs * .56; return { x: q.c[0] - (q.an === 'middle' ? w / 2 : q.an === 'end' ? w : 0), y: q.c[1] - q.fs * .8, w, h: q.fs }; })() : { x: 0, y: 0, w: 0, h: 0 };
+    return q;
+  }
+  function s2Html(q) {   // circles as ellipses, squares as polygons: the motion kit must not take the card's shapes for counters
+    const P = `fill="${q.fill}" stroke="${q.stroke}" stroke-width="${s2R(q.sw)}"${q.dash ? ` stroke-dasharray="${q.dash}"` : ''} stroke-linejoin="round" stroke-linecap="round"`, S = p => p.map(a => a.map(s2R).join(',')).join(' ');
+    if (q.str) return `<text x="${s2R(q.c[0])}" y="${s2R(q.c[1])}" font-family="Lexend,Andika,sans-serif" font-size="${s2R(q.fs)}" font-weight="700" fill="${q.fill}" text-anchor="${q.an}">${q.str.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</text>`;
+    if (q.r) return `<ellipse cx="${s2R(q.c[0])}" cy="${s2R(q.c[1])}" rx="${s2R(q.r[0])}" ry="${s2R(q.r[1])}" ${P}/>`;
+    if (q.tag === 'line') return `<line x1="${s2R(q.pts[0][0])}" y1="${s2R(q.pts[0][1])}" x2="${s2R(q.pts[1][0])}" y2="${s2R(q.pts[1][1])}" ${P}/>`;
+    if (q.tag === 'rect' && q.rx) return `<rect x="${s2R(q.bb.x)}" y="${s2R(q.bb.y)}" width="${s2R(q.bb.w)}" height="${s2R(q.bb.h)}" rx="${s2R(q.rx)}" ${P}/>`;
+    if (q.pts) return `<${q.tag === 'polyline' ? 'polyline' : 'polygon'} points="${S(q.pts)}" ${P}/>`;
+    return `<path d="${q.z.d}" transform="matrix(${q.mx.map(v => +v.toFixed(4)).join(' ')})" ${P.replace(/stroke-width="[^"]*"/, `stroke-width="${q.z.sw}"`)}/>`;
+  }
+  function s2Scene(L, vw, vh, o) {
+    const I = [1, 0, 0, 1, 0, 0], find = Q => {   // which parts are shapes
+      const tx = Q.filter(q => q.str), stick = Q.some(q => q.tag === 'line' && /^#c98a3d$/i.test(q.stroke)), inB = (b, x, y) => x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h, u = Math.max(vw, vh) / 40,
+        inS = (q, x, y) => { if (!q.pts || !inB(q.bb, x, y)) return inB(q.bb, x, y); let c = false; q.pts.forEach((p, i) => { const z = q.pts[(i + 1) % q.pts.length]; if ((p[1] > y) !== (z[1] > y) && x < (z[0] - p[0]) * (y - p[1]) / (z[1] - p[1]) + p[0]) c = !c; }); return c; };
+      const c = Q.filter(q => (q.pts && /^(polygon|rect)$/.test(q.tag) || q.r || q.pt || q.tag === 'polyline') && s2Lum(q.stroke) < 150 && Math.min(q.bb.w, q.bb.h) > (q.tag === 'polyline' || q.fill === 'none' ? 2.2 * u : 6) && !q.rx && !q.dash && !(q.tag === 'ellipse' && /^(white|none|#fff(fff)?)$/i.test(q.fill)) && !(stick && q.r) && !(q.r && (s2Lum(q.fill) < 70 || q.r[0] < u * .35)) && !(q.tag === 'polyline' && q.pts.length < 4) && !tx.some(t => inS(q, t.bb.x + t.bb.w / 2, t.bb.y + t.bb.h / 2)));
+      return c.filter(q => !c.some(z => z !== q && z.bb.w * z.bb.h < q.bb.w * q.bb.h * .5 && inB(q.bb, z.bb.x + z.bb.w / 2, z.bb.y + z.bb.h / 2) && q.r) && !c.some(z => z !== q && !z.r && z.bb.w * z.bb.h > q.bb.w * q.bb.h * 9 && inB({ x: z.bb.x - 4, y: z.bb.y - 4, w: z.bb.w + 8, h: z.bb.h + 8 }, q.bb.x + q.bb.w / 2, q.bb.y + q.bb.h / 2))); };
+    let Q = L.map(z => s2Place(z, I)), sh = find(Q), pad = o.pad == null ? (sh.length > 2 ? 14 : 38) : o.pad, W = 600, R = o.side ? 230 : 0, maxH = sh.length > 2 ? 400 : 350;
+    // a long row of shapes: 2 rows, so each one is big enough to count
+    const hp = Q.filter(q => q.r && q.r[0] > vw * .1 && !sh.includes(q)); let row2 = false;
+    if (hp.length === 2 && sh.length === 6 && sh.every(q => q.bb.x + q.bb.w < vw * .4) && vw / vh > 3) {   // 6 shapes in 1 row, the 2 hoops under them
+      const mw = vw * .3615, mh = vh * .485; Q.forEach((q, i) => { const x = q.bb.x + q.bb.w / 2, y = q.bb.y + q.bb.h / 2; if (x > vw * .38) L[i].m = s2Mul([1, 0, 0, 1, mw - vw * .7, mh + 14], L[i].m); else if (y > mh) L[i].m = s2Mul([1, 0, 0, 1, mw, -mh], L[i].m); }); vw = mw * 2; vh = mh + 14 + vh * .9; row2 = true; }
+    const an4 = sh.length ? sh : Q.filter(q => q.str && /^[A-D]$/.test(q.str));
+    if (!row2 && an4.length >= 4 && vw / vh > 3.1 && an4.every(q => Math.abs(q.bb.y + q.bb.h / 2 - an4[0].bb.y - an4[0].bb.h / 2) < vh * .25)) {
+      row2 = true; const sx = an4.slice().sort((a, b) => a.bb.x - b.bb.x), cx = sx.map(q => q.bb.x + q.bb.w / 2), n = Math.ceil(sx.length / 2), own = q => { const x = q.bb.x + q.bb.w / 2; return cx.reduce((b, v, i) => Math.abs(v - x) < Math.abs(cx[b] - x) ? i : b, 0); }, cw = Math.max(...cx.map((v, i) => i ? v - cx[i - 1] : 0));
+      Q.forEach((q, i) => { const k = own(q), r = k < n ? 0 : 1, in2 = sx.length - n, x = (r ? (n - in2) / 2 + k - n : k) * cw + cw / 2; L[i].m = s2Mul([1, 0, 0, 1, x - cx[k], r * vh * 1.16], L[i].m); }); vw = n * cw; vh = vh * 2.16; }
+    const rw = []; sh.slice().sort((a, b) => a.bb.y + a.bb.h / 2 - b.bb.y - b.bb.h / 2).forEach(q => { const y = q.bb.y + q.bb.h / 2, r = rw[rw.length - 1]; if (r && y - r.y < Math.max(...sh.map(z => z.bb.h)) * .7) r.L.push(q); else rw.push({ y, L: [q] }); });   // rows of lettered shapes: room between them for the rings
+    if (!row2 && rw.length > 1 && rw.length < 4 && sh.length > 2 && Q.length < 90 && sh.length < 9 && Q.some(q => q.str && /^[A-H]$/.test(q.str)) && !Q.some(q => q.rx || q.r && q.r[0] > vw * .15)) {
+      const lt = Q.filter(q => q.str && /^[A-H]$/.test(q.str)), up = Math.min(...lt.map(q => q.bb.y)) < rw[0].y - 8 && Math.max(...lt.map(q => q.bb.y)) < rw[rw.length - 1].y, gp = vh * .1, cut = rw.slice(1).map((r, i) => { const top = Math.min(...r.L.map(q => q.bb.y)), bot = Math.max(...rw[i].L.map(q => q.bb.y + q.bb.h)); return up ? bot + 2 : top - 2; });
+      Q.forEach((q, i) => { const y = q.bb.y + q.bb.h / 2, n = cut.filter(c => y > c).length; if (n) L[i].m = s2Mul([1, 0, 0, 1, 0, n * gp], L[i].m); }); vh += gp * (rw.length - 1); }
+    const k = Math.min((W - R - 2 * pad) / vw, (maxH - 2 * pad) / vh, 3.4), M = [k, 0, 0, k, (W - R - vw * k) / 2, pad]; Q = L.map(z => s2Place(z, M));
+    const box = find(Q.map(q => Object.assign({}, q, {}))), S = { W, H: vh * k + 2 * pad, Q, k };   // the same rule on the placed parts
+    const isS = Q.filter((q, i) => sh.includes(sh.find(z => z.z === L[i])) || (sh.some(z => z.z === L[i]))); void box;
+    S.shapes = isS.map(q => { const s = q.r ? { pts: [], sides: [], circ: true, closed: true, oval: Math.abs(q.r[0] - q.r[1]) > 2, bb: q.bb } : q.pt ? { pts: q.pt.pts, sides: q.pt.sides, closed: q.pt.closed } : (() => { const op = q.tag === 'polyline' && s2D(q.pts[0], q.pts[q.pts.length - 1]) > 2, P = q.pts.filter((p, i) => !i || s2D(p, q.pts[i - 1]) > 1); return { pts: P, closed: !op, sides: P.slice(0, op ? -1 : undefined).map((a, i) => { const b = P[(i + 1) % P.length]; return { a, b, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], cv: false }; }) }; })(); s.q = q; return s2Geo(s); })
+      .sort((a, b) => Math.abs(a.c[1] - b.c[1]) > 60 ? a.c[1] - b.c[1] : a.c[0] - b.c[0]);
+    S.texts = Q.filter(q => q.str); const LT = S.texts.filter(q => /^[A-H]$/.test(q.str)), sd = dn => LT.reduce((t, q) => t + Math.min(400, ...S.shapes.filter(s => (q.bb.y + q.bb.h / 2 > s.bb.y + s.bb.h / 2) === dn).map(s => Math.abs(s.bb.x + s.bb.w / 2 - q.bb.x - q.bb.w / 2) + Math.abs((dn ? s.bb.y + s.bb.h : s.bb.y) - q.bb.y - q.bb.h / 2))), 0), under = LT.length > 1 && S.shapes.length > 1 ? sd(true) <= sd(false) : null;
+    S.texts.filter(q => /^([A-H]|square|rectangle|rhombus|parallelogram)$/.test(q.str)).forEach(q => { const x = q.bb.x + q.bb.w / 2, y = q.bb.y + q.bb.h / 2, d = s => Math.max(0, s.bb.x - x, x - s.bb.x - s.bb.w) * 2 + Math.max(0, s.bb.y - y, y - s.bb.y - s.bb.h) + Math.abs(s.bb.x + s.bb.w / 2 - x) * .05, b = S.shapes.filter(s => !s.lab && (under == null || (y > s.bb.y + s.bb.h / 2) === under)).sort((s, z) => d(s) - d(z))[0]; if (b && d(b) < 90) { b.lab = q.str; b.lq = q; } });
+    // marks the card already has on a shape: ticks for equal sides, right angle squares, arrows for parallel sides
+    S.shapes.forEach(s => { if (s.circ) return; const near = (p, z) => s2D(p, z) < Math.max(16, 11 * k * 1.6), mid = q => [q.bb.x + q.bb.w / 2, q.bb.y + q.bb.h / 2]; Q.forEach(q => { if (q === s.q || q.str || q.bb.w > s.bb.w * .4 && q.bb.h > s.bb.h * .4) return; const p = mid(q);
+      if (q.tag === 'line' && s2Lum(q.stroke) < 170) { const L2 = s2D(...q.pts); if (L2 < 40 * k && s.sides.some(e => near(e.m, p))) { s.hasT = true; const e = s.sides.findIndex(e => near(e.m, p)); (s.mk = s.mk || new Set()).add(e); } }
+      else if (/^(polyline|path)$/.test(q.tag) && !q.r) { if (s.pts.some(v => s2D(v, p) < 16 * k + 6)) s.hasR = true; else if (s.sides.some(e => s2D(e.m, p) < s2D(e.a, e.b) * .4)) s.hasA = true; } }); });
+    if (S.texts.some(q => /^\d+ ?(cm|in|m|ft)$/.test(q.str))) S.shapes.forEach(s => { s.eq = s.eq.map(() => 0); });   // written lengths: a card is not drawn to scale, so no marks from its lengths
+    S.mk = S.shapes.length > 1 && S.shapes.some(s => s.hasT);
+    const ln = Q.filter(q => q.tag === 'line' && !q.dash), lt = ln.filter(q => s2Lum(q.stroke) > 140), xs = new Set(), ys = new Set();
+    S.lines = ln.filter(q => s2Lum(q.stroke) < 90 && q.sw / k > 4.4 && s2D(...q.pts) > 28 * k); S.sticks = ln.filter(q => /^#c98a3d$/i.test(q.stroke)); S.gap = Q.find(q => q.tag === 'line' && q.dash && S.sticks.length);
+    if (lt.length > 8) lt.forEach(q => { if (Math.abs(q.pts[0][0] - q.pts[1][0]) < .5) xs.add(s2R(q.pts[0][0])); else if (Math.abs(q.pts[0][1] - q.pts[1][1]) < .5) ys.add(s2R(q.pts[0][1])); });
+    const dt = Q.filter(q => q.r && q.r[0] / k < 5.5 && q.r[0] / k > 1); if (dt.length > 11) dt.forEach(q => { xs.add(s2R(q.c[0])); ys.add(s2R(q.c[1])); });
+    const cl = Q.filter(q => q.tag === 'rect' && s2Lum(q.stroke) > 140 && q.stroke !== 'none'); if (cl.length > 11) cl.forEach(q => { xs.add(s2R(q.bb.x)); xs.add(s2R(q.bb.x + q.bb.w)); ys.add(s2R(q.bb.y)); ys.add(s2R(q.bb.y + q.bb.h)); });
+    const so = z => [...z].sort((a, b) => a - b).filter((v, i, a) => !i || v - a[i - 1] > 3); S.grid = xs.size > 3 ? { xs: so(xs), ys: so(ys) } : null;
+    S.pt = {}; Q.filter(q => q.r && s2Lum(q.fill) < 70 && q.r[0] / k > 5.5).forEach(q => { const t = S.texts.filter(z => /^[A-D]$/.test(z.str)).sort((a, b) => s2D([a.bb.x, a.bb.y], q.c) - s2D([b.bb.x, b.bb.y], q.c))[0]; if (t && !S.pt[t.str]) S.pt[t.str] = q.c; });
+    S.boxes = Q.filter(q => q.tag === 'rect' && q.rx); S.hoops = Q.filter(q => q.r && q.r[0] > 40 && !S.shapes.some(s => s.q === q));
+    S.base = Q.map(s2Html); return S;
+  }
+  // shapes named in the words, side by side: [{name, n, lab, pts}]
+  function s2Row(L, o) {
+    const k = L.length, cw = 600 / k, r = Math.min(k > 1 ? 58 : 105, cw * .3), Q = []; L.forEach((s, i) => { const cx = cw * i + cw / 2, cy = k > 1 ? 92 : 145;
+      Q.push(s.n ? { tag: 'polygon', raw: s.pts ? s.pts.map(([x, y]) => [cx + x * r, cy + y * r]) : shapePts(s.name, s.n, cx, cy, r), fill: '#E8F0FB', stroke: INK, sw: 3.5, m: [1, 0, 0, 1, 0, 0], rx: 0 } : { tag: 'circle', c: [cx, cy], r: [r, r], fill: '#E8F0FB', stroke: INK, sw: 3.5, m: [1, 0, 0, 1, 0, 0], rx: 0 });
+      if (s.lab) Q.push({ tag: 'text', c: [cx, 196], str: s.lab, fs: Math.min(24, 300 / k / Math.max(7, s.lab.length) * 3), an: 'middle', fill: INK, stroke: 'none', sw: 0, m: [1, 0, 0, 1, 0, 0], rx: 0 }); });
+    const S = s2Scene(Q, 600, k > 1 ? 212 : 290, Object.assign({ pad: 0 }, o)); S.shapes.forEach((s, i) => { if (L[i].lab) { s.lab = s.lab || L[i].lab; s.lq = s.lq || S.texts[i]; } s.name = L[i].name; }); return S;
+  }
+  const s2Ring = (b, col, p) => { p = p == null ? 9 : p; const x = b.x - p, y = b.y - p, w = b.w + 2 * p, h = b.h + 2 * p, r = 16; return `<path d="M${s2R(x + r)} ${s2R(y)}H${s2R(x + w - r)}Q${s2R(x + w)} ${s2R(y)} ${s2R(x + w)} ${s2R(y + r)}V${s2R(y + h - r)}Q${s2R(x + w)} ${s2R(y + h)} ${s2R(x + w - r)} ${s2R(y + h)}H${s2R(x + r)}Q${s2R(x)} ${s2R(y + h)} ${s2R(x)} ${s2R(y + h - r)}V${s2R(y + r)}Q${s2R(x)} ${s2R(y)} ${s2R(x + r)} ${s2R(y)}Z" fill="none" stroke="${col}" stroke-width="6"/>`; };
+  const s2Ln = (a, b, col, w, x) => `<line x1="${s2R(a[0])}" y1="${s2R(a[1])}" x2="${s2R(b[0])}" y2="${s2R(b[1])}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"${x || ''}/>`;
+  const s2K = (s, m) => Math.max(8, Math.min(m || 20, Math.min(...s.len) * .3));   // a right angle square that fits the shape
+  const s2All = s => { const b = s.bb, l = s.lq && s.lq.bb; if (!l) return b; const x = Math.min(b.x, l.x), y = Math.min(b.y, l.y); return { x, y, w: Math.max(b.x + b.w, l.x + l.w) - x, h: Math.max(b.y + b.h, l.y + l.h) - y }; };   // the shape and its letter
+  const s2Num = (p, v, col, r) => `<circle cx="${s2R(p[0])}" cy="${s2R(p[1])}" r="${r || 15}" fill="#fff" stroke="${col || GOLD}" stroke-width="2.5"/>` + txt(s2R(p[0]), s2R(p[1]) + 1, v, { size: r ? r * 1.25 : 19, fill: col || '#6E4300' });
+  // the right angle square of corner i
+  const s2Sq = (s, i, col, k, fill) => { const n = s.pts.length, a = s.pts[i], u = (b, z) => { const L = s2D(a, z); return [(z[0] - a[0]) / L * k, (z[1] - a[1]) / L * k]; }, p = u(a, s.pts[(i + 1) % n]), v0 = u(a, s.pts[(i + n - 1) % n]), v = fill ? (() => { const c = p[0] * v0[1] - p[1] * v0[0] > 0 ? 1 : -1; return [-p[1] * c, p[0] * c]; })() : v0, f = z => z.map(s2R).join(' ');
+    return `<path d="M${f(fill ? a : [a[0] + p[0], a[1] + p[1]])}L${f([a[0] + p[0] + (fill ? 0 : v[0]), a[1] + p[1] + (fill ? 0 : v[1])])}L${f([a[0] + (fill ? p[0] : 0) + v[0], a[1] + (fill ? p[1] : 0) + v[1]])}${fill ? `L${f([a[0] + v[0], a[1] + v[1]])}Z` : ''}" fill="${fill || 'none'}" stroke="${col}" stroke-width="${fill ? 2 : 4}"${fill ? ' fill-opacity=".75"' : ''}/>`; };
+  const s2Tick = (s, i, n, col) => { const q = s.sides[i], L = s2D(q.a, q.b), u = [(q.b[0] - q.a[0]) / L, (q.b[1] - q.a[1]) / L]; let z = ''; for (let t = 0; t < n; t++) { const d = (t - (n - 1) / 2) * 9, x = q.m[0] + u[0] * d, y = q.m[1] + u[1] * d; z += s2Ln([x - u[1] * 12, y + u[0] * 12], [x + u[1] * 12, y - u[0] * 12], col, 4.5); } return z; };
+  const s2Arrow = (s, i, n) => { const q = s.sides[i], a0 = Math.atan2(q.b[1] - q.a[1], q.b[0] - q.a[0]) * 180 / Math.PI, r = ((a0 % 180) + 180) % 180, an = r > 100 ? r - 180 : r, u = [Math.cos(an * Math.PI / 180), Math.sin(an * Math.PI / 180)], L = s2D(q.a, q.b), at = L * .22; let z = ''; for (let t = 0; t < n; t++) { const x = q.m[0] + u[0] * (at + (t - (n - 1) / 2) * 11), y = q.m[1] + u[1] * (at + (t - (n - 1) / 2) * 11), p = (dx, dy) => `${s2R(x + dx * u[0] - dy * u[1])} ${s2R(y + dx * u[1] + dy * u[0])}`; z += `<path d="M${p(-9, -10)}L${p(3, 0)}L${p(-9, 10)}" fill="none" stroke="${SEE}" stroke-width="4"/>`; } return z; };
+  const S2_CLS = 'triangle|square|rectangle|rhombus|parallelogram|trapezoid|kite|quadrilateral|pentagon|hexagon|heptagon|octagon|nonagon|decagon|circle';
+  const s2Is = (s, w) => s.name ? s.name === w || (w === 'triangle' && s.n === 3) : w === 'circle' ? s.circ && !s.oval : w === 'triangle' ? s.n === 3 && s.closed && !s.cv : w === 'quadrilateral' ? s.n === 4 && s.closed && !s.cv : w === 'house' ? s.n === 5 && s.right.length === 2 : w === 'arrow' ? s.n === 4 && s.cls === 'kite' && s2Reflex(s) : s.cls === w;
+  const s2Reflex = s => s.pts.some((p, i) => { const n = s.pts.length, a = s.pts[(i + n - 1) % n], b = s.pts[(i + 1) % n]; return ((p[0] - a[0]) * (b[1] - p[1]) - (p[1] - a[1]) * (b[0] - p[0])) * s.turn < -1; });
+  const s2Reflex2 = (s, i) => { const n = s.pts.length, c = k => { const p = s.pts[k % n], a = s.pts[(k + n - 1) % n], b = s.pts[(k + 1) % n]; return ((p[0] - a[0]) * (b[1] - p[1]) - (p[1] - a[1]) * (b[0] - p[0])) * s.turn < -1; }; return (c(i) ? 1 : 0) - (c(i + 1) ? 1 : 0); };   // away from a corner that points in
+  const s2Neg = s => /\bnot\b|\bno\b|does not|do not|other hoop/i.test(s) && !/\byes\b/i.test(s), s2Pos = s => !s2Neg(s.replace(/length does not matter/i, '')) && /\byes\b|circle [A-H]\b|\bis (?:turned|an? )|\bgoe?s? in|: (?:a )?(?:turned )?(?:square|triangle|rhombus|circle)\b|, (?:triangle|square)\b|\bare (?:\w+ )?(?:squares|triangles|circles|rectangles|hexagons|pentagons)\b|: \d sides and \d square corners|\d sides and \d square corners\.|\bis the (?:square|triangle|circle)/i.test(s);
+  const s2LET = /(?<![A-Za-z’'])([A-H](?:(?:, and |, | and )[A-H](?![A-Za-z’']))*)(?![A-Za-z’'])(?! (?:shape|square|circle|triangle|rectangle|kite|trapezoid|parallelogram|rhombus|polygon|vertex|corner|side|right|diameter|radius|long|turned|hexagon|pentagon|octagon|quadrilateral|regular|stick|different|line|curved)\b)/g;
+  // "A, C and E: 4 sides. B: not": [{sh: [shapes], s: the words about them}]; no letters: the shape that is named, or where it is
+  function s2Who(S, t) {
+    const N = S.shapes.length, by = new Map(S.shapes.filter(s => /^[A-H]$/.test(s.lab || '')).map(s => [s.lab, s])), M = by.size ? [...t.matchAll(s2LET)].map(m => ({ i: /circle $/i.test(t.slice(0, m.index)) ? m.index - 7 : m.index, L: m[1].split(/, and |, | and /).filter(x => by.has(x)) })).filter(m => m.L.length) : [];
+    if (M.length) return M.map((m, k) => ({ sh: m.L.map(x => by.get(x)), s: t.slice(m.i, k + 1 < M.length ? M[k + 1].i : undefined), let: true }));
+    if (N === 1) return [{ sh: S.shapes, s: t }];
+    if (S.row) { if (/^Read \d/.test(t)) return []; const c = /\bcircle (?:the )?(?:([a-c])\)|(\w+))/i.exec(t), o = /^([a-c])\)/.exec(t), h = S.shapes.filter((s, i) => c && (c[1] ? 'abc'[i] === c[1] : s.name === c[2]) || !c && o && 'abc'[i] === o[1]); if (h.length) return [{ sh: h, s: t }]; const e = S.shapes.filter(s => /^(equilateral|isosceles)$/.test(s.name) && new RegExp('^' + s.name, 'i').test(t) || /^long/.test(s.lab || '') && /^A long/.test(t) || /^4 equal/.test(s.lab || '') && /with 4 equal sides/.test(t)); if (e.length) return [{ sh: e.slice(0, 1), s: t }]; }
+    if (/\b(?:each|every|both|all) (?:of the )?(?:shapes?|triangles?)|\bthe \d shapes\b|sides of each\b/i.test(t) && !/so\b.*circle/i.test(t)) return [{ sh: S.shapes, s: t, all: true }];
+    const p = /\b(\d)(?:st|nd|rd|th) shape\b/.exec(t), q = p ? S.shapes[+p[1] - 1] : /\bmiddle\b/i.test(t) ? S.shapes[Math.floor(N / 2)] : /\bon the right\b/i.test(t) ? S.shapes[N - 1] : /\bon the left\b/i.test(t) ? S.shapes[0] : null; if (q) return [{ sh: [q], s: t }];
+    const out = []; [...t.replace(/\bcircle (?=(?:the|it|all|yes|no)\b)/gi, '').matchAll(new RegExp(`\\b(${S2_CLS}|house|arrow)(?:e?s)?\\b`, 'gi'))].forEach(m => { const w = m[1].toLowerCase(), h = S.shapes.filter(s => s2Is(s, w)); if (h.length && !out.some(o => o.sh[0] === h[0])) out.push({ sh: h, s: t, name: w }); }); if (out.length) return out.slice(0, 1);
+    const n = /\b(\d+) (?:equal |straight )*sides\b/.exec(t); if (/\bround\b/i.test(t)) return [{ sh: S.shapes.filter(s => s.cls === 'circle'), s: t }];
+    if (n) { const same = /equal|same/i.test(t), lg = /\b2 long\b/.test(t), h = S.shapes.filter(s => !s.circ && !s.cv && s.n === +n[1] && (!same || lg || s.all) && (!lg || s.cls === 'rectangle')); if (h.length && !S.row) return [{ sh: h, s: t }]; }
+    return [];
+  }
+  // the blue words of the last step: "6 sides", "No", "hexagon"
+  function s2Ans(L, t) {
+    if (/^So equilateral:? B/.test(L)) return 'equilateral: B,  isosceles: C,  scalene: A, D'; if (/4 sides\. It has 1 pair/.test(L)) return '4 sides,  1 pair of parallel sides'; if (/I write straight/.test(L)) return 'straight'; if (/4 or 5 vertices/i.test(L)) return '4 or 5 vertices';
+    let m = L.match(/\b\d+ (?:equal |straight |right )?(?:sides?|vertices|corners|right angles?|angles)\b/gi); const pick = /\bcircle(?::)? (?:the )?(?:[a-d]\) )?(yes|no|true|false|always|sometimes|never|regular|irregular|quadrilateral|square|rectangle|rhombus|parallelogram|trapezoid|kite|triangle|pentagon|hexagon|octagon|shape|\d equal sides|\d pairs of parallel sides|b\))(?![a-z])/i.exec(L);
+    const nm = /\b(?:it is|it is called|is) an? ((?:equilateral |isosceles |right |irregular |special )*(?:triangle|square|rectangle|rhombus|kite|pentagon|hexagon|heptagon|octagon|house shape|quadrilateral))\b/i.exec(L), adj = /\bit is ((?:equilateral|isosceles|scalene|right-angled)(?: and (?:equilateral|isosceles|scalene))?)\b/i.exec(L), out = [];
+    if (pick) out.push(pick[1]); if (m && !/quadrilateral, /.test(L)) [...new Set(m.map(x => x.toLowerCase()))].slice(0, 2).forEach(x => { if (!out.includes(x)) out.push(x); }); if (adj) out.push(adj[1]); else if (nm && !out.includes(nm[1]) && (!pick || !/^(yes|no|true|false|always|sometimes|never)$/i.test(pick[1]) || /name|It is a\b/i.test(t))) out.push(nm[1]); return [...new Set(out)].slice(0, 3).join(',  ');
+  }
+  function s2Write(S, t) {
+    const cl = (b, p) => { const x = Math.max(4, b.x - p), y = Math.max(4, b.y - p); return { x, y, w: Math.min(596, b.x + b.w + p) - x, h: b.y + b.h + p - y }; };   // a ring stays inside the picture
+    const N = S.shapes.length, one = N === 1, letters = S.shapes.some(s => /^[A-H]$/.test(s.lab || '')), G4 = fdpG, AT = fdpAt;
+    return (said, now, o) => {
+      const flat = s => String(s || '').replace(/\u00a0/g, ' ').trim(), all = (o && o.all || []).map(flat), K = o.k || 0, end = !!o.last, L = all[all.length - 1] || '', cap0 = s2Ans(L, t), cap = N > 1 && !letters && /circle/i.test(t) && /^\d+ (?:straight )?(?:sides|vertices|corners)$/.test(cap0) ? '' : /^So square 4, pentagon/.test(L) ? '' : S.hoops.length === 2 && !/^(yes|no)\b/i.test(cap0) ? '' : letters && !/^(yes|no|true|false|equilateral:|\d)/i.test(cap0) ? '' : cap0;
+      const st = new Map(S.shapes.map(s => [s, { s: 0, v: 0 }])); let cur = S.shapes[0], unit = /\b(vertex|vertices|corners?)\b/i.test(t) && !/\bsides?\b/i.test(t) ? 'v' : 's', start = null, paper = false, over = '', tour = [], seen = '';
+      const vNum = (s, i) => { const p = vert(s, i, 26); return S.texts.some(q => Math.abs(q.bb.x + q.bb.w / 2 - p[0]) < 22 && Math.abs(q.bb.y + q.bb.h / 2 - p[1]) < 22) ? vert(s, i, -28) : p; };
+      const names = []; const T = (b, at, pad) => { const p = pad == null ? 5 : pad; tour.push(G4(tour.length, s2R(b.x - p), s2R(b.y - p), s2R(b.w + 2 * p), s2R(b.h + 2 * p)) + (at ? AT(tour.length, at) : '')); };
+      const pt = (p, r) => ({ x: p[0] - r, y: p[1] - r, w: 2 * r, h: 2 * r }), side = (s, i, d) => { const u = s2Out(s, i), m = s.sides[i].m; return [m[0] + u[0] * d, m[1] + u[1] * d]; }, vert = (s, i, d) => { const u = s2OutV(s, i); return [s.pts[i][0] + u[0] * d, s.pts[i][1] + u[1] * d]; };
+      const ansB = !letters && N > 1 && S.boxes.length === N && !S.boxes.some(b => S.texts.some(q => q.c[0] > b.bb.x && q.c[0] < b.bb.x + b.bb.w && q.c[1] > b.bb.y && q.c[1] < b.bb.y + b.bb.h)); const big = s => N < 3 || s.bb.w > 110, rn = s => s.n > 8 && Math.min(...s.len) < 95 ? 12 : null, bdg = (s, i) => s.n > 8 && Math.min(...s.len) < 95 ? (() => { const u = s2Out(s, i), e = s.sides[i], L = s.len[i], v = s.sides[(i + 1) % s.n], n0 = s2Reflex2(s, i), sh = n0 * 14, m = e.m; void v; return [m[0] + u[0] * 21 + (e.b[0] - e.a[0]) / L * sh, m[1] + u[1] * 21 + (e.b[1] - e.a[1]) / L * sh]; })() : side(s, i, s.sides[i].cv ? 40 : s.hasT ? 36 : 25);
+      const near = (s, f) => { let d = 999; for (let i = 0; i < s.n; i++) for (let j = 0; j < i; j++) d = Math.min(d, s2D(f(i), f(j))); return d; };
+      const inn = s => { if (s.inn == null) s.inn = N > 1 && !S.row && !letters && !S.grid && !s.circ && !s2Reflex(s) && near(s, i => side(s, i, s.n === 3 ? -20 : -23)) > 25; return s.inn; }, sPos = (s, i) => side(s, i, inn(s) ? s.n === 3 ? -20 : -23 : 19), nR = s => inn(s) ? Math.min(14, near(s, i => sPos(s, i)) / 2 - 1) : 10.5, vPos = (s, i) => vert(s, i, ansB || inn(s) ? -(s.n === 3 ? 30 : 24) : 18);
+      const count = (s, v) => { const q = st.get(s); for (let i = 0; i < s.n; i++) T(pt(v === 's' ? sPos(s, i) : s.pts[i], 14), s2Num(v === 's' ? sPos(s, i) : vPos(s, i), i + 1, null, v === 's' ? nR(s) : 10.5)); q[v + 'Now'] = true; };
+      const pill = (s, v) => { const x = s2R(s.c[0]), y = s2R(s.c[1]); return `<rect x="${x - 17}" y="${y - 17}" width="34" height="34" rx="8" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` + txt(x, y + 1, v, { size: 24, fill: '#6E4300', w: 800 }); };
+      all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === all.length - 1, low = x.toLowerCase(); let m; seen = x;
+        if (cu) { tour = []; over = ''; }
+        // the engine's own count: "We count each side of the pentagon once." "1." "2."
+        if ((m = /We count each (side|vertex|corner) of the (\w+)/i.exec(x)) || /^Now the vertices/i.test(x)) { if (m) { cur = S.shapes.find(s => s2Is(s, m[2].toLowerCase())) || S.shapes[0]; unit = /side/i.test(m[1]) ? 's' : 'v'; } else unit = 'v'; if (cu) { if (unit === 's') T(pt(cur.sides.length ? cur.sides[0].m : cur.c, 20)); else T(pt(cur.pts[0], 18)); } return; }
+        if ((m = /^(\d+)\.$/.exec(x))) { st.get(cur)[unit] = Math.min(+m[1], cur.n); if (cu && unit === 's' && cur.sides[+m[1] - 1]) { const q = cur.sides[+m[1] - 1]; over += s2Ln(q.a, q.b, GOLD, 9); } return; }
+        if (/Word help/.test(x)) { if (cu) T(cur.bb, '', 12); return; }
+        if (/^Read the labels?\b/i.test(x) && S.boxes.length) { if (cu) S.boxes.forEach(q => T(q.bb)); return; }
+        const W = s2Who(S, x);
+        if (letters && /^Check each shape/i.test(x)) { if (cu) S.shapes.forEach(s => T(s2All(s))); return; }
+        if (letters && /^[A-H] yes, [A-H] no/i.test(x)) W.forEach(w => { if (/yes/i.test(w.s)) w.sh.forEach(s => { const q = st.get(s); if (cu) s.right.forEach(i => T(pt(s.pts[i], 16), s2Sq(s, i, RED, s2K(s)))); q.raNow = cu; q.ra = s.right; }); });
+        if (S.row && /cross it out/i.test(x)) W.forEach(w => w.sh.forEach(s => { st.get(s).x = true; }));
+        // the last step: what is right gets the blue ring
+        if (fin) { if (!one || letters) { const c = [...x.matchAll(/\b[Cc]ircle ((?:[A-H](?![A-Za-z])(?:, and |, | and )?)+)/g)].pop(), H = c ? S.shapes.filter(s => c[1].match(/[A-H]/g).includes(s.lab)) : W.filter(w => !s2Neg(w.s.replace(/\. (?:Not|Leave|The other)\b.*$|, (?:the )?[a-z]+: not\b.*$/, '')) && (w.let ? s2Pos(w.s.replace(/\. The other\b.*$|, (?:the )?[a-z]+: not\b.*$/, '')) || W.length === 1 : true)).flatMap(w => w.sh); S.shapes.forEach(s => { const q = st.get(s); if (q.ring && letters) q.ring = null; }); if (!/^(yes|no|true|false|always|sometimes|never)\b/i.test(cap) && (/\bcircle\b|\bis the\b|\bis on the\b|\bis [A-H]\b/i.test(x) || c || /\bcircle the\b/i.test(t))) H.forEach(s => { if (H.length < N || N === 1) st.get(s).ring = BLUE; }); }
+          if (one || !letters) { const n = /\b(\d+) (?:\w+ )?(sides|vertices|corners)\b/.exec(x); if (n && one && !(S.shapes[0].hasT && /equal/.test(x)) && +n[1] === S.shapes[0].n) st.get(S.shapes[0])[/side/.test(n[2]) ? 's' : 'v'] = +n[1]; }
+          if (letters) [...x.matchAll(/\b([A-H]) is (Yes|No)\b/g)].forEach(z => { const s = S.shapes.find(q => q.lab === z[1]); if (s) st.get(s).word = z[2]; }); return; }
+        if (/^Read the choices/i.test(x)) { if (cu && !one && S.shapes.every(s => s.lab)) S.shapes.forEach(s => T(s2All(s))); return; }
+        // lengths written on the card: "7 cm, 5 cm, 4 cm"
+        if ((m = x.match(/\b\d+ (?:cm|in|m)\b/g)) && S.texts.some(q => m.includes(q.str))) { if (cu) m.forEach(v => { const q = S.texts.find(z => z.str === v); if (q) T(q.bb); }); return; }
+        if (/are any 2 the same|no equal sides/i.test(x) && S.texts.some(q => / cm$/.test(q.str))) { if (cu) S.texts.forEach(q => T(q.bb)); return; }
+        // right angles: a paper corner at each vertex
+        const angle = /right angles?|square corners?|paper corner|\bangles?\b/i.test(x), noR = /\bno (?:right|square)|not (?:4 )?right angles|does not fit|not all equal|are not\b.*equal|have right angles\? no|none/i.test(x), sideW = /\bsides?\b|sticks?\b/i.test(x);
+        if (/^Fold a paper corner/i.test(x)) { paper = true; if (cu) return; return; } if (paper) paper = false;
+        if (angle && !/^(?:Regular|A (?:rectangle|square|rhombus|parallelogram)\b(?! has 4 sides and 4))/i.test(x) || /\bfit\b.*\bvert|\bfits\b|\bMark each with a small square|Count the small squares/i.test(x)) {
+          const D = W.length ? W : [{ sh: [cur], s: x }]; D.forEach(w => w.sh.forEach(s => { if (s.circ || !s.pts.length) return; const q = st.get(s), n = s.pts.length, low2 = s.pts.map((p, i) => i).sort((a, b) => s.pts[b][1] - s.pts[a][1]).slice(0, 2), tst = /\bbottom\b/i.test(w.s) ? low2 : /\broof\b|\btop\b/i.test(w.s) ? s.pts.map((p, i) => i).filter(i => !low2.includes(i)) : /\bother (\d)\b/i.test(w.s) ? s.pts.map((p, i) => i).slice(q.ra ? 0 : 1).filter(i => !(q.ra && s.right.includes(i))) : /at (?:exactly )?1 vertex|at one vertex/i.test(w.s) ? (s.right.length ? s.right.slice(0, 1) : [0]) : s.pts.map((p, i) => i);
+            const cnt = /count/i.test(x), deg = [...w.s.matchAll(/(\d+)°/g)].map(z => +z[1]), an = i => { const a = s.pts[i], b = s.pts[(i + 1) % n], c = s.pts[(i + n - 1) % n], u = Math.atan2(b[1] - a[1], b[0] - a[0]), v = Math.atan2(c[1] - a[1], c[0] - a[0]); let d = Math.abs(u - v) * 180 / Math.PI; if (d > 180) d = 360 - d; return Math.round(d); };
+            const ins = i => vert(s, i, -Math.min(52, 24 / Math.max(.3, Math.sin(an(i) * Math.PI / 360)))); if (deg.length) { q.deg = s.pts.map((p, i) => deg.sort((a, b) => Math.abs(a - an(i)) - Math.abs(b - an(i)))[0]); q.dp = s.pts.map((p, i) => ins(i).map(s2R)); if (cu) s.pts.forEach((p, i) => T(pt(q.dp[i], 17), txt(...q.dp[i], q.deg[i] + '°', { size: 18, fill: '#6E4300' }))); return; }
+            if (noR || s2Neg(w.s) && !s.right.length) { if (cu && (one || !w.all)) tst.forEach(i => T(pt(s.pts[i], 20), /paper corner|fit/i.test(x) ? s2Sq(s, i, GOLD, s2K(s, 26), '#FFE08A') : '', 0)); return; }
+            const mark = !s.hasR && (/\bmark\b|\bfits\b|\ball \d\b|\bcount\b|: \d right|\b\d right angles?\b|right angles\? yes|square corners|angles equal|\byes\b/i.test(w.s) && !/^Test 2/.test(x)), R = s.right.filter(i => tst.includes(i));
+            if (cu) { if (mark && !s.right.length) { q.angNow = cu; q.ang = true; } const Z = mark || s.hasR ? (R.length ? R : tst) : tst; Z.forEach((i, z) => T(pt(s.pts[i], 20), (mark && !q.ra ? s2Sq(s, i, RED, s2K(s)) : !mark && !s.hasR && /paper|fit/i.test(x) ? s2Sq(s, i, GOLD, s2K(s, 26), '#FFE08A') : '') + (cnt && /\d/.test(x) ? txt(...vert(s, i, 24).map(s2R), z + 1, { size: 21, fill: '#6E4300' }) : ''), 0)); }
+            if (mark) { q.raNow = cu && !q.ra; q.ra = (q.ra || []).concat(R.filter(i => !(q.ra || []).includes(i))); if (cu && q.ra) q.raDone = q.ra.filter(i => q.raNow ? false : true); } if (cnt && /\d/.test(x)) { q.rn = true; q.rnNow = cu; } }));
+          if (letters) W.forEach(w => { if (w.let && /\d sides/.test(w.s)) w.sh.forEach(s => { const q = st.get(s); if (q.num == null) { q.num = s.n; if (cu) { q.numNow = true; T(s2All(s), pill(s, s.n)); } } }); });
+          if (letters || !one) verdict(W, cu); if (!/\bequal sides\b|\bsides: |4 sides and 4|sides and (?:all )?angles equal/i.test(x) || /^A right angle|perpendicular/i.test(x)) { list(x); return; } }
+        if (/perpendicular sides/i.test(x)) { if (cu) S.shapes.filter(s => st.get(s).ring).forEach(s => T(s2All(s))); return; }
+        // parallel sides
+        if (/^Look at the opposite sides|^Mark sides that keep/i.test(x)) { if (cu) S.shapes.forEach(s => T(s.bb)); return; }
+        if (/\bparallel\b/i.test(x) || /never meet|same gap|\b2 pairs\b/i.test(x)) { const D = W.length ? W : [{ sh: [cur], s: x }]; let done = false; D.forEach(w => w.sh.forEach(s => { if (!s.par.length || /^A (?:parallelogram|trapezoid)\b/.test(x) && !one) return; done = true; const q = st.get(s), pr = /slanted sides are not/i.test(x) ? [] : s.par; if (/slanted/i.test(x)) { if (cu) s.sides.forEach((e, i) => { if (!s.par.some(p => p.includes(i))) T(pt(e.m, 24)); }); return; }
+              pr.forEach((p, z) => p.forEach(i => { if (cu) T(pt(side(s, i, 0), 24), s.hasA || q.pa ? '' : s2Arrow(s, i, z + 1)); })); q.paNow = cu && !q.pa; q.pa = true; })); if (letters || !one) verdict(W, cu); list(x); if (done || !W.length) return; }
+        // sides of the same length
+        if (S.mk && letters && !/^Isosceles means/.test(x) && /\bmarks\b/i.test(x) && ((W.length ? W : [{ sh: S.shapes }]).forEach(w => w.sh.forEach(s => { const q = st.get(s), v = s.mk ? s.mk.size : 0; if (q.num == null) { q.num = v; if (cu) { T(s2All(s), pill(s, v)); q.numNow = true; } } else if (cu) T(s2All(s)); })), verdict(W, cu), true)) return;
+        if (/equal|same length|the same\b|\bmarks?\b.*\d|\bticks?\b|2 long|sides match/i.test(x) && /side|same|tick|mark|long/i.test(x) && !/\bmark and count|^Check each shape|^Isosceles means/i.test(x) && !/^(?:Regular|Both rules|Count the marks:? \d)/i.test(x) && !/angles are not|gap|the same way/i.test(x)) {
+          const D = W.length ? W : [{ sh: [cur], s: x }]; let any = false; D.forEach(w => w.sh.forEach(s => { if (s.circ || !s.eq.some(Boolean) && !w.all) return; if (S.mk && !s.hasT) return; any = true; const q = st.get(s); if (s.hasT) { if (cu) s.sides.forEach((e, i) => { if (s.eq[i]) T(pt(e.m, 20)); }); return; } if (/are they all the same\?/i.test(x)) return;
+              if (cu) s.sides.forEach((e, i) => { if (s.eq[i]) T(pt(e.m, 20), q.eq ? '' : s2Tick(s, i, s.eq[i], SEE)); }); q.eqNow = cu && !q.eq; q.eq = true; })); if (letters || !one) verdict(W, cu); list(x);
+          if (any && !/are they all the same\?|count/i.test(x)) { D.forEach(w => { if (letters && !S.mk && /\bsides\b/i.test(w.s)) w.sh.forEach(s => { st.get(s).num = s.n; }); }); return; } }
+        // one shape: a start mark, then the count
+        const seq = /(\d(?:, \d+)+)/.exec(x), vtx = /\b(vertex|vertices|corners?|dots?|circles)\b/i.test(x), U = vtx && !/\bsides?\b(?!.*not the corners)/i.test(x.replace(/where \d+ sides meet|not the corners/i, '')) && !/\bcount only\b/i.test(x) ? 'v' : /\bsides?\b|sticks?\b|\bmarks?\b/i.test(x) ? 's' : unit;
+        if (one) { const s = S.shapes[0], q = st.get(s); if (/\btop side\b/i.test(x) && s.closed && !s.circ) { const i = s.sides.reduce((b, e, j) => e.m[1] < s.sides[b].m[1] - 1 ? j : b, 0); if (i) { s.pts = s.pts.slice(i).concat(s.pts.slice(0, i)); s.sides = s.sides.slice(i).concat(s.sides.slice(0, i)); s2Geo(s); } }   // the count starts at the top side
+          if (s.circ) { if (/straight sides|closed|round|edge|curve/i.test(x)) { q.trace = !/straight/i.test(x) || q.trace; if (cu) { if (/straight/i.test(x) || q.trace !== true) T(s.bb); } } return; }
+          if (/finger on (?:one|a|the)\b|\bdot (?:at|on) (?:one|the)\b|start dot|circle one vertex|mark (?:the start|a start|it\b)|to start/i.test(x)) { unit = U; start = /corner|vertex/i.test(x) ? 'v' : 's'; if (/dot on one side|finger on (?:one|a|the top) side/i.test(x)) { start = 's'; unit = 's'; } if (!seq && !/\bcount\b.*\d|: \d/i.test(x)) { if (cu) T(pt(start === 'v' ? s.pts[0] : s.sides[0].m, 20)); if (/\beach side\b/i.test(x)) q.t = true; return; } }
+          if (/where 2 sides meet|\bfind the \d vertices/i.test(x) && !seq && !/circle each/i.test(x)) { unit = 'v'; if (cu) { if (/find the \d/i.test(x)) s.pts.forEach(p => T(pt(p, 20))); else { over += s2Ln(s.sides[0].a, s.sides[0].b, GOLD, 8) + s2Ln(s.sides[s.n - 1].a, s.sides[s.n - 1].b, GOLD, 8); T(pt(s.pts[0], 22)); } } if (!/dot on each|circle each|circle it/i.test(x)) return; }
+          if (/^stop\b/i.test(x) && !/\bcount\b.*\d/i.test(x)) { if (cu) T(pt((start || U) === 'v' ? s.pts[0] : s.sides[0].m, 20)); return; }
+          if (/curve|bends?\b|curved/i.test(x)) { if (cu) s.sides.forEach((e, i) => { if (e.cv) { q.cvd = true; T(pt(e.m, 26)); } }); s.sides.forEach(e => { if (e.cv) q.cvd = true; }); return; }
+          if (/\bno mark\b|\bat the bottom: it is 2\b|\bmissing\b|2 short sides at each end|orange marks|the gap\b|head meets/i.test(x)) { if (cu) s2Odd(S, s, x, T, pt); return; }
+          const nC = /\b(\d+) (?:straight |equal )*(?:sides|vertices|corners|angles)\b|: (\d+)\b|\bcount(?: once)?:? ?(\d+)\b/i.exec(x), claim = !/^A shape with \d/i.test(x) && /^An? \w+ (?:has|needs)\b|^\d+ (?:is|and) |is not \d|^\d+ (?:straight )?(?:sides?|vertices)\b.*\b(?:is|make|:)|^Regular/i.test(x), val = seq ? s.n : nC ? +(nC[1] || nC[2] || nC[3]) : 0;
+          if (/^(?:put a |draw a )?dot on each|draw a dot|circle each (?:place|vertex)|put a dot on each/i.test(x) && !seq && (!val || /where 2 sides/.test(x))) { unit = 'v'; q.d = true; return; }
+          if (/mark each side|small mark on each|tick each|mark and count|number each side/i.test(x) && !val) { unit = 's'; q.t = true; return; }
+          if (!claim && val === s.n && (/^A shape with|count|touch|tick|trace|go (?:a?round|once)|mark|point|look at|check|each|\d, \d/i.test(x))) { const u2 = U; unit = u2; if (cu) { const had = q[u2]; for (let i = 0; i < s.n; i++) { if (u2 === 's') T(pt(bdg(s, i), 15), had ? '' : s2Num(bdg(s, i), i + 1, null, rn(s))); else T(pt(s.pts[i], 15), had ? '' : (q.d ? '' : `<circle cx="${s2R(s.pts[i][0])}" cy="${s2R(s.pts[i][1])}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`) + txt(...vNum(s, i).map(s2R), i + 1, { size: 21, fill: RED })); } if (!had) q[u2 + 'Now'] = true; } q[u2] = s.n; list(x); return; }
+          if (/closed|straight/i.test(x) && !claim) { if (cu) T(s.bb, '', 12); return; }
+          list(x); if (cu && /\bruler on each side\b/i.test(x)) s.sides.forEach(e => T(pt(e.m, 22))); else if (cu && /\blook\b|\bcheck\b|\btouch\b|\bwrite\b|go all the way|\btest\b|\d sides is an?\b|^An? \w+ has \d+ sides\.$/i.test(x)) T(s.bb, '', 12); return; }
+        // several shapes: how many sides each one has, and which ones fit
+        if (/where 2 sides meet/i.test(x)) { if (cu) { const s = S.shapes.find(z => !z.circ) || S.shapes[0]; if (s.circ) return; over += s2Ln(s.sides[0].a, s.sides[0].b, GOLD, 7) + s2Ln(s.sides[s.n - 1].a, s.sides[s.n - 1].b, GOLD, 7) + `<ellipse cx="${s2R(s.pts[0][0])}" cy="${s2R(s.pts[0][1])}" rx="17" ry="17" fill="none" stroke="${RED}" stroke-width="5"/>`; } return; }
+        if (/^(?:put a |draw a )?dot on each|(?:draw|put) a dot on each/i.test(x)) { S.shapes.forEach(s => { if (!s.circ) st.get(s).d = true; }); return; }
+        if (!letters && !W.length && /^(?:put (?:a|your) )?finger on (?:one|a) side/i.test(x)) { const s = S.shapes.find(z => !z.circ); if (cu && s) T(pt(s.sides[0].m, 20)); return; }
+        const all1 = !letters && !S.row && N < 5 && S.shapes.every(s => s.circ || inn(s)), cAll = (!W.length || W[0].all) && /count the (?:straight )?(?:sides|corners|vertices|dots)/i.test(x) ? (/corner|vert|dots/i.test(x) ? 'v' : 's') : '';
+        if (all1 && cAll) { S.shapes.forEach(s => { const q = st.get(s); if (s.circ) { if (cu) T(s2All(s), pill(s, 0)); q.num = 0; q.numNow = cu; } else { if (cu) count(s, cAll); q[cAll] = s.n; } }); return; }
+        if (!W.length) { if (/^the other shapes|\bothers?\b/i.test(x) && cu) S.shapes.filter(s => !st.get(s).ring).forEach(s => T(s2All(s), st.get(s).num == null ? pill(s, s.n) : '')); if (/^the other shapes|\bothers?\b/i.test(x)) S.shapes.forEach(s => { const q = st.get(s); if (q.num == null) { q.num = s.n; q.numNow = cu; } }); if (/sum|add the/i.test(x) && cu) S.shapes.forEach(s => T(s2All(s))); return; }
+        if (letters && /^(?:An? \w+ (?:is|has|needs|means)\b|Isosceles means|Check each shape)/i.test(x)) { if (cu) S.shapes.forEach(s => T(s2All(s))); return; }
+        if (letters && /curved|not closed/i.test(x) && W.length === 1 && W[0].let) { W[0].sh.forEach(s => { if (/curved/i.test(x)) { st.get(s).cvd = true; if (cu) s.sides.forEach(e => { if (e.cv) T(pt(e.m, 22)); }); } else if (cu) { const a = s.pts[0], b = s.pts[s.pts.length - 1]; T(s2Box([a, b]), '', 14); } }); return; }
+        W.forEach(w => { const cS = /\b(?:sides?|vertices|vertex|corners?|dots)\b/i.test(w.s) && !/finger along|finger around|parallel/i.test(w.s) || /: \d\b/.test(w.s) || /count the sides/i.test(w.s), seq2 = /(\d(?:, \d+)+)/.exec(w.s);
+          if (/^An? \w+ has\b/.test(x) && !w.let && !S.row) { if (cu) w.sh.forEach(s => T(s2All(s))); return; }
+          w.sh.forEach(s => { const q = st.get(s), sh1 = w.sh.length === 1 && (big(s) || S.row || ansB) && !s.circ && !letters; if (/round|edge of|no corners/i.test(w.s) && s.circ && !w.all) { q.trace = true; return; }
+            if (cS && sh1 && !w.all && q.num == null) { const v = /vert|corner/i.test(w.s) ? 'v' : 's'; if (!q[v]) { if (cu) count(s, v); q[v] = s.n; } else if (cu) T(s2All(s)); }
+            else if (cS && q.num == null) { if (cu) { T(s2All(s), pill(s, s.n)); q.numNow = true; } q.num = s.n; } else if (cu) T(s2All(s)); void seq2; }); });
+        if (/does not fit\.?$/i.test(x)) { W.forEach(w => w.sh.length === 1 && w.sh.forEach(s => { st.get(s).ring = GOLD; })); return; }
+        verdict(W, cu); });
+      function verdict(W, cu) { if (!/\bcircle\b/i.test(t) && !/\bcircle\b/i.test(L)) { hoop(W, cu); return; } W.forEach(w => { if (w.all) return; if (w.let ? s2Pos(w.s) : /\bfind\b|\bhas \d|\b\d+ straight sides\b|\bround\b|\b4 sides\b|\byes\b/i.test(w.s) && !s2Neg(w.s) && w.sh.length < N && /find|shape|yes|middle|right|left|same/i.test(w.s) && !/^count\b/i.test(w.s)) w.sh.forEach(s => { const q = st.get(s); if (q.ring !== BLUE) q.ring = GOLD; }); }); }
+      function hoop(W) { if (S.hoops.length !== 2) return; W.forEach(w => { if (!w.let) return; const i = s2Neg(w.s) ? 1 : (() => { const l = S.boxes.map(b => (S.texts.find(q => q.c[0] > b.bb.x && q.c[0] < b.bb.x + b.bb.w && q.c[1] > b.bb.y && q.c[1] < b.bb.y + b.bb.h) || {}).str || ''); const g = /\bin (?:the )?([\w ]+?)\.?$/i.exec(w.s.trim().replace(/\.$/, '')); const z = g ? l.findIndex(v => v === g[1]) : 0; return z < 0 ? 0 : z; })(); w.sh.forEach(s => { st.get(s).hoop = i; }); }); }
+      function list(x) { const m = /^(\d [^:?]*)(?::|\?) (.*)$/.exec(x); if (!m || !S.side) return; const ok = !/\bno\b|\bnot\b/i.test(m[2]), n = new RegExp(`\\b(${S2_CLS})\\b`, 'i').exec(m[2]); if (n && !names.some(z => z.n === n[1])) names.push({ n: n[1], ok }); const e = /so not an? (\w+)/i.exec(x); if (e && !names.some(z => z.n === e[1])) names.push({ n: e[1], ok: false }); }
+      if (S.side) { const e = /^No right angles.*not an? (\w+)|^Not 4 equal sides, so not an? (\w+)/i; all.slice(0, K + 1).forEach(x => { const m = e.exec(x); if (m && !names.some(z => z.n === (m[1] || m[2]))) names.push({ n: m[1] || m[2], ok: false }); }); }
+      // draw it: the card's shapes, what was said before, what this step adds
+      let h = S.base.join(''); const slots = [0, 0]; S.shapes.forEach(s => { const q = st.get(s); if (q.hoop == null) return; const H = S.hoops[q.hoop], i = slots[q.hoop]++, k = Math.min(1.1, Math.min(66, H.r[1] * .66) / Math.max(s.bb.w, s.bb.h)), x = H.c[0] + ((i % 2) - .5) * H.r[0] * .85, y = H.c[1] - H.r[1] * .22 + Math.floor(i / 2) * H.r[1] * .74, f = p => [(p[0] - s.c[0]) * k + x, (p[1] - s.c[1]) * k + y];
+        h += s2Html(Object.assign({}, s.q, { pts: s.q.pts && s.q.pts.map(f), c: s.q.c && f(s.q.c), r: s.q.r && s.q.r.map(r => r * k) })) + txt(s2R(x), s2R(y) + 2, s.lab, { size: 22, fill: end ? BLUE : INK, w: 800 }); });
+      if (ansB) S.shapes.forEach(s => { const q = st.get(s), v = q.v || q.s, b = S.boxes.slice().sort((p, z) => Math.abs(p.bb.x + p.bb.w / 2 - s.c[0]) - Math.abs(z.bb.x + z.bb.w / 2 - s.c[0]))[0]; if (v) h += txt(s2R(b.bb.x + b.bb.w / 2), s2R(b.bb.y + b.bb.h / 2) + 1, v, { size: 30, fill: end ? BLUE : INK, w: 800 }); });
+      S.shapes.forEach(s => { const q = st.get(s); if (q.trace) h += `<path d="M${s2R(s.c[0])} ${s2R(s.bb.y)}A${s2R(s.bb.w / 2)} ${s2R(s.bb.h / 2)} 0 1 1 ${s2R(s.c[0] - .5)} ${s2R(s.bb.y)}" fill="none" stroke="${GOLD}" stroke-width="7"/>`;
+        if (q.t) s.sides.forEach((e, i) => { h += s2Tick(s, i, 1, GOLD); }); if (q.eq && !q.eqNow) s.sides.forEach((e, i) => { if (s.eq[i]) h += s2Tick(s, i, s.eq[i], SEE); });
+        if (q.cvd) s.sides.forEach(e => { if (e.cv) h += `<circle cx="${s2R(e.m[0])}" cy="${s2R(e.m[1])}" r="16" fill="none" stroke="${GOLD}" stroke-width="5"/>`; });
+        if (q.pa && !q.paNow && !s.hasA) s.par.forEach((p, z) => p.forEach(i => { h += s2Arrow(s, i, z + 1); })); if (q.ang && !q.angNow) s.pts.forEach((p, i) => { h += s2Sq(s, i, RED, s2K(s)); }); if (q.ra) (q.raNow ? [] : q.ra).forEach(i => { h += s2Sq(s, i, RED, s2K(s)); });
+        if (q.deg && !/°/.test(all[K])) s.pts.forEach((p, i) => { h += txt(...q.dp[i], q.deg[i] + '°', { size: 18, fill: '#6E4300' }); });
+        if (q.rn && !q.rnNow) s.right.forEach((i, z) => { h += txt(...vert(s, i, 24).map(s2R), z + 1, { size: 21, fill: '#6E4300' }); });
+        if (q.d || q.v && !q.vNow && one) s.pts.forEach((p, i) => { if (q.d || i < q.v) h += `<circle cx="${s2R(p[0])}" cy="${s2R(p[1])}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }); const sm = !one;
+        if (q.s && !q.sNow) for (let i = 0; i < q.s; i++) h += sm ? s2Num(sPos(s, i), i + 1, null, nR(s)) : s2Num(bdg(s, i), i + 1, null, rn(s)); if (q.v && !q.vNow) for (let i = 0; i < q.v; i++) h += sm ? s2Num(vPos(s, i), i + 1, null, 10.5) : txt(...vNum(s, i).map(s2R), i + 1, { size: 21, fill: RED });
+        if (q.x) h += s2Ln([s.bb.x, s.bb.y], [s.bb.x + s.bb.w, s.bb.y + s.bb.h], MUTE, 7) + s2Ln([s.bb.x + s.bb.w, s.bb.y], [s.bb.x, s.bb.y + s.bb.h], MUTE, 7);
+        if (q.word) h += txt(s2R(s.lq.bb.x + s.lq.bb.w / 2), s2R(s.lq.bb.y + s.lq.bb.h + 20), q.word, { size: 26, fill: BLUE, w: 800 }); if (q.num != null && !q.numNow) h += pill(s, q.num); if (q.ring) h += (q.s || q.v) && s.lq ? s2Ring((() => { const p = 31, l = s.lq.bb, x = Math.min(s.bb.x - p, l.x), w = Math.max(s.bb.x + s.bb.w + p, l.x + l.w) - x, y = s.bb.y - p; return cl({ x, y, w, h: Math.max(l.y + l.h, s.bb.y + s.bb.h + p) - y }, 3); })(), q.ring, 0) : s2Ring(cl(s2All(s), (q.s || q.v) && !inn(s) ? 32 : 9), q.ring, 0); });
+      if (start && one) { const s = S.shapes[0], p = start === 'v' ? s.pts[0] : s.sides[0].m; if (!(st.get(s).d || st.get(s).v)) h += `<ellipse cx="${s2R(p[0])}" cy="${s2R(p[1])}" rx="9" ry="9" fill="${GREEN}" stroke="${INK}" stroke-width="1.6"/>`; }
+      if (paper) h += `<g><path d="M500 24H580V104H500Z" fill="#FFE08A" stroke="${INK}" stroke-width="2.5"/><path d="M500 84H520V104" fill="none" stroke="${RED}" stroke-width="4"/></g>` + txt(540, 124, 'paper corner', { size: 15, w: 600 });
+      if (S.openSide) { const s = S.shapes[0], q = s.sides[3]; if (st.get(s).s > 3) h += s2Ln(q.a, q.b, end ? BLUE : INK, end ? 8 : 6); }
+      h += over + tour.join('');
+      if (S.side) names.forEach((z, i) => { h += txt(400, 60 + i * 46, z.ok ? '✓' : '✗', { size: 26, fill: z.ok ? GREEN : MUTE, w: 800 }) + txt(420, 61 + i * 46, z.n, { size: 24, anchor: 'start', fill: end && z.ok ? BLUE : z.ok ? INK : '#5F6B7A' }); });
+      let H = N > 1 && N < 4 && !letters && !S.row ? Math.max(S.H, ...S.shapes.map(s => s.bb.y + s.bb.h + (inn(s) || s.circ ? 14 : 36))) : S.H; if (cap && !S.side) { const u = /^\d+ (?:equal |straight |right )?(sides?|vertices|corners|right angles?)$/.exec(cap); h += end ? txt(300, H + 24, cap, { size: cap.length > 30 ? 24 : 30, fill: BLUE, w: 800 }) : txt(300, H + 24, u ? `? ${u[1]}` : '?', { size: 30, fill: '#5F6B7A' }); H += 48; } void letters; void seen;
+      return svg(600, s2R(H), h);
+    };
+  }
+  // a side or a mark the words point at: "the side with no mark", "the 2 short sides at each end"
+  function s2Odd(S, s, x, T, pt) {
+    const Z = S.Q.filter(q => q.tag === 'line' && /^#f77f00$/i.test(q.stroke)).map(q => [(q.pts[0][0] + q.pts[1][0]) / 2, (q.pts[0][1] + q.pts[1][1]) / 2]);
+    if (/orange marks/i.test(x)) Z.forEach(p => T(pt(p, 22))); else if (/no mark/i.test(x)) s.sides.forEach(e => { if (!Z.some(p => s2D(p, e.m) < 14)) T(pt(e.m, 22)); });
+    else if (/bottom: it is 2/i.test(x)) s.sides.map((e, i) => [e, i]).sort((a, b) => b[0].m[1] - a[0].m[1]).slice(0, 2).forEach(([e]) => T(pt(e.m, 24)));
+    else if (/2 short sides at each end/i.test(x)) s.sides.map((e, i) => [e, s.len[i]]).sort((a, b) => a[1] - b[1]).slice(0, 4).sort((a, b) => a[0].m[0] - b[0].m[0]).forEach(([e]) => T(pt(e.m, 22)));
+    else if (/head meets/i.test(x)) s.pts.forEach((p, i) => { const n = s.pts.length, a = s.pts[(i + n - 1) % n], b = s.pts[(i + 1) % n]; if (((p[0] - a[0]) * (b[1] - p[1]) - (p[1] - a[1]) * (b[0] - p[0])) * s.turn < -1) T(pt(p, 24)); });
+    else T(s.bb, '', 12);
+  }
+  /* ---- pairs of lines: the gap at each end, the lines made longer, where they meet, the paper corner there */
+  function s2Lines(S) {
+    const lab = S.texts.filter(q => /^[A-D]$/.test(q.str)), grp = lab.length ? lab.map(l => ({ lab: l.str, L: [], x: l.c[0], lq: l })) : [{ L: [] }];
+    S.lines.forEach(q => { const x = q.bb.x + q.bb.w / 2; (lab.length ? (y => grp.slice().sort((a, b) => Math.abs(a.x - x) + (a.lq.c[1] < y ? 999 : a.lq.c[1] - y) - Math.abs(b.x - x) - (b.lq.c[1] < y ? 999 : b.lq.c[1] - y))[0])(q.bb.y + q.bb.h / 2) : grp[0]).L.push(q.pts); });
+    const P = grp.filter(g => g.L.length === 2).map(g => { let [a, b] = g.L; if (s2D(...a) > s2D(...b) + 1) [a, b] = [b, a]; const up = z => { const h = Math.abs(z[0][0] - z[1][0]) > Math.abs(z[0][1] - z[1][1]) * 3; return z.slice().sort((p, q) => h ? p[0] - q[0] : p[1] - q[1]); }; a = up(a); b = up(b);
+      const u = [a[1][0] - a[0][0], a[1][1] - a[0][1]], v = [b[1][0] - b[0][0], b[1][1] - b[0][1]], c = u[0] * v[1] - u[1] * v[0], par = Math.abs(c) < .04 * Math.hypot(...u) * Math.hypot(...v), foot = p => { const t = ((p[0] - b[0][0]) * v[0] + (p[1] - b[0][1]) * v[1]) / (v[0] * v[0] + v[1] * v[1]); return [b[0][0] + v[0] * t, b[0][1] + v[1] * t]; };
+      const s = par ? 0 : ((b[0][0] - a[0][0]) * v[1] - (b[0][1] - a[0][1]) * v[0]) / c, X = par ? null : [a[0][0] + u[0] * s, a[0][1] + u[1] * s], on = z => X && s2D(X, z[0]) + s2D(X, z[1]) < s2D(...z) + 3;
+      const in2 = z => { const t = ((z[0] - b[0][0]) * v[0] + (z[1] - b[0][1]) * v[1]) / (v[0] * v[0] + v[1] * v[1]); return Math.min(1, Math.max(0, t)); }, e = par ? a.map(p => { let t = in2(p); const q = [b[0][0] + v[0] * t, b[0][1] + v[1] * t], w = foot(p); void w; const k = ((q[0] - a[0][0]) * u[0] + (q[1] - a[0][1]) * u[1]) / (u[0] * u[0] + u[1] * u[1]); return [[a[0][0] + u[0] * k, a[0][1] + u[1] * k], q]; }) : a.map((p, i) => [p, b[i]]);
+      const bb = s2Box(a.concat(b)), l = g.lq && g.lq.bb, all = l ? { x: Math.min(bb.x, l.x), y: Math.min(bb.y, l.y), w: Math.max(bb.x + bb.w, l.x + l.w) - Math.min(bb.x, l.x), h: Math.max(bb.y + bb.h, l.y + l.h) - Math.min(bb.y, l.y) } : bb;
+      return { lab: g.lab, a, b, par, X, meet: X && on(a) && on(b), rt: !par && Math.abs(u[0] * v[0] + u[1] * v[1]) < .04 * Math.hypot(...u) * Math.hypot(...v), e, u, v, all }; });
+    if (!P.length || P.length !== grp.length) return null;
+    const dk = q => q.tag === 'line' && q.dash || q.tag === 'polyline' && q.pts.length === 3; S.base = S.Q.filter(q => !dk(q)).map(s2Html);   // the card's own gap lines and marks come in when the words get to them
+    const far = P[0].X && !P[0].meet && P.length === 1 ? Math.max(0, P[0].X[1] + 26 - S.H) : 0;   // room for the point where the longer lines meet
+    return (said, now, o) => {
+      const all = (o.all || []).map(s => String(s).replace(/\u00a0/g, ' ')), K = o.k || 0, L = all[all.length - 1] || '', st = P.map(() => ({ g: [0, 0] })); let tour = [], once = ''; const pt = (p, r) => tour.push(p), T = (b, p) => tour.push(fdpG(tour.length, s2R(b.x - p), s2R(b.y - p), s2R(b.w + 2 * p), s2R(b.h + 2 * p))); void pt;
+      const sq = (p, col, fill, k) => { const un = (z, c) => { const l = Math.hypot(...z), d = s2D(p.X, c[0]) > s2D(p.X, c[1]) ? -1 : 1; return [z[0] / l * k * d, z[1] / l * k * d]; }, m = un(p.u, p.a), n = fill && !p.rt ? [-m[1], m[0]] : un(p.v, p.b), f = z => z.map(s2R).join(' '), X = p.X, A = [X[0] + m[0], X[1] + m[1]], B = [A[0] + n[0], A[1] + n[1]], C2 = [X[0] + n[0], X[1] + n[1]]; return fill ? `<path d="M${f(X)}L${f(A)}L${f(B)}L${f(C2)}Z" fill="${fill}" fill-opacity=".8" stroke="${col}" stroke-width="2.5"/>` : `<path d="M${f(A)}L${f(B)}L${f(C2)}" fill="none" stroke="${col}" stroke-width="4.5"/>`; };
+      all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === all.length - 1; if (cu) { tour = []; once = ''; }
+        const seg = P.length > 1 ? [...x.matchAll(/\b([A-D]):/g)].map(m => m[1]) : null, W = P.length === 1 ? [0] : seg.length ? P.map((p, i) => i).filter(i => seg.includes(P[i].lab)) : P.map((p, i) => i);
+        if (fin) { const c = /circle ((?:[A-D](?:, and |, | and )?)+)/i.exec(x); if (c && P.length > 1) P.forEach((p, i) => { if (c[1].match(/[A-D]/g).includes(p.lab)) st[i].ring = BLUE; }); return; }
+        W.forEach(i => { const p = P[i], q = st[i]; if (/longer/i.test(x)) q.ext = true;
+          if (/\bcross\b|\bmeets?\b/i.test(x) && !/never/i.test(x) && p.X) { if (!p.meet) q.ext = true; q.x = P.length === 1 || seg.length > 0; if (cu) T({ x: p.X[0] - 16, y: p.X[1] - 16, w: 32, h: 32 }, 4); }
+          else if (/\bgaps?\b|never meet/i.test(x)) { const b = /both ends|same gap|gaps are|gap is|never/i.test(x), k = /\btop\b|one end\b/i.test(x) ? [0] : /\bbottom\b|other end/i.test(x) ? [1] : b ? [0, 1] : [0, 1]; k.forEach(z => { if (seg && !seg.length && P.length > 1) return; if (!q.g[z]) q.g[z] = cu ? 2 : 1; else if (cu) { const e = p.e[z]; T(s2Box(e), 12); } }); if (cu && P.length > 1 && !seg.length) p.e.forEach(e => T(s2Box(e), 12)); }
+          if (/paper|fits?\b|right angle/i.test(x) && p.X) { if (p.rt && /fits|a right angle/i.test(x)) q.r = true; else if (cu) once += sq(p, GOLD, '#FFE08A', 40); if (cu) T({ x: p.X[0] - 24, y: p.X[1] - 24, w: 48, h: 48 }, 6); }
+          if (/^Look\b.*short line|is \d+ long/i.test(x) && !/gap/i.test(x) && cu) T(p.all, 6); if (P.length > 1 && seg.length && /(?:same gap|parallel)\b/i.test(x) && !/not/i.test(x.replace(/length does not matter/i, '')) || /fits\./.test(x) && P.length > 1 && !/not/.test(x)) q.ring = GOLD; });
+        if (cu && /length does not matter/i.test(x)) P.forEach(p => { T(s2Box(p.a), 12); T(s2Box(p.b), 12); }); });
+      let h = S.base.join(''); P.forEach((p, i) => { const q = st[i]; p.e.forEach((e, z) => { if (!q.g[z]) return; const [a, b] = e, l = s2D(a, b) || 1, d = [(b[0] - a[0]) / l, (b[1] - a[1]) / l], A = [a[0] + d[0] * 7, a[1] + d[1] * 7], B = [b[0] - d[0] * 7, b[1] - d[1] * 7], hd = (p0, s) => `M${s2R(p0[0] + s * d[0] * 9 - d[1] * 6)} ${s2R(p0[1] + s * d[1] * 9 + d[0] * 6)}L${s2R(p0[0])} ${s2R(p0[1])}L${s2R(p0[0] + s * d[0] * 9 + d[1] * 6)} ${s2R(p0[1] + s * d[1] * 9 - d[0] * 6)}`; h += s2Ln(A, B, SEE, 4) + `<path d="${hd(A, 1)}" fill="none" stroke="${SEE}" stroke-width="4"/><path d="${hd(B, -1)}" fill="none" stroke="${SEE}" stroke-width="4"/>`; });
+        if (q.ext && p.X && !p.meet) [p.a, p.b].forEach(z => { if (s2D(p.X, z[0]) + s2D(p.X, z[1]) < s2D(...z) + 3) return; const n = s2D(p.X, z[0]) < s2D(p.X, z[1]) ? z[0] : z[1], l = s2D(n, p.X), k = (l + 14) / l; h += s2Ln(n, [n[0] + (p.X[0] - n[0]) * k, n[1] + (p.X[1] - n[1]) * k], GOLD, 5); });
+        if (q.r) h += sq(p, RED, '', 24); else if (q.x) h += `<ellipse cx="${s2R(p.X[0])}" cy="${s2R(p.X[1])}" rx="8" ry="8" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`; if (q.ring) h += s2Ring(p.all, q.ring, 12); });
+      h += once + tour.join(''); let H = S.H + far; const c = /lines are ((?:not )?(?:parallel|perpendicular))/.exec(L), cap = c ? c[1] : P.length === 1 ? s2Ans(L, '') : ''; if (cap) { h += txt(300, H + 24, o.last ? cap : '?', { size: 30, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); H += 48; }
+      return svg(600, s2R(H), h); };
+  }
+  /* ---- shapes to draw: what each written step adds, on the card's own grid or dots ([column, row] from the top left). own: a dot grid when the card has none.
+     L line, N line with its squares counted, D dot, R right angle, T equal sides mark, S sides numbered, V vertices numbered, G gap, C counted squares, A arrow, W words, B box to look at (this step only), F the finished shape (blue) */
+  const s2sq = (a, b, c, d) => [[a, b], [c, b], [c, d], [a, d]], s2cl = P => P.map((p, i) => ['L', ...p, ...P[(i + 1) % P.length]]);
+  const s2Join = (P, f) => [[['V', P, 1]], [['L', ...P[0], ...P[1]]], [['L', ...P[1], ...P[2]]], [['L', ...P[2], ...P[0]]], [['S', P]], [['F', P]]];
+  const S2_DRAW = [
+    [/Draw 2 different squares/, { steps: () => { const a = s2sq(1, 2, 3, 4), b = s2sq(5, 1, 9, 5); return [s2cl(a), s2cl(b), [['T', a, 1], ['T', b, 1]], [['F', a], ['F', b]]]; } }],
+    [/Draw 2 different hexagons/, { steps: () => { const a = [[1, 1], [3, 1], [4, 3], [3, 5], [1, 5], [0, 3]], b = [[6, 1], [8, 0], [10, 1], [10, 4], [8, 6], [6, 4]]; return [s2cl(a).concat([['S', a]]), s2cl(b), [['S', b]], [['D', a], ['D', b]], [['F', a], ['F', b]]]; } }],
+    [/Draw a shape with 8 vertices/, { steps: () => { const a = [[8, 0], [12, 0], [14, 2], [14, 4], [12, 6], [8, 6], [6, 4], [6, 2]]; return [[['D', [a[0]]]], s2cl(a).concat([['S', a]]), [['B', [a[0]]]], [['D', a]], [['F', a]]]; } }],
+    [/Draw a rectangle in the middle/, { steps: () => { const r = s2sq(7, 2, 13, 4), t = [[8, 1.6], [12, 1.6], [10, 0]], q = s2sq(9.2, 4.4, 10.8, 6); return [s2cl(r), [['A', 15, 3, 15, .4], ['W', 16, 1.6, 'above']], s2cl(t), [['A', 15, 3, 15, 5.8], ['W', 16, 5, 'below']], s2cl(q), [['F', r], ['F', t], ['F', q]]]; } }],
+    [/Draw 2 different shapes with 4 sides/, { steps: () => { const a = s2sq(1, 1, 4, 4), b = s2sq(6, 1, 9, 3); return [s2cl(a), s2cl(b), [['V', a], ['V', b]], [['F', a], ['F', b]]]; } }],
+    [/Draw a rectangle\. 1 side is drawn/, { steps: () => { const r = s2sq(1, 1, 5, 3); return [[['B', [r[0], r[1]]]], [['A', 1, 1, 1, 3], ['A', 5, 1, 5, 3], ['D', [r[2], r[3]]]], [['L', 1, 1, 1, 3], ['L', 5, 1, 5, 3]], [['L', 1, 3, 5, 3]], [['R', r, [0, 1, 2, 3]]], [['F', r]]]; } }],
+    [/Draw 2 sides to finish the rectangle/, { steps: () => { const r = s2sq(1, 1, 5, 3); return [[['C', 1, 1, 5, 1, -1]], [['C', 5, 1, 5, 3, -1]], [['N', 5, 3, 1, 3, -1]], [['N', 1, 3, 1, 1, -1]], [['B', r]], [['F', r]]]; } }],
+    [/If I join the 4 crosses/, { steps: () => { const r = s2sq(1, 1, 5, 3); return [s2cl(r), [['C', 1, 1, 5, 1, -1]], [['K', 3, .5, '4'], ['C', 5, 1, 5, 3, -1]], [['K', 5.6, 2, '2'], ['B', [[3, .6]]], ['B', [[5.6, 2]]]], [['T', r]], [['F', r]]]; } }],
+    [/Draw the last side\. Make a triangle/, { steps: () => { const r = [[3, 1], [1, 4], [5, 4]]; return [[['B', [r[0]]], ['B', [r[1]]]], [['H', 3, 1, 1, 4]], [['L', 3, 1, 1, 4]], [['S', r]], [['F', r]]]; } }],
+    [/Draw a rectangle that is not a square/, { steps: () => { const r = s2sq(1, 1, 5, 3); return [[['D', [r[0]]]], [['N', 1, 1, 5, 1, -1]], [['N', 1, 1, 1, 3, 1], ['N', 5, 1, 5, 3, -1]], [['N', 1, 3, 5, 3, 1]], [['R', r, [0, 1, 2, 3]]], [['F', r]]]; } }],
+    [/Draw a triangle\. ?(?:Use the dots|$)/, { steps: () => s2Join([[1, 4], [5, 3], [2, 1]]) }],
+    [/Draw a hexagon\. It has 6 sides/, { steps: () => { const a = [[2, 0], [4, 0], [5, 2], [4, 4], [2, 4], [1, 2]]; return [[['D', a]], s2cl(a).slice(0, 5), s2cl(a).slice(5), [['S', a]], [['F', a]]]; } }],
+    [/2 horizontal sides and 2 vertical sides/, { own: [9, 6], steps: () => { const r = s2sq(2, 1, 7, 4); return [[['D', [r[0]]]], [['L', 2, 1, 7, 1]], [['L', 2, 1, 2, 4], ['L', 7, 1, 7, 4]], [['N', 2, 1, 2, 4, 1, 1], ['N', 7, 1, 7, 4, -1, 1]], [['L', 2, 4, 7, 4]], [['F', r]]]; } }],
+    [/Draw a line parallel to this line/, { steps: (S, all) => /2 squares across, 3 up/.test(all.join(' ')) ? [[['C', 1, 4, 3, 4, 1], ['C', 3, 4, 3, 1, 1]], [['D', [[5, 4]]]], [['C', 5, 4, 7, 4, 1], ['C', 7, 4, 7, 1, 1], ['D', [[7, 1]]]], [['L', 5, 4, 7, 1]], [['G', 1.3, 3.55, 5.3, 3.55], ['G', 2.7, 1.45, 6.7, 1.45]], [['Z', 5, 4, 7, 1]]] : [[['B', [[1, 1], [6, 1]]]], [['H', 0, 3, 9, 3]], [['L', 1, 3, 6, 3]], [['G', 1.5, 1, 1.5, 3], ['G', 5.5, 1, 5.5, 3]], [['Z', 1, 3, 6, 3]]] }],
+    [/Draw 2 parallel lines/, { steps: () => [[['B', [[1, 1], [4, 1]]]], [['L', 1, 1, 4, 1], ['L', 1, 3, 4, 3]], [['G', 1.4, 1, 1.4, 3], ['G', 3.6, 1, 3.6, 3]], [['L', 6, 3, 9, 3], ['L', 6, 3, 6, .5]], [['R', [[6, .5], [6, 3], [9, 3]], [1]]], [['Z', 1, 1, 4, 1], ['Z', 1, 3, 4, 3], ['Z', 6, 3, 9, 3], ['Z', 6, 3, 6, .5], ['K', 2.5, 4.4, '1 parallel', BLUE], ['K', 7.5, 4.4, '2 perpendicular', BLUE]]] }],
+    [/Draw a line perpendicular to this line/, { steps: () => [[['B', [[4, 0], [4, 5]]]], [['L', 1, 3, 7, 3]], [['D', [[4, 3]]]], [['R', [[4, 0], [4, 3], [7, 3]], [1]]], [['Z', 1, 3, 7, 3]]] }],
+    [/Draw a quadrilateral that is not a square/, { steps: () => { const a = [[1, 4], [5, 3], [4, 0], [2, 1]]; return [[['V', a, 1]], s2cl(a).slice(0, 3), s2cl(a).slice(3), [['S', a]], [['B', [a[0], a[1]]], ['B', [a[1], a[2]]], ['B', [a[2], a[3]]], ['B', [a[3], a[0]]]], [['F', a]]]; } }],
+    [/Draw a shape with exactly 2 right angles/, { steps: () => { const a = [[3, 5], [7, 5], [7, 2], [5, 0], [3, 2]]; return [[['L', 3, 5, 7, 5]], [['L', 3, 5, 3, 2], ['L', 7, 5, 7, 2]], [['R', a, [0, 1]]], [['L', 3, 2, 5, 0], ['L', 7, 2, 5, 0]], a.map(p => ['B', [p]]), [['F', a]]]; } }],
+    [/Draw 2 different quadrilaterals/, { steps: () => { const a = s2sq(1, 1, 3, 3), b = [[6, 0], [7, 1], [6, 4], [5, 1]]; return [s2cl(a), [['S', a]], s2cl(b), [['S', b]], [['F', a], ['F', b]]]; } }],
+    [/Draw a right-angled triangle/, { own: [9, 6], steps: () => { const a = [[2, 1], [6, 1], [2, 4]]; return [[['D', [a[0]]]], [['N', 2, 1, 6, 1, -1]], [['N', 2, 1, 2, 4, 1]], [['L', 6, 1, 2, 4]], [['R', a, [0]]], [['F', a]]]; } }],
+    [/Draw 2 different right triangles/, { own: [12, 7], steps: () => { const a = [[1, 1], [4, 1], [1, 3]], b = [[6, 1], [11, 1], [6, 5]]; return [[['N', 1, 1, 4, 1, -1], ['N', 1, 1, 1, 3, 1]], [['L', 4, 1, 1, 3]], [['N', 6, 1, 11, 1, -1], ['N', 6, 1, 6, 5, 1]], [['L', 11, 1, 6, 5]], [['R', a, [0]], ['R', b, [0]]], [['F', a], ['F', b]]]; } }],
+    [/Draw an isosceles triangle/, { own: [9, 7], steps: () => { const a = [[2, 5], [4, 2], [6, 5]]; return [[['N', 2, 5, 6, 5, 1]], [['D', [[4, 5]]]], [['C', 4, 5, 4, 2, 1], ['D', [[4, 2]]]], [['L', 4, 2, 2, 5], ['L', 4, 2, 6, 5]], [['T', a, 0, [0, 1]]], [['F', a]]]; } }],
+    [/Draw an irregular quadrilateral/, { own: [9, 6], steps: () => { const a = [[1, 4], [7, 5], [5, 1], [2, 2]]; return [[['D', [a[0]]]], s2cl(a), [['S', a], ['D', a]], [['B', [a[0], a[1]]], ['B', [a[1], a[2]]], ['B', [a[2], a[3]]], ['B', [a[3], a[0]]]], [['F', a]]]; } }],
+    [/Draw a shape with 4 equal sides that is not regular/, { own: [11, 7], steps: () => { const a = [[1, 5], [6, 5], [9, 1], [4, 1]]; return [[['N', 1, 5, 6, 5, 1]], [['C', 1, 5, 4, 5, -1], ['C', 4, 5, 4, 1, 1], ['L', 1, 5, 4, 1], ['C', 6, 5, 9, 5, 1], ['C', 9, 5, 9, 1, 1], ['L', 6, 5, 9, 1]], [['N', 4, 1, 9, 1, -1]], [['T', a, 1]], [['F', a]]]; } }],
+    [/Draw a square\. Use the dots/, { steps: () => { const a = s2sq(1, 1, 3, 3); return [[['D', [a[0]]]], [['N', 1, 1, 3, 1, -1]], [['N', 3, 1, 3, 3, -1], ['N', 3, 3, 1, 3, -1], ['N', 1, 3, 1, 1, -1]], [['T', a, 1]], [['F', a]]]; } }],
+    [/Draw a shape with 4 sides\. It is not a square|Draw a rectangle\. Use the dots/, { steps: (S, all) => { const a = s2sq(1, 1, 5, 3), T = [['T', a]]; return [[['D', [a[0]]]], [['L', 1, 1, 5, 1], ['L', 1, 3, 5, 3]], [['L', 1, 1, 1, 3], ['L', 5, 1, 5, 3]]].concat(all.length > 5 ? [a.map(p => ['B', [p]]), T] : [T], [[['F', a]]]); } }],
+    // counted by the engine: the shape is drawn on the card's grid, its sides then its vertices are counted
+    [/Draw a rectangle\. +sides and/, { poly: () => [s2sq(2, 2, 6, 5)] }], [/Draw 2 different triangles/, { poly: () => [[[1, 5], [4, 5], [1, 3]], [[6, 5], [10, 5], [7, 0]]] }], [/Draw a hexagon\. +sides and/, { poly: () => [[[3, 1], [6, 1], [8, 3], [6, 5], [3, 5], [1, 3]]] }],
+    [/Draw a square\. +sides and/, { poly: () => [s2sq(3, 2, 6, 5)] }], [/Draw a tall, thin triangle/, { poly: () => [[[4, 6], [6, 6], [5, 0]]] }], [/Draw the last side\. Make a square/, { open: true, poly: () => [s2sq(1, 1, 4, 4)] }]];
+  function s2Own(c, r) { const Q = []; for (let i = 0; i < c; i++) for (let j = 0; j < r; j++) Q.push({ tag: 'circle', c: [20 + i * 46, 20 + j * 46], r: [4, 4], fill: '#555', stroke: 'none', sw: 0, m: [1, 0, 0, 1, 0, 0], rx: 0 }); return s2Scene(Q, 40 + (c - 1) * 46, 40 + (r - 1) * 46, { pad: 14 }); }
+  function s2DrawW(S, spec, t) {
+    const g = S.grid; if (!g) return null; const u = (g.xs[g.xs.length - 1] - g.xs[0]) / (g.xs.length - 1), G = (c, r) => [g.xs[0] + c * u, g.ys[0] + r * (g.ys[g.ys.length - 1] - g.ys[0]) / (g.ys.length - 1)], geo = P => s2Geo({ pts: P.map(p => G(...p)), closed: true, sides: P.map((p, i) => { const a = G(...p), b = G(...P[(i + 1) % P.length]); return { a, b, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] }; }) });
+    if (spec.poly) { S.shapes = spec.poly().map(geo); S.openSide = spec.open; if (!spec.open) S.shapes.forEach(s => { S.base.push(`<polygon points="${s.pts.map(p => p.map(s2R).join(',')).join(' ')}" fill="#E8F0FB" fill-opacity=".75" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`); S.Q.push({ bb: s.bb, tag: 'polygon' }); }); return s2Write(S, t); }
+    return (said, now, o) => {
+      const all = (o.all || []).map(x => String(x).replace(/\u00a0/g, ' ')), K = o.k || 0, St = spec.steps(S, all), L = all[all.length - 1] || '', cap = s2Ans(L, t); if (St.length !== all.length) console.warn('cpa shapes: draw steps', St.length, all.length, t);
+      let h = '', top = '', tour = []; const T = (b, p, at) => { tour.push(fdpG(tour.length, s2R(b.x - p), s2R(b.y - p), s2R(b.w + 2 * p), s2R(b.h + 2 * p)) + (at ? fdpAt(tour.length, at) : '')); }, small = p => ({ x: p[0], y: p[1], w: 0, h: 0 });
+      const kk = St.length === all.length ? K : Math.min(St.length - 1, Math.round(K * (St.length - 1) / Math.max(1, all.length - 1)));
+      St.slice(0, kk + 1).forEach((ops, j) => { const cu = j === kk; ops.forEach(op => { const [k, a, b, c, d, e, f] = op;
+        const count = (A, B, sg, on) => { const n = Math.round(Math.hypot(c - a, d - b)), l = s2D(A, B), v = [(B[0] - A[0]) / l, (B[1] - A[1]) / l], nr = [-v[1] * sg * 17, v[0] * sg * 17]; if (!on) return; for (let i = 0; i < n; i++) { const p = [A[0] + v[0] * l * (i + .5) / n, A[1] + v[1] * l * (i + .5) / n], q0 = [A[0] + v[0] * l * i / n, A[1] + v[1] * l * i / n], q1 = [A[0] + v[0] * l * (i + 1) / n, A[1] + v[1] * l * (i + 1) / n]; T(s2Box([q0, q1]), 7, txt(s2R(p[0] + nr[0]), s2R(p[1] + nr[1]), i + 1, { size: 20, fill: '#6E4300', w: 800 })); } };
+        if (k === 'L') h += s2Ln(G(a, b), G(c, d), INK, 6); else if (k === 'Z') top += s2Ln(G(a, b), G(c, d), BLUE, 8); else if (k === 'H') { if (cu) h += s2Ln(G(a, b), G(c, d), GOLD, 5, ' stroke-dasharray="10 8"'); }
+        else if (k === 'N') { if (!f) h += s2Ln(G(a, b), G(c, d), INK, 6); count(G(a, b), G(c, d), e, cu); } else if (k === 'C') count(G(a, b), G(c, d), e, cu);
+        else if (k === 'D') a.forEach(p => { const q = G(...p); top += `<circle cx="${s2R(q[0])}" cy="${s2R(q[1])}" r="9" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; });
+        else if (k === 'V') { const s = geo(a); s.pts.forEach((p, i) => { const w = s2OutV(s, i), x = txt(s2R(p[0] + w[0] * 24), s2R(p[1] + w[1] * 24), i + 1, { size: 20, fill: RED }), y = `<circle cx="${s2R(p[0])}" cy="${s2R(p[1])}" r="9" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; if (b) top += y + x; else { top += y; if (cu) T(pt(p, 13), 0, x); else top += x; } }); }
+        else if (k === 'S') { const s = geo(a); s.sides.forEach((q, i) => { const w = s2Out(s, i), x = s2Num([q.m[0] + w[0] * 23, q.m[1] + w[1] * 23], i + 1, null, 13); if (cu) T(pt(q.m, 22), 0, x); else top += x; }); }
+        else if (k === 'R') { const s = geo(a); b.forEach(i => { if (cu) T(pt(s.pts[i], 22), 0, s2Sq(s, i, RED, s2K(s))); else top += s2Sq(s, i, RED, s2K(s)); }); }
+        else if (k === 'T') { const s = geo(a); s.sides.forEach((q, i) => { if (c && !c.includes(i) || !s.eq[i] && !b) return; const x = s2Tick(s, i, b ? 1 : s.eq[i], SEE); if (cu) T(pt(q.m, 20), 0, x); else top += x; }); }
+        else if (k === 'G' || k === 'A') { if (k === 'G' || cu) { const A = G(a, b), B = G(c, d), l = s2D(A, B), v = [(B[0] - A[0]) / l, (B[1] - A[1]) / l], z = (P, s) => `<path d="M${s2R(P[0] + s * v[0] * 11 - v[1] * 7)} ${s2R(P[1] + s * v[1] * 11 + v[0] * 7)}L${s2R(P[0])} ${s2R(P[1])}L${s2R(P[0] + s * v[0] * 11 + v[1] * 7)} ${s2R(P[1] + s * v[1] * 11 - v[0] * 7)}" fill="none" stroke="${k === 'G' ? SEE : GOLD}" stroke-width="4"/>`, P = [A[0] + v[0] * 5, A[1] + v[1] * 5], Q = [B[0] - v[0] * 5, B[1] - v[1] * 5]; top += s2Ln(P, Q, k === 'G' ? SEE : GOLD, 4) + z(Q, -1) + (k === 'G' ? z(P, 1) : ''); } }
+        else if (k === 'W') { if (cu) top += txt(...G(a, b).map(s2R), c, { size: 22, fill: '#6E4300', anchor: 'start' }); } else if (k === 'K') { const q = G(a, b); top += `<rect x="${s2R(q[0] - String(c).length * 6.5 - 6)}" y="${s2R(q[1] - 15)}" width="${s2R(String(c).length * 13 + 12)}" height="30" rx="6" fill="#fff"/>` + txt(s2R(q[0]), s2R(q[1]) + 1, c, { size: 22, fill: d || '#6E4300', w: 800 }); }
+        else if (k === 'B') { if (cu) T(s2Box(a.map(p => G(...p))), 16); } else if (k === 'F') { const s = geo(a); h += `<polygon points="${s.pts.map(p => p.map(s2R).join(',')).join(' ')}" fill="#DCE9FA" fill-opacity=".8" stroke="${BLUE}" stroke-width="7" stroke-linejoin="round"/>`; } }); });
+      function pt(p, r) { return { x: p[0] - r, y: p[1] - r, w: 2 * r, h: 2 * r }; } void small;
+      let H = S.H; h = S.base.join('') + h + top + tour.join(''); if (cap) { h += txt(300, H + 22, o.last ? cap : '?', { size: 30, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); H += 46; }
+      return svg(600, s2R(H), h); };
+  }
+  // a picture told step by step: each step [{p: stays, n: this step only, b: a box to look at, at: what comes in with the box and stays, once: it goes again}]
+  function s2Steps(S, steps, t, capOf) {
+    return (said, now, o) => { const all = (o.all || []).map(x => String(x).replace(/\u00a0/g, ' ')), K = o.k || 0, k = steps.length === all.length ? K : Math.min(steps.length - 1, K); if (steps.length !== all.length) console.warn('cpa shapes: steps', steps.length, all.length, t);
+      let h = S.base.join(''), tour = ''; let n = 0; steps.slice(0, k + 1).forEach((L, j) => L.forEach(x => { if (x.p) h += x.p; if (j === k && x.n) h += x.n; if (x.b && j === k) { const b = x.b, p = b.p == null ? 6 : b.p; tour += fdpG(n, s2R(b.x - p), s2R(b.y - p), s2R(b.w + 2 * p), s2R(b.h + 2 * p)) + (x.at ? fdpAt(n, x.at) : ''); n++; } else if (x.at && !(x.once && j < k)) h += x.at; }));
+      h += tour; let H = S.H; const cap = capOf == null ? s2Ans(all[all.length - 1] || '', t) : capOf; if (cap) { h += txt(300, H + 24, o.last ? cap : '?', { size: 30, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); H += 48; } return svg(600, s2R(H), h); };
+  }
+  function s2Special(S, t, el) {
+    const dot = (p, col, r) => `<circle cx="${s2R(p[0])}" cy="${s2R(p[1])}" r="${r || 10}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`, b = (p, r) => ({ x: p[0] - r, y: p[1] - r, w: 2 * r, h: 2 * r, p: 0 }), tb = q => Object.assign({ p: 5 }, q.bb), blank = (w, h) => ({ W: w, H: h, base: [], Q: [], shapes: [] });
+    if (S && /A, B and C are 3 vertices/.test(t) && S.pt.A && S.pt.B && S.pt.C && S.grid) { const { A, B, C } = S.pt, D = [A[0] + C[0] - B[0], A[1] + C[1] - B[1]], u = (S.grid.xs[S.grid.xs.length - 1] - S.grid.xs[0]) / (S.grid.xs.length - 1), gc = p => [Math.round((p[0] - S.grid.xs[0]) / u), Math.round((S.grid.ys[S.grid.ys.length - 1] - p[1]) / u)], [cx, cy] = gc(D);
+      const cnt = (P, Q, s) => { const n = Math.round(s2D(P, Q) / u), v = [(Q[0] - P[0]) / n, (Q[1] - P[1]) / n], z = Math.hypot(...v); return Array.from({ length: n }, (_, i) => ({ b: Object.assign(s2Box([[P[0] + v[0] * i, P[1] + v[1] * i], [P[0] + v[0] * (i + 1), P[1] + v[1] * (i + 1)]]), { p: 6 }), at: txt(s2R(P[0] + v[0] * (i + .5) - v[1] / z * 16 * s), s2R(P[1] + v[1] * (i + .5) + v[0] / z * 16 * s), i + 1, { size: 19, fill: '#6E4300', w: 800 }), once: true })); };
+      const lab = c => txt(s2R(D[0]) + 14, s2R(D[1]) - 18, `D (${cx}, ${cy})`, { size: 22, fill: BLUE, anchor: 'start', w: 800 }) + dot(D, BLUE, 11), side = s2Ln(A, D, INK, 5), side2 = s2Ln(C, D, INK, 5), pts = [A, B, C].map(p => ({ b: b(p, 20) }));
+      return /square/i.test(t) ? s2Steps(S, [cnt(A, B, 1).concat({ p: s2Ln(A, B, INK, 5) }), [{ b: Object.assign(s2Box([A, B]), { p: 10 }) }, { b: Object.assign(s2Box([B, C]), { p: 10 }) }, { p: s2Ln(B, C, INK, 5) }], cnt(A, D, -1).concat({ p: side }), [{ p: side2 }, { p: dot(D, RED) }], [{ p: lab() }]], t, '') : s2Steps(S, [pts.concat({ p: s2Ln(A, B, INK, 5) + s2Ln(B, C, INK, 5) }), [{ p: side }], [{ p: side2 }], [{ p: dot(D, RED) }, { b: b(D, 20) }], [{ p: lab() }]], t, ''); }
+    if (S && /family tree|a square is not a rectangle/i.test(t) && S.boxes.length > 3) { const B = S.boxes.slice().sort((p, q) => p.bb.y - q.bb.y || p.bb.x - q.bb.x), tx = q => (S.texts.find(z => z.c[0] > q.bb.x && z.c[0] < q.bb.x + q.bb.w && z.c[1] > q.bb.y && z.c[1] < q.bb.y + q.bb.h) || {}).str || '', by = n => B.find(q => tx(q) === n), E = B.filter(q => !tx(q)), note = (q, s) => { const x = s2R(q.bb.x + q.bb.w / 2), y = s2R(q.bb.y + q.bb.h + 17); return `<rect x="${x - s.length * 5.2 - 5}" y="${y - 13}" width="${s.length * 10.4 + 10}" height="26" rx="6" fill="#FFF3D6" stroke="${GOLD}" stroke-width="1.5"/>` + txt(x, y + 1, s, { size: 17, fill: '#6E4300' }); }, nm = (q, s) => txt(s2R(q.bb.x + q.bb.w / 2), s2R(q.bb.y + q.bb.h / 2) + 1, s, { size: 30, fill: BLUE, w: 800 });
+      if (E.length === 2) return s2Steps(S, [[{ b: tb(by('quadrilateral')) }, { b: tb(by('parallelogram')) }], [{ b: tb(E[0]), at: note(E[0], '4 right angles') }], [{ b: tb(E[1]), at: note(E[1], '4 equal sides') }], [{ b: tb(by('square')) }], [{ p: nm(E[0], 'rectangle') + nm(E[1], 'rhombus') }]], t, '');
+      if (by('rectangle') && by('square')) return s2Steps(S, [[{ b: tb(by('rectangle')), at: note(by('rectangle'), '4 right angles') }], [{ b: tb(by('square')) }], [{ p: '' }]], t); }
+    if (S && /Label the circle/i.test(t) && S.boxes.length === 4) { const B = S.boxes.slice().sort((p, q) => Math.abs(p.bb.y - q.bb.y) > 30 ? p.bb.y - q.bb.y : p.bb.x - q.bb.x), c = S.Q.find(q => q.r && q.r[0] > 30), ln = col => S.Q.find(q => q.tag === 'line' && q.stroke === col), R = ln('#d62828'), G = ln('#3f9b3a'), nm = (q, s) => txt(s2R(q.bb.x + q.bb.w / 2), s2R(q.bb.y + q.bb.h / 2) + 1, s, { size: Math.min(24, q.bb.w / s.length * 1.55), fill: BLUE, w: 800 });
+      if (c && R && G) return s2Steps(S, [[{ b: b(c.c, 18) }], [{ n: s2Ln(R.pts[0], R.pts[1], GOLD, 10) + s2Html(R) }], [{ n: s2Ln(G.pts[0], G.pts[1], GOLD, 10) + s2Html(G) }], [{ n: `<path d="M${s2R(c.c[0])} ${s2R(c.c[1] - c.r[1])}A${s2R(c.r[0])} ${s2R(c.r[1])} 0 1 1 ${s2R(c.c[0] - .5)} ${s2R(c.c[1] - c.r[1])}" fill="none" stroke="${GOLD}" stroke-width="8"/>` }], [{ p: nm(B[0], 'circumference') + nm(B[1], 'center') + nm(B[2], 'diameter') + nm(B[3], 'radius') }]], t, ''); }
+    const circ = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r}" fill="#E8F0FB" stroke="${INK}" stroke-width="3.5"/><ellipse cx="${x}" cy="${y}" rx="5" ry="5" fill="${INK}" stroke="none"/>`;
+    if (/diameter of a circle is always longer/i.test(t)) { const S2 = blank(600, 270); S2.base = [circ(150, 140, 110)]; return s2Steps(S2, [[], [{ p: s2Ln([40, 140], [150, 140], RED, 7) }, { p: s2Ln([150, 140], [260, 140], '#2E7D32', 7) }, { p: txt(95, 118, 'radius', { size: 20, fill: RED }) + txt(205, 118, 'radius', { size: 20, fill: '#2E7D32' }) }], [{ p: s2Ln([330, 90], [440, 90], RED, 7) + s2Ln([440, 90], [550, 90], '#2E7D32', 7) + txt(440, 60, 'diameter = 2 × radius', { size: 21 }) }], [{ p: s2Ln([330, 180], [440, 180], RED, 7) + txt(385, 208, '1 radius', { size: 21, fill: RED }) }, { b: { x: 330, y: 90, w: 220, h: 0, p: 14 } }, { b: { x: 330, y: 180, w: 110, h: 0, p: 14 } }], [{ p: '' }]], t); }
+    if (/The diameter is 2 times the radius/i.test(t)) { const S3 = blank(600, 230), X = [100, 300, 500]; S3.base = X.map((x, i) => circ(x, 120, 78) + txt(x, 22, i + 1, { size: 24 })); const tf = (c) => X.map((x, i) => txt(x, 222, c[i], { size: 26, fill: BLUE, w: 800 })).join('');
+      return s2Steps(S3, [[{ p: s2Ln([22, 120], [100, 120], RED, 7) }, { p: s2Ln([100, 120], [178, 120], '#2E7D32', 7) }], [{ p: s2Ln([300 - 66, 78], [300 + 66, 78], INK, 7) }, { b: b([300, 120], 16) }], [{ p: s2Ln([500, 120], [500 + 55, 120 - 55], RED, 7) }], [{ p: tf(['True', 'False', 'True']) }]], t, ''); }
+    if (S && S.gap && S.sticks.length) { const Z = S.sticks.filter(q => q.sw / S.k > 6), num = (q, i, col) => { const m = [(q.pts[0][0] + q.pts[1][0]) / 2, (q.pts[0][1] + q.pts[1][1]) / 2], c = [S.gap.pts[0][0] / 2 + S.gap.pts[1][0] / 2, S.H / 2]; void c; return s2Num(m, i, col, 17); }, g = Object.assign({ p: 14 }, S.gap.bb), n = Z.length, mid = [(S.gap.pts[0][0] + S.gap.pts[1][0]) / 2, (S.gap.pts[0][1] + S.gap.pts[1][1]) / 2];
+      const stick = s2Ln(...S.gap.pts, '#c98a3d', s2R(Z[0].sw)) + S.gap.pts.map(p => { const c = S.Q.find(q => q.r && s2D(q.c, p) < 5); return c ? s2Html(c) : ''; }).join('');
+      return s2Steps(S, [Z.map((q, i) => ({ b: Object.assign({ p: 12 }, q.bb), at: num(q, i + 1) })), [{ b: g, at: s2Num(mid, '?', null, 17), once: true }], [{ b: g }], [{ p: stick }], [{ p: num(S.gap, n + 1, BLUE) }]], t, ''); }
+    if (/can build a square with 3 sticks/i.test(t)) { const S4 = blank(600, 300), P = [[190, 40], [410, 40], [410, 260], [190, 260]], bl = P.map(p => `<ellipse cx="${p[0]}" cy="${p[1]}" rx="15" ry="15" fill="#f28c28" stroke="${INK}" stroke-width="2"/>`).join(''), e = i => [P[i], P[(i + 1) % 4]], m = i => [(e(i)[0][0] + e(i)[1][0]) / 2, (e(i)[0][1] + e(i)[1][1]) / 2], st = i => s2Ln(...e(i), '#c98a3d', 18); S4.base = [0, 1, 2, 3].map(i => s2Ln(...e(i), MUTE, 4, ' stroke-dasharray="10 9"')).concat(bl); void m;
+      const nb = i => [m(i)[0] + [0, 34, 0, -34][i], m(i)[1] + [30, 0, -30, 0][i]]; return s2Steps(S4, [[0, 1, 2, 3].map(i => ({ b: b(m(i), 24) })), [0, 1, 2, 3].map(i => ({ b: b(nb(i), 18), at: s2Num(nb(i), i + 1, null, 16) })), [0, 1, 2].map(i => ({ p: st(i) })).concat({ b: Object.assign({ p: 14 }, s2Box(e(3))) }), [], [{ p: s2Ln(...e(3), BLUE, 6, ' stroke-dasharray="14 10"') }]], t); }
+    if (S && /Circle the rule/i.test(t) && S.hoops.length === 2 && S.boxes.length === 2) { const c = S.Q.filter(q => q.bb.w < 60 && q.bb.w > 8 && !q.str && S.hoops.some(h => s2D(h.c, [q.bb.x + q.bb.w / 2, q.bb.y + q.bb.h / 2]) < h.r[0])), hp = S.hoops.map(q => ({ b: tb(q) })), bx = S.boxes.find(q => S.texts.some(z => z.str === 'shape' && z.c[0] > q.bb.x && z.c[0] < q.bb.x + q.bb.w)); if (bx) return s2Steps(S, [hp, c.map(q => ({ b: tb(q) })), hp, [{ p: s2Ring(bx.bb, BLUE, 8) }]], t, ''); }
+    if (/more vertices than a triangle\. It has fewer/i.test(t)) { const S5 = blank(600, 210), X = { triangle: [75, 3], square: [225, 4], pentagon: [375, 5], hexagon: [525, 6] }, geo = k => { const P = shapePts(k, X[k][1], X[k][0], 100, k === 'square' ? 42 : 54); return s2Geo({ pts: P, closed: true, sides: P.map((p, i) => { const z = P[(i + 1) % P.length]; return { a: p, b: z, m: [(p[0] + z[0]) / 2, (p[1] + z[1]) / 2] }; }) }); }, pic = k => `<polygon points="${geo(k).pts.map(p => p.map(s2R).join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>`;
+      const num = k => { const s = geo(k); return s.pts.map((p, i) => { const w = s2OutV(s, i); return { b: b(p, 14), at: s2Num([p[0] - w[0] * 24, p[1] - w[1] * 24], i + 1, null, 11) }; }).concat({ at: txt(X[k][0], 192, X[k][1] + ' vertices', { size: 20 }) }); }; S5.base = [pic('triangle'), pic('hexagon')];
+      return s2Steps(S5, [num('triangle'), num('hexagon'), [{ p: txt(225, 192, '4', { size: 26, fill: '#6E4300', w: 800 }) + txt(375, 192, '5', { size: 26, fill: '#6E4300', w: 800 }) }], [{ p: pic('square') }].concat(num('square').slice(0, 4), [{ p: pic('pentagon') }], num('pentagon').slice(0, 5)), [{ p: s2Ring({ x: 172, y: 30, w: 106, h: 140 }, BLUE, 6) + s2Ring({ x: 312, y: 30, w: 126, h: 140 }, BLUE, 6) }]], t); }
+    if (/I have 4 equal sides\. I have no right angles/.test(t)) { const S6 = s2Row(s2Named(t, [], null), {}), [q, r, c, p] = S6.shapes, tk = z => ({ p: z.sides.map((e, i) => s2Tick(z, i, 1, SEE)).join('') }), X = z => ({ p: s2Ln([z.bb.x, z.bb.y], [z.bb.x + z.bb.w, z.bb.y + z.bb.h], MUTE, 7) + s2Ln([z.bb.x + z.bb.w, z.bb.y], [z.bb.x, z.bb.y + z.bb.h], MUTE, 7) }), ra = z => z.right.map(i => ({ b: Object.assign(b(z.pts[i], 16)), at: s2Sq(z, i, RED, 16) }));
+      return s2Steps(S6, [[tk(q), tk(r)], [...ra(q), ...ra(c), X(q), X(c)], [{ b: s2All(p) }, { b: s2All(r) }], [{ p: s2Ring(s2All(r), BLUE, 13) }]], t); }
+    if (S && /Color the shapes/i.test(t)) return s2Color(S);
+    void el; return null;
+  }
+  const S2_COL = { red: '#e04a3a', blue: '#2f6fd1', green: '#3f9b3a', yellow: '#f2c300' };
+  function s2Color(S) { return (said, now, o) => { const all = (o.all || []).map(x => String(x).replace(/\u00a0/g, ' ')), K = o.k || 0, fill = new Map(); let h = '', tour = [];
+      all.slice(0, K + 1).forEach((x, j) => { const m = /Color the (\d+) (\w+?)s (red|blue|green|yellow)/.exec(x); if (!m) { if (j === K && j < all.length - 1) (/key/i.test(x) ? S.shapes.filter(s => !/^(#fff|none|white)/i.test(s.q.fill)) : S.shapes).forEach(s => tour.push(s2All(s))); return; } S.shapes.filter(s => s2Is(s, m[2]) && /^(#fff(fff)?|none|white)$/i.test(s.q.fill)).forEach(s => { fill.set(s.q, S2_COL[m[3]]); }); });
+      S.Q.forEach((q, i) => { h += fill.has(q) ? s2Html(Object.assign({}, q, { fill: fill.get(q) })) : S.base[i]; }); tour.forEach((b, i) => { h += fdpG(i, s2R(b.x - 5), s2R(b.y - 5), s2R(b.w + 10), s2R(b.h + 10)); }); return svg(600, s2R(S.H), h); }; }
+  // the shapes the words choose between, when the card has no picture: [{name, n, pts, lab}]
+  // the shape to make, on the peg board (column, row), when the words ask for one that is not the everyday one
+  const S2_MAKE = [[/shape with 8 vertices/, [[3, 0], [5, 0], [7, 2], [7, 4], [5, 6], [3, 6], [1, 4], [1, 2]]], [/Draw a rectangle in the middle/, [[2, 2], [6, 2], [6, 4], [2, 4]]], [/2 horizontal sides and 2 vertical/, [[2, 1], [6, 1], [6, 4], [2, 4]]],
+    [/exactly 2 right angles/, [[4, 0], [7, 2], [7, 5], [1, 5], [1, 2]]], [/4 equal sides that is not regular/, [[3, 1], [8, 1], [5, 5], [0, 5]]], [/right-angled triangle on|different right triangles/, [[2, 1], [6, 5], [2, 5]]], [/tall, thin triangle/, [[4, 0], [5, 6], [3, 6]]], [/4 equal sides\. I have no right angles/, [[4, 1], [6.4, 3], [4, 5], [1.6, 3]]]];
+  const s2Eq5 = [[0, -1.25], [.62, -.18], [.62, 1.06], [-.62, 1.06], [-.62, -.18]];
+  function s2Named(t, names, one) {
+    const R = (...L) => L.map(x => { const [n, lab] = [].concat(x), h = SH.find(z => z[0] === n); return { name: n, n: h ? h[1] : 3, lab: lab || n }; });
+    if (/A triangle is always regular/.test(t)) return [{ name: 'equilateral', n: 3, pts: [[0, -1], [.98, .7], [-.98, .7]], lab: 'equilateral' }, { name: 'isosceles', n: 3, pts: [[0, -1.2], [.6, .7], [-.6, .7]], lab: 'isosceles' }];
+    if (/What makes a polygon regular/.test(t)) return R(['rhombus', 'a) rhombus'], ['square', 'b) square'], ['rectangle', 'c) rectangle']);
+    if (/5 equal sides\. Its angles/.test(t)) return [{ name: 'pentagon', n: 5, pts: s2Eq5 }];
+    if (/A rectangle is a square\. Circle always/.test(t)) return [{ name: 'rectangle', n: 4, pts: [[-1.4, -.7], [1.4, -.7], [1.4, .7], [-1.4, .7]], lab: 'long rectangle' }, { name: 'square', n: 4, lab: '4 equal sides' }];
+    if (/I have 4 equal sides\. I have no right angles/.test(t)) return R(['square'], ['rhombus'], ['rectangle'], ['parallelogram']);
+    const jw = new RegExp(`(?:${S2_CLS}){2,}`, 'i').exec(t); if (jw) return R(...jw[0].match(new RegExp(S2_CLS, 'gi')).map(x => [x.toLowerCase()]));   // choices joined in the text: "trianglesquarepentagon"
+    const opt = [...t.matchAll(new RegExp(`(?:^|[\\s.])([a-c])\\) ?(${S2_CLS})`, 'g'))]; if (opt.length > 1) return R(...opt.map(m => [m[2], `${m[1]}) ${m[2]}`]));
+    if (names.length > 1 && !/is a .*\./.test(t)) return R(...names.map(x => [x[0]])); if (one && !one[3]) return [{ name: one[0], n: one[1], lab: '' }];
+    return null;
+  }
+  function s2Card(t, ctx, names, one, choose) {
+    let S = null; try { S = s2Read(ctx.el, { side: /Circle every name/i.test(t) }); } catch (e) { console.warn('cpa shapes', e); }
+    const sp = s2Special(S, t, ctx.el); if (sp) return { S, write: sp };
+    const dr = S2_DRAW.find(d => d[0].test(t)); if (dr && (S && S.grid || dr[1].own)) { const S1 = S && S.grid ? S : s2Own(...dr[1].own), w = s2DrawW(S1, dr[1], t); if (w) return { S: null, write: w }; }
+    if (S && !S.shapes.length && S.lines.length > 1) { const w = s2Lines(S); if (w) return { S: null, write: w, lines: S }; }
+    if (S && !S.shapes.length && S.sticks.length > 2) { const Z = S.sticks.filter(q => q.sw / S.k > 6), P = []; Z.forEach((q, i) => { const nx = Z[(i + 1) % Z.length].pts, a = q.pts, com = nx.some(p => s2D(p, a[1]) < 3) ? a[0] : a[1]; P.push(com); }); S.shapes = [s2Geo({ pts: P, closed: true, sides: P.map((p, i) => { const b = P[(i + 1) % P.length]; return { a: p, b, m: [(p[0] + b[0]) / 2, (p[1] + b[1]) / 2] }; }) })]; }
+    if (S && S.shapes.length && !(S.shapes.length === 1 && names.length > 1 && /how many sides in all/i.test(t))) { S.side = /Circle every name/i.test(t); return { S, write: s2Write(S, t) }; }
+    const L = s2Named(t, choose ? names : names.slice(0, 1), one); if (!L) return null; const R = s2Row(L, {}); R.row = L.length > 1; return { S: null, row: R, write: s2Write(R, t) };
   }
   T.push({ id: 'shapes-2d', match(t, ctx) {
     ctx = ctx || {};
@@ -481,14 +928,16 @@
     // what makes it that shape (K to G2 say square corners; G3+ say right angles when the lesson does)
     const GR = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), cw = /^G[3-5]$/.test(GR) && /right angle/i.test(t + ' ' + cardT) ? 'right angles' : 'square corners';
     const PROP = { square: `4 equal sides and 4 ${cw}`, rectangle: `4 sides and 4 ${cw}`, rhombus: '4 equal sides', parallelogram: '2 pairs of parallel sides', kite: '2 pairs of equal sides next to each other', trapezoid: '1 pair of parallel sides' };
-    const shN = one ? one[0] : 'pentagon', P = (o) => () => shapePic(shN, one ? n : 5, o);
+    const card = s2Card(t, ctx, names, one, choose);   // the card's own shapes, and the pictures of the written steps
+    const shN = one ? one[0] : 'pentagon', cs = card && card.S ? card.S.shapes.filter(s => s.closed && !s.cv && !s.circ) : [], dp = (S2_MAKE.find(x => x[0].test(t)) || [])[1], cp = dp ? null : card && card.row && card.row.shapes.length === 1 && !one ? card.row.shapes[0].pts : !one || one[3] ? (cs[0] && (cs.length === 1 || !one || cs.every(s => s.n === n)) ? cs[0].pts : null) : choose && ex ? (cs[0] && cs[0].n === 4 ? cs[0].pts : names.some(x => TICKS[x[0]]) && shN === 'quadrilateral' ? shapePts('rectangle', 4, 0, 0, 80) : null) : cs.length === 1 && card.S.shapes.length === 1 && cs[0].n === n && (one[3] || bySides || s2Is(cs[0], one[0])) ? cs[0].pts : null,   // the card's own shape, when it is the one the words talk about
+      P = (o) => () => o.sides && card && card.row && card.row.shapes.length > 1 && !one ? card.write('', '', { k: 0, all: ['Count the sides of each shape.', ' '] }) : shapePic(shN, one ? n : 5, dp ? Object.assign({ gp: dp }, o) : cp ? Object.assign({ pts: cp }, o) : o);
     const g1 = /^(G1)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || '')), vw1 = vw === 'vertex' && g1 ? 'vertex (corner)' : vw;
     const pl = x => x === 'rhombus' ? 'rhombuses' : x + 's';
     if (par || perp) {
       if (par) make.push({ text: 'Lay 2 straws side by side. Does the gap stay the same all along?', pic: () => linesPic('par') });
       if (perp) make.push({ text: 'Make an L with 2 straws. Does a paper corner fit where they meet?', pic: () => linesPic('perp') });
       const lines = !names.length && /\blines?\b/i.test(t);
-      if (lines) see.push({ text: par ? 'Look at the gap at each end of the lines. Is it the same?' : 'Look where the lines meet. Is it a right angle?', pic: () => linesPic(par ? 'par' : 'perp', par ? 'same?' : 'right angle?') });
+      if (lines) see.push({ text: par ? 'Look at the gap at each end of the lines. Is it the same?' : 'Look where the lines meet. Is it a right angle?', pic: () => card && card.lines ? card.write('', '', { k: 0, all: [par ? 'Look at the gap at both ends.' : 'Look where the lines meet. Is it a right angle?', ' '] }) : linesPic(par ? 'par' : 'perp', par ? 'same?' : 'right angle?') });
       else { const sh = one && n ? shN : 'rectangle', sn = one && n ? n : 4;
         see.push({ text: `Look at each pair of sides.${par ? ' Mark parallel sides with arrows.' : ''}${perp ? ' Mark a right angle with a small square.' : ''}`, pic: () => shapePic(sh, sn, { par, right: perp }) }); }
     } else if (sort && names.length !== 1) {
@@ -522,8 +971,8 @@
       see.push({ text: `Number each side as you count it.${one && !hideN ? ` ${n} sides.` : ''}`, pic: P({ sides: true }) });
       if (one && !one[3] && !sides && !verts && !doubt) see.push({ text: `${PROP[nm] || `${n} straight sides`}: it is ${an} ${nm}.`, pic: P({ sides: true, label: nm, right: nm === 'square' || nm === 'rectangle', ticks: !!PROP[nm] && nm !== 'trapezoid' }) });
     }
-    if (ctx.mode === 'quick') return { type: 'shapes-2d', make: [], see: see.slice(-1) };
-    return { type: 'shapes-2d', make, see };
+    const res = ctx.mode === 'quick' ? { type: 'shapes-2d', make: [], see: see.slice(-1) } : { type: 'shapes-2d', make, see };
+    return card && card.write ? cuMark(res, card.write) : res;
   } });
 
   /* ---------------------------------------------------------------- fraction-of-shape: equal parts, halves to tenths of a shape (name, shade, split, check equal, make 1 whole)
@@ -801,6 +1250,155 @@
       if (on) s += txt(x + cw / 2, 152, ch, { size: 28, w: 800, fill: '#6E4300' }); }
     return svg(Math.max(W, 220), 176, s);
   }
+  /* ---- add or take away in one place, Write it: the picture follows the written words, one change at a time ----
+     a place value chart with the pieces and the digits under them; a number line; the rows of a hundred square; ten frames (K) */
+  const ASP_DK = '#6E4300';
+  // the place value chart: cols[k] = the pieces of a column, one letter each: n (there), + (new, gold), x (crossed out), g (exchanged: an empty outline)
+  // o.caps[k]: the most pieces a column holds in any step, so the chart keeps its size; o.digs[k]: the number under a column; o.hot: the column that changes;
+  // o.tag {k, s}; o.arrow [from, to, words]; o.tour: columns to ring; o.done: the answer, in blue; o.eqs: the number sentences under the chart
+  function aspChart(cols, o) {
+    const n = cols.length, blk = o.blk, cw0 = n >= 5 ? 50 : 40, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : k === 3 ? { w: 56, h: 56, c: 2 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
+    const bw = k => L(k).c * L(k).w, nb = k => Math.max(1, Math.ceil(o.caps[k] / 10)), CW = k => Math.max(118, nb(k) * (bw(k) + 14) + 18), rowsH = k => Math.max(1, Math.ceil(Math.min(o.caps[k], 10) / L(k).c)) * L(k).h;
+    const top = 40, inner = Math.max(...cols.map((_, k) => rowsH(k))) + 54, dy = top + inner + 10, H0 = dy + 62; let x = 10, s = defs; const xs = [];
+    for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), l = L(k), gx = x0 + (w - (nb(k) * bw(k) + (nb(k) - 1) * 14)) / 2;
+      s += `<rect ${pvCol(k, !cols[k].length)} x="${x0}" y="${top}" width="${w}" height="${inner}" fill="#fff" stroke="${INK}" stroke-width="2"/><rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
+      [...cols[k]].forEach((z, i) => { const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (bw(k) + 14) + (j % l.c) * l.w, cy = top + 12 + Math.floor(j / l.c) * l.h, off = z === 'x' || z === 'g', st = off ? MUTE : z === '+' ? GOLD : INK, sw = z === '+' ? 4 : 1.6, dash = off ? 'stroke-dasharray="4 3"' : '', pc = off ? '' : `data-n="${PV_W[k]}"`;
+        if (blk) { const f = off ? '#fff' : '#7FB2E5', ln = off ? '#D5DAE1' : '#0D3C78', bx = (X, Y, a, b2) => `<rect ${pc} x="${X}" y="${Y}" width="${a}" height="${b2}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          if (k === 0) s += bx(cx + 2, cy + 2, l.w - 4, l.h - 4);
+          else if (k === 1) { let g = ''; for (let c = 1; c < 10; c++) g += `M${cx + 3} ${cy + 2 + c * 10}H${cx + l.w - 3}`; s += bx(cx + 2, cy + 2, l.w - 4, l.h - 4) + `<path d="${g}" stroke="${ln}" stroke-width="0.8" fill="${ln}"/>`; }
+          else { let g = ''; const a = k === 3 ? l.w - 8 : l.w - 4; for (let c = 1; c < 10; c++) g += `M${cx + 2 + c * a / 10} ${cy + 3}V${cy + 1 + a}M${cx + 3} ${cy + 2 + c * a / 10}H${cx + 1 + a}`; s += bx(cx + 2, cy + 2, a, a) + `<path d="${g}" stroke="${ln}" stroke-width="0.6" fill="${ln}"/>`; }
+        } else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 13 : lab.length <= 5 ? 12 : 10;
+          s += `<circle ${pc} cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${l.w / 2 - 3}" fill="${off ? '#fff' : PCOL[k]}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (off || k >= 4 ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' })); }
+        if (z === 'x') s += `<path d="M${cx + 4} ${cy + 4}L${cx + l.w - 4} ${cy + l.h - 4}M${cx + l.w - 4} ${cy + 4}L${cx + 4} ${cy + l.h - 4}" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; });
+      if (o.tag && o.tag.k === k) s += txt(x0 + w / 2, top + inner - 17, o.tag.s, { size: 23, w: 800, fill: ASP_DK });
+      const v = o.digs[k], hot = o.hot === k && !o.done; if (v !== '') s += `<rect x="${x0 + 8}" y="${dy}" width="${w - 16}" height="50" rx="6" fill="${o.done ? '#E8F0FB' : hot ? '#FFF3C4' : '#fff'}" stroke="${o.done ? BLUE : hot ? GOLD : '#9AA4B2'}" stroke-width="${o.done || hot ? 3 : 2}"/>` + txt(x0 + w / 2, dy + 27, v, { size: String(v).length > 2 ? 27 : 34, w: 800, fill: o.done ? BLUE : hot ? ASP_DK : INK }) + (o.strike === k ? `<path d="M${x0 + w / 2 - 20} ${dy + 42}L${x0 + w / 2 + 20} ${dy + 8}" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round"/>` : '');
+    }
+    if (o.arrow) { const [f, t, str] = o.arrow, xa = xs[f] + CW(f) / 2, xb = xs[t] + CW(t) / 2, y = top + inner - 24, m = (xa + xb) / 2, sg = Math.sign(xb - xa); s += `<path d="M${xa - sg * 44} ${y}L${xb + sg * 32} ${y}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><rect x="${m - 42}" y="${y - 15}" width="84" height="30" rx="6" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, y + 1, str, { size: 19, fill: ASP_DK }); }
+    if (o.tour) o.tour.forEach((k, i) => { if (xs[k] != null) s += fdpG(i, xs[k] + 5, 6, CW(k) - 10, H0 - 16); });
+    return aspFit(W, H0, s, o.eqs);
+  }
+  // the number sentences under a picture, one line each: [{l: '32 − 10 =', v: '22', on: said, blue: the answer}]
+  function aspFit(W, H, s, eqs) {
+    if (!eqs || !eqs.length) return svg(W, H, s);
+    const lw = Math.max(...eqs.map(e => e.l.length)) * 13, bw = Math.max(...eqs.map(e => String(e.v).length)) * 16 + 24, fit = (w, h) => Math.min(1.9 / w, 1 / h), side = fit(W + lw + bw + 42, Math.max(H, eqs.length * 52)) > fit(Math.max(W, lw + bw + 40), H + 8 + eqs.length * 46), W2 = side ? W + 20 + lw + bw + 22 : Math.max(W, lw + bw + 40), x = side ? W + 20 + lw : (W2 - lw - bw - 12) / 2 + lw;
+    if (!side && W2 > W) s = `<g transform="translate(${(W2 - W) / 2},0)">${s}</g>`;
+    eqs.forEach((e, i) => { const y = side ? H / 2 + (i - (eqs.length - 1) / 2) * 52 : H + 24 + i * 46; s += txt(x, y + 1, e.l, { size: 23, anchor: 'end' }) + `<rect x="${x + 12}" y="${y - 19}" width="${bw}" height="38" rx="6" fill="${e.on && e.blue ? '#E8F0FB' : '#fff'}" stroke="${e.on && e.blue ? BLUE : INK}" stroke-width="2.6"/>` + (e.on ? txt(x + 12 + bw / 2, y + 1, e.v, { size: 24, w: 800, fill: e.blue ? BLUE : INK }) : ''); });
+    return svg(W2, side ? Math.max(H, eqs.length * 52) : H + 8 + eqs.length * 46, s);
+  }
+  // a number line with a tick every u from the start number: legs [{pts, done}] jumps from the start; o.mark: a hundred or thousand to get past; o.split {b, p, q, on}; o.ans: blue numbers; o.tour: numbers to ring
+  function aspLine(a, u, legs, o) {
+    const all = [a].concat(...legs.map(g => g.pts)), mn = Math.min(...all), mx = Math.max(...all), len = fmt(mx).length, W = 660, x0 = Math.max(34, len * 7 + 12); let lo, hi;
+    const most = len <= 2 ? 11 : len <= 3 ? 10 : 7; if (mx <= 10 && u === 1) { lo = 0; hi = 10; } else if (u === 1 && len <= 3) { lo = Math.floor(mn / 10) * 10; hi = Math.max(lo + 10, mx); } else { lo = mn - (mn >= u ? u : 0); hi = mx + u; for (let i = 0; (hi - lo) / u + 1 < Math.min(most, 7); i++) { if (i % 2 && lo >= u) lo -= u; else hi += u; } }
+    const N = Math.round((hi - lo) / u), st = (W - 2 * x0) / N, X = v => x0 + (v - lo) / u * st, fs = Math.min(23, Math.max(15, (st - 8) / (len * .62))), bw = Math.min(st - 3, len * fs * .62 + 16), hOf = d => 28 + Math.min(44, d / u * st * .2);
+    let top = 0; legs.forEach(g => { let v = a; g.pts.forEach(p => { top = Math.max(top, hOf(Math.abs(p - v))); v = p; }); }); const Y = (o.split ? 118 : 12) + Math.max(74, top + 44) + (o.mk ? 26 : 0); let s = defs + `<line x1="${x0 - 24}" x2="${W - x0 + 24}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    const landed = []; legs.forEach(g => { if (g.done) landed.push(g.pts[g.done - 1]); });
+    for (let i = 0; i <= N; i++) { const v = lo + i * u, x = X(v), an = o.ans && o.ans.includes(v), k = an ? BLUE : v === a ? RED : landed.includes(v) ? GOLD : '';
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.2"/>`; if (an || v === a) s += `<rect x="${x - bw / 2}" y="${Y + 17}" width="${bw}" height="38" rx="6" fill="${an ? '#E8F0FB' : '#FDECEC'}" stroke="${k}" stroke-width="3"/>`;
+      s += txt(x, Y + 37, fmt(v), { size: +fs.toFixed(1), w: k ? 800 : 600, fill: k === GOLD ? ASP_DK : k || INK }); }
+    if (o.mark != null) { const x = X(o.mark); s += `<path d="M${x} ${Y - top - 38}V${Y + 14}" fill="none" stroke="${SEE}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(x, Y - top - 52, fmt(o.mark), { size: 20, fill: SEE }); }
+    legs.forEach(g => { let v = a; g.pts.slice(0, g.done).forEach(p => { const xa = X(v), xb = X(p), m = (xa + xb) / 2, h = hOf(Math.abs(p - v)), l = (p > v ? '+' : '−') + fmt(Math.abs(p - v)), lw = l.length * 11 + 12;
+      s += `<path d="M${xa} ${Y - 6}Q${m} ${Y - 6 - 2 * h} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + (lw <= st * Math.abs(p - v) / u + 4 ? `<rect x="${m - lw / 2}" y="${Y - h - 38}" width="${lw}" height="28" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` : '') + txt(m, Y - h - 23, l, { size: 18, fill: ASP_DK }); v = p; }); });
+    if (o.tour) o.tour.forEach((v, i) => { s += fdpG(i, X(v) - Math.max(bw, 30) / 2, Y + 15, Math.max(bw, 30), 42); });
+    if (o.split && o.split.on) { const z = o.split, cx = W / 2, bx = (x, y, v) => { const w = Math.max(56, fmt(v).length * 16 + 18); return `<rect x="${x - w / 2}" y="${y - 20}" width="${w}" height="40" rx="6" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3"/>` + txt(x, y + 1, fmt(v), { size: 23, w: 800, fill: ASP_DK }); };
+      s += bx(cx, 24, z.b) + (z.on === 'top' ? '' : `<path d="M${cx - 12} 44L${cx - 42} 68" fill="none" stroke="${INK}" stroke-width="2.6"/><path d="M${cx + 12} 44L${cx + 42} 68" fill="none" stroke="${INK}" stroke-width="2.6"/>` + bx(cx - 50, 88, z.p) + bx(cx + 50, 88, z.q)); }
+    return aspFit(W, Y + 64, s, o.eqs);
+  }
+  // the rows of a hundred square round a: moves [{d: −10 or 10, on}]
+  function aspSquare(a, moves, o) {
+    const r = Math.floor((a - 1) / 10), r0 = Math.max(0, r - 2), r1 = Math.min(9, r + 2), c = 52, X = v => 14 + ((v - 1) % 10) * c, Y = v => 12 + (Math.floor((v - 1) / 10) - r0) * c; let s = defs, z = '';
+    for (let v = r0 * 10 + 1; v <= r1 * 10 + 10; v++) { const m = moves.find(q => q.on && a + q.d === v), an = m && o.last && (!o.only || o.only === v), k = v === a ? RED : an ? BLUE : m ? GOLD : ''; const q = `<rect x="${X(v)}" y="${Y(v)}" width="${c}" height="${c}" fill="${v === a ? '#FDECEC' : an ? '#E8F0FB' : m ? '#FFF3C4' : '#fff'}" stroke="${k || '#9AA4B2'}" stroke-width="${k ? 4 : 1.6}"/>` + txt(X(v) + c / 2, Y(v) + c / 2 + 1, v, { size: 21, w: k ? 800 : 500, fill: k === GOLD ? ASP_DK : k || INK }); if (k) z += q; else s += q; }
+    s += z; moves.forEach(q => { if (q.on) s += `<path d="M${X(a) + c - 8} ${Y(a) + c / 2 + (q.d > 0 ? 6 : -6)}L${X(a) + c - 8} ${Y(a) + (q.d > 0 ? c + 16 : -16)}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>`; });
+    if (o.tour) o.tour.forEach((v, i) => { s += fdpG(i, X(v) + 4, Y(v) + 4, c - 8, c - 8); });
+    return aspFit(28 + 10 * c, 24 + (r1 - r0 + 1) * c, s, o.eqs);
+  }
+  // "1,000, 100, 10 and 1 more and less than 3,615": one row for each place, less at the left and more at the right
+  function aspTable(a, ps, st, last) {
+    const cw = [130, 150, 170, 150], x = [10, 140, 290, 460], hd = ['', 'less', fmt(a), 'more']; let s = '';
+    hd.forEach((h, j) => { if (j) s += `<rect x="${x[j]}" y="10" width="${cw[j]}" height="46" fill="${j === 2 ? '#FDECEC' : '#F3F5F8'}" stroke="${INK}" stroke-width="2"/>` + txt(x[j] + cw[j] / 2, 34, h, { size: 24, w: 800, fill: j === 2 ? RED : INK }); });
+    ps.forEach((k, i) => { const y = 56 + i * 56, u = 10 ** k, cell = (j, v, on, t) => { const d = String(fmt(v)); return `<rect x="${x[j]}" y="${y}" width="${cw[j]}" height="56" fill="${on && last ? '#E8F0FB' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + (on ? (t == null ? '' : fdpG(t, x[j] + 6, y + 6, cw[j] - 12, 44)) + qfAt(t, txt(x[j] + cw[j] / 2, y + 29, d, { size: 25, w: 800, fill: last ? BLUE : INK })) : ''); };
+      s += `<rect x="${x[0]}" y="${y}" width="${cw[0]}" height="56" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x[0] + cw[0] / 2, y + 29, fmt(u), { size: 24, w: 800, fill: PCOL[k] }) + (st.t === 'places' ? fdpG(i, x[0] + 6, y + 6, cw[0] - 12, 44) : '') + cell(1, a - u, st.less, st.t === 'less' ? i : null) + cell(3, a + u, st.more, st.t === 'more' ? i : null);
+      s += `<rect x="${x[2]}" y="${y}" width="${cw[2]}" height="56" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(x[2] + cw[2] / 2, y + 29, PLC[k], { size: 21, w: 600, fill: PCOL[k] }); });
+    return svg(620, 66 + ps.length * 56, s);
+  }
+  const aspNs = z => [...String(z).matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(m => pnum(m[0]));
+  // the chart of one op {a, d, k, m} after st = {ap: added or taken away, res: the new digit is said, ex: exchanges done}
+  function aspState(q, st, blk, o) {
+    const n = Math.max(ndig(q.a), ndig(q.a + q.d), q.k + 1, 2), add = q.d > 0, d0 = dgt(q.a, n), caps = d0.slice(), exs = []; let c = d0.slice(), cols = [], ar = null;
+    if (add) { let t = d0.slice(); t[q.k] += q.m; caps[q.k] = Math.max(caps[q.k], t[q.k]); for (let j = q.k; j + 1 < n && t[j] >= 10; j++) { exs.push(j); t[j] -= 10; t[j + 1] += 1; caps[j + 1] = Math.max(caps[j + 1], t[j + 1]); } }
+    else { const b = borrow(q.a, q.k, q.m, n); if (!b) return null; b.ex.forEach(i => { exs.push(i); }); const t = d0.slice(); exs.forEach(i => { t[i] -= 1; t[i - 1] += 10; caps[i - 1] = Math.max(caps[i - 1], t[i - 1]); }); }
+    const E = exs.length, ex = o.last ? E : Math.min(st.ex || 0, E), ap = o.last || st.ap || (add && ex > 0), res = o.last || st.res, mk = (v, z) => z.repeat(Math.max(0, v));
+    if (add) {
+      if (ap) c[q.k] += q.m; const plus = ap && !ex; for (let i = 0; i < ex; i++) { c[exs[i]] -= 10; c[exs[i] + 1] += 1; }
+      cols = c.map((v, k) => mk(v, 'n')); if (plus) cols[q.k] = mk(d0[q.k], 'n') + mk(q.m, '+');
+      if (ex && st.show && !o.last) { const j = exs[ex - 1]; cols[j] = mk(10, 'g') + mk(c[j], 'n'); cols[j + 1] = mk(c[j + 1] - 1, 'n') + '+'; ar = [j, j + 1, '10 → 1']; }
+    } else {
+      for (let i = 0; i < ex; i++) { c[exs[i]] -= 1; c[exs[i] - 1] += 10; } cols = c.map(v => mk(v, 'n'));
+      if (ex && st.show && !o.last && !ap) { const i = exs[ex - 1]; cols[i] = mk(c[i], 'n') + 'g'; cols[i - 1] = mk(c[i - 1] - 10, 'n') + mk(10, '+'); ar = [i, i - 1, '1 → 10']; }
+      if (ap) { c[q.k] -= q.m; cols[q.k] = mk(c[q.k], 'n') + mk(q.m, 'x'); }
+    }
+    const digs = c.map(String); if (ap && !res && !(add && ex)) digs[q.k] = add ? `${d0[q.k]} + ${q.m}` : `${c[q.k] + q.m} − ${q.m}`;
+    const N = o.last ? ndig(q.a + q.d) : n; if (o.last) for (let k = N; k < n; k++) digs[k] = '';
+    return aspChart(cols, { caps, blk, digs, hot: ex > 1 ? exs[ex - 1] : q.k, strike: o.strike, done: o.last, arrow: ar, tag: ap && !(add && ex) ? { k: q.k, s: (add ? '+ ' : '− ') + q.m } : null, tour: o.tour ? o.tour(n) : null, eqs: o.eqs });
+  }
+  function aspWrite(P) {   // P: {ops, two, K, blocks, t}
+    const flat = z => String(z || '').replace(/\u00a0/g, ' '), base = P.ops.concat(P.two ? [Object.assign({ why: 'eq' }, P.two)] : []), K = P.K;
+    const kindOf = A => /\bLine up the digits\b/.test(A) ? 'col' : /hundred square|\brows?\b/.test(A) ? 'sq' : base.length >= 6 ? 'table' : /\bI know 7 \+ 3|\b4 and 6 make 10\b/.test(A) ? 'ten' : /\bCount the boxes in tens\b/.test(A) ? 'tens'
+      : K && /ten frame|Count the (?:balls|children)|\bCount 5\.|Count in fives/.test(A) ? 'frame' : K && !/base 10/.test(A) ? 'line'
+      : /\bjump|number line|Step (?:on|back)|\bStart at \d|\b[Cc]ount (?:on|back) (?!3 ones)/i.test(A) && !/start at 47, count on 2: 49/.test(A) || /− \d+ = \d+, then/.test(A) ? 'line' : 'chart';
+    const oneA = base.every(q => q.a === base[0].a && q.why === 'ml'), eqOf = (q, on, blue) => q.why === 'gap' ? { l: `${fmt(q.a)} − ${fmt(q.a + q.d)} =`, v: q.m, on, blue } : ({ l: q.why === 'ml' && oneA && base.length > 1 ? `${fmt(q.m * 10 ** q.k)} ${q.d > 0 ? 'more' : 'less'}:` : q.why === 'ml' ? `${fmt(q.m * 10 ** q.k)} ${q.d > 0 ? 'more' : 'less'} than ${fmt(q.a)} is` : q.sw ? `${fmt(q.m * 10 ** q.k)} + ${fmt(q.a)} =` : `${fmt(q.a)} ${q.d > 0 ? '+' : '−'} ${fmt(q.m * 10 ** q.k)} =`, v: fmt(q.a + q.d), on, blue });
+    // which op a step talks about: its number sentence, "10 less than 32", its amount, less or more; −1 when it names none
+    const pick = (z, W, cur) => { const ns = aspNs(z), has = v => ns.includes(v), sg = /\b(less|takes?|minus|subtract|spends|sells|lost|eats)\b|−/i.test(z), pl = /\b(more|adds?|plus|gets|bakes)\b|\+/i.test(z);
+      let i = W.findIndex(q => { const b = q.m * 10 ** q.k, e = z.replace(/,/g, ''); return new RegExp(`(?<!\\d)${q.a} ${q.d > 0 ? '\\+' : '−'} ${b}(?!\\d)`).test(e) || (q.d > 0 && new RegExp(`(?<!\\d)${b} \\+ ${q.a}(?!\\d)`).test(e)) || new RegExp(`(?<!\\d)${b} ${q.d > 0 ? 'more' : 'less'} than ${q.a}(?!\\d)`).test(e); }); if (i >= 0) return i;
+      if (W.length < 2) return -1;
+      const at = W.map((q, j) => has(q.a) && q.a > 9 ? j : -1).filter(j => j >= 0); if (at.length === 1) return at[0];
+      const amt = W.map((q, j) => has(q.m * 10 ** q.k) && (sg === pl || (q.d > 0 ? pl : sg)) ? j : -1).filter(j => j >= 0); if (amt.length === 1) return amt[0]; if (amt.includes(cur)) return cur;
+      if (sg !== pl) { const dir = W.map((q, j) => (q.d > 0 ? pl : sg) ? j : -1).filter(j => j >= 0); if (dir.length === 1) return dir[0]; if (amt.length > 1) return amt.find(j => dir.includes(j)) ?? -1; }
+      return -1; };
+    const AP = /\b(?:adds?|added|take|takes|took|cross|crossed|gets|bakes|sells|spends|lost|plus|minus|becomes?|go up|go down|Put|count on|new rods)\b|\d hundreds and \d hundreds|\d [a-z]* ?[+−] ?\d|: \d+ [a-z]+ and \d+ ones?|\bThink\b/i, CP = /^Copy/, NRES = /Count the new/, NAP = /^(?:Point|We add, so|We subtract, so|Less means|The amount|Count the (?:ones|base)[^+−]*$|Add the ones: 3 is)|^[\d,]+ (?:is|has) [\d,]+ [a-z ]+\.$|\bcarries\b/;
+    const RES = /=\s*\d|\bbecomes?\b|\bNow \d|\bare left\b|\bThat is \d|^(?:Count: )?\d+ [a-z]+(?:, \d+ [a-z]+)*,? (?:and )?\d+ ones?\.|: \d+ [a-z]+ and \d+ ones?|\bThe ones are \d|: [\d,]*\d\.|\. [\d,]*\d(?:\.|, not)|\. \d+ tens? and \d+ ones?|\b[Cc]ount on \d ones|\bones is \d|Count the tens and ones|(?<!\d0 )\bis \d (?:one|ten|hundred|thousand)s?\.|Write 0|make 1 hundred|: \d+ [a-z]+\.$|Add 1: \d/;
+    function draw(all, k, last, tourOn) {
+      const L = all.slice(0, k + 1), now = L[k], A = all.join(' '), kind = kindOf(A); if (kind === 'col') return null;
+      const W = base.map(q => Object.assign({}, q)), q0 = W[0];
+      if (kind === 'line') { W.forEach(q => { if (q.sw && q.k === 0 && q.a < 10 && new RegExp(`\\bfrom ${q.m}(?!\\d)`).test(A)) { const a = q.m; q.m = q.a; q.a = a; q.d = q.m; q.sw = false; } });
+        const ch = W.length === 1 && /(?<!\d)(\d+) ([+−]) (\d) = (\d+)\..*?(?<!\d)(\d+) \2 (\d) = (\d+)/.exec(A); if (ch && q0.k === 0 && +ch[1] === q0.a && ch[4] === ch[5]) { q0.d = +ch[7] - q0.a; q0.m = Math.abs(q0.d); } }
+      if (kind === 'table') { const st = { more: false, less: false, t: '' }; L.forEach((z, i) => { if (i === all.length - 1 && last) { st.more = st.less = true; st.t = ''; return; } const m = /^More/.test(z), l = /^Less/.test(z); if (m) st.more = true; if (l) st.less = true; if (i === k) st.t = m ? 'more' : l ? 'less' : 'places'; }); return aspTable(q0.a, [...new Set(W.map(q => q.k))].sort((x, y) => y - x), st, last); }
+      if (kind === 'ten') { const m = q0.m, b = 10 - m, tens = k > 0, Q = Array.from({ length: 10 }, (_, i) => ({ c: i < m ? RED : BLUE, n: tens ? 10 : null })), w0 = qfEqW('100', String(m * 10), String(b * 10)); return qfWFrames(1, Q, { w0, eq: qfEq(w0, '100', '−', m * 10, b * 10, last, [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34], BLUE), under: [{ s: tens ? `${m * 10} + ${b * 10} = 100` : `${m} + ${b} = 10`, t: last ? null : 0 }] }); }
+      if (kind === 'tens') { const ma = q0.a / 10, mb = q0.m, w0 = qfEqW(q0.a, mb * 10, q0.a + q0.d); return qfWTens(10, ma, mb, false, { w0, eq: qfEq(w0, q0.a, '+', k > 0 ? mb * 10 : null, q0.a + q0.d, last, [76, 200, 304], BLUE), showB: k > 0, n: 'tot', now: false, capA: `${ma} tens`, capB: `${mb} tens`, tourA: k === 0 ? 0 : null, tourB: k === 1 ? 0 : null }); }
+      // follow the steps up to this one
+      const extra = z => { const add = (a, d, why) => { if (a < 10 || a + d < 0 || W.some(q => q.a === a && q.d === d)) return; const p = onePlace(d); if (p) W.push({ a, d, k: p.k, m: p.m, why }); }; let m;
+        if ((m = /\bThink (\d+) (less|more) than (\d+)/.exec(z))) add(+m[3], (m[2] === 'more' ? 1 : -1) * +m[1], 'ml'); if ((m = /\bis \? less than (\d+): \w+ \d − \d = (\d)/.exec(z))) add(+m[1], -m[2], 'gap'); if ((m = /^(\d+) is (\d+) more than \?/.exec(z))) add(+m[1], -m[2], 'eq'); };
+      all.forEach(extra); let cur = 0; const S = [], seen = [0], st = i => (S[i] = S[i] || { ap: false, res: false, ex: 0, done: 0 }); st(0);
+      const legs = new Map(), legOf = q => { if (legs.has(q)) return legs.get(q); const u = 10 ** q.k, sg = Math.sign(q.d), b = q.m * u; let p = 0, m;
+        const sp = /\bSplit (?:the )?([\d,]+) into ([\d,]+) and ([\d,]+)|(?<![\d,])([\d,]+) is ([\d,]+) and ([\d,]+)\b/.exec(A); if (sp && pnum(sp[1] || sp[4]) === b) p = pnum(sp[2] || sp[5]); else if ((m = new RegExp(`(?<![\\d])${q.a} − (\\d+) = (\\d+), then`).exec(A.replace(/,(?=\d{3})/g, '')))) p = +m[1];
+        const r = p > 0 && p < b ? { split: { b, p, q: b - p }, pts: [q.a + sg * p, q.a + q.d] } : { pts: Array.from({ length: q.m }, (_, i) => q.a + sg * u * (i + 1)) }; legs.set(q, r); return r; };
+      L.forEach((z, i) => { const end = i === all.length - 1; if (end && last) return;
+        if (/^Go back to \d/.test(z) && cur + 1 < W.length) { cur++; st(cur); if (!seen.includes(cur)) seen.push(cur); return; }
+        const pt = /^Partition (\d+)/.exec(all[0]), j = pt ? W.findIndex(q => q.a === +pt[1]) : pick(z, W, cur); if (j >= 0) { cur = j; st(cur); if (!seen.includes(cur)) seen.push(cur); } const s = st(cur), q = W[cur]; s.show = false;
+        if (kind === 'line') { const g = legOf(q), M = g.pts.length;
+          if (g.split) { const n1 = fmt(g.split.p).replace(/,/g, ''), zz = z.replace(/,(?=\d{3})/g, ''), mv = new RegExp(`Jump (?:back to \\d+: )?[+−] ?${n1}(?!\\d)|(?<!\\d)${q.a} [+−] ${n1} =|\\b2 tens\\. Jump − ${n1}\\b`).test(zz), mv2 = new RegExp(`Jump [+−] ?${g.split.q}(?!\\d)|(?<!\\d)${Math.abs(g.pts[0])} [+−] ${g.split.q} =`).test(zz); if (mv && !s.done) s.done = 1; else if (mv2) s.done = 2; if (new RegExp(`\\bSplit\\b|\\b${g.split.b} is ${g.split.p} and`).test(zz)) s.split = true; else if (!s.split && /take away \d tens/.test(z)) s.split = 'top'; if (mv && /then/.test(z)) s.split = true; if (mv && /then/.test(z)) s.done = 2; }
+          else if (/\bjump|count on|count back|\bstep|\bgo back 1\b|\bgo up\b|next number|number (?:just )?(?:before|after)|\bmove 1|comes?\b|forward|\bAdd 1\b|\badd (?:one|\d)|take away|^Count on|^1 (?:more|less) than \d+ is \d/i.test(z) && !/^(?:Find|Circle|Say \d|Count: |The number just)[^.]*\d+\.$|^Counting on|takes a long/i.test(z) || /^The number just before/.test(z)) { s.done = /\bagain\b|\b1 more jump\b/.test(z) ? Math.min(M, s.done + 1) : /^(?:Draw 1 jump|Jump (?:forward |back )?1: )/.test(z) ? Math.min(M, s.done + 1) : M; } else { const e = /= (\d+)\.$/.exec(z), at = e ? g.pts.indexOf(+e[1]) : -1; if (at >= 0) s.done = Math.max(s.done, at + 1); } }
+        else { const e = (z.match(/\bExchange\b/g) || []).length || (/\b10 tens make 1 hundred\b/.test(z) ? 1 : 0); if (e) { s.ap = s.ap || q.d > 0; s.res = q.d > 0; s.ex += e; s.show = true; } else if (AP.test(z) && !NAP.test(z)) { s.ap = true; if (q.d < 0) s.ex = 9; } if (!e && s.ap && (RES.test(z) || CP.test(z)) && !NRES.test(z)) s.res = true; if (e && /\d ones \+ 1 one = 10/.test(z)) s.res = true; s.z = i; } });
+      if (last && P.two) cur = base.length - 1;
+      const q = W[cur], s = S[cur] || st(cur), same = W.map((x, i) => i).filter(i => W[i].a === q.a), multi = W.length > 1 || base.length > 1;
+      const said = L.slice(0, last ? L.length : k + 1).join(' '), eqs = multi ? W.map((x, i) => eqOf(x, last || (P.two && i === 0 && aspNs(said).includes(x.a + x.d) && !last), last)) : [];
+      if (eqs.length && P.two && !last && !eqs[0].on) eqs[1].l = eqs[1].l.replace(/^[\d,]+ /, '');   // step 1's answer is not given away in step 2
+      if (kind === 'sq') { const mv = same.map(i => ({ d: W[i].d, on: last || S[i] && L.some(z => W[i].d < 0 ? /\b(?:Go|go) up\b/.test(z) : /\b(?:Go|go) down\b/.test(z)) })); const nums = !last && tourOn ? aspNs(now).filter(v => v > (Math.floor((q.a - 1) / 10) - 2) * 10 && v <= (Math.floor((q.a - 1) / 10) + 3) * 10 && v > 10) : []; return aspSquare(q.a, mv, { last, eqs, tour: nums.length ? nums : tourOn ? [q.a] : null }); }
+      if (kind === 'frame') { const n = q.a, n2 = q.a + q.d, more = last || k > 0 && L.slice(1).some(z => /\bmore\b|\bAdd\b|next number|new ball/.test(z) && !/^16 and/.test(z)) , tot = Math.max(n, n2), ct = L.map(z => /(?:: |Count the \w+: )((?:\d+(?:, then |, ))*\d+)\./.exec(z)).find(Boolean), Q = Array.from({ length: more ? tot : n }, (_, i) => ({ c: i < n ? RED : BLUE })); let t = 0;
+        const nowC = /: (?:\d+(?:, then |, ))+\d+\.$/.exec(now) && !last; if (ct) aspNs(ct[1]).forEach(v => { if (Q[v - 1]) { Q[v - 1].n = v; if (nowC && /five|children/.test(now)) Q[v - 1].t = t++; } }); else if (/\bCount (?:on|the balls: )/.test(A)) Q[n - 1].n = n;
+        if (more && (last || /next number|Count on|: 6\b/.test(said)) && Q[tot - 1]) { Q[tot - 1].n = tot; if (!last && (tourOn || /next number|Count on/.test(now))) Q[tot - 1].t = t++; }
+        const w0 = qfEqW(n, q.m, n2); return qfWFrames(tot > 10 ? 2 : 1, Q, { w0, eq: qfEq(w0, n, '+', more ? q.m : null, n2, last, [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34], BLUE) }); }
+      if (kind === 'line') { const u = Math.min(...same.map(i => 10 ** W[i].k)), G = same.map(i => { const g = legOf(W[i]); return { pts: g.pts, done: last ? g.pts.length : S[i] ? S[i].done : 0, split: g.split }; }), g = legOf(q), big = 10 ** (q.k + 1), mk = q.k > 0 && /hundred|\bpast\b|passes/.test(A) && q.m * 10 ** q.k !== big ? (q.d > 0 ? (Math.floor(q.a / big) + 1) * big : Math.floor((q.a - 1) / big) * big) : null;
+        const ok = mk != null && (mk - q.a) / 10 ** q.k % 1 !== 0 && (q.d > 0 ? mk < q.a + q.d : mk > q.a + q.d) ? mk : null, on = ok != null && (last || aspNs(said).includes(ok)) ? ok : null, list = aspNs(now).filter(v => v !== q.a && g.pts.includes(v) || v === q.a), end = S[cur] && s.done ? g.pts[s.done - 1] : q.a;
+        const tour = !tourOn ? null : list.length > 1 || list.length && list[0] !== q.a ? list : [end];
+        return aspLine(q.a, u, G, { mk: ok != null && aspNs(all.join(' ')).includes(ok), mark: on, split: g.split ? Object.assign({ on: last || s.split }, g.split) : null, ans: last ? same.map(i => W[i].a + W[i].d) : null, tour, eqs }); }
+      const named = [['hundred thousand', 5], ['ten thousand', 4], ['thousand', 3], ['hundred', 2], ['ten', 1], ['one', 0]], tr = tourOn ? n => { const every = Array.from({ length: n }, (_, i) => n - 1 - i); if (/back together|each place/.test(now)) return every; if (/\bother\b/.test(now)) return every.filter(i => i !== q.k);
+        let z = now.toLowerCase(); const hit = []; named.forEach(([w, i]) => { const re = new RegExp(`\\b${w}s?\\b`), m = re.exec(z); if (m && i < n) { hit.push([m.index, i]); z = z.replace(new RegExp(`\\b${w}s?\\b`, 'g'), r => '#'.repeat(r.length)); } }); return hit.length ? hit.sort((x, y) => x[0] - y[0]).map(h => h[1]) : [q.k]; } : null;
+      return aspState(q, s, P.blocks, { last, eqs, tour: tr, strike: /in front of a number/.test(now) ? q.k : null });
+    }
+    return (said, now, o) => { const all = (o.all || []).map(flat), k = o.k || 0; let h = draw(all, k, !!o.last, false); if (h == null) return ''; if (!o.last && k > 0 && h === draw(all, k - 1, false, false)) h = draw(all, k, false, true); return h; };
+  }
   const ASP_CORE = /^(1-more|1-less|1-more-and-1-less|1-more-1-less|add-or-subtract-1-or-2|10-more-10-less|add-and-subtract-1s|add-and-subtract-10s|add-and-subtract-100s|find-1-10-or-100-more-or-less|add-10s-across-a-100|subtract-10s-across-a-100|add-and-subtract-1s-10s-100s-and-1000s|find-1-10-100-1000-more-or-less|10-100-1000-10000-100000-more-or-less)$/;
   T.push({ id: 'add-sub-one-place', match(t, ctx) {
     ctx = ctx || {}; const card = ctx.card || {};
@@ -846,7 +1444,6 @@
     const o0 = use[0], same = use.length > 1 && use[1].a === o0.a;
     const opName = o => o.sw ? `${fmt(o.m * 10 ** o.k)} + ${fmt(o.a)}` : `${fmt(o.a)} ${o.d > 0 ? '+' : '−'} ${fmt(o.m * 10 ** o.k)}`;   // the problem's own order
     const rest = many > 2 && !allSame ? useAll.slice(2) : [];
-    const andL = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];   // the other facts in a list of different numbers
     // a two-step story ("1. 295 + 400 = 2. − 100 ="): step 2 starts where step 1 ends (never said); declined when step 2 is a missing number or needs an exchange
     let two = null;
     const m2 = /(?:^|\s)1\.\s/.test(t) ? new RegExp(`\\s2\\.\\s*([+−])\\s*${N}\\s*=`).exec(t) : null;
@@ -876,14 +1473,14 @@
       if (small) {
         const rd = say === 'counters', one = rd ? 'counter' : 'cube', row = o.a > 10 ? `: a row of 10 and ${o.a - 10} more` : '';
         if (first) make.push({ text: !o.a ? `Start with no ${say}.` : rd ? `Put out ${o.a} counter${o.a === 1 ? '' : 's'}${row}.` : o.a > 10 ? `Make ${o.a} cubes${row}.` : `Make a train of ${o.a} cube${o.a === 1 ? '' : 's'}.`, pic: () => cubesPic(o.a, { round: rd }) });
-        else make.push({ text: rd ? `Put out ${o.a} counters again.` : `Make ${o.a} cubes again.` });
+        else make.push({ text: rd ? `Put out ${o.a} counters again.` : `Make ${o.a} cubes again.`, pic: () => cubesPic(o.a, { round: rd }) });
         if (o.d > 0) make.push({ text: `Add ${o.m} more ${one}${o.m > 1 ? 's' : ''}. Count them all.`, pic: () => cubesPic(o.a, { add: o.m, round: rd }) });
         else make.push({ text: `Take ${o.m} ${one}${o.m > 1 ? 's' : ''} away. Count the ${say} left.`, pic: () => cubesPic(o.a, { gone: o.m, round: rd }) });
         return;
       }
       const tool = blocks ? 'base ten' : 'place value counters', pw = parts(o.a);
       if (first) make.push({ text: `Make ${fmt(o.a)} with ${tool}${pw.length > 1 ? `: ${pw.join(', ').replace(/, ([^,]*)$/, ' and $1')}` : ''}.`, pic: () => pvPic(d, { blocks }) });
-      else make.push({ text: `Make ${fmt(o.a)} again.` });
+      else make.push({ text: `Make ${fmt(o.a)} again.`, pic: () => pvPic(d, { blocks }) });
       const where = `${o.d > 0 ? 'to' : 'from'} the ${PLC[o.k]}`;
       if (o.d > 0) {   // one step per action: add, then each exchange with its own picture
         const c2 = d.slice(); c2[o.k] += o.m;
@@ -903,14 +1500,17 @@
         make.push({ text: `Take ${o.m} ${unitW(o.k, o.m)} away ${where}.`, pic: () => pvPic(br.d, { blocks, gone: { k: o.k, m: o.m } }) });
       }
     };
+    // one more fact done "the same way": one step for each fact, its own picture
+    const aspSame = o => ({ text: `Do ${opName(o)} the same way.`, pic: () => { const c = dgt(o.a, nOf(o)); if (small) return cubesPic(o.a, o.d > 0 ? { add: o.m, round: say === 'counters' } : { gone: o.m, round: say === 'counters' }); if (o.d > 0) { c[o.k] += o.m; return pvPic(c, { blocks, add: { k: o.k, m: o.m } }); } const b = borrow(o.a, o.k, o.m, nOf(o)); return b ? pvPic(b.d, { blocks, gone: { k: o.k, m: o.m } }) : pvPic(c, { blocks }); } });
     makeOp(o0, true);
     if (two) { const n2 = Math.max(ndig(two.a), ndig(two.a + two.d), nOf(o0));
       make.push({ text: two.d > 0 ? `Step 2: add ${two.m} ${unitW(two.k, two.m)} to the ${PLC[two.k]}.` : `Step 2: take ${two.m} ${unitW(two.k, two.m)} away from the ${PLC[two.k]}.`,
         pic: () => two.d > 0 ? pvPic(dgt(two.a + two.d, n2), { blocks, add: { k: two.k, m: two.m } }) : pvPic(dgt(two.a, n2), { blocks, gone: { k: two.k, m: two.m } }) }); }
     if (same) makeOp(use[1], false);
-    else if (use.length > 1) make.push({ text: `Do ${andL([use[1], ...rest].map(opName))} the same way.` });
-    if (many > 2 && allSame) { const left = many - use.length, nw = ['', 'one', 'two', 'three', 'four', 'five', 'six'][left] || left;
-      make.push({ text: ops.every(q => q.why === 'ml') && new Set(ops.map(q => q.k)).size >= 3 ? 'Do the same in each of the other columns, one at a time.' : `Do the other ${nw} the same way.` }); }
+    else if (use.length > 1) [use[1], ...rest].forEach(o => make.push(aspSame(o)));
+    if (many > 2 && allSame) {
+      if (ops.every(q => q.why === 'ml') && new Set(ops.map(q => q.k)).size >= 3) make.push({ text: 'Do the same in each of the other columns, one at a time.', pic: () => aspTable(o0.a, [...new Set(useAll.map(q => q.k))].sort((x, y) => y - x), { more: true, less: true, t: 'more' }, false) });
+      else useAll.filter(q => !use.includes(q)).forEach(o => make.push(aspSame(o))); }
     // See it: the jumps, then the column that changes
     const legOf = o => { const n = nOf(o), dd = dgt(o.a, n), col = o.d > 0 ? dd[o.k] + o.m : dd[o.k] - o.m, u = 10 ** o.k, sg = Math.sign(o.d);
       if (o.k > 0 && o.m > 1 && (col > 9 || col < 0) && (core && /across|jump|split|number line/i.test(lid + ' ' + t) || o.m > 5)) {   // jump to the next hundred (or thousand) first
@@ -930,7 +1530,7 @@
       see.push({ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0)}`, pic: linePic(o0, [g0], [o0.d]) });
       see.push({ text: `Go back to ${fmt(o0.a)}. ${jw(use[1], g1)}`, pic: linePic(o0, [g0, g1], [o0.d, use[1].d]) }); }
     else use.forEach(o => { const g = legOf(o); see.push({ text: `${use.length > 1 ? `${opName(o)}: ` : lineWord(o) + ' '}${o.sw ? `${use.length > 1 ? 'start' : 'Start'} at ${fmt(o.a)}, the bigger number` : 'Start at ' + fmt(o.a)}. ${jw(o, g)}`, pic: linePic(o, [g]) }); });
-    if (rest.length) see.push({ text: `Do ${andL(rest.map(opName))} the same way.` });
+    rest.forEach(o => see.push({ text: `Do ${opName(o)} the same way.`, pic: linePic(o, [legOf(o)]) }));
     if (two) { const g0 = legOf(o0), g2 = legOf(two);
       see.push({ text: `Step 2: from where you stopped, ${jw(two, g2).replace(/^Draw/, 'draw').replace(/^Jump/, 'jump')}`, pic: () => jumpLinePic(o0.a, [g0.concat(g2)]) }); }
     if (!small && !K && vmax >= 10) {
@@ -948,9 +1548,10 @@
       if (two) tx += ` Step 2: ${two.d > 0 ? 'add' : 'take away'} ${unit(two)} in the ${PLC[two.k]} column.`;
       see.push({ text: tx, pic: () => digitsPic(o0.a, n, o0.k, ch, { too: ex && !changeQ ? too : [] }) });
     }
+    const wr = aspWrite({ ops: useAll, two, K, blocks, t }); see.forEach(x => { x.write = wr; x.always = 'all'; });
     if (ctx.mode === 'quick') { const last = see[see.length - 1];
       if (same && see.length === 2) { const g0 = legOf(o0), g1 = legOf(use[1]), j1 = jw(use[1], g1);
-        return { type: 'add-sub-one-place', make: [], see: [{ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0).replace(/\.$/, '')}. Go back and ${j1[0].toLowerCase() + j1.slice(1)}`, pic: last.pic }] }; }
+        return { type: 'add-sub-one-place', make: [], see: [{ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0).replace(/\.$/, '')}. Go back and ${j1[0].toLowerCase() + j1.slice(1)}`, pic: last.pic, write: wr, always: 'all' }] }; }
       return { type: 'add-sub-one-place', make: [], see: [last] }; }
     return { type: 'add-sub-one-place', make, see };
   } });
@@ -1146,6 +1747,119 @@
     m = /\b(?:Show|Put) (\d+)(?: red)?(?: counters)? (?:in|on) (?:a|one|the first) ten frame\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
     return null;
   }
+  /* ---- one fact, Write it: the picture grows with the written words (counters on ten frames, a number line, counters of 10, 100 ...) ---- */
+  const QF_DK = '#6E4300', QF_YEL = '#F2B705';
+  const qfTour = (i, s) => i == null ? s : `<g data-tour="${i}">${s}</g>`, qfAt = (i, s) => i == null ? s : `<g data-at="${i}">${s}</g>`;
+  // the fact down the left: the start number, + or − the other one (when it has been said), = and an empty box that takes the answer on the last step
+  function qfEq(w0, a, sg, b, res, last, ys, K2) {
+    const bw = v => Math.max(44, String(v).length * 20 + 20), R = 14 + w0; let s = box(R - bw(a) / 2, ys[0], a, RED, 28);
+    if (b != null) s += sg === '+' ? box(R - bw('+' + b) / 2, ys[1], '+' + b, K2, 28) : txt(R - 8, ys[1], '−' + b, { size: 28, fill: QF_DK, anchor: 'end' });
+    const w = bw(res); s += txt(R - w - 14, ys[2], '=', { size: 28 }) + `<rect x="${R - w}" y="${ys[2] - 24}" width="${w}" height="48" rx="6" fill="${last ? '#E8F0FB' : '#fff'}" stroke="${last ? BLUE : INK}" stroke-width="3"/>`;
+    return s + (last ? txt(R - w / 2, ys[2] + 1, res, { size: 28, w: 800, fill: BLUE }) : '');
+  }
+  const qfEqW = (a, b, res) => Math.max(...[a, '+' + b].map(v => Math.max(44, String(v).length * 20 + 20)), Math.max(44, String(res).length * 20 + 20) + 26);
+  // ten frames: cells[i] = {c: color} or {gone}, n the number counted on it, t its place in the count; o.under [{s, t}]: a label under each frame, o.whole: a box round frame 1
+  function qfWFrames(fr, cells, o) {
+    const x0 = o.w0 + 44, y0 = 20; let s = o.eq;
+    for (let f = 0; f < fr; f++) { const x = x0 + f * (5 * C + 30), u = o.under && o.under[f];
+      s += frame(x, y0, i => { const q = cells[f * 10 + i]; return q && q.gone ? { gone: true } : null; });
+      let g = ''; for (let i = 0; i < 10; i++) { const q = cells[f * 10 + i]; if (!q || q.gone) continue; const [cx, cy] = cellC(x, y0, i);
+        g += qfTour(q.t, `<circle cx="${cx}" cy="${cy}" r="${C * .36}" fill="${q.c}" stroke="${INK}" stroke-width="1.6"/>`) + (q.n != null ? qfAt(q.t, txt(cx, cy + 1, q.n, { size: 20, w: 800, fill: q.c === QF_YEL ? INK : '#fff' })) : ''); }
+      s += g; if (u) s += (u.t == null ? '' : fdpG(u.t, x, y0, 5 * C, 2 * C)) + qfAt(u.t, txt(x + 2.5 * C, y0 + 2 * C + 32, u.s, { size: 25, fill: QF_DK })); }
+    return qfBig(svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 92, s));
+  }
+  // a number line: pts the stops (the start first), done: how many jumps are drawn; o.split {b, p, q, on}: the number that is split, o.gap: "8 needs 2 to make 10"; the answer gets its box on the last step
+  function qfWLine(pts, done, o) {
+    const mn = Math.min(...pts), mx = Math.max(...pts), h5 = Math.max(10, Math.ceil(mx / 5) * 5), wide = mx > 10 && mn < h5 - 10, lo = mx <= 10 ? 0 : wide ? Math.max(0, mn - 1) : h5 - 10, hi = wide ? Math.max(mx + 1, lo + 10) : h5, W = 640, x0 = 34, st = (W - 2 * x0) / (hi - lo), X = v => x0 + (v - lo) * st, kw = Math.min(42, st - 3);
+    const long = Math.max(...pts.slice(1).map((v, i) => Math.abs(v - pts[i]))), hOf = d => 26 + Math.min(44, d * st * .22), top = hOf(long) + 40, Y = (o.split ? 122 : 14) + Math.max(70, top); let s = defs;
+    s += `<line x1="${x0 - 22}" x2="${W - x0 + 22}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    const end = pts[pts.length - 1], at = pts[done], mid = pts.length === 3 && !o.ones && done > 0 ? pts[1] : null;
+    for (let v = lo; v <= hi; v++) { const x = X(v), k = o.last && v === end ? 'ans' : v === pts[0] ? 'start' : v === mid ? 'mid' : v === at ? 'at' : '';
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.2"/>`;
+      if (k && k !== 'at') s += `<rect x="${x - kw / 2}" y="${Y + 17}" width="${kw}" height="38" rx="6" fill="${k === 'ans' ? '#E8F0FB' : k === 'start' ? '#FDECEC' : '#FFF3C4'}" stroke="${k === 'ans' ? BLUE : k === 'start' ? RED : GOLD}" stroke-width="3"/>`;
+      s += txt(x, Y + 37, v, { size: 22, w: k ? 800 : 600, fill: k === 'ans' ? BLUE : k === 'start' ? RED : k ? QF_DK : INK }); }
+    if (o.gap) { const [p, q] = o.gap; s += `<rect x="${X(p)}" y="${Y - 26}" width="${X(q) - X(p)}" height="12" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt((X(p) + X(q)) / 2, Y - 44, q - p, { size: 22, fill: QF_DK }); }
+    for (let i = 0; i < done; i++) { const xa = X(pts[i]), xb = X(pts[i + 1]), m = (xa + xb) / 2, d = pts[i + 1] - pts[i], h = hOf(Math.abs(d)), l = (d > 0 ? '+' : '−') + Math.abs(d), lw = l.length * 12 + 12;
+      s += `<path d="M${xa} ${Y - 6}Q${m} ${Y - 6 - 2 * h} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/><rect x="${m - lw / 2}" y="${Y - h - 38}" width="${lw}" height="28" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, Y - h - 23, l, { size: 19, fill: QF_DK }); }
+    if (o.zero) s += qfTour(o.last ? null : 0, `<rect x="${X(end) - 24}" y="${Y - 46}" width="48" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(X(end), Y - 30, '+0', { size: 20, fill: QF_DK }));
+    if (o.split) { const z = o.split, cx = W / 2, col = z.sub ? GOLD : BLUE, bx = (x, y, v) => `<rect x="${x - 26}" y="${y - 21}" width="52" height="42" rx="6" fill="${z.sub ? '#FFF6DA' : '#E8F0FB'}" stroke="${col}" stroke-width="3"/>` + txt(x, y + 1, v, { size: 25, w: 800, fill: z.sub ? QF_DK : BLUE });
+      if (z.two) s += box(cx - 96, 26, z.two, RED, 25) + txt(cx - 48, 27, '+', { size: 25 });
+      if (z.on || z.two) s += bx(cx, 26, z.b);
+      if (z.on) s += `<path d="M${cx - 12} 47L${cx - 40} 72" fill="none" stroke="${INK}" stroke-width="2.6"/><path d="M${cx + 12} 47L${cx + 40} 72" fill="none" stroke="${INK}" stroke-width="2.6"/>` + bx(cx - 46, 93, z.p) + bx(cx + 46, 93, z.q); }
+    return svg(W, Y + 66, s);
+  }
+  // counters of 10, 100, 1,000 ...: a + b in two rows, a − b in one row with the last ones crossed out; o.n: 'one' counts 1, 2, 3 under them, 'tot' counts 10, 20, 30
+  function qfWTens(P, ma, mb, sub, o) {
+    const lab = fmt(P), g = lab.length > 4 ? 78 : lab.length > 3 ? 70 : 64, r = lab.length > 4 ? 34 : lab.length > 3 ? 31 : 27, fs = lab.length <= 2 ? 22 : lab.length === 3 ? 19 : lab.length < 6 ? 15 : 14, x0 = o.w0 + 44, RH = g + 60;
+    const rows = sub ? (ma > 10 ? [[0, 10], [10, ma]] : [[0, ma]]) : [[0, ma], [ma, ma + mb]], left = sub ? ma - mb : ma + mb; let s = o.eq, wide = 0;
+    rows.forEach(([p, q], j) => { if (!sub && j && !o.showB) return; const y = 16 + j * RH, cy = y + 28 + g / 2, n = q - p; wide = Math.max(wide, n);
+      const cap = sub ? (j ? '' : o.capA) : j ? o.capB : o.capA, tr = sub ? (j ? null : o.tourA) : j ? o.tourB : o.tourA;
+      if (cap) s += qfAt(tr, txt(x0 + n * g / 2, y + 12, cap, { size: 22, fill: QF_DK })); if (cap && tr != null) s += fdpG(tr, x0 + 3, cy - g / 2, n * g - 6, g) + (sub && rows[1] ? fdpG(tr, x0 + 3, cy - g / 2 + RH, (rows[1][1] - 10) * g - 6, g) : '');
+      for (let i = p; i < q; i++) { const cx = x0 + (i - p + .5) * g, gone = sub && o.gone && i >= left, t = o.n && o.now && !gone ? i : null, xd = Math.round(r * .59);
+        s += qfTour(t, `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${gone ? '#fff' : !sub && j ? BLUE : RED}" stroke="${gone ? MUTE : INK}" stroke-width="1.6" ${gone ? 'stroke-dasharray="4 3"' : ''}/>` + (gone ? '' : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' })));
+        if (gone) s += `<path d="M${cx - xd} ${cy - xd}L${cx + xd} ${cy + xd}M${cx + xd} ${cy - xd}L${cx - xd} ${cy + xd}" fill="none" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>`;
+        else if (o.n && i < left) { const v = o.n === 'tot' ? fmt((i + 1) * P) : i + 1; s += qfAt(t, txt(cx, cy + g / 2 + 14, v, { size: String(v).length > 5 ? 17 : String(v).length > 4 ? 19 : 22, fill: QF_DK })); } } });
+    if (sub && o.capB) { const j = rows.length - 1, [p, q] = rows[j], y = 16 + j * RH + 28 + g + 2, xa = x0 + (q - mb - p) * g + 6, xb = x0 + (q - p) * g - 6;
+      if (o.tourB != null) s += fdpG(o.tourB, xa - 3, y - g - 2, xb - xa + 6, g);
+      s += qfAt(o.tourB, `<path d="M${xa} ${y}V${y + 7}H${xb}V${y}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt((xa + xb) / 2, y + 22, o.capB, { size: 22, fill: QF_DK })); }
+    if (sub && o.capL) s += (o.tourL == null ? '' : fdpG(o.tourL, x0 + 3, 16 + 28, left * g - 6, g)) + qfAt(o.tourL, txt(x0 + left * g / 2, 16 + 28 + g + 24, o.capL, { size: 22, fill: QF_DK }));
+    return qfBig(svg(x0 + Math.max(sub ? Math.min(ma, 10) : Math.max(ma, mb), 3) * g + 16, sub ? Math.max(rows.length * RH + 16, 212) : 2 * RH + 90, s));
+  }
+  // the written steps of a (+ or −) b: which picture they talk about, and how much of it has been said
+  function qfWrite(a, b, op, P) {
+    const res = op === '+' ? a + b : a - b, sub = op === '−', flat = z => String(z || '').replace(/\u00a0/g, ' ');
+    return (said0, now0, o) => {
+      const all = (o.all || []).map(flat), k = o.k || 0, L = all.slice(0, k + 1), said = L.join(' '), now = flat(now0), A = all.join(' '), last = !!o.last, has = (re, z) => new RegExp(re).test(z == null ? said : z);
+      if (P) {
+        const ma = a / P, mb = b / P, mr = res / P, u = { 10: 'ten', 100: 'hundred', 1000: 'thousand', 10000: 'ten thousand' }[P], un = v => `${v} ${u}${v === 1 ? '' : 's'}`, w0 = qfEqW(fmt(a), fmt(b), fmt(res)), O = sub ? '−' : '\\+';
+        const cnt = `\\b${ma} (?:${u}s? )?${O} ${mb}\\b`, tot = `\\b${mr} ${u}s? is `, showB = k > 0 || /\bEach\b|[+−]/.test(said) || said.includes(fmt(b)), capN = new RegExp(`\\d ${u}`), before = L.slice(0, -1).join(' ');
+        const caps = capN.test(said), first = capN.test(now) && !capN.test(before) && !has(cnt, now), adds = /\badds 1\b/.test(now), counted = has(cnt), again = has(cnt, now) && has(cnt, before);   // again: "3 + 4 = 7", then "3 tens + 4 tens = 7 tens": the rows, not each counter
+        const n = has(tot) ? 'tot' : counted && !(again && sub) ? 'one' : last && !counted ? 'one' : '', nowN = !last && !again && (has(tot, now) || has(cnt, now)), eq = qfEq(w0, fmt(a), op, showB ? fmt(b) : null, fmt(res), last, sub ? [16 + 28 + 32, 134, 188] : [16 + 28 + 32, 16 + 28 + 32 + (P > 1000 ? 138 : P > 100 ? 130 : 124), 16 + 2 * (P > 1000 ? 138 : P > 100 ? 130 : 124) + 40], BLUE);
+        const wasL = sub && !again && L.filter(z => has(cnt, z)).length > 1;
+        return qfWTens(P, ma, mb, sub, { w0, eq, showB, gone: counted || last, n: again || wasL ? (again && !sub ? 'one' : '') : n, now: nowN, capA: caps ? un(ma) : '', capB: caps && showB ? un(mb) : '', capL: again && sub || wasL ? un(mr) : '', tourL: again ? 0 : null,
+          tourA: first || (again && !sub) ? 0 : null, tourB: adds ? 0 : first || (again && !sub) ? 1 : null });
+      }
+      const K2 = /\byellow\b/i.test(A) ? QF_YEL : BLUE, m0 = /\bStart at (\d+)|\bCount the [a-z ]+: (\d+)|\bPut (\d+)|\b(\d+) needs \d|\b(\d+) and \d+ make 10\b/.exec(A), sv = m0 ? +m0.slice(1).find(v => v != null) : NaN;
+      const s = sub ? a : sv === a || sv === b ? sv : Math.max(a, b), t = sub ? b : a + b - s;
+      const bond = sub && a === 10 && /\bThe whole is\b|\bbond\b/.test(A), ones = /\bCount back\b|\bnumber line\b/.test(A), cross = !sub ? s < 10 && res > 10 : (a > 10 && b > a - 10 && a !== 20) || b > 10;
+      if (!bond && (ones || cross || /\bjump/i.test(A))) {   // the number line
+        if (!t) return qfWLine([s, s], 0, { last, zero: k > 0 });
+        const sg = sub ? -1 : 1; if (!cross) return qfWLine(Array.from({ length: t + 1 }, (_, i) => s + sg * i), k > 0 ? t : 0, { last, ones: true });
+        const p = sub ? (b > 10 ? 10 : a - 10) : 10 - s, q = t - p, mid = s + sg * p; if (!p || !q) return qfWLine([s, s + sg * t], k > 0 ? 1 : 0, { last });
+        const l2 = last || has(sub ? `\\b${mid} − ${q}\\b|\\b${q} more\\b` : `\\b10 (?:and|\\+) ${q}\\b`), l1 = l2 || has(sub ? `\\bback ${p} to\\b|\\bTake ${p}\\b|\\b${a} − ${p} =` : `\\b${s} and ${p} make 10\\b|\\b${s} \\+ ${p} = 10\\b`);
+        const spl = `\\b${t} is ${p} and ${q}\\b|\\bSplit\\b`, dbl = /\bis double\b/.test(A);
+        return qfWLine([s, mid, s + sg * t], l2 ? 2 : l1 ? 1 : 0, { last, gap: !l1 && has(`\\b${s} needs ${p}\\b`) ? [s, 10] : null, split: has(spl, A) ? { b: t, p, q, sub, on: has(spl), two: dbl ? s : null } : null });
+      }
+      // ten frames
+      const n = sub ? a : s + t, fr = n > 10 ? 2 : 1, w0 = qfEqW(a, b, res), Q = Array.from({ length: n }, (_, i) => ({ c: i < s ? RED : K2 })), more = k > 0, un = [null, null];
+      const listed = z => (/:\s*(\d+(?:, \d+)*)\./.exec(z) || [])[1], put = (from, to, v, on) => { for (let i = from; i < to; i++) { Q[i].n = v + i - from; if (on) Q[i].t = i - from; } };
+      if (bond) {   // 10 − 7 as a missing part: the 7, then the rest of the ten
+        Q.forEach((q, i) => { q.c = i < b ? RED : BLUE; }); if (more) { if (/count on/i.test(A)) { Q[b - 1].n = b; put(b, 10, b + 1, !last); } } else { Q.length = b; if (/count on/i.test(A)) Q[b - 1].n = b; }
+        if (more) un[0] = { s: `${b} and ${10 - b} make 10` };
+      } else if (sub) {
+        if (more) for (let i = a - b; i < a; i++) Q[i] = { gone: true };
+        const c = L.slice().reverse().find(z => /\bcount\b/i.test(z) && listed(z));
+        if (c && /\bleft\b/i.test(c)) put(0, res, 1, c === now); else if (!more && c) put(0, a, 1, false);
+      } else {
+        if (!more) Q.length = s;
+        if (/\bCount the\b/.test(all[0] || '')) put(0, s, 1, false); else if (/\bcount on\b/i.test(A)) Q[s - 1].n = s;
+        const c = L.find(z => /\b(count on|keep counting)\b/i.test(z)); if (c && more) put(s, n, s + 1, c === now);
+      }
+      L.forEach(z => { const on = z === now && !last ? 1 : 0; let m;   // what each frame is, under it
+        if (/\bframe is full\b/i.test(z)) un[0] = { s: 'full', t: on ? 0 : null };
+        if (fr < 2) return;
+        if ((m = /\b\d+ is 10 and (\d+)/.exec(z))) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; }
+        else if ((m = /\b(\d+ [+−] \d+ = \d+)/.exec(z)) && !/^\s*So\b/.test(z)) un[1] = { s: m[1], t: on ? 0 : null };
+        else if ((m = /\b10 and (\d+) make\b/.exec(z))) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; }
+        else if (/\bOnly the 10\b/.test(z)) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: '0' }; }
+        else if (/\bTake away the \d+ ones\b/.test(z)) un[1] = { s: String(a - 10 - b), t: on ? 0 : null };
+        else if (/\bone full ten\b/.test(z)) un[0] = { s: '1 ten', t: on ? 0 : null };
+        else if ((m = /\b1 ten and (\d+ ones?)\b/.exec(z))) { un[0] = { s: '1 ten', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; } });
+      if (last && !sub && res === 10 && !un[0]) un[0] = { s: 'a full ten' };
+      const ys = [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34];
+      return qfWFrames(fr, Q, { w0, eq: qfEq(w0, s, op, more || bond ? t : null, res, last, ys, K2 === QF_YEL ? GOLD : BLUE), under: un });
+    };
+  }
   T.push({ id: 'quick-fact', match(t, ctx) {
     ctx = ctx || {}; if (ctx.mode !== 'quick') return null;
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
@@ -1157,12 +1871,13 @@
     if ((pre.match(/\d[\d,]*/g) || []).some(x => pnum(x) !== a && pnum(x) !== b)) return null;   // other numbers in the words: not one fact
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K';
     const res = op === '+' ? a + b : a - b; if (res < 0) return null;
-    const see = (text, pic) => ({ type: 'quick-fact', make: [], see: [{ text, pic }] });
+    let unit = 0; const see = (text, pic) => ({ type: 'quick-fact', make: [], see: [{ text, pic, write: qfWrite(a, b, op, unit), always: 'all' }] });
     // tens facts: both numbers are whole tens (or hundreds, thousands) and the fact in those units is within 20
     if (Math.max(a, b, res) > 20) {
       let P = 10; while (a % (P * 10) === 0 && b % (P * 10) === 0 && P < 10000 && (a || b)) P *= 10;
       if (a % P || b % P || !a || !b) return null;
       const ma = a / P, mb = b / P; if (Math.max(ma, mb, res / P) > 20) return null;
+      unit = P;
       const u = { 10: ['ten', 'tens'], 100: ['hundred', 'hundreds'], 1000: ['thousand', 'thousands'], 10000: ['ten thousand', 'ten thousands'] }[P], un = v => `${v} ${v === 1 ? u[0] : u[1]}`;
       const tx = /\bcount on\b/i.test(pre) && op === '+' ? `${fmt(a)} is ${un(ma)}. Count on ${un(mb)}.` : /\bcount back\b/i.test(pre) && op === '−' ? `${fmt(a)} is ${un(ma)}. Count back ${un(mb)}.`
         : `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;   // "Count on 1,000: 3,000 + 1,000 =": the card counts on
@@ -1171,8 +1886,8 @@
     // facts within 20
     if (op === '+') {
       if (!a || !b) { const v = a || b; return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${v}. Nothing joins.`, () => qfFrames(v, () => ({ c: RED }), [[v, RED], ['+0', BLUE]])); }
-      const both = () => qfFrames(a + b, i => ({ c: i < a ? RED : BLUE }), [[a, RED], ['+' + b, BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
-      if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} blue ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
+      const yl = /\byellow\b/i.test(t), both = () => qfFrames(a + b, i => ({ c: i < a ? RED : yl ? QF_YEL : BLUE }), [[a, RED], ['+' + b, yl ? GOLD : BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
+      if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} ${yl ? 'yellow' : 'blue'} ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
       // the start: the bigger number (Tim, 6 Dec), unless the card's own lines start somewhere else ("Start at 3",
       // "Make 10: 7 + 3", "Move 5 to fill the first frame", "8 needs 2 to make 10", "Show 3 in a ten frame")
       const cs = qfStart(ctx.card, a, b), big = cs != null ? cs : Math.max(a, b), sm = a + b - big, first = big === Math.max(a, b) && a < b ? `, the bigger number` : '';
@@ -1481,31 +2196,6 @@
     return { a, b, s: `${m[i + 3] ? m[i + 3] + ' ' : ''}${w}`.replace(/^(a|an) /i, 'a ') };
   }
   const fsNm = f => f.pct ? `${f.pct}%` : f.a === 1 ? `1 ${FS_NAME[f.b][0]}` : `${f.a} ${FS_NAME[f.b][1]}`;
-  // b plates (2 rows past 5) or cups (o.cup); o.n counters on each plate, o.pile counters still to share (rows of 6, 10 past 36), o.ring the first k plates ringed, o.lab text on each plate
-  function fsPlates(b, o) {
-    o = o || {}; const per = Math.min(b, 5), rows = Math.ceil(b / 5), pw = 112, ph = o.cup ? 96 : 70, gx = 126, pr = o.pile > 36 ? 10 : 6, pileW = o.pile ? Math.min(o.pile, pr) * 26 + 30 : 0;
-    const W = Math.max(260, pileW + 20 + per * gx + 24), y0 = 20; let s = '';
-    if (o.pile) { for (let i = 0; i < o.pile; i++) s += `<circle cx="${24 + (i % pr) * 26}" cy="${y0 + 14 + Math.floor(i / pr) * 26}" r="11" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`; }
-    const H = Math.max(y0 + rows * (ph + 26) + 10, o.pile ? y0 + 34 + Math.ceil(o.pile / pr) * 26 : 0);
-    for (let k = 0; k < b; k++) { const cx = pileW + 20 + (k % 5) * gx + pw / 2, cy = y0 + Math.floor(k / 5) * (ph + 26) + ph / 2, rg = o.ring && k < o.ring;
-      if (o.cup) s += `<path d="M${cx - 50} ${cy - ph / 2}H${cx + 50}L${cx + 40} ${cy + ph / 2}H${cx - 40}Z" fill="#FFF8E1" stroke="${rg ? GOLD : '#B08900'}" stroke-width="${rg ? 5 : 2.6}"/>`;
-      else s += `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="#F3F5F8" stroke="${rg ? GOLD : '#9AA4B2'}" stroke-width="${rg ? 5 : 2.5}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 - 12}" ry="${ph / 2 - 10}" fill="none" stroke="#C9D1DB" stroke-width="1.5"/>`;
-      const n = o.n || 0; for (let i = 0; i < n; i++) s += `<circle cx="${cx - (Math.min(n, 4) - 1) * 12 + (i % 4) * 24}" cy="${cy - (Math.ceil(n / 4) - 1) * 11 + Math.floor(i / 4) * 22}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`;
-      const lb = typeof o.lab === 'function' ? o.lab(k) : o.lab; if (lb) s += txt(cx, cy + 1, lb, { size: 24, fill: lb === '?' ? '#5F6B7A' : INK }); }
-    return qfBig(svg(W, H, s));
-  }
-  // K-G1 See it: N dots shared into b drawn circles (equal groups); o.deal: the first round dealt (1 dot in each circle, a line from each); o.ring the first k circles
-  function fsDots(N, b, o) {
-    o = o || {}; const pr = Math.min(N, 10), W = Math.max(40 + pr * 34, 40 + b * 130), cw = 116, gx = (W - 40) / b; let s = '';
-    for (let i = 0; i < N; i++) { const x = 37 + (i % pr) * 34, y = 30 + Math.floor(i / pr) * 34, dealt = o.deal && i < b;
-      s += `<circle cx="${x}" cy="${y}" r="12" fill="${dealt ? '#fff' : RED}" stroke="${dealt ? MUTE : INK}" stroke-width="1.6" ${dealt ? 'stroke-dasharray="3 3"' : ''}/>`; }
-    const cy = 60 + Math.ceil(N / pr) * 34 + 60;
-    for (let k = 0; k < b; k++) { const cx = 20 + gx * (k + .5), rg = o.ring && k < o.ring;
-      s += `<ellipse cx="${cx}" cy="${cy}" rx="${cw / 2}" ry="50" fill="#fff" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 5 : 2.6}"/>`;
-      if (o.deal) { const fx = 37 + (k % pr) * 34, fy = 30 + Math.floor(k / pr) * 34; s += `<path d="M${fx} ${fy + 12}L${cx} ${cy - 12}" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="${cx}" cy="${cy}" r="12" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }
-      if (o.lab) s += txt(cx, cy + 1, o.lab, { size: 26, fill: '#5F6B7A' }); }
-    return qfBig(svg(W, cy + 66, s));
-  }
   // a bar in b equal parts: o.shade the first k parts, o.top the label over the whole, o.over the label over the shaded parts, o.under(k) under each part, o.in(k) in each part
   function fsBar(b, o) {
     o = o || {}; const W = 640, x0 = 20, x1 = W - 20, pw = (x1 - x0) / b, top = o.over ? 96 : 60; let s = '';
@@ -1518,6 +2208,152 @@
       const it = o.in ? o.in(k) : ''; if (it) s += txt(x + pw / 2, by + 33, it, { size: pw < 60 ? 16 : 22, fill: it === '?' ? '#5F6B7A' : INK });
       const u = o.under ? o.under(k) : ''; if (u) s += txt(x + pw / 2, by + 92, u, { size: pw < 60 ? 13 : 18, w: 600, fill: '#5F6B7A' }); }
     return svg(W, by + (o.under ? 120 : 80), s);
+  }
+  /* The pictures of fraction-of-set. fsTray: counters waiting at the top and b plates, circles or cups under them. fsRow: the same counters as an array
+     (each row, or each side of a line, is 1 part). fsB: a bar in equal parts with the counters or the number in each part.
+     fsWr tells them step by step: what each written step says, and nothing before it is said; the answer is blue on the last step. */
+  const FS_PV = { 1: '#e04a3a', 10: '#f2b705', 100: '#3f9b3a', 1000: '#2f6fd1', 10000: '#7d5ba6' }, FS_ONES = n => Array.from({ length: n }, () => ({ v: 0 }));
+  const fsPV = (N, b10) => { const o = []; String(N).split('').forEach((d, i, a) => { const v = Math.pow(10, a.length - 1 - i); for (let k = 0; k < +d; k++) o.push({ v, b10 }); }); return o; };   // 342: 3 hundreds, 4 tens, 2 ones
+  function fsItem(it, x, y) {
+    if (it.gone) return it.b10 ? '' : `<ellipse cx="${x}" cy="${y}" rx="13" ry="13" fill="none" stroke="#D3DAE3" stroke-width="1.6" stroke-dasharray="4 4"/>`;
+    if (it.b10 && it.v === 10) return `<path d="M${x - 6} ${y - 30}H${x + 6}V${y + 30}H${x - 6}Z" fill="#F2A65A" stroke="${INK}" stroke-width="1.4"/><path d="${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `M${x - 6} ${y - 30 + i * 6}h12`).join('')}" fill="none" stroke="${INK}" stroke-width=".8" stroke-dasharray="99"/>`;
+    if (it.b10) return `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="#F2A65A" stroke="${INK}" stroke-width="1.4"/>`;
+    return `<circle cx="${x}" cy="${y}" r="13" fill="${it.w ? '#fff' : it.v ? FS_PV[it.v] : RED}" stroke="${INK}" stroke-width="1.5"/>` + (it.v ? txt(x, y + 1, it.v, { size: [0, 15, 13, 11, 8.5, 7.5][String(it.v).length], fill: it.v === 10 ? '#222' : '#fff', w: 800 }) : '');
+  }
+  // items in rows of `cols`, each kind on its own rows: [{it, x, y}] round (0, 0), and the size
+  function fsLay(items, cols, py) {
+    const rows = []; let last = null; items.forEach(it => { const c = it.b10 && it.v === 10 ? 30 : it.b10 ? 10 : cols, r = rows[rows.length - 1]; if (!r || r.length >= c || last !== it.v) rows.push([it]); else r.push(it); last = it.v; });
+    const cw = it => it.b10 ? (it.v === 10 ? 17 : 19) : 31, ch = it => it.b10 ? (it.v === 10 ? 66 : 19) : py || 30, w = Math.max(28, ...rows.map(r => r.length * cw(r[0]))), h = rows.reduce((t, r) => t + ch(r[0]), 0), P = []; let y = -h / 2;
+    rows.forEach(r => { const c = cw(r[0]), H = ch(r[0]), full = Math.max(...rows.filter(z => z[0].v === r[0].v).map(z => z.length)) * c; r.forEach((it, i) => P.push({ it, x: Math.round((-full / 2 + c * (i + .5)) * 10) / 10, y: Math.round((y + (H - (py ? 14 : 0)) / 2) * 10) / 10 })); y += H; });
+    return { P, w, h };
+  }
+  // the words of the answer: "3/4 of 12 = ?", "a fourth of 8 = 2", centered at (x, y)
+  function fsEq(f, N, v, x, y) {
+    const col = v == null ? '#5F6B7A' : BLUE, tail = ` of ${fmt(N)} = ${v == null ? '?' : fmt(v)}`, z = 27, frac = /\//.test(f.s) ? f.s.split('/') : null, wt = tail.length * z * .53, wf = frac ? Math.max(...frac.map(s => s.length)) * z * .62 : f.s.length * z * .55 + (/%/.test(f.s) ? 11 : 0), x0 = x - (wt + wf) / 2; let s = '';
+    if (frac) s += txt(x0 + wf / 2, y - 15, frac[0], { size: 25, fill: INK }) + `<path d="M${x0 - 2} ${y}H${x0 + wf + 2}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="200"/>` + txt(x0 + wf / 2, y + 17, frac[1], { size: 25, fill: INK }); else s += txt(x0 + wf / 2, y, f.s, { size: z, fill: INK });
+    return s + txt(x0 + wf + 8, y, `of ${fmt(N)} =`, { size: z, fill: INK, anchor: 'start' }) + txt(x0 + wf + 8 + `of ${fmt(N)} =`.length * z * .55 + 10, y, v == null ? '?' : fmt(v), { size: 30, fill: col, anchor: 'start', w: 800 });
+  }
+  // a tour of gold boxes: T(box, what comes in with it)
+  const fsTour = () => { const L = []; const T = (b, at) => { L.push(fdpG(L.length, b.x, b.y, b.w, b.h) + (at ? fdpAt(L.length, at) : '')); }; T.out = () => L.join(''); return T; };
+  // o: full(k) what plate k holds in the end (keeps the size the same), on(k) what it holds now, pile (now; gone: an empty place), ph the room for the pile,
+  // ring how many plates have the gold ring, rc its color, lab(k) under plate k, py more room between rows for the numbers, cup, foot(cx, y) under it all, tour(place) 
+  function fsTray(b, o) {
+    const full = Array.from({ length: b }, (_, k) => o.full ? o.full(k) : []), kinds = full[0].reduce((m, it) => (m[it.v] = (m[it.v] || 0) + 1, m), {}), mx = Math.max(1, ...Object.values(kinds)), cols = Math.min(5, Math.ceil(Math.sqrt(mx * 1.3))), Z = full.map(q => fsLay(q, cols, o.py));
+    const rx = Math.max(48, ...Z.map(z => o.cup ? z.w / 2 + 14 : z.w * .71 + 4)), ry = Math.max(34, ...Z.map(z => o.cup ? z.h / 2 + 10 : z.h * .71 + 2)), gap = 16, W = b > 6 ? Math.max(640, Math.min(1000, Math.ceil(Math.ceil(b / 2) * (2 * rx + gap) + 10))) : 640, fit = Math.max(1, Math.min(5, Math.floor((W - 10) / (2 * rx + gap)))), pr = Math.ceil(b / Math.ceil(b / fit)), rows = Math.ceil(b / pr), lh = o.lab ? 32 : 0, pw = Math.min(2 * rx + 44, (W - 10) / pr);
+    const pl = o.pile ? fsLay(o.pile, o.pile.length > 40 ? 20 : 10, o.py) : null, ph = Math.max(o.ph || 0, pl ? pl.h : 0), top = ph ? ph + 26 : 12; let s = ''; const at = k => { const r = Math.floor(k / pr), n = r === rows - 1 ? b - r * pr : pr; return { x: Math.round(W / 2 + (k % pr - (n - 1) / 2) * pw), y: Math.round(top + ry + r * (2 * ry + 16 + lh)) }; }, H = top + rows * (2 * ry + 16 + lh);
+    for (let k = 0; k < b; k++) { const c = at(k), g = k < (o.ring || 0), col = g ? o.rc || GOLD : '#8A94A3', sw = g ? 6 : 2.6;
+      s += o.cup ? `<path d="M${c.x - rx} ${c.y - ry}H${c.x + rx}L${c.x + rx - 9} ${c.y + ry}H${c.x - rx + 9}Z" fill="#FFF8E1" stroke="${g ? col : '#B08900'}" stroke-width="${sw}"/>` : `<ellipse cx="${c.x}" cy="${c.y}" rx="${Math.round(rx)}" ry="${Math.round(ry)}" fill="#F6F8FA" stroke="${col}" stroke-width="${sw}"/>`;
+      const l = o.lab && o.lab(k); if (l != null && l !== '') s += txt(c.x, c.y + ry + 19, l, { size: 24, fill: o.lc || '#6E4300', w: 800 }); }
+    const px = [], gx = Z.map(() => []); if (pl) pl.P.forEach(q => { const x = W / 2 + q.x, y = 12 + ph / 2 + q.y; s += fsItem(q.it, x, y); px.push([x, y]); });
+    const on = Z.map((z, k) => { const c = at(k), n = o.on ? o.on(k) : 0, need = {}; (Array.isArray(n) ? n : full[k].slice(0, n)).forEach(it => { need[it.v] = (need[it.v] || 0) + 1; }); return z.P.filter(q => need[q.it.v]-- > 0).map(q => ({ it: q.it, x: Math.round(c.x + q.x), y: Math.round(c.y + q.y) })); });
+    for (let i = 0; i < Math.max(0, ...on.map(q => q.length)); i++) on.forEach((q, k) => { if (q[i]) { s += fsItem(q[i].it, q[i].x, q[i].y); gx[k].push([q[i].x, q[i].y]); } });
+    if (o.tour) s += o.tour({ pile: px, on: gx, at, rx, ry }); let h = H; if (o.foot) { s += o.foot(W / 2, H + 24); h += 56; }
+    return svg(W, Math.round(h), s);
+  }
+  // the counters as an array: parts are rows (o.side: the 2 sides of a line)
+  function fsRow(b, each, o) {
+    const W = 640, c = o.side ? (each % 3 === 0 && each < 13 && each / 3 < 6 ? 3 : Math.ceil(each / 2)) : each, r = o.side ? Math.ceil(each / c) : 1, px = 46, py = o.py || 46, tw = o.side ? 2 * c * px + 40 : c * px, x0 = W / 2 - tw / 2, y0 = 26, P = [];
+    for (let k = 0; k < b; k++) { P.push([]); for (let i = 0; i < each; i++) P[k].push(o.side ? [x0 + (k ? c * px + 40 : 0) + (i % c + .5) * px, y0 + Math.floor(i / c) * py + 14] : [x0 + (i + .5) * px, y0 + k * (py + 10) + 14]); }
+    const bx = k => { const q = P[k], x = q[0][0] - 24, y = Math.min(...q.map(p => p[1])) - 21; return { x, y, w: Math.max(...q.map(p => p[0])) + 24 - x, h: Math.max(...q.map(p => p[1])) + (o.py ? 36 : 21) - y }; }, H = y0 + (o.side ? r * py + 34 : b * (py + 10)) + 4; let s = '';
+    for (let k = 0; k < b; k++) { const g = bx(k); if (k < (o.ring || 0)) s += `<rect x="${g.x}" y="${g.y}" width="${g.w}" height="${g.h}" rx="16" fill="none" stroke="${o.rc || GOLD}" stroke-width="5"/>`; const l = o.lab && o.lab(k); if (l != null && l !== '') s += o.side ? txt(g.x + g.w / 2, g.y + g.h + 18, l, { size: 25, fill: '#6E4300', w: 800 }) : txt(g.x + g.w + 26, g.y + g.h / 2, l, { size: 25, fill: '#6E4300', w: 800 }); }
+    P.forEach((q, k) => q.forEach((p, i) => { s += `<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="${o.white && o.white(k * each + i) ? '#fff' : RED}" stroke="${INK}" stroke-width="1.8"/>`; }));
+    if (o.side && o.line) s += `<line x1="${W / 2}" y1="6" x2="${W / 2}" y2="${H - 34}" stroke="${BLUE}" stroke-width="5"/>`; if (o.tour) s += o.tour({ on: P, bx }); return svg(W, H + 50, s + (o.foot ? o.foot(W / 2, H + 20) : ''));
+  }
+  // M: {b, a, N, each, cnt: counters in the parts, pile: they wait at the top first, pct, whole, run: room for a count under the parts}
+  // s: {nb parts drawn (1: not split yet), fill: how many parts have what they hold, val: how many show the number, v that number, vc its color, shade, over, top, tc, lab(k), pct, piece, eq}
+  function fsB(M, s, tour) {
+    const W = 640, x0 = 20, nb = s.nb || 1, pw = 600 / nb, items = n => M.items ? M.items(n) : FS_ONES(M.N / n), lay = n => fsLay(items(n), Math.max(1, Math.min(5, Math.floor((600 / n - 12) / 31))), M.py), Lb = lay(M.b), bh = M.cnt ? Math.max(64, Lb.h + 14, M.halve ? lay(2).h + 14 : 0) : 70;
+    const pl = M.pile ? fsLay(s.pile || (M.items ? fsPV(M.N, M.b10) : FS_ONES(M.N)).map(q => Object.assign({}, q, { gone: s.fill > 0 })), 10, M.py) : null, y1 = pl ? pl.h + 20 : 6, ty = y1 + 14, by = ty + 38; let h = ''; const cx = k => x0 + pw * (k + .5), P = [], at = k => ({ x: x0 + pw * k, y: by, w: pw, h: bh });
+    if (pl) pl.P.forEach(q => { const p = [W / 2 + q.x, 10 + pl.h / 2 + q.y]; h += fsItem(q.it, p[0], p[1]); P.push(p); });
+    const n = s.piece || nb, wd = s.piece ? 600 / M.b * s.piece : 600, pp = s.piece ? 600 / M.b : pw;
+    if (!s.piece) h += `<path d="M${x0} ${by - 6}V${by - 16}H${x0 + 600}V${by - 6}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="900"/>` + txt(W / 2, ty, s.top, { size: 28, fill: s.tc || INK, w: 800 }); void wd;
+    for (let k = 0; k < n; k++) h += `<rect x="${x0 + k * pp}" y="${by}" width="${pp}" height="${bh}" fill="${k < (s.shade || 0) ? '#FFE9A8' : '#fff'}" stroke="${INK}" stroke-width="3"/>`;
+    const on = []; if (M.cnt && s.fill) { const nc = nb === 1 ? M.b : nb, L = lay(nc); for (let k = 0; k < nc; k++) on.push((k < s.fill ? L.P : []).filter(q => !s.kinds || s.kinds.includes(q.it.v)).map(q => ({ it: q.it, x: Math.round(x0 + 600 / nc * (k + .5) + q.x), y: Math.round(by + bh / 2 + q.y) }))); for (let i = 0; i < L.P.length; i++) on.forEach(q => { if (q[i]) h += fsItem(q[i].it, q[i].x, q[i].y); }); }
+    let y = by + bh; const yv = y + 21, vz = pw < 70 ? 20 : 28; const V = k => { const X = x0 + pp * (k + .5); return M.cnt ? txt(X, yv, fmt(s.v), { size: 26, fill: s.vc || INK, w: 800 }) : txt(X, by + bh / 2 + 1, fmt(s.v), { size: String(fmt(s.v)).length > 4 ? 20 : vz, fill: s.vc || INK, w: 800 }); };
+    for (let k = 0; k < (s.val || 0); k++) if (!(s.valNow && k >= s.valNow[0])) h += V(k);
+    if (M.cnt) y += 40; const yr = y; if (M.pct) { if (s.pct && nb > 1) for (let k = 0; k < nb; k++) h += txt(cx(k), y + 18, M.pct + '%', { size: pw < 70 ? 18 : 22, fill: '#5F6B7A', w: 700 }); y += 34; }
+    const yl = M.pct ? y : yr; if (M.run) { if (s.lab) for (let k = 0; k < nb; k++) { const l = s.lab(k); if (l != null && l !== '') h += txt(cx(k), yl + 18, l, { size: vz - 2, fill: '#6E4300', w: 800 }); } y = yl + 36; }
+    if (M.over) { if (s.over) { const e = x0 + 600 / M.b * M.a; h += `<path d="M${x0 + 2} ${y + 4}V${y + 14}H${e - 2}V${y + 4}" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="900"/>` + txt((x0 + e) / 2, y + 32, s.over, { size: 25, fill: '#6E4300', w: 800 }); } y += 48; }
+    if (s.valNow) for (let k = s.valNow[0]; k < s.val; k++) tour(at(k), V(k)); if (s.see) s.see({ at, on, yl, cx, pile: P });
+    h += tour.out(); if (!M.whole) { h += fsEq(M.f, M.N, s.ans ? M.each * M.a : null, W / 2, y + (M.cnt || M.run ? 28 : 42)); y += M.cnt || M.run ? 58 : 72; }
+    return svg(W, Math.round(y + 6), h);
+  }
+  const fsNo = (p, i) => txt(p[0], p[1] + 23, i, { size: 15, fill: '#6E4300', w: 800 }), fsAt = p => ({ x: p[0] - 16, y: p[1] - 16, w: 32, h: 32 });   // a counter's number, under it
+  // M0: {N, b, a, each, f, whole, low}; the words of all the steps choose the picture
+  function fsWr(M0) {
+    const { N, b, a, each, f, whole, low } = M0, tot = a * each;
+    return (said, now, o) => {
+      const all = (o.all || []).map(s => String(s).replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim()), K = o.k || 0, A = all.join(' | '), n = all.length, T = fsTour(), has = r => r.test(A), last = K === n - 1;
+      const run = x => { const m = /(\d+(?:,\d{3})*(?:, \d+(?:,\d{3})*)+)/.exec(x); return m ? m[1].split(', ').map(v => +v.replace(/,/g, '')) : null; };
+      if (has(/\bplates?\b|\bgroups?\b|\bcircles?\b.*\bdots\b|\bdots\b|\brows?\b|\barray\b|\bline splits\b|\b[Cc]olor \d/) && !has(/Draw a bar|\bbar\b/)) return parts();
+      return bar();
+      // plates, circles, rows, the 2 sides of a line, counters to color
+      function parts() {
+        const color = has(/\b[Cc]olor \d/), side = has(/line splits/), row = color || side || has(/\brows?\b/), halve = has(/^Halve|\| Halve/), numb = halve || has(/\bCount\b/) ? 45 : 0, deal = has(/\b(?:Share|Put 1|Draw 1|Deal|Go again|Go round)\b/), noPile = whole || has(/Draw \d plates/);
+        const s = { on: deal || whole ? 0 : each, ring: 0, lab: null, plates: true, c: 0, w: 0, line: false, nb: halve ? 2 : b }, la = k => (k < (s.lk == null ? s.nb : s.lk) ? s.lab : '');
+        all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === n - 1, nx = all[j + 1] || '', rn = run(x); s.tour = null; s.rn = null; const per = halve ? N / s.nb : each; void per;
+          const num = L => { L.forEach((p, i) => T(fsAt(p), fsNo(p, i + 1))); };
+          if (fin) { s.ring = a; s.rc = BLUE; s.on = N / s.nb; if (whole) s.ring = 0; if (color) { s.c = tot; s.ring = 0; if (cu) s.tour = q => { num([].concat(...q.on).filter((p, i) => i % 2 === 0)); return T.out(); }; } return; }
+          if (color) { const m = /Color (\d+)( more)?/.exec(x); if (m) { s.c = m[2] ? s.c + +m[1] : +m[1]; s.w = s.c; } if (/Keep going/.test(x)) s.c = s.w = each; if (/^Count/.test(x) && cu) s.tour = q => { num([].concat(...q.on)); return T.out(); }; if (/^Check/.test(x) && cu) s.tour = q => { [0, 1].forEach(z => { let i = 0; [].concat(...q.on).forEach((p, y) => { if ((y % 2) === z) { i++; T(fsAt(p), fsNo(p, i)); } }); }); return T.out(); }; return; }
+          if (halve) { if (/^Halve again/.test(x)) { s.nb = 4; s.on = each; s.ring = 0; s.lab = null; } else if (/^Halve/.test(x)) { s.nb = 2; s.on = N / 2; } else if (/^Half of/.test(x)) { s.lab = N / s.nb; s.lk = 1; s.ring = 1; if (cu) s.tour = q => { num(q.on[0]); return T.out(); }; } return; }
+          if (/^Draw \d+ plates/.test(x)) return;
+          if (/line splits/.test(x)) { s.line = true; return; }
+          // dealing
+          const again = /^(?:Keep going|Go |Put 1|Draw 1|Stop|Share the dots)/, dl = /\b(?:Share|shared|Put \d|Draw 1|Deal|Go again|Go round|Keep going|Stop when|Each group has)\b/.test(x) && !/^Count/.test(x);
+          if (dl && s.on < each) { const one = again.test(nx) && !/^Put 1.*(?:Keep going|again)/.test(x); s.on = one ? (/^Share \d+ into/.test(x) ? 0 : Math.max(s.on, 1)) : each; if (one && !s.on && cu) s.tour = q => { for (let k = 0; k < b; k++) { const c = q.at(k); T({ x: c.x - q.rx, y: c.y - q.ry, w: 2 * q.rx, h: 2 * q.ry }); } return T.out(); }; if (!/Each group has|: \d+ in each/.test(x)) return; }
+          const box = (q, k) => q.bx ? q.bx(k) : { x: q.at(k).x - q.rx, y: q.at(k).y - q.ry, w: 2 * q.rx, h: 2 * q.ry }, under = (q, k, t) => q.bx ? (side ? txt(box(q, k).x + box(q, k).w / 2, box(q, k).y + box(q, k).h + 18, t, { size: 25, fill: '#6E4300', w: 800 }) : txt(box(q, k).x + box(q, k).w + 26, box(q, k).y + box(q, k).h / 2, t, { size: 25, fill: '#6E4300', w: 800 })) : txt(q.at(k).x, q.at(k).y + q.ry + 19, t, { size: 24, fill: '#6E4300', w: 800 });
+          const totals = L => { s.lab = null; s.run = L; if (cu) s.tour = q => { L.forEach((v, k) => T(box(q, k), under(q, k, v))); return T.out(); }; }, show = (ks) => { if (cu) s.tour = q => { ks.forEach(k => T(box(q, k), under(q, k, each))); return T.out(); }; };
+          if (/^Count (?:the (?:candies|counters|cookies|cubes)\b(?! on (?:1|one))|them all: \d+\.?$|all (?:the|of the) )/.test(x)) { if (cu) s.tour = q => { num(s.on < each && q.pile ? q.pile : [].concat(...q.on)); return T.out(); }; return; }
+          if (/^Count each plate/.test(x)) { show(Array.from({ length: b }, (_, k) => k)); s.lab = each; s.lk = b; return; }
+          if (/^Count the (?:plates|groups|rows|equal parts)/.test(x)) { if (cu) s.tour = q => { for (let k = 0; k < b; k++) T(box(q, k), under(q, k, k + 1)); return T.out(); }; return; }
+          if (rn && !/^Check/.test(x)) { if (!whole) s.ring = a; totals(rn); return; }
+          if (/other (?:plate|side|row)|right side/.test(x)) { if (cu) s.tour = q => { num(q.on[1]); return T.out(); }; s.lab = each; s.lk = 2; s.labNow = cu; return; }
+          if (/^Count (?:1|one|the left|the dots|the ringed|the cubes on)|ringed (?:plate|row)|\bCount 1 /.test(x)) { s.ring = 1; const two = /other group has/.test(x); if (cu) s.tour = q => { num(q.on[0]); if (two) num(q.on[1]); return T.out(); }; s.lab = each; s.lk = two ? 2 : 1; return; }
+          if (/\b(?:groups|rows)\b/.test(x) && /(?:is|take) \d+ (?:groups|rows)/.test(x) && !whole) { s.ring = a; s.lab = each; s.lk = a; show(Array.from({ length: a }, (_, k) => k)); return; }
+          if (/^Check|^Both sides/.test(x) && /\band\b|same/.test(x)) { s.lab = each; s.lk = 2; show([0, 1]); return; }
+          if (/^ADD|^Check/.test(x)) { show(Array.from({ length: a }, (_, k) => k)); s.lab = each; s.lk = Math.max(a, s.lk || 0); return; }
+          if (/Each group has|: \d+ in each|equal rows of/.test(x)) { if (s.on === each && all.slice(0, j).some(z => /Share/.test(z)) || row) show(Array.from({ length: b }, (_, k) => k)); s.lab = each; s.lk = b; return; }
+          if (/(?:1 plate|1 row|[Oo]ne fourth of \d+|A fourth) is\b/.test(x)) { s.ring = 1; if (/\d\.$/.test(x) && !whole) { s.lab = each; s.lk = Math.max(1, s.lk || 0); } if (cu) s.tour = q => { T(box(q, 0)); return T.out(); }; return; }
+          if (cu) s.tour = q => { for (let k = 0; k < b; k++) T(box(q, k)); return T.out(); }; });
+        const lab = k => { if (last && color) return ''; if (last) return whole ? (s.run ? s.run[k] : each) : k < a ? each : ''; if (s.tour && s.run && !s.lab) return ''; if (s.run) return s.run[k]; return s.lab && !(s.tour && /^(?:ADD|Check \d|Both|Count each|Share|Each|The array|Three)/.test(all[K])) ? la(k) : ''; };
+        const foot = (x, y) => whole ? txt(x, y, last ? `${fmt(N)} in all` : '? in all', { size: 30, fill: last ? BLUE : '#5F6B7A', w: 800 }) : fsEq(f, N, last ? tot : null, x, y);
+        if (row) return fsRow(b, each, { side, line: s.line, py: numb && !(b > 4) ? 50 : 46, ring: s.ring, rc: s.rc, lab, foot, tour: s.tour, white: color ? i => !(i % 2 === 0 && i < 2 * s.c) : null });
+        const used = s.on * s.nb, pile = noPile ? null : FS_ONES(N).map((q, i) => Object.assign({}, q, { gone: i < used }));
+        return fsTray(s.nb, { full: () => FS_ONES(N / s.nb), on: () => s.on, pile: deal ? pile : null, py: numb, ring: s.ring, rc: s.rc, lab, foot, tour: s.tour });
+      }
+      function bar() {
+        const pv = has(/tens into/), b10 = pv && has(/ones into/) && low, tr = has(/\bTry\b/), halve = has(/^Halve|\| Halve/), cnt = pv || low && !f.pct && N <= 40 && each <= 10 && !tr && !(whole && P0() > 6), share = has(/Share|Deal|÷|FIND 1 PART/) && !has(/^The bar is|^The whole bar is \d+\. \| Count/);
+        function P0() { return a * each; }
+        const M = { b, a, N, each, f, whole, cnt, halve, b10, pile: cnt && !whole && (share || halve), pct: f.pct ? f.pct / a : 0, over: whole && a > 1, run: tr || has(/\d, \d+(?:, \d+)*\.|Count the equal parts|too many/), py: cnt && has(/Count 1 part/) ? 45 : 0, items: pv ? k => fsPV(N / k, b10) : null };
+        const s = { nb: 1, fill: cnt && !whole && !M.pile ? b : 0, val: 0, v: each, shade: 0, top: whole ? '?' : fmt(N) }, fillAll = (cu, to) => { if (cu && to > s.val) s.valNow = [s.val]; s.val = Math.max(s.val, to); };
+        const tour = (cu, k) => { if (cu) s.see = q => { for (let i = 0; i < k; i++) T(q.at(i)); }; };
+        if (pv) s.kinds = [];
+        all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === n - 1, rn = run(x); s.valNow = null; s.see = null; s.lab = null; s.vc = null; if (s.trial) { s.val = 0; s.trial = false; s.v = each; } s.piece = 0;
+          const totals = L => { s.lab = k => (L[k] == null || cu ? '' : fmt(L[k])); if (cu) s.see = q => { L.forEach((v, k) => T(q.at(k), txt(q.cx(k), q.yl + 18, fmt(v), { size: 600 / b < 70 ? 18 : 26, fill: '#6E4300', w: 800 }))); }; };
+          if (fin) { s.nb = b; s.ans = true; s.shade = whole ? s.shade : a; if (whole) { s.val = b; s.top = fmt(N); s.tc = BLUE; if (cnt) s.fill = b; } else { s.val = Math.max(s.val, a); if (cnt) { s.fill = b; s.kinds = null; } } return; }
+          if (halve) { if (/^Halve again/.test(x)) { s.nb = 4; s.fill = 4; s.v = each; s.val = 4; } else if (/^Halve/.test(x)) { s.nb = 2; s.fill = 2; s.v = N / 2; s.val = 2; } else { s.shade = 1; tour(cu, 1); } return; }
+          if (/That is 1 part|is \d+ parts\.$/.test(x) && whole && s.nb === 1) { s.piece = a; s.shade = a; if (a === 1) s.val = 1; else { s.val = 0; s.over = fmt(tot); } if (a > 1) s.see = q => { T({ x: 20, y: q.at(0).y, w: 600 / b * a, h: q.at(0).h }); }; return; }
+          if (/too many/.test(x)) { const v = +(/× (\d+)/.exec(x) || [])[1] || 10; s.nb = b; s.trial = true; s.v = v; s.val = b; s.vc = '#5F6B7A'; if (cu) totals(Array.from({ length: b }, (_, k) => v * (k + 1))); return; }
+          if (/^Try/.test(x)) { const m = /Try (\d+)/.exec(x), v = +m[1]; s.nb = b; s.trial = true; s.v = v; s.val = b; s.vc = '#5F6B7A'; totals(rn || Array.from({ length: b }, (_, k) => v * (k + 1))); return; }
+          const w0 = s.nb; if (/equal parts/.test(x)) s.nb = b; if (/Each part is \d+%/.test(x)) s.pct = true;
+          if (/^Count the equal parts/.test(x)) { totals(Array.from({ length: b }, (_, k) => k + 1)); return; }
+          if (whole && /Draw a bar|1 part is|parts are/.test(x) && !/÷/.test(x)) { s.shade = a; if (/\d parts are/.test(x)) s.over = fmt(tot); else if (a === 1) { s.val = Math.max(s.val, 1); if (cnt) s.fill = Math.max(s.fill, 1); } if (/Draw a bar|equal parts/.test(x)) return; }
+          if (/^Draw a bar|^The (?:whole )?bar|^The whole is/.test(x)) { if (cu && w0 === b) tour(cu, b); if (/^The whole bar is [\d,]+\.$/.test(x) && cu && !M.pile) s.see = q => T({ x: 20, y: q.at(0).y, w: 600, h: q.at(0).h }); return; }
+          if (/tens into|ones into/.test(x)) { s.nb = b; s.fill = b; s.kinds = s.kinds.concat(/tens into/.test(x) ? 10 : 1); return; }
+          if (rn && !/are equal/.test(x)) { totals(rn); if (whole) fillAll(false, b); return; }
+          if (/^Count 1 part/.test(x)) { s.nb = b; s.shade = 1; if (cnt) { s.fill = b; if (cu) s.see = q => { if (q.on[0]) q.on[0].forEach((p, i) => T(fsAt([p.x, p.y]), fsNo([p.x, p.y], i + 1))); }; } s.val = Math.max(s.val, 1); return; }
+          if (/^Check \d+ and/.test(x)) { fillAll(cu, b); if (cu) { s.valNow = [0]; } return; }
+          if (/^(?:Deal|Share [\d,]+ into)/.test(x)) { s.nb = b; if (cnt) s.fill = b; if (/in each part/.test(x)) { if (cnt) s.val = b; else fillAll(cu, b); } else if (!cnt) tour(cu, b); return; }
+          if (/^Share \d+ into the/.test(x)) { s.nb = b; if (cnt) s.fill = b; return; }
+          if (/÷/.test(x) && /=/.test(x)) { if (whole && a > 1) s.over = fmt(tot); s.nb = b; s.shade = whole ? a : 1; if (cnt && !whole) s.fill = b; if (whole) { fillAll(cu, a); } else fillAll(cu, 1); return; }
+          if (/tens? and \d+ ones? is/.test(x)) { s.shade = 1; fillAll(cu, 1); return; }
+          if (/BOTH PARTS|ALL \d|All \d|other part is|Write \d|Each part is [\d,]+\.|Each part is \d+\. Write|So one part/.test(x)) { const w1 = s.val; fillAll(cu, b); if (cnt) s.fill = b; if (cu && w1 >= b) s.valNow = [0]; return; }
+          if (/\d equal parts\.$/.test(x) && !/ADD|MULTIPLY/.test(x)) { if (/\bis \d+ of/.test(x)) s.shade = a; else tour(cu, b); return; }
+          if (/\bparts\b|ADD|MULTIPLY/.test(x)) { s.shade = a; const w1 = s.val; fillAll(cu, a); if (cu) s.valNow = [w1 >= a ? 0 : Math.min(w1, a)]; return; }
+          tour(cu, s.nb); });
+        return fsB(M, s, T);
+      }
+    };
   }
   T.push({ id: 'fraction-of-set', match(t, ctx) {
     ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), low = /^(K|G?1)$/.test(G), cap = x => x.charAt(0).toUpperCase() + x.slice(1);
@@ -1533,31 +2369,34 @@
     if (fr.some(g => g.a !== f0.a && g.a !== 1)) return null;
     const num = s => +String(s).replace(/,/g, ''), N_ = '(\\d{1,3}(?:,\\d{3})+|\\d+)', f = f0, fs = fsNm(f), fp = f.pct ? `${f.pct}%` : f.a === 1 && !/\//.test(f.s) ? f.s : `${f.a}/${f.b}`;
     const nums = [...t.replace(/\bbase 10\b/gi, ' ').replace(new RegExp(FS_F, 'gi'), ' ').matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(x => num(x[0])).filter(v => v > 0);
-    const out = (make, see) => ({ type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const out = (make, see, w) => { const r = { type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }; return w ? cuMark(r, fsWr(Object.assign({ b: f.b, a: f.a, f, low: /^(K|PK|G?[12])$/.test(G) }, w))) : r; };
     const partW = f.pct ? k => `${f.pct / f.a}%` : low ? () => '' : () => `1/${f.b}`;
     const cardTx = [ctx.card && ctx.card.tp, ...((ctx.card && ctx.card.make) || []), ...((ctx.card && ctx.card.see) || [])].join(' ');
     const dots = G === 'K' || (low && !/\bbar\b/i.test(t + ' ' + cardTx));   // K, and G1 unless the card uses a bar: dots shared into circles
     const pl = f.pct ? ['cup', 'cups'] : ['plate', 'plates'];
     function fsWhole(P) {
       if (P % f.a) return null;
-      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct;
-      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${pl[1]}. Make ${fmt(P)} in 1 ${pl[0]} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: () => fsPlates(f.b, { cup: !!f.pct, ring: 1, lab: k => k ? '?' : fmt(P) }) });
-      else make.push({ text: big ? `Get ${f.b} ${pl[1]}. Share ${fmt(P)} into ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: () => fsPlates(f.b, { cup: !!f.pct, ring: f.a, lab: k => k < f.a ? '' : '?' }) });
-      const ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.` }, { text: 'Count all of them. That is the whole.' });
+      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct, pe = P / f.a, hold = () => big ? fsPV(pe) : FS_ONES(pe), tray = (k, o) => () => fsTray(f.b, Object.assign({ cup: !!f.pct, full: hold, on: i => i < k ? hold() : [], ring: f.a, lab: () => '' }, o));
+      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${pl[1]}. Make ${fmt(P)} in 1 ${pl[0]} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: tray(1, { lab: k => k ? '' : fmt(P) }) });
+      else make.push({ text: big ? `Get ${f.b} ${pl[1]}. Share ${fmt(P)} into ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: tray(f.a) });
+      const ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.`, pic: tray(f.b) }, { text: 'Count all of them. That is the whole.', pic: tray(f.b, { ring: 0, foot: (x, y) => txt(x, y, 'whole = ?', { size: 28, fill: '#5F6B7A', w: 800 }), tour: q => { const T = fsTour(); for (let i = 0; i < f.b; i++) { const c = q.at(i); T({ x: c.x - q.rx, y: c.y - q.ry, w: 2 * q.rx, h: 2 * q.ry }); } return T.out(); } }) });
       see.push({ text: `Draw a bar in ${f.b} equal parts. ${f.a === 1 ? '1 part' : `${f.a} parts`} ${f.a === 1 ? 'is' : 'are'} ${fmt(P)}.`, pic: () => fsBar(f.b, { shade: f.a, over: f.a === 1 ? '' : fmt(P), top: 'whole = ?', under: partW, in: k => f.a === 1 && k === 0 ? fmt(P) : '' }) });
-      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.` });
-      return out(make, see);
+      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.`, pic: () => fsBar(f.b, { shade: f.a === 1 ? f.b : f.a, over: f.a === 1 ? '' : fmt(P), top: 'whole = ?', under: partW, in: k => f.a === 1 ? fmt(P) : k < f.a ? '?' : '' }) });
+      return out(make, see, { N: P / f.a * f.b, each: P / f.a, whole: true });
     }
     // share N into b groups with place value counters, the biggest place first: one step per place, and an exchange step only
     // when a place does not share equally (8 tens into 4: no exchange; 3 hundreds into 5: exchange 3 hundreds for 30 tens)
     function fsShare(N, b, into, b10) {
       const PL = b10 ? [['cube', 'cubes'], ['ten rod', 'ten rods']] : [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds'], ['thousand', 'thousands'], ['ten thousand', 'ten thousands'], ['hundred thousand', 'hundred thousands']];
       const ds = String(N).split('').map(Number), st = []; let carry = 0;
+      const each = N / b, cup = !!f.pct, coins = (n, v) => Array.from({ length: n }, () => ({ v, b10 })), low0 = i => ds.slice(i + 1).flatMap((d, q) => coins(d, Math.pow(10, ds.length - 2 - i - q))), done = new Set(), S = [];
+      const snap = pile => { const on = fsPV(each, b10).filter(it => done.has(it.v)); S.push(pile); return () => fsTray(b, { cup, full: () => fsPV(each, b10), on: () => on, pile, ph: Math.max(...S.map(q => fsLay(q, 10).h)), lab: k => cup ? `${f.pct / f.a}%` : '' }); };
+      st.push({ text: b10 ? `Make ${fmt(N)} with ten rods and cubes. Get ${b} plates.` : cup ? `Make ${fmt(N)} with place value counters.` : `Make ${fmt(N)} with place value counters. Get ${b} plates.`, pic: snap(fsPV(N, b10)) });
       ds.forEach((d, i) => { const pi = ds.length - 1 - i, v = d + carry * 10, nm = PL[pi] || PL[PL.length - 1], lo = PL[pi - 1];
         if (!v) { carry = 0; return; }
-        if (v >= b) st.push({ text: `Share the ${v} ${v === 1 ? nm[0] : nm[1]} into the ${into}, 1 at a time.` });
-        const r = v % b; carry = r;
-        if (r && lo) st.push({ text: v < b ? `${v} ${v === 1 ? nm[0] : nm[1]} cannot be shared equally into ${b}. Exchange ${v === 1 ? `1 ${nm[0]}` : `${v} ${nm[1]}`} for ${v * 10} ${lo[1]}.` : `${r} ${r === 1 ? nm[0] : nm[1]} ${r === 1 ? 'is' : 'are'} left. Exchange ${r === 1 ? 'it' : 'them'} for ${r * 10} ${lo[1]}.` });
+        const r = v % b, V = Math.pow(10, pi); carry = r;
+        if (v >= b) { done.add(V); st.push({ text: `Share the ${v} ${v === 1 ? nm[0] : nm[1]} into the ${into}, 1 at a time.`, pic: snap(coins(v, V).map((c, k) => Object.assign(c, { gone: k < v - r })).concat(low0(i))) }); }
+        if (r && lo) st.push({ text: v < b ? `${v} ${v === 1 ? nm[0] : nm[1]} cannot be shared equally into ${b}. Exchange ${v === 1 ? `1 ${nm[0]}` : `${v} ${nm[1]}`} for ${v * 10} ${lo[1]}.` : `${r} ${r === 1 ? nm[0] : nm[1]} ${r === 1 ? 'is' : 'are'} left. Exchange ${r === 1 ? 'it' : 'them'} for ${r * 10} ${lo[1]}.`, pic: snap(coins(r * 10 + (ds[i + 1] || 0), V / 10).concat(low0(i + 1))) });
       });
       return st;
     }
@@ -1581,44 +2420,43 @@
     const each = N / f.b, small = !f.pct && (N <= 40 || N / f.b <= 10), unit = f.a === 1, NN = fmt(N);
     const g3 = !/^(K|G?[12])$/.test(G), addW = g3 ? `${f.a} × 1 part` : `add ${f.a} parts`;
     const halve2 = f.b === 4 && unit && /find-a-quarter/.test(lid) && /halve,? then halve|halve (it )?(again|twice)|half again/i.test(t + ' ' + cardTx);   // "Halve, then halve again"
-    const make = [];
+    const make = [], tq = (b, o) => () => fsTray(b, Object.assign({ full: () => FS_ONES(N / b), on: () => N / b, pile: FS_ONES(N).map(q => Object.assign(q, { gone: true })), lab: () => '' }, o)), all0 = { on: () => 0, pile: FS_ONES(N) }, qm = { ring: f.a, lab: k => k < f.a ? '?' : '' };
     if (halve2 && small) {
-      make.push({ text: `Take ${N} counters. Share them onto 2 plates, 1 at a time.`, pic: () => fsPlates(2, { pile: N }) });
-      make.push({ text: `Now share the counters on each plate onto 2 small plates.` });
-      make.push({ text: `Count the counters on 1 small plate. That is a fourth.` });
+      make.push({ text: `Take ${N} counters. Share them onto 2 plates, 1 at a time.`, pic: tq(2) });
+      make.push({ text: `Now share the counters on each plate onto 2 small plates.`, pic: tq(4) });
+      make.push({ text: `Count the counters on 1 small plate. That is a fourth.`, pic: tq(4, qm) });
     } else if (small) {
-      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${FS_NAME[f.b][0]}.`, pic: () => fsPlates(f.b, { pile: N }) });
-      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: () => fsPlates(f.b, { n: 1, pile: N - f.b }) });
-      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${FS_NAME[f.b][0]}.`, pic: tq(f.b, all0) });
+      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: tq(f.b) });
+      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: tq(f.b, qm) });
     } else if (f.pct) {
-      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsPlates(f.b, { cup: true, lab: `${f.pct / f.a}%` }) });
-      make.push({ text: `Make ${NN} with place value counters.` });
+      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsTray(f.b, { cup: true, full: () => fsPV(each), lab: () => `${f.pct / f.a}%` }) });
       make.push(...fsShare(N, f.b, `${f.b} cups`));
-      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.`, pic: unit ? null : () => fsPlates(f.b, { cup: true, ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.`, pic: () => fsTray(f.b, { cup: true, full: () => fsPV(each), on: () => fsPV(each), ring: f.a, lab: () => `${f.pct / f.a}%`, foot: (x, y) => fsEq(f, N, null, x, y) }) });
     } else {
       const b10 = /base 10/i.test(t) && N < 100;   // the card says base 10: ten rods and cubes
-      make.push({ text: b10 ? `Make ${NN} with ten rods and cubes. Get ${f.b} plates.` : `Make ${NN} with place value counters. Get ${f.b} plates.`, pic: () => fsPlates(f.b, {}) });
       make.push(...fsShare(N, f.b, `${f.b} plates`, b10));
-      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.`, pic: () => fsTray(f.b, { full: () => fsPV(each, b10), on: () => fsPV(each, b10), ring: f.a, lab: k => k < f.a ? '?' : '' }) });
     }
     const see = [];
     if (dots && N <= 40 && !halve2) {   // K-G1: dots shared into drawn circles (the cards' equal groups)
-      see.push({ text: `Draw ${N} dots. Draw ${f.b} circles.`, pic: () => fsDots(N, f.b, {}) });
-      see.push({ text: unit ? `Share the dots into the circles, 1 at a time. Count the dots in 1 circle.` : `Share the dots into the circles, 1 at a time. Ring ${f.a} circles. Count their dots.`, pic: () => fsDots(N, f.b, { deal: true, ring: unit ? 0 : f.a }) });
+      see.push({ text: `Draw ${N} dots. Draw ${f.b} circles.`, pic: tq(f.b, all0) });
+      see.push({ text: unit ? `Share the dots into the circles, 1 at a time. Count the dots in 1 circle.` : `Share the dots into the circles, 1 at a time. Ring ${f.a} circles. Count their dots.`, pic: tq(f.b, qm) });
     } else if (halve2) {
       see.push({ text: `Draw a bar for ${NN}. Draw a line in the middle: 2 halves.`, pic: () => fsBar(2, { top: NN }) });
       see.push({ text: `Draw a line in each half. How many in 1 small part?`, pic: () => fsBar(4, { top: NN, shade: 1, in: k => k ? '' : '?' }) });
     } else {
-      see.push({ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: () => fsBar(f.b, { top: NN, under: partW }) });
+      const cn = /^(K|G?[12])$/.test(G) && !f.pct && N <= 40 && each <= 10, cb = s => () => fsB({ b: f.b, a: f.a, N, each, f, cnt: true, pile: true }, Object.assign({ nb: f.b, top: NN }, s), fsTour()), pb = (s, p) => cn ? cb(s) : p;
+      see.push({ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: pb({}, () => fsBar(f.b, { top: NN, under: partW })) });
       const dv = low ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Find ${NN} ÷ ${f.b}.`;
-      if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv}`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' }) });
-      else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: ${addW}.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' }) });
+      if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv}`, pic: pb({ fill: f.b, shade: 1 }, () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' })) });
+      else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: ${addW}.`, pic: pb({ fill: f.b, shade: f.a }, () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' })) });
     }
     if (quick) { const k2 = /^(K|G?[12])$/.test(G);
       const qt = k2 ? (unit ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Share ${NN} into ${f.b} equal parts. How many in ${f.a} parts?`)
         : `Draw a bar for ${NN} in ${f.b} equal parts. ${cap(fp)} is ${unit ? '1 part' : `${f.a} parts`}. Find ${NN} ÷ ${f.b}${unit ? '' : ' first'}.`;
-      return out([], [{ text: qt, pic: see[1].pic }]); }
-    return out(make, see);
+      return out([], [{ text: qt, pic: see[1].pic }], { N, each }); }
+    return out(make, see, { N, each });
   } });
   /* ---------------------------------------------------------------- count-money: count and make amounts of money (K-G5)
      Qatari riyals: notes QR 1, 5, 10, 50, 100, 200, 500; coins 1, 5, 10, 25, 50 dh (100 dh = QR 1). The words say
@@ -2461,6 +3299,7 @@
       else if (t === 'path') b = coPathBox(e.getAttribute('d'));
       else { const v = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number).filter(z => !isNaN(z)); if (v.length >= 4) { const xs = v.filter((_, k) => k % 2 === 0), ys = v.filter((_, k) => k % 2); b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; } }
       if (b && b.every(z => isFinite(z))) {   // into the outer svg's frame: nested svgs and translate / scale groups
+        let M = [1, 0, 1, 0];
         for (let q = e.parentElement; q && q !== S; q = q.parentElement) {
           const tg = q.tagName.toLowerCase(); let ox = 0, oy = 0, sx = 1, sy = 1;
           if (tg === 'svg') { const v = String(q.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), qw = parseFloat(q.getAttribute('width')), qh = parseFloat(q.getAttribute('height'));
@@ -2468,9 +3307,9 @@
             if (v.length === 4 && qw && qh) { sx = qw / v[2]; sy = qh / v[3]; ox -= v[0] * sx; oy -= v[1] * sy; } }
           else { const tr = String(q.getAttribute('transform') || ''), m1 = /translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr), m2 = /scale\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr);
             if (m2) { sx = +m2[1]; sy = m2[2] ? +m2[2] : sx; } if (m1) { ox = +m1[1]; oy = +(m1[2] || 0); } }
-          b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy];
+          b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy]; M = [M[0] * sx, M[1] * sx + ox, M[2] * sy, M[3] * sy + oy];
         }
-        els.push({ t, fill, b, w: b[2] - b[0], h: b[3] - b[1], e });
+        els.push({ t, fill, b, w: b[2] - b[0], h: b[3] - b[1], e, M });
       }
     });
     if (!els.length) return null;
@@ -2508,7 +3347,7 @@
         const b = [Math.min(...L.map(e => e.b[0])), Math.min(...L.map(e => e.b[1])), Math.max(...L.map(e => e.b[2])), Math.max(...L.map(e => e.b[3]))];
         const area = {}; L.forEach(e => { if (!coPlain(e.fill)) area[e.fill] = (area[e.fill] || 0) + e.w * e.h; });
         const top = Object.entries(area).sort((p, q) => q[1] - p[1])[0];
-        return { b, x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, w: b[2] - b[0], h: b[3] - b[1], fill: top ? top[0] : '#fff', n: L.length };
+        return { b, x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, w: b[2] - b[0], h: b[3] - b[1], fill: top ? top[0] : '#fff', n: L.length, ps: L };
       });
     };
     let objs = cluster(parts);
@@ -2536,45 +3375,140 @@
     const kinds = []; objs.sort((p, q) => Math.abs(p.y - q.y) > Math.min(p.h, q.h) / 2 ? p.y - q.y : p.x - q.x).forEach(o => { let k = kinds.find(z => z.sig === sig(o)); if (!k) kinds.push(k = { sig: sig(o), fill: o.fill, objs: [] }); k.objs.push(o); });
     return { kind: trays.length ? 'tray' : 'set', objs, kinds, texts, icons };
   }
+  // circles as ellipses: motion.js lets circles in one at a time; these are all there at once, so the count starts right away
+  const coFlat = s => s.replace(/<circle\b([^>]*?)\sr="([\d.]+)"/g, '<ellipse$1 rx="$2" ry="$2"');
   // dots in rows of 5 (ten frame cells, no frame): cols x rows from n; each dot {c, tick, ring, ghost, num}
+  // o.tour [[i], [i, j, k] ...]: the gold box goes round these dots in turn, and their ticks and numbers come with it
   function coDots(list, o) {
-    o = o || {}; const n = list.length, frames = Math.max(1, Math.ceil(n / 10)), fw = 5 * C + 22, W = Math.max(o.w || 0, frames * fw + 20);
-    let s = ''; const y0 = 14, x0 = (W - frames * fw + 22) / 2;
+    o = o || {}; const n = list.length, frames = Math.max(1, Math.ceil(n / 10)), fw = 5 * C + 22, W = Math.max(o.w || 0, frames * fw + 20), tour = o.tour || [];
+    let s = ''; const y0 = 14, x0 = (W - frames * fw + 22) / 2, at = i => cellC(x0 + Math.floor(i / 10) * fw, y0, i % 10);
     for (let f = 0; f < frames; f++) s += frame(x0 + f * fw, y0, i => { const d = list[f * 10 + i]; return d ? { c: d.ghost ? '#fff' : d.c, ring: d.ring, gone: false, ghost: d.ghost } : null; });
-    list.forEach((d, i) => { const f = Math.floor(i / 10), [cx, cy] = cellC(x0 + f * fw, y0, i % 10);
-      if (d.tick) s += `<path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-      if (d.num != null) s += `<circle cx="${cx}" cy="${cy}" r="12" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(cx, cy + 1, d.num, { size: 17, fill: '#6E4300' }); });
+    list.forEach((d, i) => { const [cx, cy] = at(i), j = tour.findIndex(g => g.includes(i)); let z = '';
+      if (d.tick) z += `<path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      if (d.num != null) z += `<circle cx="${cx}" cy="${cy}" r="13.5" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(cx, cy + 1, d.num, { size: 18, fill: '#6E4300' });
+      s += z && j >= 0 ? fdpAt(j, coFlat(z)) : z; }); if (o.flat) s = coFlat(s);
+    tour.forEach((g, j) => { const p = g.map(at), a = Math.min(...p.map(q => q[0])), b = Math.min(...p.map(q => q[1])); s += fdpG(j, a - 17, b - 17, Math.max(...p.map(q => q[0])) - a + 34, Math.max(...p.map(q => q[1])) - b + 34); });
     let h = y0 + 2 * C + 12;
     let VW = W;
     if (o.ans != null) { const lw = String(o.ans).length * 12.5, tw = lw + 12 + 56; VW = Math.max(W, tw + 20); const lx = (VW - tw) / 2;
+      if (VW > W) s = `<g transform="translate(${(VW - W) / 2} 0)">${s}</g>`;
       s += txt(lx + lw, h + 26, o.ans, { size: 22, w: 600, anchor: 'end' }) + `<rect x="${lx + lw + 12}" y="${h + 4}" width="56" height="44" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; h += 56; }
-    if (VW > W) s = `<g transform="translate(${(VW - W) / 2} 0)">` + s.replace(/(<text[^>]*>[^<]*<\/text><rect[^>]*\/>)$/, '') + '</g>' + (s.match(/(<text[^>]*>[^<]*<\/text><rect[^>]*\/>)$/) || [''])[0];
     return svgV(VW, 0, h + 6, s);
   }
-  // counters where the card's objects are (same layout, scaled): each {x, y, c, ghost}
-  function coLoose(objs, cols) {
-    const x0 = Math.min(...objs.map(o => o.x)), x1 = Math.max(...objs.map(o => o.x)), y0 = Math.min(...objs.map(o => o.y)), y1 = Math.max(...objs.map(o => o.y));
-    const mind = Math.min(...objs.map((o, i) => Math.min(...objs.filter((_, j) => j !== i).map(q => Math.hypot(q.x - o.x, q.y - o.y))))) || 60;
-    const k = Math.min(48 / mind, 480 / Math.max(1, x1 - x0), 200 / Math.max(1, y1 - y0)), r = Math.max(9, Math.min(18, mind * k * .38));
-    const W = (x1 - x0) * k + 2 * r + 24, H = (y1 - y0) * k + 2 * r + 20; let s = '';
-    objs.forEach((o, i) => { const cx = 12 + r + (o.x - x0) * k, cy = 10 + r + (o.y - y0) * k, c = cols[i];
-      s += c ? `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>` : `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="4 3"/>`; });
-    return svgV(Math.max(W, 120), 0, H, s);
+  // one of the card's own objects, drawn with its middle at (x, y), k times as large (its circles as ellipses: they are pictures, not counters)
+  function coObj(q, x, y, k, op) {
+    const s = q.ps.map(p => { const h = p.e.outerHTML.replace(/\sxmlns="[^"]*"/, '').replace(/<circle\b([^>]*?)\sr="([^"]*)"/, '<ellipse$1 rx="$2" ry="$2"').replace(/<\/circle>/, '</ellipse>'); return p.M && p.M.join() !== '1,0,1,0' ? `<g transform="translate(${p.M[1]} ${p.M[3]}) scale(${p.M[0]} ${p.M[2]})">${h}</g>` : h; }).join('');
+    return `<g transform="translate(${(x - q.x * k).toFixed(2)} ${(y - q.y * k).toFixed(2)}) scale(${k.toFixed(4)})"${op ? ` opacity="${op}"` : ''}>${s}</g>`;
   }
-  // sorting hoops: each group's dots in a ring of its color, with a box under each hoop when asked
+  // where the card's objects go: the same places, moved apart so that a number fits under each one
+  function coSpread(objs, under) {
+    const med = objs.map(q => Math.max(q.w, q.h)).sort((a, b) => a - b)[objs.length >> 1], k = 50 / med, P = objs.map(q => ({ x: q.x * k, y: q.y * k, w: q.w * k, h: q.h * k })); let sx = .6, sy = .6;   // closer too, when the card has them far apart: larger on the screen
+    const pair = f => P.forEach((a, i) => P.forEach((b, j) => { if (j > i) f(a, b, Math.abs(a.x - b.x), Math.abs(a.y - b.y)); }));
+    pair((a, b, dx, dy) => { if (dy < (a.h + b.h) * .4 && dx > 1) sx = Math.max(sx, ((Math.max(a.w, 24) + Math.max(b.w, 24)) / 2 + 12) / dx); });
+    pair((a, b, dx, dy) => { if (dy >= (a.h + b.h) * .4 && dx * sx < (a.w + b.w) / 2 + 6) sy = Math.max(sy, ((a.h + b.h) / 2 + under + 6) / dy); });
+    P.forEach(p => { p.x *= sx; p.y *= sy; }); const x0 = Math.min(...P.map(p => p.x - p.w / 2)) - 14, y0 = Math.min(...P.map(p => p.y - p.h / 2)) - 14; P.forEach(p => { p.x -= x0; p.y -= y0; });
+    return { P, k, W: Math.max(...P.map(p => p.x + p.w / 2)) + 14, H: Math.max(...P.map(p => p.y + p.h / 2)) + 14 };
+  }
+  // the order to count them in: row by row, each from the left (objects a little up or down are still in the same row)
+  function coOrder(objs) {
+    const h = objs.map(q => q.h).sort((a, b) => a - b)[objs.length >> 1], L = objs.map((_, i) => i).sort((a, b) => objs[a].y - objs[b].y), R = [];
+    L.forEach((i, j) => { if (j && objs[i].y - objs[L[j - 1]].y <= .5 * h) R[R.length - 1].push(i); else R.push([i]); });
+    if (R.some(r => objs[r[r.length - 1]].y - objs[r[0]].y > 1.6 * h)) return objs.map((_, i) => i);
+    return R.flatMap(r => r.sort((a, b) => objs[a].x - objs[b].x));
+  }
+  // a counter put on each of the card's objects (cols[i] null: this one is left)
+  function coPut(objs, cols) {
+    const L = coSpread(objs, 4); let s = '';
+    objs.forEach((q, i) => { s += coObj(q, L.P[i].x, L.P[i].y, L.k, '0.3'); }); objs.forEach((q, i) => { if (cols[i]) s += `<circle cx="${L.P[i].x}" cy="${L.P[i].y}" r="17" fill="${cols[i]}" stroke="${INK}" stroke-width="1.8"/>`; });
+    return svg(L.W, L.H, s);
+  }
+  // sorting hoops: each group's dots in a ring of its color, with a box under each hoop when asked;
+  // o.nums: 1, 2, 3 ... on the counters of each hoop, one after another
   function coHoops(groups, o) {
     o = o || {}; const HW = groups.length > 2 ? 200 : 250, gap = 24, W = groups.length * HW + (groups.length - 1) * gap + 20, cols = groups.map((g, k) => g.col || [RED, BLUE, '#2E7D32'][k % 3]);
-    let s = '';
+    let s = '', T = 0;
     groups.forEach((g, k) => { const x0 = 10 + k * (HW + gap), cx = x0 + HW / 2, n = g.n, per = Math.min(5, Math.max(3, Math.ceil(Math.sqrt(n * 1.6)))), rows = Math.ceil(n / per), r = 15, sp = 38;
       const on = o.now == null || o.now === k, col = cols[k];
       s += `<ellipse cx="${cx}" cy="96" rx="${HW / 2 - 6}" ry="70" fill="${on ? '#FAFBFC' : '#F5F6F8'}" stroke="${on ? col : MUTE}" stroke-width="${o.now === k ? 4 : 2.4}"/>`;
       if (g.label) s += txt(cx, 14, g.label, { size: 19, w: 600, fill: on ? INK : '#5F6B7A' });
       for (let i = 0; i < n; i++) { const rw = Math.floor(i / per), inRow = Math.min(per, n - rw * per), dx = cx + (i % per - (inRow - 1) / 2) * sp, dy = 96 + (rw - (rows - 1) / 2) * sp;
         s += `<circle cx="${dx}" cy="${dy}" r="${r}" fill="${on ? col : '#C9D0DA'}" stroke="${INK}" stroke-width="1.6"/>`;
-        if (o.tick && o.now === k) s += `<path d="M${dx - 7} ${dy + 1}l5 5 9 -11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`; }
+        if (o.tick && o.now === k || o.nums) { s += fdpG(T, dx - 12, dy - 12, 24, 24) + fdpAt(T, o.nums ? coFlat(`<circle cx="${dx}" cy="${dy}" r="11.5" fill="#fff" stroke="${GOLD}" stroke-width="1.8"/>`) + txt(dx, dy + 1, i + 1, { size: 16, fill: '#6E4300' }) : `<path d="M${dx - 7} ${dy + 1}l5 5 9 -11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`); T++; } }
       if (o.boxes) s += `<rect x="${cx - 26}" y="176" width="52" height="42" rx="6" fill="#fff" stroke="${o.now === k ? GOLD : INK}" stroke-width="${o.now === k ? 3.4 : 2.4}"/>`;
     });
-    return svgV(W, -8, o.boxes ? 236 : 182, s);
+    return svgV(W, -8, o.boxes ? 236 : 182, o.tick ? coFlat(s) : s);
+  }
+  // the card's own objects sorted into hoops. nums [[..] per hoop]: the numbers under them; o.neu [[k, i]]: these come now, one by one;
+  // o.first k: the box goes round hoop k first; o.ans [per hoop], o.total: the answers, in blue, when they are said
+  function coSorted(gs, o) {
+    o = o || {}; const sz = 44, cell = 62, rh = 80, per = gs.length > 2 ? 3 : 4, HW = per * cell + 44, rowsN = Math.max(...gs.map(g => Math.ceil(g.n / per))), HH = rowsN * rh + 34, y0 = 40, W = gs.length * (HW + 16) + 4, NC = '#6E4300', neu = o.neu || [];
+    const med = gs.flatMap(g => g.objs.map(q => Math.max(q.w, q.h))).sort((a, b) => a - b), k0 = sz / med[med.length >> 1], sh = o.first != null ? 1 : 0; let s = '';
+    const ans = (x, y, v) => `<rect x="${x}" y="${y}" width="60" height="46" rx="8" fill="#fff" stroke="${v == null ? MUTE : BLUE}" stroke-width="${v == null ? 2.4 : 3.4}"/>` + (v == null ? '' : txt(x + 30, y + 25, v, { size: 30, w: 800, fill: BLUE }));
+    gs.forEach((g, k) => { const x = 10 + k * (HW + 16), cx = x + HW / 2; s += `<rect x="${x}" y="${y0}" width="${HW}" height="${HH}" rx="${Math.min(70, HH / 2)}" fill="#FAFBFC" stroke="${g.col || INK}" stroke-width="3"/>`; if (g.name) s += txt(cx, 20, g.name, { size: 24, w: 600 }); if (o.first === k) s += fdpG(0, x + 6, y0 + 6, HW - 12, HH - 12);
+      const rows = Math.ceil(g.n / per); g.objs.forEach((q, i) => { const r = Math.floor(i / per), inR = Math.min(per, g.n - r * per), px = cx + (i % per - (inR - 1) / 2) * cell, py = y0 + HH / 2 + (r - (rows - 1) / 2) * rh - 10, v = o.nums && o.nums[k] && o.nums[k][i], j = neu.findIndex(z => z[0] === k && z[1] === i), dr = coObj(q, px, py, Math.min(k0, 52 / Math.max(q.w, q.h)));
+        s += o.enter ? fdpAt(gs.slice(0, k).reduce((a, z) => a + z.n, 0) + i, dr) : dr; if (o.enter) s += fdpG(gs.slice(0, k).reduce((a, z) => a + z.n, 0) + i, px - 24, py - 24, 48, 48);
+        if (v != null) { const z = txt(px, py + 38, v, { size: 24, w: 800, fill: NC }); s += j >= 0 ? fdpG(j + sh, px - 25, py - 25, 50, 76) + fdpAt(j + sh, z) : z; } });
+      if (o.boxes) s += ans(cx - 30, y0 + HH + 10, o.ans ? o.ans[k] : null); });
+    let H = y0 + HH + (o.boxes ? 64 : 12); if (o.tot) { s += txt(W / 2 - 8, H + 26, 'total', { size: 24, w: 600, anchor: 'end' }) + ans(W / 2 + 4, H + 2, o.total); H += 56; }
+    return svg(W, H, s);
+  }
+  // Write it for one set: the card's own objects (or its ten frames), a number under each one as it is said.
+  // C: { objs, on [i], lab } or { frames [[color or null]], on(c), lab }
+  const CO_C = C;   // a ten frame cell
+  function coWrite(C) {
+    const NC = '#6E4300', fr = C.frames, cells = fr ? fr.flatMap((f, a) => f.map((c, i) => ({ c, i: a * 10 + i }))) : null, on = fr ? cells.filter(z => z.c && C.on(z.c)).map(z => z.i) : C.on, n = on.length;
+    // the numbers a sentence says: "1, 2, 3", "1 to 8", "Say 3.", "12."
+    const said = t => { t = t.replace(/\b(?:1|one) number\b/gi, '').replace(/\brows? of \d+|\b\d+ (?:tens?|ones?|rows?|more|spaces?)\b/gi, '').replace(/\bon \d+:/i, ':'); let m = /(\d+) (?:to|and) (\d+)(?= are counted|\.|$)/i.exec(t); if (m) return Array.from({ length: m[2] - m[1] + 1 }, (_, i) => +m[1] + i);
+      const o = []; m = /(?::|\bonce:)\s*(\d+(?:, \d+)*)/.exec(t); if (m) return m[1].split(', ').map(Number); m = /\bSay (\d+)\b/.exec(t); if (m) return [+m[1]]; t.split(/(?<=\.)\s+/).forEach(z => { const q = /^(\d+)\.?$/.exec(z.trim()); if (q) o.push(+q[1]); }); return o; };
+    return (saidAll, now, o0) => {
+      const o = Object.assign({ all: [now], k: 0, last: false }, o0), num = {}, above = {}, st = { grp: 0, veil: false, cross: false, dig: null }; let tour = [], neu = {};
+      const add = (i, v, m) => { (m || num)[i] = v; const j = tour.length; tour.push([i]); neu[(m ? 'a' : '') + i] = j; }, rowsOf = L => { const g = []; L.forEach(i => { const y = fr ? Math.floor((i % 10) / 5) + (i >= 10 ? 2 : 0) : C.pos.P[i].y, z = g.find(q => Math.abs(q.y - y) < (fr ? .5 : 25)); if (z) z.L.push(i); else g.push({ y, L: [i] }); }); return g.map(q => q.L); };
+      o.all.slice(0, o.k + 1).forEach(t => { t = t.replace(/\u00a0/g, ' ').trim(); tour = []; neu = {}; const got = Object.keys(num).length;
+        if (/^So\b/.test(t)) return;
+        if (fr && /\bfull\b/i.test(t) && /\btop row\b/i.test(t) || fr && /^Count the tens|\bfull frame\b|\bframe is full\b/i.test(t)) { const g = /top row/i.test(t) ? 5 : 10; tour.push(on.slice(0, g)); if (!got) { st.grp = g; neu.g = 0; } if (/bottom row is empty/i.test(t)) tour.push([5, 6, 7, 8, 9]); return; }
+        if (/from the right/i.test(t)) { said(t).forEach(v => { if (v <= n) add(on[n - v], v, above); }); return; }
+        if (/^Both ways/i.test(t)) { tour.push([on[n - 1]], [on[0]]); return; }
+        if (/\bCross off\b/i.test(t)) { st.cross = true; on.forEach((i, j) => add(i, j + 1)); return; }
+        if (/has a cross/i.test(t)) { on.forEach(i => tour.push([i])); return; }
+        if (/^Write the 1 first/i.test(t)) { st.dig = [1, n - 10]; return; }
+        if (/\bSkip the\b/i.test(t)) st.veil = true;
+        if (/\bspaces? (?:is|are) empty/i.test(t) && fr) { cells.filter(z => !z.c).forEach(z => tour.push([z.i])); return; }
+        const L = said(t).filter(v => v <= n), st0 = /\bStart at (\d+)\b/i.exec(t);
+        if (st0 && +st0[1] <= n) { if (+st0[1] === st.grp) tour.push(on.slice(0, st.grp)); else tour.push([on[+st0[1] - 1]]); }
+        if (L.length) { L.forEach(v => add(on[v - 1], v)); return; }
+        if (st0) return;
+        if (/\bnumber for each\b/i.test(t)) { on.forEach((i, j) => add(i, j + 1)); return; }
+        const lm = /last number (?:you|we) say is\b/i.test(t); if (lm) { if (num[on[n - 1]] == null) add(on[n - 1], n); else tour.push([on[n - 1]]); return; }
+        if (/\brow by row\b|\brows of\b/i.test(t)) { rowsOf(on).forEach(q => tour.push(q)); return; }
+        if (/^Start at the\b/i.test(t)) { tour.push([on[0]]); return; }
+        if (/\b(?:Touch each|Find the)\b/i.test(t)) on.forEach(i => tour.push([i])); });
+      if (o.last) { tour = []; neu = {}; on.forEach((i, j) => { if (j >= st.grp) num[i] = j + 1; }); }
+      const wrap = (key, z) => neu[key] != null ? fdpAt(neu[key], z) : z; let s = '', W, H, bx;
+      if (fr) { const fw = 5 * CO_C + 26, xl = 54, y0 = 42, at = i => cellC(xl + Math.floor(i / 10) * fw, y0, i % 10); W = xl + fr.length * fw + (fr.length > 1 ? 0 : 28); H = y0 + 2 * CO_C + 16; bx = i => { const [x, y] = at(i); return [x - 17, y - 17, 34, 34]; };
+        fr.forEach((f, a) => { s += frame(xl + a * fw, y0, i => f[i] ? { c: C.on(f[i]) || !st.veil ? f[i] : '#DDE2E9' } : null); });
+        s = coFlat(s); on.forEach(i => { if (num[i] != null) { const [x, y] = at(i); s += wrap(i, `<ellipse cx="${x}" cy="${y}" rx="14.5" ry="14.5" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(x, y + 1, num[i], { size: 20, fill: NC })); } });
+        if (st.grp) s += wrap('g', st.grp === 5 ? txt(28, y0 + CO_C / 2 + 1, 5, { size: 32, w: 800, fill: NC }) : txt(xl + 2.5 * CO_C, 20, 10, { size: 32, w: 800, fill: NC })); }
+      else { const L = C.pos, up = /from the right/i.test(o.all.join(' ')) ? 34 : 0, p = L.P; W = Math.max(L.W, 200); const dx = (W - L.W) / 2; H = L.H + up + 24; bx = i => [p[i].x + dx - p[i].w / 2, p[i].y + up - p[i].h / 2, p[i].w, p[i].h];
+        C.objs.forEach((q, i) => { s += coObj(q, p[i].x + dx, p[i].y + up, L.k); if (st.veil && !on.includes(i)) { const b = bx(i); s += `<rect x="${b[0] - 3}" y="${b[1] - 3}" width="${b[2] + 6}" height="${b[3] + 6}" fill="#fff" opacity="0.72"/>`; } });
+        on.forEach(i => { const b = bx(i), x = b[0] + b[2] / 2; if (st.cross) s += wrap(i, [['#fff', 6.5], [INK, 3.5]].map(([c, sw]) => `<path d="M${b[0] + 6} ${b[1] + 6}L${b[0] + b[2] - 6} ${b[1] + b[3] - 6}M${b[0] + b[2] - 6} ${b[1] + 6}L${b[0] + 6} ${b[1] + b[3] - 6}" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round"/>`).join(''));
+          if (num[i] != null) s += wrap(i, txt(x, b[1] + b[3] + 18, num[i], { size: 26, w: 800, fill: NC })); if (above[i] != null) s += wrap('a' + i, txt(x, b[1] - 16, above[i], { size: 26, w: 800, fill: BLUE })); }); }
+      tour.forEach((g, j) => { const B = g.map(bx), a = Math.min(...B.map(q => q[0])), b = Math.min(...B.map(q => q[1])); s += fdpG(j, a, b, Math.max(...B.map(q => q[0] + q[2])) - a, Math.max(...B.map(q => q[1] + q[3])) - b); });
+      // the box to write in: empty until the last step
+      const lw = C.lab.length * 14 + 6, bw = 76, tw = lw + 12 + bw, W2 = Math.max(W, tw + 20), lx = (W2 - tw) / 2, xb = lx + lw + 12;
+      if (W2 > W) s = `<g transform="translate(${(W2 - W) / 2} 0)">${s}</g>`;
+      s += txt(lx + lw, H + 28, C.lab, { size: 25, w: 600, anchor: 'end' }) + `<rect x="${xb}" y="${H + 2}" width="${bw}" height="52" rx="8" fill="#fff" stroke="${o.last ? BLUE : MUTE}" stroke-width="${o.last ? 3.6 : 2.6}"/>`;
+      if (o.last) s += txt(xb + bw / 2, H + 30, n, { size: 34, w: 800, fill: BLUE }); else if (st.dig) st.dig.forEach((d, j) => { const x = xb + bw / 2 + (j ? 11 : -11), z = txt(x, H + 30, d, { size: 34, w: 800, fill: NC }); s += fdpG(j, x - 9, H + 10, 18, 36) + fdpAt(j, z); });
+      return svg(W2, H + 60, s); };
+  }
+  // Write it for sorted groups: each hoop counted from 1, then all of them, the count going on from the first hoop
+  function coSortW(gs, tot) {
+    const list = t => { const m = /:\s*(\d+(?:, \d+)*)/.exec(t); return m ? m[1].split(', ').map(Number) : null; };
+    return (said, now, o0) => { const o = Object.assign({ all: [now], k: 0, last: false }, o0), nums = gs.map(() => null); let neu = [], first = null, j = -1;
+      const G = gs.map((g, k) => Object.assign({}, g, { name: (/^\W*Count the ([a-z ]+):/i.exec(o.all[k] || '') || [])[1] || g.label }));
+      o.all.slice(0, o.k + 1).forEach(t => { const L = list(t); neu = []; first = null; if (!L || /^\W*So\b/.test(t)) return;
+        if (/\bcount all\b/i.test(t)) { first = 0; nums[0] = gs[0].objs.map((_, i) => i + 1); let v = 0; for (let k = 1; k < gs.length; k++) { nums[k] = gs[k].objs.map((_, i) => { neu.push([k, i]); return L[v++]; }); } }
+        else { j++; if (gs[j] && gs[j].n === L.length) { nums[j] = L.slice(); neu = L.map((_, i) => [j, i]); } } });
+      return coSorted(G, { nums, neu: o.last ? [] : neu, first: o.last ? null : first, boxes: true, tot, ans: o.last ? gs.map(g => g.n) : null, total: o.last ? gs.reduce((a, g) => a + g.n, 0) : null }); };
   }
   T.push({ id: 'count-objects', match(t, ctx) {
     ctx = ctx || {};
@@ -2591,7 +3525,8 @@
     if (!plainCount && /money|coin|note|time|clock|minute|tally|pictogram|chart|graph|table|data|measure|length|mass|capacity|fraction|shape|3d|2d|divide|multipl|ratio|recipe|proportion|word-problem|equal|odd|even|count-in|partition|represent-numbers|thousand|hundred|place-value|tens|square|cube|array/.test(lid)) return null;
     const rd = coRead(ctx.el); if (!rd) return null;
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
-    const out = (make, see, qk) => ({ type: 'count-objects', make: quick ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: /^(PK|K|G?[123])$/.test(G) });
+    const out = (make, see, qk, W) => cuMark({ type: 'count-objects', make: quick ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: /^(PK|K|G?[123])$/.test(G) }, W);
+    const each = L => L.map((d, i) => d.c !== '#C9D0DA' ? [i] : null).filter(Boolean), num = (L, k) => { let v = 0; return L.map(d => { if (d.c === '#C9D0DA') return d; v++; return v > (k || 0) ? Object.assign({}, d, { num: v }) : d; }); }, upto = (a, b) => Array.from({ length: b - a }, (_, i) => a + i);
     // the noun: "Count the crayons" -> crayons; "How many counters?" -> counters
     const nm = /count (?:all )?(?:only )?(?:the )?(?:(red|blue|yellow|green|orange|purple|pink|brown|black|white) )?([a-z]+)/i.exec(t) || /how many (?:(red|blue|yellow|green|orange|purple|pink|brown|black|white) )?([a-z]+)/i.exec(t);
     const only = nm && nm[1] ? nm[1].toLowerCase() : '';
@@ -2603,28 +3538,29 @@
     if (rd.kind === 'frame') {
       if (rd.loose > 2 || rd.frames.length > 2) return null;
       const isN = c => !only || coColor(c) === only;
+      if (/^(objects|ten)$/.test(noun)) noun = 'counters';
       const cnt = rd.frames.map(f => f.filter(c => c && isN(c)).length), tot = cnt.reduce((a, b) => a + b, 0);
       if (!tot || GRP.test(t)) return null;
       const list = []; rd.frames.forEach(f => f.forEach(c => { if (c) list.push({ c: isN(c) ? c : '#C9D0DA' }); }));
       const raw = []; rd.frames.forEach(f => f.forEach(c => { if (c) raw.push({ c }); }));
       const full = rd.frames.length === 2 && rd.frames[0].every(c => c) && !only;
-      const lab = `${only ? only + ' ' : ''}${noun}:`;
-      const tk = Math.min(only ? 2 : 3, tot - 1), tickFirst = arr => { let k = 0; return arr.map(d => Object.assign({}, d, { tick: isN(d.c) && k++ < tk })); };   // real counters keep their colors; never tick them all
+      const lab = `${only ? only + ' ' : ''}${noun}:`, m10 = /\b(10 and \d+ more is)\b/i.exec(t), LAB = m10 ? m10[1] : lab;
+      const pick = arr => arr.map((d, i) => isN(d.c) ? [i] : null).filter(Boolean), numR = arr => { let v = 0; return arr.map(d => isN(d.c) ? Object.assign({}, d, { num: ++v }) : d); }, ten = upto(0, 10), on10 = upto(10, list.length).map(i => [i]);   // real counters keep their colors
       const make = [{ text: `Put counters on a ten frame, the same as the card.`, pic: () => coDots(raw) },
-        { text: only ? `Touch only the ${only} counters, 1 at a time. ${say}` : `Touch each counter, 1 at a time. ${say}`, pic: () => coDots(tickFirst(raw)) }];
-      if (full) make[1] = { text: 'Point to the full frame and say 10. Then touch each counter on the second frame and count on.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 && i < 10 + Math.min(2, tot - 11) }))) };
+        { text: only ? `Touch only the ${only} counters, 1 at a time. ${say}` : `Touch each counter, 1 at a time. ${say}`, pic: () => coDots(numR(raw), { tour: pick(raw) }) }];
+      if (full) make[1] = { text: 'Point to the full frame and say 10. Then touch each counter on the second frame and count on.', pic: () => coDots(num(list, 10).map((d, i) => Object.assign({}, d, { ring: i < 10 })), { tour: [ten].concat(on10) }) };
       const top = rd.frames[0].slice(0, 5).every(c => c && isN(c));
       const see = []; let qk = null;
-      if (full) { see.push({ text: 'The first frame is full. A full frame is 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 }))) },
-        { text: 'Count on from 10 along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 10 })), { ans: lab }) });
-        qk = { text: 'The first frame is full: 10. Count on along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 })), { ans: lab }) }; }
-      else if (top && !only && cnt[0] > 5 && rd.frames.length === 1) { see.push({ text: 'The top row is full: 5.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5 }))) },
-        { text: 'Count on from 5 along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 5 })), { ans: lab }) });
-        qk = { text: 'The top row is full: 5. Count on along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5, tick: i >= 5 })), { ans: lab }) }; }
+      if (full) { see.push({ text: 'The first frame is full. A full frame is 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 })), { flat: true, tour: [ten] }) },
+        { text: 'Count on from 10 along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 10 })), { flat: true, ans: lab, tour: on10 }) });
+        qk = { text: 'The first frame is full: 10. Count on along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 })), { flat: true, ans: lab, tour: [ten].concat(on10) }) }; }
+      else if (top && !only && cnt[0] > 5 && rd.frames.length === 1) { see.push({ text: 'The top row is full: 5.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5 })), { flat: true, tour: [upto(0, 5)] }) },
+        { text: 'Count on from 5 along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 5 })), { flat: true, ans: lab, tour: upto(5, tot).map(i => [i]) }) });
+        qk = { text: 'The top row is full: 5. Count on along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5, tick: i >= 5 })), { flat: true, ans: lab, tour: [upto(0, 5)].concat(upto(5, tot).map(i => [i])) }) }; }
       else { const tw = `Tick each ${only ? only + ' ' : ''}counter as you count it.`, ticked = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' }));
-        see.push({ text: tw, pic: () => coDots(ticked) }, { text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab }) });
-        qk = { text: `${tw} Write how many in the box.`, pic: () => coDots(ticked, { ans: lab }) }; }
-      return out(make, see, qk);
+        see.push({ text: tw, pic: () => coDots(ticked, { flat: true, tour: each(ticked) }) }, { text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked).slice(-1) }) });
+        qk = { text: `${tw} Write how many in the box.`, pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked) }) }; }
+      return out(make, see, qk, coWrite({ frames: rd.frames, on: isN, lab: LAB }));
     }
     // ---- sorted groups: count each group, then the total
     if (rd.kind === 'hoops' || (GRP.test(t) && rd.kinds && rd.kinds.length >= 2 && rd.kinds.length <= 3)) {
@@ -2636,7 +3572,7 @@
         rd.icons.forEach(ic => { let best = null, bs = 1e9; left.forEach(k => { const o = k.objs[0], sc = (coColor(k.fill) === coColor(ic.fill) ? 0 : 10) + Math.abs(asp(o) - asp(ic)) + Math.abs(o.n - ic.n) * .5; if (sc < bs) { bs = sc; best = k; } }); ord.push(best); left.splice(left.indexOf(best), 1); });
         kinds = ord;
       }
-      const gs = rd.kind === 'hoops' ? rd.groups.map(g => ({ label: g.label, n: g.objs.length, cn: dom(g.objs) })) : kinds.map(k => ({ label: '', n: k.objs.length, cn: coColor(k.fill) }));
+      const gs = rd.kind === 'hoops' ? rd.groups.map(g => ({ label: g.label, n: g.objs.length, cn: dom(g.objs), objs: g.objs })) : kinds.map(k => ({ label: '', n: k.objs.length, cn: coColor(k.fill), objs: k.objs }));
       if (gs.length > 3 || gs.some(g => g.n > 10) || gs.reduce((a, g) => a + g.n, 0) > 20) return null;
       const CWORD = /^(red|blue|yellow|green|orange|purple|pink|brown|black|gray)$/;
       if (gs.every(g => !g.label && CWORD.test(g.cn)) && new Set(gs.map(g => g.cn)).size === gs.length) gs.forEach(g => { g.label = g.cn; });   // kinds of different colors: name them by color
@@ -2650,15 +3586,15 @@
       const cols = gs.map(g => g.col), all = []; gs.forEach((g, k) => { for (let i = 0; i < g.n; i++) all.push({ c: cols[k] }); });
       const tot = /total|in all/i.test(t), rest = gs.slice(1).map((g, k) => name(g, k + 1)).join(' and ');
       const make = rd.kind === 'hoops' ? [{ text: 'Make the hoops. Put a counter on each one.', pic: () => coHoops(gs) }]
-        : [{ text: 'Sort them. Put each kind in its own hoop.' }, { text: 'Use a counter for each one.', pic: () => coHoops(gs) }];
-      make.push({ text: `Count the counters in each hoop, 1 at a time. Start at 1 for each hoop.` });
-      if (tot) make.push({ text: 'Put all the counters on ten frames. Count them all.', pic: () => coDots(all) });
+        : [{ text: 'Sort them. Put each kind in its own hoop.', pic: () => coSorted(gs.map(g => Object.assign({}, g, { col: INK })), { enter: true }) }, { text: 'Use a counter for each one.', pic: () => coHoops(gs) }];
+      make.push({ text: `Count the counters in each hoop, 1 at a time. Start at 1 for each hoop.`, pic: () => coHoops(gs, { nums: true }) });
+      if (tot) make.push({ text: 'Put all the counters on ten frames. Count them all.', pic: () => coDots(num(all)) });
       const see = gs.map((g, k) => ({ text: `Count ${name(g, k)}. Tick each dot as you count. Write the number in the box.`, pic: () => coHoops(gs, { now: k, tick: true, boxes: true }) }));
-      let qk = null;
-      if (tot) { see.push({ text: `Count ${name(gs[0], 0)}. Keep counting ${rest}.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n }))) },
-        { text: 'The last number is the total. Write it in the box.', pic: () => coDots(all.map(d => Object.assign({}, d, { tick: true })), { ans: 'Total:' }) });
-        qk = { text: `Count ${name(gs[0], 0)}. Keep counting ${rest}. Write the total in the box.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { ans: 'Total:' }) }; }
-      return out(make, see, qk);
+      let qk = null; const go = upto(0, gs[0].n).map(i => [i]).concat(upto(gs[0].n, all.length).map(i => [i]));
+      if (tot) { see.push({ text: `Count ${name(gs[0], 0)}. Keep counting ${rest}.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { flat: true, tour: go }) },
+        { text: 'The last number is the total. Write it in the box.', pic: () => coDots(all.map(d => Object.assign({}, d, { tick: true })), { flat: true, ans: 'Total:', tour: [[all.length - 1]] }) });
+        qk = { text: `Count ${name(gs[0], 0)}. Keep counting ${rest}. Write the total in the box.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { flat: true, ans: 'Total:', tour: go }) }; }
+      return out(make, see, qk, coSortW(gs, tot));
     }
     if (GRP.test(t)) return null;
     // ---- one set (or only one color of it)
@@ -2669,24 +3605,24 @@
     const isOn = o => !only || coColor(o.fill) === only || (only === 'yellow' && coColor(o.fill) === 'orange');
     const n = objs.filter(isOn).length; if (!n) return null;
     const list = objs.map(o => ({ c: isOn(o) ? (coPlain(o.fill) ? '#F1C40F' : o.fill) : '#C9D0DA' })), on = list.filter(d => d.c !== '#C9D0DA');
-    const lab = `${only ? only + ' ' : ''}${noun}:`;
+    const lab = `${only ? only + ' ' : ''}${noun}:`, m10 = /\b(10 and \d+ more is)\b/i.exec(t), LAB = m10 ? m10[1] : lab;
     const pre = /(?:^|\. )(\d+) (to|and) (\d+) are counted/i.exec(t), done = pre ? +pre[3] : 0;
     if (done >= n && done) return null;
     const right = /from the right/i.test(t);
-    const make = [{ text: only ? `Put a counter on each ${only} ${sing}. Leave the others.` : `Put a counter on each ${sing}.`, pic: () => coLoose(objs, list.map(d => d.c === '#C9D0DA' ? null : d.c)) },
+    const make = [{ text: only ? `Put a counter on each ${only} ${sing}. Leave the others.` : `Put a counter on each ${sing}.`, pic: () => coPut(objs, list.map(d => d.c === '#C9D0DA' ? null : d.c)) },
       { text: 'Move the counters onto a ten frame, 1 at a time.', pic: () => coDots(on) },
-      { text: `${say} The last number is how many ${only ? only + ' ' : ''}${noun}.`, pic: () => coDots(on.map((d, i) => Object.assign({}, d, { num: i < Math.min(3, n - 2) ? i + 1 : null }))) }];
-    if (right) make.push({ text: 'Count them again from the other end.' });
+      { text: `${say} The last number is how many ${only ? only + ' ' : ''}${noun}.`, pic: () => coDots(num(on), { tour: each(on) }) }];
+    if (right) make.push({ text: 'Count them again from the other end.', pic: () => coDots(on.map((d, i) => Object.assign({}, d, { num: n - i })), { tour: each(on).reverse() }) });
     const ticked = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' })), tw = `Tick each ${only ? only + ' ' : ''}dot as you count.`;
     const dotW = sing === 'dot' ? 'Put the dots in rows of 5.' : `Draw a dot for each ${sing}.`;   // "Count the dots": no "a dot for each dot"
     const see = [{ text: only ? `${dotW} Color the ${only} ones.` : sing === 'dot' ? dotW : `${dotW} Put them in rows of 5.`, pic: () => coDots(list) }];
     if (done) { let k = 0; const first = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' && k++ < done }));
-      see.push({ text: `${pre[1]} ${pre[2].toLowerCase()} ${done} are counted. Start at ${done}. Count on${done + 2 < n ? `: ${done + 1}, ${done + 2} ...` : '.'}`, pic: () => coDots(first) }); }
-    if (n > 10 && !only) see.push({ text: 'The first frame is full: 10. Count on from 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 }))) });
-    see.push({ text: tw, pic: () => coDots(ticked) });
-    if (right) { const m = Math.min(3, n - 1); see.push({ text: 'Now count from the other end. It is the same number.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= list.length - m }))) }); }
-    see.push({ text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab }) });
-    return out(make, see, { text: `${sing === 'dot' ? '' : `A dot for each ${sing}. `}${tw} Write how many in the box.`, pic: () => coDots(ticked, { ans: lab }) });
+      see.push({ text: `${pre[1]} ${pre[2].toLowerCase()} ${done} are counted. Start at ${done}. Count on${done + 2 < n ? `: ${done + 1}, ${done + 2} ...` : '.'}`, pic: () => coDots(num(first).map((d, i) => d.num > done && d.num <= done + 2 && done + 2 < n ? d : Object.assign({}, d, { num: null })), { tour: [each(first).slice(0, done).map(q => q[0])].filter(() => !only).concat(done + 2 < n ? each(first).slice(done, done + 2) : []) }) }); }
+    if (n > 10 && !only) see.push({ text: 'The first frame is full: 10. Count on from 10.', pic: () => coDots(num(list, 10).map((d, i) => Object.assign({}, d, { ring: i < 10 })), { tour: [upto(0, 10)].concat(upto(10, n).map(i => [i])) }) });
+    see.push({ text: tw, pic: () => coDots(ticked, { tour: each(ticked) }) });
+    if (right) see.push({ text: 'Now count from the other end. It is the same number.', pic: () => coDots(ticked, { tour: each(ticked).reverse() }) });
+    see.push({ text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab, tour: each(ticked).slice(-1) }) });
+    return out(make, see, { text: `${sing === 'dot' ? '' : `A dot for each ${sing}. `}${tw} Write how many in the box.`, pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked) }) }, coWrite({ objs, pos: coSpread(objs, 26), on: coOrder(objs).filter(i => isOn(objs[i])), lab }));
   } });
 
   /* ---------------------------------------------------------------- factors-multiples-primes: factors, factor pairs, multiples, common factors and multiples, primes, square and cube numbers (G2-G5)
@@ -4879,61 +5815,167 @@
   // the first column (from hi) where the numbers differ, or null when they are the same
   function cmdFirst(ns, hi, lo) { for (let k = hi; k >= lo; k--) if (new Set(ns.map(n => cmdDig(n, k))).size > 1) return k; return null; }
   // the place value chart: one row per number (digits), o.ring k: the column circled; o.same [k]: columns grayed; o.zeros: 0 in the
-  // empty places at the end of a decimal (gray); o.dim [i]: rows grayed; o.cols {i: color}
+  // empty places at the end of a decimal (gold); o.dim [i]: rows grayed; o.cols {i: color}
+  // o.tour: the gold box goes round these in this order: [i, k] one digit, ['row', i] a number, ['col', k] a column
+  // o.at: row i of the chart is written when its box comes; o.tag {'i,k': word} a word under a digit; o.side {i: word} a word after a row
+  // (o.sideNew [i]: written when the box of that row comes); o.room: always room for the words; o.pick [i]: numbers circled in blue
   function cmdChart(ns, hi, lo, o) {
-    o = o || {}; const nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
-    const W = X0 + nc * CW + 20, H = Y0 + head + ns.length * rh + (o.same && o.same.length ? 30 : 12), xk = k => X0 + (hi - k) * CW;
-    const col = i => o.dim && o.dim.includes(i) ? MUTE : o.cols && o.cols[i] ? o.cols[i] : ns.length === 2 ? (i ? BLUE : RED) : INK;
+    o = o || {}; const nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = o.tag ? 78 : ns.length > 3 ? 54 : 66, Y0 = 14, sw = o.side ? 96 : 0, dy = o.tag ? -9 : 0;
+    const W = X0 + nc * CW + 20 + sw, H = Y0 + head + ns.length * rh + (o.room || o.same && o.same.length ? 30 : 12), xk = k => X0 + (hi - k) * CW, yr = i => Y0 + head - 6 + i * rh;
+    const col = i => o.dim && o.dim.includes(i) ? MUTE : o.cols && o.cols[i] ? o.cols[i] : ns.length === 2 ? (i ? BLUE : RED) : INK, tour = o.tour || [];
+    const tAt = (f, z) => { const j = tour.findIndex(f); return j < 0 ? z : fdpAt(j, z); };
     let s = '';
-    for (let k = hi; k >= lo; k--) { const x = xk(k), same = o.same && o.same.includes(k);
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
-      ns.forEach((n, i) => { const y = Y0 + head - 6 + i * rh, dg = n.d[k];
+    for (let k = hi; k >= lo; k--) { const x = xk(k), CWk = CW, same = o.same && o.same.includes(k);
+      s += `<rect x="${x}" y="${Y0}" width="${CWk}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = yr(i), dg = n.d[k], tg = o.tag && o.tag[`${i},${k}`];
         s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-        if (dg != null) s += txt(x + CW / 2, y + rh / 2 + 2, dg, { size: rh > 60 ? 40 : 34, w: 800, fill: same ? '#8893A0' : col(i) });
-        else if (o.zeros && k < 0 && k >= lo) s += txt(x + CW / 2, y + rh / 2 + 2, 0, { size: rh > 60 ? 40 : 34, w: 800, fill: GOLD }); });
-      if (same) s += txt(x + CW / 2, Y0 + head - 6 + ns.length * rh + 16, 'same', { size: 15, w: 600, fill: '#5F6B7A' }); }
-    ns.forEach((n, i) => { s += txt(X0 - 14, Y0 + head - 6 + i * rh + rh / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
+        let g = '';
+        if (dg != null) g = txt(x + CW / 2, y + rh / 2 + 2 + dy, dg, { size: rh > 60 ? 40 : 34, w: 800, fill: same && !(o.dim && o.dim.includes(i)) ? '#5F6B7A' : col(i) });
+        else if (o.zeros && k < 0 && k >= lo) { g = txt(x + CW / 2, y + rh / 2 + 2 + dy, 0, { size: rh > 60 ? 40 : 34, w: 800, fill: GOLD }); g = tAt(t => t[0] === i && t[1] === k && t[2] === 'zero', g); }
+        s += o.at ? tAt(t => t[0] === 'row' && t[1] === i, g) : g;
+        if (tg) s += tAt(t => t[0] === i && t[1] === k && t[2] === 'tag', txt(x + CW / 2, y + rh - 15, tg, { size: CW > 80 ? 18 : 15, w: 700, fill: '#6E4300' })); });
+      if (same) s += txt(x + CW / 2, yr(ns.length) + 16, 'same', { size: 15, w: 600, fill: '#5F6B7A' }); }
+    ns.forEach((n, i) => { const fs = n.s.length > 7 ? 18 : 22, w = n.s.length * fs * .62 + 14; s += txt(X0 - 14, yr(i) + rh / 2 + 1, n.s, { size: fs, anchor: 'end', fill: o.pick && o.pick.includes(i) ? BLUE : col(i) });
+      if (o.pick && o.pick.includes(i)) s += `<rect x="${X0 - 14 - w + 6}" y="${yr(i) + rh / 2 - 20}" width="${w + 2}" height="40" rx="20" fill="none" stroke="${BLUE}" stroke-width="4"/>`;
+      if (o.side && o.side[i]) { const z = txt(xk(lo) + CW + 14, yr(i) + rh / 2 + 1, o.side[i], { size: 20, w: 700, anchor: 'start', fill: o.pick && o.pick.includes(i) ? BLUE : '#6E4300' }); s += o.sideNew && o.sideNew.includes(i) ? tAt(t => t[0] === i && t[2] !== 'zero' || t[0] === 'row' && t[1] === i, z) : z; } });
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="${head - 6 + ns.length * rh - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
-    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${Y0 + head - 6 + i * rh + rh / 2 + 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${yr(i) + rh / 2 + 2 + dy}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    tour.forEach((t, j) => { s += t[0] === 'row' ? fdpG(j, X0 + 8, yr(t[1]) + 8, nc * CW - 16, rh - 16) : t[0] === 'col' ? fdpG(j, xk(t[1]) + 12, Y0 + 10, CW - 24, head - 6 + ns.length * rh - 20) : fdpG(j, xk(t[1]) + 14, yr(t[0]) + 9, CW - 28, rh - 18); });
     return svg(W, H, s);
   }
   // the numbers built on a place value chart: base ten blocks (o.blocks) or place value counters, one row per number;
-  // each row as tall as its most blocks or counters; a hundred flat as tall as a ten rod; counter labels on all columns or none
+  // each row as tall as its most blocks or counters; a hundred flat as tall as a ten rod; counter labels on all columns or none.
+  // o.empty [i]: a row still to be built; o.make i: that row's blocks come column by column; o.rows [i]: these rows come one by one;
+  // o.dim [i]: rows not looked at now; o.tour [[i, k]]: the gold box goes round these columns of these rows
   function cmdBuild(ns, hi, lo, o) {
-    o = o || {}; const blk = !!o.blocks, nc = hi - lo + 1, X0 = 130, head = 40, Y0 = 14;
-    const L = 80, U = L / 10, CB = 11, FP = 3;   // blocks: rod length, rod width (one cube of the rod), loose cube, flats per line
-    const per = nc >= 5 ? 2 : 3, CWc = Math.min(120, Math.floor(450 / nc)), cr = Math.min(17, Math.floor((CWc - 8) / per / 2) - 2), cg = 2 * cr + 4;
-    const maxAt = k => Math.max(0, ...ns.map(n => cmdDig(n, k)));
-    const cw = {}; for (let k = hi; k >= lo; k--) cw[k] = !blk ? CWc : k === 2 ? Math.min(FP, Math.max(1, maxAt(2))) * (L + 4) + 16 : k === 1 ? 130 : 90;
+    o = o || {}; const blk = !!o.blocks, nc = hi - lo + 1, many = ns.length > 2, fs0 = ns.length > 3 ? (blk ? Math.min(44, 8 * ns.length) : 28) : 22, X0 = Math.max(130, Math.max(...ns.map(n => n.s.length)) * fs0 * .62 + 30), head = many ? 52 : 40, Y0 = 14;
+    const L = 80, U = L / 10, CB = 11;   // blocks: rod length, rod width (one cube of the rod), loose cube
+    const per = many ? (nc >= 6 ? 3 : 5) : nc >= 5 ? 2 : 3, CWc = many ? Math.min(200, Math.floor(620 / nc)) : Math.min(120, Math.floor(450 / nc)), cr = Math.min(17, Math.floor((CWc - 8) / per / 2) - 2), cg = 2 * cr + 4;
+    const maxAt = k => Math.max(0, ...ns.map(n => cmdDig(n, k))), top = maxAt(2), lap = many && top > 3, FP = lap ? 9 : top > 3 ? 5 : 3, FG = lap ? 20 : L + 4;   // 3 numbers or more with many hundreds: the flats lie one on the other, every edge to see
+    const cw = {}; for (let k = hi; k >= lo; k--) cw[k] = !blk ? CWc : k === 3 ? 122 : k === 2 ? (Math.min(FP, Math.max(1, top)) - 1) * FG + L + 20 : k === 1 ? 130 : 90;
     const xs = {}; { let x = X0; for (let k = hi; k >= lo; k--) { xs[k] = x; x += cw[k]; } }
     const rowH = n => { let h = 0; for (let k = hi; k >= lo; k--) { const m = cmdDig(n, k); if (!m) continue;
-      h = Math.max(h, !blk ? Math.ceil(m / per) * cg - 4 : k === 2 ? Math.ceil(m / FP) * (L + 4) - 4 : k === 1 ? L : Math.ceil(m / 3) * (CB + 4) - 4); }
+      h = Math.max(h, !blk ? Math.ceil(m / per) * cg - 4 : k === 3 ? L + 22 : k === 2 ? Math.ceil(m / FP) * (L + 4) - 4 : k === 1 ? L : Math.ceil(m / 3) * (CB + 4) - 4); }
       return Math.max(blk ? 56 : cg + 8, h + 16); };
     const rhs = ns.map(rowH), ys = []; { let y = Y0 + head - 6; rhs.forEach(h => { ys.push(y); y += h; }); }
     const bodyH = rhs.reduce((a, b) => a + b, 0), W = xs[lo] + cw[lo] + 20, H = Y0 + head - 6 + bodyH + 18;
-    const col = i => ns.length <= 2 ? (i ? BLUE : RED) : INK;
+    const col = i => ns.length <= 2 ? (i ? BLUE : RED) : i === 0 && o.first ? RED : INK, no = i => o.empty && o.empty.includes(i), dim = i => o.dim && o.dim.includes(i);
     const labOK = !blk && (() => { for (let k = hi; k >= lo; k--) { if (!maxAt(k)) continue; const lab = P10_V(k); if (Math.floor((2 * cr - 2) / (0.58 * lab.length)) < 8) return false; } return true; })();
+    const tour = o.make != null ? Array.from({ length: nc }, (_, j) => [o.make, hi - j]).filter(([i, k]) => cmdDig(ns[i], k)) : o.rows ? o.rows.map(i => ['row', i]) : o.tour || [];
     let s = '';
     for (let k = hi; k >= lo; k--) { const x = xs[k], CW = cw[k], same = o.same && o.same.includes(k);
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
-      ns.forEach((n, i) => { const y = ys[i], rh = rhs[i], m = cmdDig(n, k);
-        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + head / 2 - 3, P10_HD[k], { size: Math.min(34, Math.max(18, fs0 * .9)), fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = ys[i], rh = rhs[i], m = no(i) ? 0 : cmdDig(n, k); let g = '';
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same || dim(i) ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
         if (blk) {
-          if (k === 2) for (let j = 0; j < m; j++) { const inLine = Math.min(FP, m), bx = x + (CW - (inLine * (L + 4) - 4)) / 2 + (j % FP) * (L + 4), by = y + 8 + Math.floor(j / FP) * (L + 4);
-            s += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
-            for (let c = 1; c < 10; c++) s += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
+          if (k === 3) for (let j = 0; j < m; j++) { const bx = x + 10, by = y + 28, q = 20; g += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/><path d="M${bx} ${by}L${bx + q} ${by - q}H${bx + L + q}L${bx + L} ${by}Z" fill="#A9CDEF" stroke="${INK}" stroke-width="1.4"/><path d="M${bx + L} ${by}L${bx + L + q} ${by - q}V${by + L - q}L${bx + L} ${by + L}Z" fill="#5B95CF" stroke="${INK}" stroke-width="1.4"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
+          else if (k === 2) for (let j = 0; j < m; j++) { const inLine = Math.min(FP, m), bx = x + (CW - ((inLine - 1) * FG + L)) / 2 + (j % FP) * FG, by = y + 8 + Math.floor(j / FP) * (L + 4);
+            g += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="${lap ? 2.4 : 1.4}"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
           else if (k === 1) for (let j = 0; j < m; j++) { const rx = x + (CW - (m * (U + 4) - 4)) / 2 + j * (U + 4), ry = y + 8;
-            s += `<rect x="${rx}" y="${ry}" width="${U}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
-            for (let c = 1; c < 10; c++) s += `<line x1="${rx}" x2="${rx + U}" y1="${ry + c * U}" y2="${ry + c * U}" stroke="#0D3C78" stroke-width="0.7"/>`; }
+            g += `<rect x="${rx}" y="${ry}" width="${U}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${rx} ${ry + c * U}H${rx + U}" stroke="#0D3C78" stroke-width="0.7"/>`; }
           else { const cols = 3, gx = x + (CW - (Math.min(m, cols) * (CB + 4) - 4)) / 2, gy = y + 8;
-            for (let j = 0; j < m; j++) s += `<rect x="${gx + (j % cols) * (CB + 4)}" y="${gy + Math.floor(j / cols) * (CB + 4)}" width="${CB}" height="${CB}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`; }
+            for (let j = 0; j < m; j++) g += `<rect x="${gx + (j % cols) * (CB + 4)}" y="${gy + Math.floor(j / cols) * (CB + 4)}" width="${CB}" height="${CB}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`; }
         } else { const lab = P10_V(k), fs = Math.min(lab.length <= 2 ? 14 : lab.length <= 3 ? 12 : 10, Math.floor((2 * cr - 2) / (0.58 * lab.length)));
-          for (let j = 0; j < m; j++) { const cx = x + CW / 2 + ((j % per) - (per - 1) / 2) * cg, cy = y + 8 + cr + Math.floor(j / per) * cg;
-            s += `<circle cx="${cx}" cy="${cy}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + (labOK ? txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }) : ''); } } }); }
-    ns.forEach((n, i) => { s += txt(X0 - 14, ys[i] + rhs[i] / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
-    if (o.ring != null) s += `<rect x="${xs[o.ring] + 3}" y="${Y0 + 2}" width="${cw[o.ring] - 6}" height="${head - 6 + bodyH - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
-    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xs[0] + cw[0]}" cy="${ys[i] + rhs[i] / 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+          for (let j = 0; j < m; j++) { const cx = x + CW / 2 + ((j % per) - (Math.min(per, m) - 1) / 2) * cg, cy = y + 8 + cr + Math.floor(j / per) * cg;
+            g += `<circle cx="${cx}" cy="${cy}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + (labOK ? txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }) : ''); } }
+        if (g && dim(i)) g = `<g opacity="0.35">${g}</g>`;
+        const j = o.make === i ? tour.findIndex(t => t[1] === k) : o.rows ? o.rows.indexOf(i) : -1; s += g && j >= 0 ? fdpAt(j, g) : g; }); }
+    ns.forEach((n, i) => { if (!no(i)) s += txt(X0 - 14, ys[i] + rhs[i] / 2 + 1, n.s, { size: many ? fs0 : n.s.length > 7 ? 18 : 22, anchor: 'end', fill: dim(i) ? MUTE : col(i) }); });
+    if (o.ring != null) s += `<rect x="${xs[o.ring] + 3}" y="${Y0 + 2}" width="${cw[o.ring] - 6}" height="${head - 6 + bodyH - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="${many ? 7 : 5}"/>`;
+    if (lo < 0) ns.forEach((n, i) => { if (!no(i)) s += `<circle cx="${xs[0] + cw[0]}" cy="${ys[i] + rhs[i] / 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    tour.forEach((t, j) => { s += t[0] === 'row' ? fdpG(j, X0 + 8, ys[t[1]] + 8, W - 36 - X0, rhs[t[1]] - 16) : fdpG(j, xs[t[1]] + 8, ys[t[0]] + 8, cw[t[1]] - 16, rhs[t[0]] - 16); });
     return svg(W, H, s);
+  }
+  // what the card asks to write, beside or under the chart: 65 [ ] 25, 0.5 < 0.72 True False, greatest [ ], or the boxes of an order.
+  // The answer (o.last) in blue; o.now j: the pair looked at; o.read t: the boxes go round True and False, from box t on
+  function cmdFoot(C, side, o) {
+    o = o || {}; const tw = (z, f) => String(z).length * f * .61, BX = (x, y, w, h, v, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#fff" stroke="${v == null ? MUTE : BLUE}" stroke-width="${v == null ? 2.4 : 3.4}"/>` + (v == null ? '' : txt(x + w / 2, y + h / 2 + 2, v, { size: f, w: 800, fill: BLUE }));
+    let s = '';
+    if (C.pairs) { const f = 30, rh = 58, wa = Math.max(...C.pairs.map(p => tw(p[0].s, f))) + 6, wb = Math.max(...C.pairs.map(p => tw(p[1].s, f))) + 6, bw = C.kind === 'words' ? 214 : C.kind === 'tf' ? 34 : 54, tf = C.kind === 'tf' ? 210 : 0, W = 24 + wa + bw + 24 + wb + tf + 12;
+      C.pairs.forEach((p, j) => { const y = 6 + j * rh, c = y + 25, x1 = 16 + wa, sg = p[0].v < p[1].v ? '<' : p[0].v > p[1].v ? '>' : '=', L = q => q === '<' ? '&lt;' : q === '>' ? '&gt;' : '=';
+        if (o.now === j && C.pairs.length > 1) s += `<rect x="4" y="${y}" width="${W - 8}" height="50" rx="10" fill="#FFF3D6"/>`;
+        s += txt(x1, c + 1, p[0].s, { size: f, anchor: 'end' }) + txt(x1 + 24 + bw, c + 1, p[1].s, { size: f, anchor: 'start' });
+        if (tf) { s += txt(x1 + 12 + bw / 2, c + 1, L(p.sign), { size: f }); const yes = p.sign === sg, x2 = x1 + 24 + bw + wb + 14;
+          [['True', 74], ['False', 84]].forEach(([w, q], i) => { const x = x2 + i * 92, on = o.last && yes === !i; s += (on ? `<rect x="${x}" y="${y + 3}" width="${q}" height="44" rx="22" fill="#fff" stroke="${BLUE}" stroke-width="4"/>` : '') + txt(x + q / 2, c + 1, w, { size: 24, w: on ? 800 : 600, fill: on ? BLUE : INK }) + (o.read != null ? fdpG(o.read + i, x + 4, y + 6, q - 8, 38) : ''); }); }
+        else s += BX(x1 + 12, y + 2, bw, 46, !o.last ? null : C.kind === 'words' ? (sg === '<' ? 'is less than' : sg === '>' ? 'is greater than' : 'is equal to') : L(sg), C.kind === 'words' ? 24 : 32); });
+      return [W, 12 + C.pairs.length * rh, s]; }
+    const up = C.set.slice().sort((a, b) => a.v - b.v), f = 28, w = Math.max(...C.set.map(n => tw(n.s, f))) + 22;
+    if (C.than) return [2 * w + 236, 62, BX(8, 6, w, 50, o.last ? up[1].s : null, f) + txt(w + 118, 32, 'is greater than', { size: 26, w: 600 }) + BX(w + 228, 6, w, 50, o.last ? up[0].s : null, f)];
+    if (C.kind === 'pick') { const g = C.dir < 0, word = C.set.length === 2 ? (g ? 'greater' : 'smaller') : g ? 'greatest' : 'smallest', a = g ? up[up.length - 1] : up[0], ww = tw(word, 26) + 14;
+      return side ? [Math.max(w, ww) + 20, 104, txt((Math.max(w, ww) + 20) / 2, 22, word, { size: 26, w: 600 }) + BX((Math.max(w, ww) + 20 - w) / 2, 44, w, 50, o.last ? a.s : null, f)] : [ww + w + 24, 62, txt(ww, 32, word, { size: 26, w: 600, anchor: 'end' }) + BX(ww + 12, 6, w, 50, o.last ? a.s : null, f)]; }
+    if (C.dir < 0) up.reverse(); const ends = C.dir < 0 ? ['greatest', 'smallest'] : ['smallest', 'greatest'], n = up.length;
+    if (side) { up.forEach((q, i) => { s += BX(8, 6 + i * 50, w, 42, o.last ? q.s : null, f); if (!i || i === n - 1) s += txt(w + 18, 28 + i * 50, ends[i ? 1 : 0], { size: 19, w: 600, anchor: 'start' }); }); return [w + 110, 8 + n * 50, s]; }
+    const q0 = Math.max(w, 78), W = n * (q0 + 14) + 6; up.forEach((q, i) => { s += BX(10 + i * (q0 + 14), 6, q0, 46, o.last ? q.s : null, f); if (!i || i === n - 1) s += txt(10 + i * (q0 + 14) + q0 / 2, 68, ends[i ? 1 : 0], { size: 18, w: 600 }); }); return [W, 82, s];
+  }
+  // the chart with what the card asks to write beside it or under it, where both are larger on the screen (a wide, low space)
+  function cmdLay(p, C, o) {
+    const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p), w = +m[1], h = +m[2], fit = (a, b) => Math.min(780 / a, 364 / b), A = cmdFoot(C, false, o), B = cmdFoot(C, true, o);
+    if (fit(w + B[0] + 24, Math.max(h, B[1])) > fit(Math.max(w, A[0]), h + A[1] + 6)) { const H = Math.max(h, B[1]); return svg(w + B[0] + 24, H, `<g transform="translate(0 ${(H - h) / 2})">${fdpIn(p)}</g><g transform="translate(${w + 24} ${(H - B[1]) / 2})">${B[2]}</g>`); }
+    const W = Math.max(w, A[0]); return svg(W, h + A[1] + 6, `<g transform="translate(${(W - w) / 2} 0)">${fdpIn(p)}</g><g transform="translate(${(W - A[0]) / 2} ${h + 6})">${A[2]}</g>`);
+  }
+  const cmdZz = ns => ns.some(n => n.dec) && new Set(ns.map(n => n.lo)).size > 1;
+  const cmdSame = (ns, hi, k, lo) => { const o = []; for (let q = hi; q > (k == null ? lo - 1 : k); q--) o.push(q); return o; };
+  // the places a sentence names, biggest first in the words' order: "the ten thousands and thousands" -> [4, 3]
+  function cmdPlNames(z) { const o = []; [...z.matchAll(/\b(hundred thousand|ten thousand|million|thousand|hundred|ten|one)(th)?s?\b/gi)].forEach(m => { const k = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 }[m[1].toLowerCase()], q = m[2] ? -k : k; if (!o.includes(q)) o.push(q); }); return o; }
+  // Write it: the chart follows the words of each step. C: { kind, pairs } or { kind, set, dir, target }
+  function cmdWrite(C) {
+    const two = C.pairs || (C.set.length === 2 ? [C.set] : null), numsIn = z => [...z.matchAll(CMD_NUM)].map(m => m[0]), rng = ns => [Math.max(...ns.map(n => n.hi)), Math.min(...ns.map(n => n.lo))];
+    const cells = (L, k, x) => L.map(i => [i, k, x]), full = ns => ns.map((n, i) => ['row', i]);
+    /* two numbers, or two or three pairs of them, one pair at a time */
+    const pairPic = (said, now, o) => {
+      const multi = two.length > 1, at = t => two.findIndex(p => new RegExp(`^\\W*${p[0].s.replace(/\./g, '\\.')} and ${p[1].s.replace(/\./g, '\\.')}\\b`).test(t));
+      let j = 0; o.all.slice(0, o.k + 1).forEach(t => { const q = at(t); if (q >= 0) j = q; });
+      const p = two[j], [hi, lo] = rng(p), k = cmdFirst(p, hi, lo), S = multi ? (at(now) >= 0 ? now : '') : said, z = cmdZz(p), last = o.last, tour = [], tag = {}, side = /Count the digits/i.test(o.all.join(' ')) ? {} : null;
+      const zeros = z && (last || (multi ? S !== '' : /write (?:a )?0/i.test(S))), any = t => multi ? at(t) >= 0 : false, SAME = /\bsame\b|\bboth have 0\b|\bequal\b|\bare all 0\b/i, CMP = /\b(?:compare|look at) the\b|\bhas no\b|\b(?:more|less|greater) than\b|\bis (?:less|greater)\b/i;
+      const same = last || SAME.test(S) || CMP.test(S) || any(now) ? cmdSame(p, hi, k, lo) : [], ring = k != null && (last || CMP.test(S)) ? k : undefined;
+      if (side) { side[0] = `${Object.keys(p[0].d).length} digits`; side[1] = `${Object.keys(p[1].d).length} digits`; }
+      const lt = p[0].v < p[1].v, TAG = /\b(?:more|less|greater) than\b|\bis (?:less|greater)\b/i; if (k != null && (last || TAG.test(S))) { tag[`0,${k}`] = lt ? 'less' : 'greater'; tag[`1,${k}`] = lt ? 'greater' : 'less'; }
+      let at0 = false;
+      if (!last) {
+        if (/Count the digits/i.test(now)) tour.push(['row', 0], ['row', 1]);
+        else if (/^\W*Line up/i.test(now)) { if (!CMP.test(now)) { tour.push(['row', 0], ['row', 1], ['col', hi]); at0 = !side; } }
+        if (z && (/write (?:a )?0|write [\d.]+ as/i.test(now))) p.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); });
+        if (SAME.test(now)) same.forEach(q => tour.push(['col', q]));
+        if (k != null && (CMP.test(now) || /^\W*[\d.,]+ has \d+ /.test(now))) { const more = [...now.matchAll(/([\d.,]+)(?: \w+)? (?:is|are) (?:more|less|greater) than/g)][0], f = !multi && more && +more[1].replace(/,/g, '') === cmdDig(p[1], k) && cmdDig(p[0], k) !== cmdDig(p[1], k) ? [1, 0] : [0, 1]; tour.push(...cells(f, k, TAG.test(now) ? 'tag' : '')); }
+      }
+      const c = cmdChart(p, hi, lo, { zeros, same, ring, tag, tour, at: at0, room: true, side, sideNew: tour.length && /Count the digits/i.test(now) ? [0, 1] : null, pick: last && C.kind === 'pick' ? [(C.dir < 0) === lt ? 1 : 0] : null });
+      return cmdLay(c, C, { last, now: multi && !last && at(now) >= 0 ? j : null, read: /True, False/.test(now) ? tour.length : null }); };
+    /* three numbers or more: the column looked at, the numbers with the same digit, the others gray */
+    const setPic = (said, now, o) => {
+      const ns = C.set, [hi, lo] = rng(ns), who = z => numsIn(z).map(q => { const v = cmdNum(q); return v ? ns.findIndex(n => n.v === v.v && (n.s === q || n.dec)) : -1; }).filter(i => i >= 0), all = ns.map((_, i) => i);
+      let group = null, ring = null, same = [], zeros = false, tour = [], at0 = false; const gone = new Set(), tag = {};
+      o.all.slice(0, o.k + 1).forEach((t, si) => { tour = []; Object.keys(tag).forEach(q => delete tag[q]); let lastPl = [];
+        if (/^\W*Read the choices/i.test(t)) { tour = full(ns); return; }
+        t.split(/(?<=[.?])\s+/).forEach(z => {
+          const cut = z.search(/\b(?:has|have|are|both)\b/), names = cut > 0 && !/^\W*(?:Compare|Now)/i.test(z) ? who(z.slice(0, cut)) : [], pl = cmdPlNames(z).filter(q => q <= hi && q >= lo);
+          if (/Line up/i.test(z)) { tour = full(ns).concat([['col', hi]]); at0 = si === o.k; }
+          else if (/Start at the left/i.test(z)) return;
+          else if (/write (?:a )?0/i.test(z)) { zeros = true; ns.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); }); }
+          else if (/\bothers have the same\b/i.test(z) || (/\bthe same\b/i.test(z) && names.length > 1)) { group = names.length > 1 ? names : all.filter(i => !gone.has(i)); lastPl = /until/.test(z) ? [] : pl; lastPl.forEach(q => tour.push(...cells(group, q))); }
+          else if (/\bare (?:all )?(?:the same|0)\b/i.test(z)) { same = same.concat(pl); pl.forEach(q => tour.push(['col', q])); }
+          else if (/^\W*(?:Compare|Look at) the\b/i.test(z)) { const of = / of ([^:]*)/.exec(z); if (of && who(of[1]).length > 1) group = who(of[1]); if (pl.length) { ring = pl[0]; tour.push(...cells((group || all).filter(i => !gone.has(i) || (ns[i].d[ring] != null)), ring)); } }
+          else if (/\b(?:has|have) no\b/i.test(z) && names.length && pl.length) { if (ring == null || !group) ring = pl[0]; names.forEach(i => gone.add(i)); tour.push(...cells(names, pl[0])); }
+          else if (/\bnumbers are \w+/i.test(z) && pl.length) { ring = pl[0]; tour.push(...cells(all, ring)); }
+          else if (/\bOrder the digits/i.test(z) && ring != null) tour.push(...cells(all.slice().sort((a, b) => (cmdDig(ns[a], ring) - cmdDig(ns[b], ring)) * (C.dir || 1)), ring));
+          else if (names.length && pl.length) { ring = pl[0]; tour.push(...cells(names, ring)); }
+          else if (/\bis the (?:most|fewest|least)\b/i.test(z) && ring != null) { const m = +/\d+/.exec(z)[0]; tour.push(...cells(all.filter(i => cmdDig(ns[i], ring) === m), ring)); }
+          else if (/\bis (?:less|greater|more) than\b/i.test(z) && ring != null && group && group.length === 2) { const [a, b] = numsIn(z).map(Number); group.forEach(i => { const d = cmdDig(ns[i], ring); if (d === a || d === b) tag[`${i},${ring}`] = d < Math.max(a, b) ? 'less' : 'greater'; }); tour.push(...cells(group.slice().sort((x, y) => (cmdDig(ns[y], ring) === a) - (cmdDig(ns[x], ring) === a)), ring, 'tag')); }
+        }); });
+      const lt = o.last, up = ns.map((n, i) => [n.v, i]).sort((a, b) => a[0] - b[0]);
+      const c = cmdChart(ns, hi, lo, { zeros: zeros || lt && cmdZz(ns), same: lt ? [] : same, ring: lt || ring == null ? undefined : ring, dim: lt || !group ? null : all.filter(i => !group.includes(i)), tour: lt ? [] : tour, at: at0 && !lt, tag: Object.keys(tag).length && !lt ? tag : null, room: true, pick: lt && C.kind === 'pick' ? [up[C.dir < 0 ? up.length - 1 : 0][1]] : null });
+      return cmdLay(c, C, { last: lt }); };
+    /* each number compared with the one on top: the first column that is different, then greater, less or equal */
+    const filPic = (said, now, o) => {
+      const T = C.target, rows = [T].concat(C.set), [hi, lo] = rng(rows), side = {}, neu = [], tour = [], line = /^\W*Line up/i.test(now), zer = /write (?:a )?0/i;
+      const told = t => zer.test(t) || /^\W*(?:Line up|So\b)/i.test(t) ? [] : [...t.matchAll(/(?<![\d.,])(\d[\d,]*(?:\.\d+)?):/g)].map(m => C.set.findIndex(n => n.s === m[1]) + 1).filter(i => i > 0), kOf = i => cmdFirst([T, rows[i]], hi, lo), w = i => rows[i].v > T.v ? 'greater' : rows[i].v < T.v ? 'less' : 'equal';
+      o.all.slice(0, o.k + 1).forEach(t => told(t).forEach(i => { side[i] = w(i); })); if (o.last) C.set.forEach((n, i) => { side[i + 1] = w(i + 1); });
+      if (!o.last) { if (line) tour.push(...full(rows)); if (zer.test(now)) rows.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); });
+        told(now).forEach(i => { const k = kOf(i); neu.push(i); if (k == null) tour.push(['row', 0], ['row', i]); else tour.push([0, k], [i, k]); }); }
+      return cmdChart(rows, hi, lo, { cols: { 0: RED }, zeros: cmdZz(rows) && (o.last || zer.test(said)), tour, at: line, room: true, side, sideNew: neu, pick: o.last ? rows.map((n, i) => i && (n.v - T.v) * C.dir > 0 ? i : 0).filter(Boolean) : null }); };
+    return (said, now, o) => { const z = Object.assign({ all: [now], k: 0, last: false }, o); return (C.kind === 'filter' ? filPic : two ? pairPic : setPic)(z.all.slice(0, z.k + 1).join(' '), now, z); };
   }
   // the numbers in the card's own picture: number cards (every text a different number), or place value charts read row by row
   // (headings H, T, O ... then the digits, or each heading with its digit); null when the picture is anything else
@@ -4999,9 +6041,9 @@
       if (!ms.length || rest.replace(/((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.? ?True ?False/g, '').replace(/[\s.]/g, '')) {
         // "True or false? 0.5 < 0.72. 0.5 < 0.72 True False": the statement written twice
         const m2 = /^ ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\. \1 \2 \3 ?True ?False$/.exec(rest);
-        if (!m2) return null; pairs = [N([m2[1], m2[3]])];
-      } else pairs = ms.map(m => N([m[1], m[3]]));
-      if (pairs.some(p => !p)) return null; kind = 'tf'; last = alt === 'true' ? 'So read each sign. Circle the one that is true.' : pairs.length > 1 ? 'So read each sign. Is it true? Circle True or False for each one.' : 'So read the sign. Is it true? Circle True or False.';
+        if (!m2) return null; pairs = [N([m2[1], m2[3]])]; if (pairs[0]) pairs[0].sign = m2[2];
+      } else pairs = ms.map(m => { const p = N([m[1], m[3]]); if (p) p.sign = m[2]; return p; });
+      if (pairs.some(p => !p)) return null; kind = alt === 'true' ? 'sym' : 'tf'; last = alt === 'true' ? 'So read each sign. Circle the one that is true.' : pairs.length > 1 ? 'So read each sign. Is it true? Circle True or False for each one.' : 'So read the sign. Is it true? Circle True or False.';
     } else if (sm && !/greater|smaller|smallest|greatest|less|order/i.test(t.replace(/\b\d+ (?:\w+ )?is (?:less|more)\./g, ''))) {
       let rest = t.slice(sm[0].length).trim();
       const cm = /^Compare ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) and ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.\s*\1 \2$/.exec(t);
@@ -5062,7 +6104,7 @@
     const make = [], see = [];
     const range = ns => [Math.max(...ns.map(n => n.hi)), Math.min(...ns.map(n => n.lo))];
     const builtAs = n => blocks ? cmdList(Object.keys(n.d).map(Number).filter(k => n.d[k]).sort((a, b) => b - a).map(k => `${n.d[k]} ${CMD_B[k][n.d[k] === 1 ? 0 : 1]}`)) : p10Parts(n.d);
-    const dp = n => -n.lo, padStep = (ns, hi, lo, pre, cols) => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1 ? { text: `${pre || ''}Write 0 in the empty places at the end. Now each number has ${-lo} decimal places.`, pic: () => cmdChart(ns, hi, lo, { zeros: true, cols }) } : null;
+    const dp = n => -n.lo, padStep = (ns, hi, lo, pre, cols) => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1 ? { text: `${pre || ''}Write 0 in the empty places at the end. Now each number has ${-lo} decimal places.`, pic: () => cmdChart(ns, hi, lo, { zeros: true, cols, tour: ns.flatMap((n, i) => cmdSame(ns, n.lo - 1, lo - 1, lo).map(q => [i, q, 'zero'])) }) } : null;
     const zz = ns => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1;
     // numbers named in a step: 3 or more with commas read as one long number, so count them
     const longList = ns => ns.length >= 3 && ns.some(n => n.s.includes(','));
@@ -5078,38 +6120,41 @@
       const noK = miss.map(n => `${n.s} has no ${cmdName(k)}.`).join(' ');
       const mk = [], sv = [];
       if (first) {
-        mk.push({ text: `Make ${p[0].s} with ${tool}: ${builtAs(p[0])}.`, pic: () => cmdBuild([p[0]], hi, lo, { blocks }) });
-        mk.push({ text: `Make ${p[1].s} under it: ${builtAs(p[1])}. Line up the columns.`, pic: () => cmdBuild(p, hi, lo, { blocks }) });
-        if (same.length && k != null) mk.push({ text: `Start with the biggest column. ${allZero(p, same) ? `No ${names} in both. Go to the ${cmdName(k)}.` : `The ${names} are the same. Go to the next column.`}`, pic: () => cmdBuild(p, hi, lo, { blocks, same }) });
+        mk.push({ text: `Make ${p[0].s} with ${tool}: ${builtAs(p[0])}.`, pic: () => cmdBuild(p, hi, lo, { blocks, empty: [1], make: 0 }) });
+        mk.push({ text: `Make ${p[1].s} under it: ${builtAs(p[1])}. Line up the columns.`, pic: () => cmdBuild(p, hi, lo, { blocks, make: 1 }) });
+        if (same.length && k != null) mk.push({ text: `Start with the biggest column. ${allZero(p, same) ? `No ${names} in both. Go to the ${cmdName(k)}.` : `The ${names} are the same. Go to the next column.`}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, tour: same.flatMap(q => [[0, q], [1, q]]) }) });
         const more = blocks ? 'Which has more?' : 'Which has more counters?';
-        mk.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?' }
-          : { text: miss.length ? `Start with the biggest column, the ${cmdName(k)}. ${noK} ${more}` : `${same.length ? '' : 'Start with the biggest column. '}Compare the ${cmdName(k)}: ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. ${more}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, ring: k }) });
-        sv.push({ text: `Write ${p[0].s} and ${p[1].s} in a ${hi <= 1 && lo === 0 ? 'tens and ones' : 'place value'} chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(p, hi, lo) });
+        mk.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdBuild(p, hi, lo, { blocks, tour: cmdSame(p, hi, null, lo).flatMap(q => [[0, q], [1, q]]) }) }
+          : { text: miss.length ? `Start with the biggest column, the ${cmdName(k)}. ${noK} ${more}` : `${same.length ? '' : 'Start with the biggest column. '}Compare the ${cmdName(k)}: ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. ${more}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, ring: k, tour: [[0, k], [1, k]] }) });
+        sv.push({ text: `Write ${p[0].s} and ${p[1].s} in a ${hi <= 1 && lo === 0 ? 'tens and ones' : 'place value'} chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(p, hi, lo, { at: true, tour: [['row', 0], ['row', 1]] }) });
         if (z) sv.push(padStep(p, hi, lo));
-        if (same.length && k != null) sv.push({ text: `Start with the biggest column. The ${names} are the same.`, pic: () => cmdChart(p, hi, lo, { same, zeros: z }) });
-        sv.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdChart(p, hi, lo, { zeros: z }) }
-          : { text: `The first different column is the ${cmdName(k)}. ${miss.length ? noK : 'Circle it.'} Which is greater, ${cmdDig(p[0], k)} or ${cmdDig(p[1], k)}?`, pic: () => cmdChart(p, hi, lo, { same, ring: k, zeros: z }) });
+        if (same.length && k != null) sv.push({ text: `Start with the biggest column. The ${names} are the same.`, pic: () => cmdChart(p, hi, lo, { same, zeros: z, tour: same.map(q => ['col', q]) }) });
+        sv.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdChart(p, hi, lo, { zeros: z, tour: cmdSame(p, hi, null, lo).map(q => ['col', q]) }) }
+          : { text: `The first different column is the ${cmdName(k)}. ${miss.length ? noK : 'Circle it.'} Which is greater, ${cmdDig(p[0], k)} or ${cmdDig(p[1], k)}?`, pic: () => cmdChart(p, hi, lo, { same, ring: k, zeros: z, tour: [[0, k], [1, k]] }) });
       } else if (z || miss.length) {
-        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}.${z ? ' Write 0 in the empty places at the end.' : ''}`, pic: () => cmdChart(p, hi, lo, { zeros: z }) });
-        sv.push({ text: k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. ${noK ? noK + ' ' : ''}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z }) });
+        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}.${z ? ' Write 0 in the empty places at the end.' : ''}`, pic: () => cmdChart(p, hi, lo, { zeros: z, at: true, tour: [['row', 0], ['row', 1]] }) });
+        sv.push({ text: k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. ${noK ? noK + ' ' : ''}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z, tour: k == null ? cmdSame(p, hi, null, lo).map(q => ['col', q]) : [[0, k], [1, k]] }) });
       } else {
-        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}. ${k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`}`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z }) });
+        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}. ${k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`}`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z, tour: k == null ? cmdSame(p, hi, null, lo).map(q => ['col', q]) : [[0, k], [1, k]] }) });
       }
       return { mk, sv, k };
     };
+    const C = pairs.length ? { kind, pairs } : { kind, set, dir, target, than: kind === 'pick' && /number\.\s*is greater than\s*\.?$/.test(t) }, W = cmdWrite(C);
+    // the last See it picture of two numbers: the chart as it is now, and the empty box to write in
+    const ask = p => { const [hi, lo] = range(p), k = cmdFirst(p, hi, lo); return cmdLay(cmdChart(p, hi, lo, { same: cmdSame(p, hi, k, lo), ring: k == null ? undefined : k, zeros: zz(p), room: true }), C); };
     if (pairs.length) {
       const r0 = pairSteps(pairs[0], true); make.push(...r0.mk); see.push(...r0.sv);
-      pairs.slice(1).forEach(p => { make.push({ text: `Do the same for ${p[0].s} and ${p[1].s}.` }); see.push(...pairSteps(p, false).sv); });
+      pairs.slice(1).forEach(p => { make.push({ text: `Do the same for ${p[0].s} and ${p[1].s}.`, pic: () => { const [hi, lo] = range(p), k = cmdFirst(p, hi, lo); return cmdBuild(p, hi, lo, { blocks: blocks && p.every(n => n.v < 1000), same: cmdSame(p, hi, k, lo).filter(() => k != null), ring: k == null ? undefined : k, rows: [0, 1] }); } }); see.push(...pairSteps(p, false).sv); });
       if (quick) { const pq = pairs[0], [hi, lo] = range(pq), k = cmdFirst(pq, hi, lo);
-        return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${pairs.length > 1 ? 'each pair' : `${pq[0].s} and ${pq[1].s}`}${zz(pq) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(pq, hi, lo, { ring: k == null ? undefined : k, zeros: zz(pq) }) }] }; }
-      see.push({ text: last });
-      return { type: 'compare-multi-digit', kind, make, see };
+        return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${pairs.length > 1 ? 'each pair' : `${pq[0].s} and ${pq[1].s}`}${zz(pq) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(pq, hi, lo, { ring: k == null ? undefined : k, zeros: zz(pq), tour: cmdSame(pq, hi, k, lo).concat(k == null ? [] : [k]).map(q => ['col', q]) }) }] }, W); }
+      see.push({ text: last, pic: () => ask(pairs[pairs.length - 1]) });
+      return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
     }
     // ---- 2 to 6 numbers: pick, order, filter
     if (kind === 'pick' && set.length === 2) {
       const r0 = pairSteps(set, true);
-      if (quick) { const [hi, lo] = range(set), k = r0.k; return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${set[0].s} and ${set[1].s}${zz(set) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(set, hi, lo, { ring: k == null ? undefined : k, zeros: zz(set) }) }] }; }
-      return { type: 'compare-multi-digit', kind, make: r0.mk, see: r0.sv.concat({ text: last }) };
+      if (quick) { const [hi, lo] = range(set), k = r0.k; return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${set[0].s} and ${set[1].s}${zz(set) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(set, hi, lo, { ring: k == null ? undefined : k, zeros: zz(set), tour: cmdSame(set, hi, k, lo).concat(k == null ? [] : [k]).map(q => ['col', q]) }) }] }, W); }
+      return cuMark({ type: 'compare-multi-digit', kind, make: r0.mk, see: r0.sv.concat({ text: last, pic: () => ask(set) }) }, W);
     }
     const rows = kind === 'filter' ? [target].concat(set) : set, [hi, lo] = range(rows), z = zz(rows);
     const cols = kind === 'filter' ? { 0: RED } : null;
@@ -5118,17 +6163,17 @@
       const eh = n => { for (let q = n.hi; q > n.lo; q--) if (cmdDig(n, q)) return q; return n.lo; };   // the first column with a digit that is not 0 (0.7: the tenths)
       const th = eh(target), big = set.filter(n => eh(n) > th), small = set.filter(n => eh(n) < th), eq = set.some(n => n.v === target.v);
       const bigI = rows.map((n, i) => i && eh(n) > th ? i : -1).filter(i => i >= 0), bigHi = new Set(big.map(eh)).size === 1 ? eh(big[0]) : null;
-      make.push({ text: `Make ${target.s} with ${tool}: ${builtAs(target)}.`, pic: () => cmdBuild([target], target.hi, lo, { blocks }) });
-      make.push({ text: `Make each number under it, one at a time. Compare it with ${target.s}, column by column. Start with the biggest column.` });
-      see.push({ text: `Write ${target.s} at the top of a place value chart. Write each number under it.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { cols }) });
+      make.push({ text: `Make ${target.s} with ${tool}: ${builtAs(target)}.`, pic: () => cmdBuild([target], target.hi, lo, { blocks, make: 0 }) });
+      make.push({ text: `Make each number under it, one at a time. Compare it with ${target.s}, column by column. Start with the biggest column.`, pic: () => cmdBuild(rows, hi, lo, { blocks, first: true, rows: rows.map((_, i) => i) }) });
+      see.push({ text: `Write ${target.s} at the top of a place value chart. Write each number under it.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, at: true, tour: rows.map((_, i) => ['row', i]) }) });
       if (z) see.push(padStep(rows, hi, lo, '', cols));
-      if (big.length) see.push({ text: `${bigHi != null ? `${nList(big)} ${has(big)} ${cmdName(bigHi)}. ${target.s} has none.` : `${nList(big)} ${has(big)} more columns than ${target.s}.`} Is ${big.length > 1 ? 'each one' : 'it'} greater or less than ${target.s}?`, pic: () => cmdChart(rows, hi, lo, { cols, ring: hi, zeros: z }) });
-      see.push({ text: `Circle the ${cmdName(th)}. ${dir > 0 ? `More ${cmdName(th)} than ${target.s}: the number is greater.` : `Fewer ${cmdName(th)} than ${target.s}: the number is less.`}${small.length ? ` ${nList(small)} ${has(small)} no ${cmdName(th)}.` : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z, dim: bigI }) });
-      see.push({ text: `The same ${cmdName(th)} as ${target.s}? Compare the next column. Go on until a column is different.` });
-      if (eq) see.push({ text: 'No column different? It is equal. Do not circle it.' });
-      if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up each number under ${target.s}. Compare from the biggest column.`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) }] };
-      see.push({ text: last });
-      return { type: 'compare-multi-digit', kind, make, see };
+      if (big.length) see.push({ text: `${bigHi != null ? `${nList(big)} ${has(big)} ${cmdName(bigHi)}. ${target.s} has none.` : `${nList(big)} ${has(big)} more columns than ${target.s}.`} Is ${big.length > 1 ? 'each one' : 'it'} greater or less than ${target.s}?`, pic: () => cmdChart(rows, hi, lo, { cols, ring: hi, zeros: z, tour: rows.map((n, i) => [i, hi]).filter(([i]) => !i || bigI.includes(i)) }) });
+      see.push({ text: `Circle the ${cmdName(th)}. ${dir > 0 ? `More ${cmdName(th)} than ${target.s}: the number is greater.` : `Fewer ${cmdName(th)} than ${target.s}: the number is less.`}${small.length ? ` ${nList(small)} ${has(small)} no ${cmdName(th)}.` : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z, dim: bigI, tour: rows.map((n, i) => [i, th]).filter(([i]) => !bigI.includes(i)) }) });
+      see.push({ text: `The same ${cmdName(th)} as ${target.s}? Compare the next column. Go on until a column is different.`, pic: () => { const k2 = i => cmdFirst([target, rows[i]], hi, lo), tie = rows.map((_, i) => i).filter(i => i && (k2(i) == null || k2(i) < th)); return cmdChart(rows, hi, lo, { cols, zeros: z, same: cmdSame(rows, th, th - 1, lo).filter(() => tie.length), dim: rows.map((_, i) => i).filter(i => i && !tie.includes(i)), tour: tie.filter(i => k2(i) != null).flatMap(i => cmdSame(rows, th - 1, k2(i) - 1, lo).map(q => [i, q])) }); } });
+      if (eq) see.push({ text: 'No column different? It is equal. Do not circle it.', pic: () => { const e = rows.findIndex((n, i) => i && n.v === target.v); return cmdChart(rows, hi, lo, { cols, zeros: z, dim: rows.map((_, i) => i).filter(i => i && i !== e), tour: [['row', 0], ['row', e]] }); } });
+      if (quick) return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up each number under ${target.s}. Compare from the biggest column.`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) }] }, W);
+      see.push({ text: last, pic: () => cmdChart(rows, hi, lo, { cols, zeros: z }) });
+      return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
     }
     // order or pick from 3 or more: the first column that is not the same for all, then each group with the same digits
     // (pick: only the group that can hold the answer, the most for greatest, the fewest for smallest)
@@ -5146,17 +6191,18 @@
         ties.push({ g, k2, text: `${who} have ${what}. Compare the ${cmdName(k2)}: ${digs(g, k2)}.` }); rec(g, k2); }); };
     rec(rows, k0);
     if (ties.length > 4) return null;
-    make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(rows, hi, lo, { blocks }) });
-    make.push({ text: `${top.length ? allZero(rows, top) ? `No number has ${cmdList(top.map(cmdName))}.` : `The ${cmdList(top.map(cmdName))} are the same.` : 'Start with the biggest column.'} Look at the ${cmdName(k0)}. Which has the ${dir > 0 ? 'fewest' : 'most'}${blocks ? '' : ' counters'}?`, pic: () => cmdBuild(rows, hi, lo, { blocks, same: top, ring: k0 }) });
-    if (ties.length) make.push({ text: 'The same number there? Compare the next column.' });
-    see.push({ text: `Write the numbers in a place value chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo) });
+    make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(rows, hi, lo, { blocks, rows: rows.map((_, i) => i) }) });
+    make.push({ text: `${top.length ? allZero(rows, top) ? `No number has ${cmdList(top.map(cmdName))}.` : `The ${cmdList(top.map(cmdName))} are the same.` : 'Start with the biggest column.'} Look at the ${cmdName(k0)}. Which has the ${dir > 0 ? 'fewest' : 'most'}${blocks ? '' : ' counters'}?`, pic: () => cmdBuild(rows, hi, lo, { blocks, same: top, ring: k0, tour: rows.map((_, i) => [i, k0]) }) });
+    const out = x => rows.map((n, i) => x.g.includes(n) ? -1 : i).filter(i => i >= 0), inn = x => rows.map((n, i) => x.g.includes(n) ? i : -1).filter(i => i >= 0);
+    if (ties.length) make.push({ text: 'The same number there? Compare the next column.', pic: () => cmdBuild(rows, hi, lo, { blocks, ring: ties[0].k2, dim: out(ties[0]), tour: inn(ties[0]).map(i => [i, ties[0].k2]) }) });
+    see.push({ text: `Write the numbers in a place value chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { at: true, tour: rows.map((_, i) => ['row', i]) }) });
     if (z) see.push(padStep(rows, hi, lo));
-    if (top.length) see.push({ text: `Start with the biggest column. The ${cmdList(top.map(cmdName))} are the same.`, pic: () => cmdChart(rows, hi, lo, { same: top, zeros: z }) });
-    see.push({ text: `${top.length ? `Circle the ${cmdName(k0)}.` : `Circle the biggest column, the ${cmdName(k0)}.`} ${miss0.length ? `${nList(miss0)} ${has(miss0)} no ${cmdName(k0)}. ` : ''}Compare ${digs(rows, k0)}.`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) });
-    ties.forEach(x => see.push({ text: x.text, pic: () => cmdChart(rows, hi, lo, { ring: x.k2, zeros: z, dim: rows.map((n, i) => x.g.includes(n) ? -1 : i).filter(i => i >= 0) }) }));
-    if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up the numbers in a place value chart.${z ? ' Write 0 in the empty places at the end.' : ''} Compare from the biggest column.${ties.length ? ' Go to the next column when the digits are the same.' : ''}`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) }] };
-    see.push({ text: last });
-    return { type: 'compare-multi-digit', kind, make, see };
+    if (top.length) see.push({ text: `Start with the biggest column. The ${cmdList(top.map(cmdName))} are the same.`, pic: () => cmdChart(rows, hi, lo, { same: top, zeros: z, tour: top.map(q => ['col', q]) }) });
+    see.push({ text: `${top.length ? `Circle the ${cmdName(k0)}.` : `Circle the biggest column, the ${cmdName(k0)}.`} ${miss0.length ? `${nList(miss0)} ${has(miss0)} no ${cmdName(k0)}. ` : ''}Compare ${digs(rows, k0)}.`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z, tour: rows.map((_, i) => [i, k0]) }) });
+    ties.forEach(x => see.push({ text: x.text, pic: () => cmdChart(rows, hi, lo, { ring: x.k2, zeros: z, dim: out(x), tour: inn(x).map(i => [i, x.k2]) }) }));
+    if (quick) return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up the numbers in a place value chart.${z ? ' Write 0 in the empty places at the end.' : ''} Compare from the biggest column.${ties.length ? ' Go to the next column when the digits are the same.' : ''}`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z, tour: top.concat(k0).map(q => ['col', q]) }) }] }, W);
+    see.push({ text: last, pic: () => cmdLay(cmdChart(rows, hi, lo, { zeros: z, room: true }), C) });
+    return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
   } });
 
   /* ---------------------------------------------------------------- place-value-3-4-digit: 3- and 4-digit place value (G1-G5)
